@@ -10,6 +10,7 @@
 - **Al chat solo el texto plano para leer tal cual** (2026-11-25: "quiero que me pases siempre un guión para decir tal
   cual, no con títulos y subtítulos"). Sin "Gancho", sin "Bloque 1", sin negritas, sin tiempos. También se guarda en
   `guiones/<tema>_texto-para-grabar.txt`.
+- **Los guiones van SIEMPRE al hilo de su vídeo, nunca al chat principal del proyecto** (2026-12-05, Adnan: "no me pongas los guiones en el chat aqui principal, todo va al thread siempre").
 - La estructura, el plan visual, los ganchos alternativos y las fuentes van en `guiones/<tema>.md` como notas internas.
 - **Cualquier cambio de texto se escribe en el .md en el momento** (él graba desde ahí).
 - Mencionar su web en el guion cuando haya artículo, y poner el enlace en la descripción.
