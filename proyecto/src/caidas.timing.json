@@ -1,0 +1,749 @@
+{
+ "duration": 41.64,
+ "words": [
+  {
+   "w": "En",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "5",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "w": "días",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.68
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 0.68,
+   "end": 1.08
+  },
+  {
+   "w": "han",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.18
+  },
+  {
+   "w": "caído",
+   "line": 0,
+   "start": 1.18,
+   "end": 1.48
+  },
+  {
+   "w": "3",
+   "line": 0,
+   "start": 1.48,
+   "end": 1.72
+  },
+  {
+   "w": "sistemas",
+   "line": 0,
+   "start": 1.72,
+   "end": 2.12
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.12,
+   "end": 2.34
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 2.34,
+   "end": 2.44
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 2.44,
+   "end": 2.58
+  },
+  {
+   "w": "depende",
+   "line": 0,
+   "start": 2.58,
+   "end": 2.82
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 2.82,
+   "end": 3.04
+  },
+  {
+   "w": "vida.",
+   "line": 0,
+   "start": 3.04,
+   "end": 3.24
+  },
+  {
+   "w": "Primero",
+   "line": 1,
+   "start": 3.84,
+   "end": 4.26
+  },
+  {
+   "w": "Microsoft,",
+   "line": 1,
+   "start": 4.26,
+   "end": 4.78
+  },
+  {
+   "w": "Outlook",
+   "line": 1,
+   "start": 5.32,
+   "end": 5.76
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.76,
+   "end": 5.9
+  },
+  {
+   "w": "Teams",
+   "line": 1,
+   "start": 5.9,
+   "end": 6.18
+  },
+  {
+   "w": "caídos",
+   "line": 1,
+   "start": 6.18,
+   "end": 6.66
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 6.66,
+   "end": 6.8
+  },
+  {
+   "w": "medio",
+   "line": 1,
+   "start": 6.8,
+   "end": 6.98
+  },
+  {
+   "w": "mundo,",
+   "line": 1,
+   "start": 6.98,
+   "end": 7.32
+  },
+  {
+   "w": "más",
+   "line": 1,
+   "start": 7.72,
+   "end": 7.94
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 7.94,
+   "end": 8.08
+  },
+  {
+   "w": "100.000",
+   "line": 1,
+   "start": 8.08,
+   "end": 8.46
+  },
+  {
+   "w": "avisos",
+   "line": 1,
+   "start": 8.46,
+   "end": 8.82
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 8.82,
+   "end": 8.96
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 8.96,
+   "end": 9.12
+  },
+  {
+   "w": "hora.",
+   "line": 1,
+   "start": 9.12,
+   "end": 9.3
+  },
+  {
+   "w": "Después,",
+   "line": 2,
+   "start": 9.86,
+   "end": 10.26
+  },
+  {
+   "w": "Estados",
+   "line": 2,
+   "start": 10.62,
+   "end": 10.98
+  },
+  {
+   "w": "Unidos",
+   "line": 2,
+   "start": 10.98,
+   "end": 11.34
+  },
+  {
+   "w": "deja",
+   "line": 2,
+   "start": 11.34,
+   "end": 11.66
+  },
+  {
+   "w": "todos",
+   "line": 2,
+   "start": 11.66,
+   "end": 12.0
+  },
+  {
+   "w": "sus",
+   "line": 2,
+   "start": 12.0,
+   "end": 12.22
+  },
+  {
+   "w": "aviones",
+   "line": 2,
+   "start": 12.22,
+   "end": 12.56
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 12.56,
+   "end": 12.74
+  },
+  {
+   "w": "tierra.",
+   "line": 2,
+   "start": 12.74,
+   "end": 12.98
+  },
+  {
+   "w": "Eso",
+   "line": 3,
+   "start": 13.42,
+   "end": 13.68
+  },
+  {
+   "w": "solo",
+   "line": 3,
+   "start": 13.68,
+   "end": 13.9
+  },
+  {
+   "w": "había",
+   "line": 3,
+   "start": 13.9,
+   "end": 14.14
+  },
+  {
+   "w": "pasado",
+   "line": 3,
+   "start": 14.14,
+   "end": 14.5
+  },
+  {
+   "w": "dos",
+   "line": 3,
+   "start": 14.5,
+   "end": 14.74
+  },
+  {
+   "w": "veces",
+   "line": 3,
+   "start": 14.74,
+   "end": 15.0
+  },
+  {
+   "w": "antes.",
+   "line": 3,
+   "start": 15.0,
+   "end": 15.28
+  },
+  {
+   "w": "Una,",
+   "line": 4,
+   "start": 15.76,
+   "end": 16.0
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 16.44,
+   "end": 16.58
+  },
+  {
+   "w": "11",
+   "line": 4,
+   "start": 16.58,
+   "end": 16.76
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 16.76,
+   "end": 16.92
+  },
+  {
+   "w": "septiembre.",
+   "line": 4,
+   "start": 16.92,
+   "end": 17.36
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 18.01,
+   "end": 18.15
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 18.15,
+   "end": 18.25
+  },
+  {
+   "w": "lunes",
+   "line": 5,
+   "start": 18.25,
+   "end": 18.53
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 18.53,
+   "end": 18.83
+  },
+  {
+   "w": "bancos.",
+   "line": 5,
+   "start": 18.83,
+   "end": 19.35
+  },
+  {
+   "w": "Chase,",
+   "line": 6,
+   "start": 19.81,
+   "end": 20.17
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 20.39,
+   "end": 20.45
+  },
+  {
+   "w": "más",
+   "line": 6,
+   "start": 20.45,
+   "end": 20.55
+  },
+  {
+   "w": "grande",
+   "line": 6,
+   "start": 20.55,
+   "end": 20.79
+  },
+  {
+   "w": "del",
+   "line": 6,
+   "start": 20.79,
+   "end": 20.95
+  },
+  {
+   "w": "país,",
+   "line": 6,
+   "start": 20.95,
+   "end": 21.27
+  },
+  {
+   "w": "deja",
+   "line": 6,
+   "start": 21.67,
+   "end": 22.03
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 22.03,
+   "end": 22.15
+  },
+  {
+   "w": "miles",
+   "line": 6,
+   "start": 22.15,
+   "end": 22.31
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 22.31,
+   "end": 22.51
+  },
+  {
+   "w": "personas",
+   "line": 6,
+   "start": 22.51,
+   "end": 22.89
+  },
+  {
+   "w": "sin",
+   "line": 6,
+   "start": 22.89,
+   "end": 23.21
+  },
+  {
+   "w": "poder",
+   "line": 6,
+   "start": 23.21,
+   "end": 23.53
+  },
+  {
+   "w": "mover",
+   "line": 6,
+   "start": 23.53,
+   "end": 23.77
+  },
+  {
+   "w": "su",
+   "line": 6,
+   "start": 23.77,
+   "end": 23.97
+  },
+  {
+   "w": "dinero.",
+   "line": 6,
+   "start": 23.97,
+   "end": 24.21
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 24.86,
+   "end": 25.14
+  },
+  {
+   "w": "ciberataque,",
+   "line": 7,
+   "start": 25.14,
+   "end": 25.86
+  },
+  {
+   "w": "no.",
+   "line": 7,
+   "start": 26.0,
+   "end": 26.22
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 26.86,
+   "end": 27.16
+  },
+  {
+   "w": "eso",
+   "line": 8,
+   "start": 27.16,
+   "end": 27.4
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 27.4,
+   "end": 27.54
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 27.54,
+   "end": 27.66
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 27.66,
+   "end": 27.76
+  },
+  {
+   "w": "da",
+   "line": 8,
+   "start": 27.76,
+   "end": 27.88
+  },
+  {
+   "w": "miedo.",
+   "line": 8,
+   "start": 27.88,
+   "end": 28.12
+  },
+  {
+   "w": "Un",
+   "line": 9,
+   "start": 28.6,
+   "end": 28.84
+  },
+  {
+   "w": "router",
+   "line": 9,
+   "start": 28.84,
+   "end": 29.14
+  },
+  {
+   "w": "nuevo",
+   "line": 9,
+   "start": 29.14,
+   "end": 29.42
+  },
+  {
+   "w": "saturó",
+   "line": 9,
+   "start": 29.42,
+   "end": 29.96
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 29.96,
+   "end": 30.06
+  },
+  {
+   "w": "red",
+   "line": 9,
+   "start": 30.06,
+   "end": 30.24
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 30.24,
+   "end": 30.34
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 30.34,
+   "end": 30.44
+  },
+  {
+   "w": "aviones,",
+   "line": 9,
+   "start": 30.44,
+   "end": 30.84
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 31.06,
+   "end": 31.4
+  },
+  {
+   "w": "un",
+   "line": 9,
+   "start": 31.4,
+   "end": 31.54
+  },
+  {
+   "w": "fallo",
+   "line": 9,
+   "start": 31.54,
+   "end": 31.86
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 31.86,
+   "end": 31.92
+  },
+  {
+   "w": "software",
+   "line": 9,
+   "start": 31.92,
+   "end": 32.3
+  },
+  {
+   "w": "tumbó",
+   "line": 9,
+   "start": 32.3,
+   "end": 32.88
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 32.88,
+   "end": 32.98
+  },
+  {
+   "w": "banco.",
+   "line": 9,
+   "start": 32.98,
+   "end": 33.26
+  },
+  {
+   "w": "Todo",
+   "line": 10,
+   "start": 33.91,
+   "end": 34.11
+  },
+  {
+   "w": "lo",
+   "line": 10,
+   "start": 34.11,
+   "end": 34.27
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 34.27,
+   "end": 34.39
+  },
+  {
+   "w": "usas",
+   "line": 10,
+   "start": 34.39,
+   "end": 34.77
+  },
+  {
+   "w": "cuelga",
+   "line": 10,
+   "start": 34.77,
+   "end": 35.09
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 35.09,
+   "end": 35.21
+  },
+  {
+   "w": "un",
+   "line": 10,
+   "start": 35.21,
+   "end": 35.31
+  },
+  {
+   "w": "hilo.",
+   "line": 10,
+   "start": 35.31,
+   "end": 35.55
+  },
+  {
+   "w": "Así",
+   "line": 11,
+   "start": 35.81,
+   "end": 36.03
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 36.03,
+   "end": 36.23
+  },
+  {
+   "w": "dime,",
+   "line": 11,
+   "start": 36.23,
+   "end": 36.41
+  },
+  {
+   "w": "si",
+   "line": 11,
+   "start": 36.95,
+   "end": 37.21
+  },
+  {
+   "w": "mañana",
+   "line": 11,
+   "start": 37.21,
+   "end": 37.49
+  },
+  {
+   "w": "se",
+   "line": 11,
+   "start": 37.49,
+   "end": 37.69
+  },
+  {
+   "w": "cae",
+   "line": 11,
+   "start": 37.69,
+   "end": 37.91
+  },
+  {
+   "w": "tu",
+   "line": 11,
+   "start": 37.91,
+   "end": 37.99
+  },
+  {
+   "w": "banco,",
+   "line": 11,
+   "start": 37.99,
+   "end": 38.27
+  },
+  {
+   "w": "tienes",
+   "line": 11,
+   "start": 38.45,
+   "end": 38.65
+  },
+  {
+   "w": "efectivo",
+   "line": 11,
+   "start": 38.65,
+   "end": 39.17
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 39.17,
+   "end": 39.27
+  },
+  {
+   "w": "casa.",
+   "line": 11,
+   "start": 39.27,
+   "end": 39.45
+  },
+  {
+   "w": "Te",
+   "line": 12,
+   "start": 39.85,
+   "end": 39.97
+  },
+  {
+   "w": "leo",
+   "line": 12,
+   "start": 39.97,
+   "end": 40.19
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 40.19,
+   "end": 40.29
+  },
+  {
+   "w": "comentarios.",
+   "line": 12,
+   "start": 40.29,
+   "end": 40.69
+  }
+ ]
+}

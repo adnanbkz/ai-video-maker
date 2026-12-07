@@ -1,0 +1,941 @@
+{
+"duration": 49.883084,
+"words": [
+{
+"w": "Esto",
+"line": 0,
+"start": 0.0,
+"end": 0.36
+},
+{
+"w": "es",
+"line": 0,
+"start": 0.36,
+"end": 0.74
+},
+{
+"w": "una",
+"line": 0,
+"start": 0.74,
+"end": 0.9
+},
+{
+"w": "piedra.",
+"line": 0,
+"start": 0.9,
+"end": 1.28
+},
+{
+"w": "Dentro",
+"line": 1,
+"start": 1.52,
+"end": 1.8
+},
+{
+"w": "de",
+"line": 1,
+"start": 1.8,
+"end": 1.88
+},
+{
+"w": "unos",
+"line": 1,
+"start": 1.88,
+"end": 2.02
+},
+{
+"w": "meses",
+"line": 1,
+"start": 2.02,
+"end": 2.32
+},
+{
+"w": "será",
+"line": 1,
+"start": 2.32,
+"end": 2.76
+},
+{
+"w": "el",
+"line": 1,
+"start": 2.76,
+"end": 2.92
+},
+{
+"w": "cerebro",
+"line": 1,
+"start": 2.92,
+"end": 3.26
+},
+{
+"w": "de",
+"line": 1,
+"start": 3.26,
+"end": 3.36
+},
+{
+"w": "tu",
+"line": 1,
+"start": 3.36,
+"end": 3.46
+},
+{
+"w": "móvil.",
+"line": 1,
+"start": 3.46,
+"end": 3.74
+},
+{
+"w": "¿Cómo?",
+"line": 2,
+"start": 3.92,
+"end": 4.1
+},
+{
+"w": "A",
+"line": 3,
+"start": 4.36,
+"end": 4.44
+},
+{
+"w": "martillazos.",
+"line": 3,
+"start": 4.44,
+"end": 5.08
+},
+{
+"w": "Dentro",
+"line": 4,
+"start": 5.38,
+"end": 5.7
+},
+{
+"w": "brilla",
+"line": 4,
+"start": 5.7,
+"end": 6.02
+},
+{
+"w": "el",
+"line": 4,
+"start": 6.02,
+"end": 6.18
+},
+{
+"w": "cuarzo.",
+"line": 4,
+"start": 6.18,
+"end": 6.54
+},
+{
+"w": "Silicio",
+"line": 5,
+"start": 6.74,
+"end": 7.1
+},
+{
+"w": "atrapado",
+"line": 5,
+"start": 7.1,
+"end": 7.62
+},
+{
+"w": "con",
+"line": 5,
+"start": 7.62,
+"end": 7.78
+},
+{
+"w": "oxígeno.",
+"line": 5,
+"start": 7.78,
+"end": 8.3
+},
+{
+"w": "Horno",
+"line": 6,
+"start": 8.36,
+"end": 8.7
+},
+{
+"w": "a",
+"line": 6,
+"start": 8.7,
+"end": 8.92
+},
+{
+"w": "2.000",
+"line": 6,
+"start": 8.92,
+"end": 9.26
+},
+{
+"w": "grados,",
+"line": 6,
+"start": 9.26,
+"end": 9.7
+},
+{
+"w": "carbón",
+"line": 6,
+"start": 9.84,
+"end": 10.28
+},
+{
+"w": "y",
+"line": 6,
+"start": 10.28,
+"end": 10.58
+},
+{
+"w": "el",
+"line": 6,
+"start": 10.58,
+"end": 10.68
+},
+{
+"w": "carbón",
+"line": 6,
+"start": 10.68,
+"end": 11.02
+},
+{
+"w": "le",
+"line": 6,
+"start": 11.02,
+"end": 11.14
+},
+{
+"w": "roba",
+"line": 6,
+"start": 11.14,
+"end": 11.42
+},
+{
+"w": "el",
+"line": 6,
+"start": 11.42,
+"end": 11.5
+},
+{
+"w": "oxígeno.",
+"line": 6,
+"start": 11.5,
+"end": 12.02
+},
+{
+"w": "Silicio",
+"line": 7,
+"start": 12.1,
+"end": 12.54
+},
+{
+"w": "casi",
+"line": 7,
+"start": 12.54,
+"end": 12.9
+},
+{
+"w": "puro,",
+"line": 7,
+"start": 12.9,
+"end": 13.32
+},
+{
+"w": "casi.",
+"line": 7,
+"start": 13.5,
+"end": 13.7
+},
+{
+"w": "Para",
+"line": 8,
+"start": 13.96,
+"end": 14.08
+},
+{
+"w": "un",
+"line": 8,
+"start": 14.08,
+"end": 14.22
+},
+{
+"w": "chip,",
+"line": 8,
+"start": 14.22,
+"end": 14.4
+},
+{
+"w": "eso",
+"line": 8,
+"start": 14.74,
+"end": 14.88
+},
+{
+"w": "es",
+"line": 8,
+"start": 14.88,
+"end": 14.98
+},
+{
+"w": "basura.",
+"line": 8,
+"start": 14.98,
+"end": 15.28
+},
+{
+"w": "Lo",
+"line": 9,
+"start": 15.52,
+"end": 15.62
+},
+{
+"w": "evaporas,",
+"line": 9,
+"start": 15.62,
+"end": 16.14
+},
+{
+"w": "lo",
+"line": 9,
+"start": 16.38,
+"end": 16.46
+},
+{
+"w": "filtras",
+"line": 9,
+"start": 16.46,
+"end": 16.88
+},
+{
+"w": "y",
+"line": 9,
+"start": 16.88,
+"end": 17.22
+},
+{
+"w": "queda",
+"line": 9,
+"start": 17.22,
+"end": 17.44
+},
+{
+"w": "un",
+"line": 9,
+"start": 17.44,
+"end": 17.6
+},
+{
+"w": "átomo",
+"line": 9,
+"start": 17.6,
+"end": 17.82
+},
+{
+"w": "intruso",
+"line": 9,
+"start": 17.82,
+"end": 18.38
+},
+{
+"w": "por",
+"line": 9,
+"start": 18.38,
+"end": 18.56
+},
+{
+"w": "cada",
+"line": 9,
+"start": 18.56,
+"end": 18.76
+},
+{
+"w": "mil",
+"line": 9,
+"start": 18.76,
+"end": 19.0
+},
+{
+"w": "millones.",
+"line": 9,
+"start": 19.0,
+"end": 19.36
+},
+{
+"w": "Pero",
+"line": 10,
+"start": 19.7,
+"end": 19.88
+},
+{
+"w": "aquí",
+"line": 10,
+"start": 19.88,
+"end": 20.12
+},
+{
+"w": "viene",
+"line": 10,
+"start": 20.12,
+"end": 20.34
+},
+{
+"w": "lo",
+"line": 10,
+"start": 20.34,
+"end": 20.48
+},
+{
+"w": "bestia.",
+"line": 10,
+"start": 20.48,
+"end": 20.84
+},
+{
+"w": "Lo",
+"line": 11,
+"start": 21.08,
+"end": 21.18
+},
+{
+"w": "derrites,",
+"line": 11,
+"start": 21.18,
+"end": 21.54
+},
+{
+"w": "metes",
+"line": 11,
+"start": 21.9,
+"end": 22.18
+},
+{
+"w": "un",
+"line": 11,
+"start": 22.18,
+"end": 22.32
+},
+{
+"w": "cristal",
+"line": 11,
+"start": 22.32,
+"end": 22.62
+},
+{
+"w": "semilla",
+"line": 11,
+"start": 22.62,
+"end": 23.0
+},
+{
+"w": "y",
+"line": 11,
+"start": 23.0,
+"end": 23.34
+},
+{
+"w": "lo",
+"line": 11,
+"start": 23.34,
+"end": 23.44
+},
+{
+"w": "subes",
+"line": 11,
+"start": 23.44,
+"end": 23.7
+},
+{
+"w": "girando.",
+"line": 11,
+"start": 23.7,
+"end": 24.06
+},
+{
+"w": "Sale",
+"line": 12,
+"start": 24.34,
+"end": 24.52
+},
+{
+"w": "una",
+"line": 12,
+"start": 24.52,
+"end": 24.72
+},
+{
+"w": "barra",
+"line": 12,
+"start": 24.72,
+"end": 24.98
+},
+{
+"w": "de",
+"line": 12,
+"start": 24.98,
+"end": 25.08
+},
+{
+"w": "un",
+"line": 12,
+"start": 25.08,
+"end": 25.18
+},
+{
+"w": "solo",
+"line": 12,
+"start": 25.18,
+"end": 25.32
+},
+{
+"w": "cristal,",
+"line": 12,
+"start": 25.32,
+"end": 25.82
+},
+{
+"w": "la",
+"line": 12,
+"start": 26.0,
+"end": 26.1
+},
+{
+"w": "cortas",
+"line": 12,
+"start": 26.1,
+"end": 26.46
+},
+{
+"w": "en",
+"line": 12,
+"start": 26.46,
+"end": 26.58
+},
+{
+"w": "discos",
+"line": 12,
+"start": 26.58,
+"end": 26.94
+},
+{
+"w": "finísimos",
+"line": 12,
+"start": 26.94,
+"end": 27.42
+},
+{
+"w": "y",
+"line": 12,
+"start": 27.42,
+"end": 27.78
+},
+{
+"w": "en",
+"line": 12,
+"start": 27.78,
+"end": 27.88
+},
+{
+"w": "cada",
+"line": 12,
+"start": 27.88,
+"end": 28.04
+},
+{
+"w": "uno",
+"line": 12,
+"start": 28.04,
+"end": 28.26
+},
+{
+"w": "caben",
+"line": 12,
+"start": 28.26,
+"end": 28.6
+},
+{
+"w": "miles",
+"line": 12,
+"start": 28.6,
+"end": 28.78
+},
+{
+"w": "de",
+"line": 12,
+"start": 28.78,
+"end": 28.98
+},
+{
+"w": "millones",
+"line": 12,
+"start": 28.98,
+"end": 29.24
+},
+{
+"w": "de",
+"line": 12,
+"start": 29.24,
+"end": 29.44
+},
+{
+"w": "interruptores.",
+"line": 12,
+"start": 29.44,
+"end": 30.06
+},
+{
+"w": "¿Con",
+"line": 13,
+"start": 30.38,
+"end": 30.5
+},
+{
+"w": "qué",
+"line": 13,
+"start": 30.5,
+"end": 30.7
+},
+{
+"w": "los",
+"line": 13,
+"start": 30.7,
+"end": 30.84
+},
+{
+"w": "dibujas?",
+"line": 13,
+"start": 30.84,
+"end": 31.42
+},
+{
+"w": "Con",
+"line": 14,
+"start": 31.6,
+"end": 31.72
+},
+{
+"w": "luz,",
+"line": 14,
+"start": 31.72,
+"end": 31.96
+},
+{
+"w": "barniz,",
+"line": 14,
+"start": 32.28,
+"end": 32.8
+},
+{
+"w": "plantilla,",
+"line": 14,
+"start": 32.92,
+"end": 33.46
+},
+{
+"w": "disparo.",
+"line": 14,
+"start": 33.58,
+"end": 34.1
+},
+{
+"w": "El",
+"line": 15,
+"start": 34.28,
+"end": 34.36
+},
+{
+"w": "ácido",
+"line": 15,
+"start": 34.36,
+"end": 34.62
+},
+{
+"w": "muerde",
+"line": 15,
+"start": 34.62,
+"end": 35.0
+},
+{
+"w": "donde",
+"line": 15,
+"start": 35.0,
+"end": 35.14
+},
+{
+"w": "dio",
+"line": 15,
+"start": 35.14,
+"end": 35.4
+},
+{
+"w": "la",
+"line": 15,
+"start": 35.4,
+"end": 35.48
+},
+{
+"w": "luz.",
+"line": 15,
+"start": 35.48,
+"end": 35.7
+},
+{
+"w": "Le",
+"line": 16,
+"start": 35.94,
+"end": 36.0
+},
+{
+"w": "disparas",
+"line": 16,
+"start": 36.0,
+"end": 36.46
+},
+{
+"w": "boro",
+"line": 16,
+"start": 36.46,
+"end": 36.78
+},
+{
+"w": "o",
+"line": 16,
+"start": 36.78,
+"end": 36.84
+},
+{
+"w": "fósforo",
+"line": 16,
+"start": 36.84,
+"end": 37.32
+},
+{
+"w": "para",
+"line": 16,
+"start": 37.32,
+"end": 37.44
+},
+{
+"w": "que",
+"line": 16,
+"start": 37.44,
+"end": 37.56
+},
+{
+"w": "conduzca.",
+"line": 16,
+"start": 37.56,
+"end": 38.08
+},
+{
+"w": "Y",
+"line": 17,
+"start": 38.26,
+"end": 38.36
+},
+{
+"w": "otra",
+"line": 17,
+"start": 38.36,
+"end": 38.48
+},
+{
+"w": "vez.",
+"line": 17,
+"start": 38.48,
+"end": 38.72
+},
+{
+"w": "Y",
+"line": 18,
+"start": 39.02,
+"end": 39.12
+},
+{
+"w": "otra.",
+"line": 18,
+"start": 39.12,
+"end": 39.32
+},
+{
+"w": "Decenas",
+"line": 19,
+"start": 39.62,
+"end": 40.06
+},
+{
+"w": "de",
+"line": 19,
+"start": 40.06,
+"end": 40.14
+},
+{
+"w": "capas.",
+"line": 19,
+"start": 40.14,
+"end": 40.58
+},
+{
+"w": "Autopistas",
+"line": 20,
+"start": 40.9,
+"end": 41.34
+},
+{
+"w": "de",
+"line": 20,
+"start": 41.34,
+"end": 41.5
+},
+{
+"w": "cobre.",
+"line": 20,
+"start": 41.5,
+"end": 41.8
+},
+{
+"w": "Cientos",
+"line": 21,
+"start": 41.98,
+"end": 42.28
+},
+{
+"w": "de",
+"line": 21,
+"start": 42.28,
+"end": 42.48
+},
+{
+"w": "chips.",
+"line": 21,
+"start": 42.48,
+"end": 42.72
+},
+{
+"w": "Hilos",
+"line": 22,
+"start": 43.02,
+"end": 43.28
+},
+{
+"w": "de",
+"line": 22,
+"start": 43.28,
+"end": 43.46
+},
+{
+"w": "oro.",
+"line": 22,
+"start": 43.46,
+"end": 43.64
+},
+{
+"w": "Una",
+"line": 23,
+"start": 43.84,
+"end": 44.06
+},
+{
+"w": "tapa.",
+"line": 23,
+"start": 44.06,
+"end": 44.3
+},
+{
+"w": "Y",
+"line": 24,
+"start": 44.58,
+"end": 44.66
+},
+{
+"w": "tu",
+"line": 24,
+"start": 44.66,
+"end": 44.78
+},
+{
+"w": "piedra",
+"line": 24,
+"start": 44.78,
+"end": 45.1
+},
+{
+"w": "ya",
+"line": 24,
+"start": 45.1,
+"end": 45.22
+},
+{
+"w": "piensa.",
+"line": 24,
+"start": 45.22,
+"end": 45.6
+},
+{
+"w": "¿Qué",
+"line": 25,
+"start": 45.82,
+"end": 45.94
+},
+{
+"w": "paso",
+"line": 25,
+"start": 45.94,
+"end": 46.2
+},
+{
+"w": "te",
+"line": 25,
+"start": 46.2,
+"end": 46.36
+},
+{
+"w": "ha",
+"line": 25,
+"start": 46.36,
+"end": 46.42
+},
+{
+"w": "flipado",
+"line": 25,
+"start": 46.42,
+"end": 46.76
+},
+{
+"w": "más?",
+"line": 25,
+"start": 46.76,
+"end": 46.96
+},
+{
+"w": "Te",
+"line": 26,
+"start": 47.2,
+"end": 47.3
+},
+{
+"w": "leo.",
+"line": 26,
+"start": 47.3,
+"end": 47.68
+},
+{
+"w": "Sígueme",
+"line": 27,
+"start": 47.76,
+"end": 48.2
+},
+{
+"w": "en",
+"line": 27,
+"start": 48.2,
+"end": 48.3
+},
+{
+"w": "noticiasde.ia",
+"line": 27,
+"start": 48.3,
+"end": 49.5
+}
+]
+}

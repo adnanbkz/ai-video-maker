@@ -1,0 +1,539 @@
+{
+ "duration": 28.875442,
+ "words": [
+  {
+   "w": "¿Programas",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.68
+  },
+  {
+   "w": "con",
+   "line": 0,
+   "start": 0.74,
+   "end": 0.84
+  },
+  {
+   "w": "IA?",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.1
+  },
+  {
+   "w": "Pues",
+   "line": 1,
+   "start": 1.44,
+   "end": 1.62
+  },
+  {
+   "w": "OpenCode",
+   "line": 1,
+   "start": 1.68,
+   "end": 2.0
+  },
+  {
+   "w": "acaba",
+   "line": 1,
+   "start": 2.02,
+   "end": 2.2
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 2.24,
+   "end": 2.3
+  },
+  {
+   "w": "sacar",
+   "line": 1,
+   "start": 2.34,
+   "end": 2.58
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 2.66,
+   "end": 2.78
+  },
+  {
+   "w": "versión",
+   "line": 1,
+   "start": 2.82,
+   "end": 3.08
+  },
+  {
+   "w": "2.0",
+   "line": 1,
+   "start": 3.22,
+   "end": 3.7
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 4.26,
+   "end": 4.3
+  },
+  {
+   "w": "viene",
+   "line": 1,
+   "start": 4.36,
+   "end": 4.58
+  },
+  {
+   "w": "fuerte.",
+   "line": 1,
+   "start": 4.62,
+   "end": 4.94
+  },
+  {
+   "w": "Es",
+   "line": 2,
+   "start": 5.6,
+   "end": 5.66
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 5.7,
+   "end": 5.74
+  },
+  {
+   "w": "agente",
+   "line": 2,
+   "start": 5.8,
+   "end": 6.04
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 6.08,
+   "end": 6.14
+  },
+  {
+   "w": "código",
+   "line": 2,
+   "start": 6.18,
+   "end": 6.38
+  },
+  {
+   "w": "abierto",
+   "line": 2,
+   "start": 6.42,
+   "end": 6.7
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 6.82,
+   "end": 6.92
+  },
+  {
+   "w": "programa",
+   "line": 2,
+   "start": 6.94,
+   "end": 7.26
+  },
+  {
+   "w": "por",
+   "line": 2,
+   "start": 7.34,
+   "end": 7.42
+  },
+  {
+   "w": "ti",
+   "line": 2,
+   "start": 7.48,
+   "end": 7.52
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 7.54,
+   "end": 7.6
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 7.62,
+   "end": 7.68
+  },
+  {
+   "w": "terminal,",
+   "line": 2,
+   "start": 7.72,
+   "end": 8.119
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 8.2,
+   "end": 8.26
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 8.3,
+   "end": 8.36
+  },
+  {
+   "w": "escritorio",
+   "line": 2,
+   "start": 8.4,
+   "end": 8.88
+  },
+  {
+   "w": "o",
+   "line": 2,
+   "start": 8.88,
+   "end": 8.92
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 8.94,
+   "end": 9.0
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 9.02,
+   "end": 9.08
+  },
+  {
+   "w": "navegador.",
+   "line": 2,
+   "start": 9.12,
+   "end": 9.58
+  },
+  {
+   "w": "Y",
+   "line": 3,
+   "start": 9.98,
+   "end": 10.04
+  },
+  {
+   "w": "ahora",
+   "line": 3,
+   "start": 10.1,
+   "end": 10.36
+  },
+  {
+   "w": "los",
+   "line": 3,
+   "start": 10.42,
+   "end": 10.54
+  },
+  {
+   "w": "tres",
+   "line": 3,
+   "start": 10.58,
+   "end": 10.7
+  },
+  {
+   "w": "comparten",
+   "line": 3,
+   "start": 10.76,
+   "end": 11.18
+  },
+  {
+   "w": "sesión.",
+   "line": 3,
+   "start": 11.22,
+   "end": 11.6
+  },
+  {
+   "w": "Lo",
+   "line": 4,
+   "start": 12.08,
+   "end": 12.16
+  },
+  {
+   "w": "más",
+   "line": 4,
+   "start": 12.22,
+   "end": 12.36
+  },
+  {
+   "w": "bestia",
+   "line": 4,
+   "start": 12.4,
+   "end": 12.78
+  },
+  {
+   "w": "son",
+   "line": 4,
+   "start": 13.14,
+   "end": 13.22
+  },
+  {
+   "w": "los",
+   "line": 4,
+   "start": 13.24,
+   "end": 13.32
+  },
+  {
+   "w": "subagentes",
+   "line": 4,
+   "start": 13.36,
+   "end": 13.8
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 13.84,
+   "end": 13.9
+  },
+  {
+   "w": "segundo",
+   "line": 4,
+   "start": 13.94,
+   "end": 14.18
+  },
+  {
+   "w": "plano.",
+   "line": 4,
+   "start": 14.26,
+   "end": 14.54
+  },
+  {
+   "w": "Uno",
+   "line": 5,
+   "start": 15.06,
+   "end": 15.22
+  },
+  {
+   "w": "pasa",
+   "line": 5,
+   "start": 15.26,
+   "end": 15.42
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 15.44,
+   "end": 15.56
+  },
+  {
+   "w": "tests",
+   "line": 5,
+   "start": 15.66,
+   "end": 15.96
+  },
+  {
+   "w": "mientras",
+   "line": 5,
+   "start": 16.14,
+   "end": 16.44
+  },
+  {
+   "w": "otro",
+   "line": 5,
+   "start": 16.5,
+   "end": 16.66
+  },
+  {
+   "w": "sigue",
+   "line": 5,
+   "start": 16.7,
+   "end": 16.88
+  },
+  {
+   "w": "programando",
+   "line": 5,
+   "start": 16.92,
+   "end": 17.44
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 17.98,
+   "end": 18.02
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 18.06,
+   "end": 18.16
+  },
+  {
+   "w": "conectas",
+   "line": 5,
+   "start": 18.2,
+   "end": 18.62
+  },
+  {
+   "w": "con",
+   "line": 5,
+   "start": 18.66,
+   "end": 18.76
+  },
+  {
+   "w": "tu",
+   "line": 5,
+   "start": 18.82,
+   "end": 18.9
+  },
+  {
+   "w": "cuenta",
+   "line": 5,
+   "start": 18.94,
+   "end": 19.2
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 19.22,
+   "end": 19.3
+  },
+  {
+   "w": "ChatGPT,",
+   "line": 5,
+   "start": 19.34,
+   "end": 19.88
+  },
+  {
+   "w": "con",
+   "line": 5,
+   "start": 20.1,
+   "end": 20.22
+  },
+  {
+   "w": "Copilot",
+   "line": 5,
+   "start": 20.26,
+   "end": 20.68
+  },
+  {
+   "w": "o",
+   "line": 5,
+   "start": 20.72,
+   "end": 20.76
+  },
+  {
+   "w": "con",
+   "line": 5,
+   "start": 20.78,
+   "end": 20.88
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 20.9,
+   "end": 20.96
+  },
+  {
+   "w": "modelo",
+   "line": 5,
+   "start": 21.0,
+   "end": 21.24
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 21.26,
+   "end": 21.34
+  },
+  {
+   "w": "tú",
+   "line": 5,
+   "start": 21.38,
+   "end": 21.46
+  },
+  {
+   "w": "quieras.",
+   "line": 5,
+   "start": 21.48,
+   "end": 21.84
+  },
+  {
+   "w": "¿Lo",
+   "line": 6,
+   "start": 22.2,
+   "end": 22.3
+  },
+  {
+   "w": "quieres",
+   "line": 6,
+   "start": 22.38,
+   "end": 22.58
+  },
+  {
+   "w": "instalar?",
+   "line": 6,
+   "start": 22.62,
+   "end": 23.1
+  },
+  {
+   "w": "Coméntame",
+   "line": 7,
+   "start": 23.66,
+   "end": 24.1
+  },
+  {
+   "w": "OpenCode",
+   "line": 7,
+   "start": 24.14,
+   "end": 24.82
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 24.86,
+   "end": 24.9
+  },
+  {
+   "w": "te",
+   "line": 7,
+   "start": 24.94,
+   "end": 25.02
+  },
+  {
+   "w": "mando",
+   "line": 7,
+   "start": 25.06,
+   "end": 25.22
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 25.26,
+   "end": 25.36
+  },
+  {
+   "w": "pasos",
+   "line": 7,
+   "start": 25.4,
+   "end": 25.62
+  },
+  {
+   "w": "por",
+   "line": 7,
+   "start": 25.66,
+   "end": 25.78
+  },
+  {
+   "w": "privado.",
+   "line": 7,
+   "start": 25.82,
+   "end": 26.22
+  },
+  {
+   "w": "Sígueme",
+   "line": 8,
+   "start": 26.86,
+   "end": 27.42
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 27.46,
+   "end": 27.52
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 8,
+   "start": 27.54,
+   "end": 28.24
+  }
+ ]
+}

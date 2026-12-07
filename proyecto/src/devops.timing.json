@@ -1,0 +1,443 @@
+{
+ "duration": 26.061927,
+ "words": [
+  {
+   "w": "Si",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "quieres",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.52
+  },
+  {
+   "w": "trabajar",
+   "line": 0,
+   "start": 0.52,
+   "end": 0.9
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "w": "DevOps,",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.38
+  },
+  {
+   "w": "guarda",
+   "line": 0,
+   "start": 1.74,
+   "end": 2.0
+  },
+  {
+   "w": "este",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.22
+  },
+  {
+   "w": "repo",
+   "line": 0,
+   "start": 2.22,
+   "end": 2.44
+  },
+  {
+   "w": "antes",
+   "line": 0,
+   "start": 2.44,
+   "end": 2.96
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.96,
+   "end": 3.1
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 3.1,
+   "end": 3.24
+  },
+  {
+   "w": "entrevista.",
+   "line": 0,
+   "start": 3.24,
+   "end": 3.72
+  },
+  {
+   "w": "¿El",
+   "line": 1,
+   "start": 3.84,
+   "end": 4.04
+  },
+  {
+   "w": "problema?",
+   "line": 1,
+   "start": 4.04,
+   "end": 4.3
+  },
+  {
+   "w": "Linux,",
+   "line": 2,
+   "start": 4.64,
+   "end": 5.08
+  },
+  {
+   "w": "Docker,",
+   "line": 2,
+   "start": 5.44,
+   "end": 5.88
+  },
+  {
+   "w": "Kubernetes…",
+   "line": 2,
+   "start": 6.22,
+   "end": 6.66
+  },
+  {
+   "w": "Nunca",
+   "line": 3,
+   "start": 6.84,
+   "end": 7.26
+  },
+  {
+   "w": "sabes",
+   "line": 3,
+   "start": 7.26,
+   "end": 7.44
+  },
+  {
+   "w": "qué",
+   "line": 3,
+   "start": 7.44,
+   "end": 7.58
+  },
+  {
+   "w": "te",
+   "line": 3,
+   "start": 7.58,
+   "end": 7.72
+  },
+  {
+   "w": "van",
+   "line": 3,
+   "start": 7.72,
+   "end": 7.84
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 7.84,
+   "end": 7.98
+  },
+  {
+   "w": "preguntar.",
+   "line": 3,
+   "start": 7.98,
+   "end": 8.34
+  },
+  {
+   "w": "Pues",
+   "line": 4,
+   "start": 8.42,
+   "end": 8.62
+  },
+  {
+   "w": "este",
+   "line": 4,
+   "start": 8.62,
+   "end": 8.84
+  },
+  {
+   "w": "repo",
+   "line": 4,
+   "start": 8.84,
+   "end": 9.06
+  },
+  {
+   "w": "tiene",
+   "line": 4,
+   "start": 9.06,
+   "end": 9.34
+  },
+  {
+   "w": "más",
+   "line": 4,
+   "start": 9.34,
+   "end": 9.54
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 9.54,
+   "end": 9.8
+  },
+  {
+   "w": "2.600",
+   "line": 4,
+   "start": 9.8,
+   "end": 10.6
+  },
+  {
+   "w": "preguntas",
+   "line": 4,
+   "start": 10.6,
+   "end": 11.0
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 11.0,
+   "end": 11.22
+  },
+  {
+   "w": "ejercicios,",
+   "line": 4,
+   "start": 11.22,
+   "end": 11.74
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 11.88,
+   "end": 12.0
+  },
+  {
+   "w": "86.000",
+   "line": 4,
+   "start": 12.0,
+   "end": 12.94
+  },
+  {
+   "w": "estrellas.",
+   "line": 4,
+   "start": 12.94,
+   "end": 13.42
+  },
+  {
+   "w": "¿Y",
+   "line": 5,
+   "start": 13.46,
+   "end": 13.64
+  },
+  {
+   "w": "qué",
+   "line": 5,
+   "start": 13.64,
+   "end": 13.8
+  },
+  {
+   "w": "trae?",
+   "line": 5,
+   "start": 13.8,
+   "end": 14.1
+  },
+  {
+   "w": "Git,",
+   "line": 6,
+   "start": 14.22,
+   "end": 14.54
+  },
+  {
+   "w": "redes,",
+   "line": 6,
+   "start": 14.82,
+   "end": 15.26
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 15.3,
+   "end": 15.48
+  },
+  {
+   "w": "nube,",
+   "line": 6,
+   "start": 15.48,
+   "end": 15.7
+  },
+  {
+   "w": "Terraform,",
+   "line": 6,
+   "start": 16.02,
+   "end": 16.46
+  },
+  {
+   "w": "Python…",
+   "line": 6,
+   "start": 16.7,
+   "end": 17.14
+  },
+  {
+   "w": "con",
+   "line": 7,
+   "start": 17.32,
+   "end": 17.48
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 17.48,
+   "end": 17.7
+  },
+  {
+   "w": "respuesta",
+   "line": 7,
+   "start": 17.7,
+   "end": 17.98
+  },
+  {
+   "w": "debajo",
+   "line": 7,
+   "start": 17.98,
+   "end": 18.34
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 18.34,
+   "end": 18.46
+  },
+  {
+   "w": "cada",
+   "line": 7,
+   "start": 18.46,
+   "end": 18.62
+  },
+  {
+   "w": "pregunta.",
+   "line": 7,
+   "start": 18.62,
+   "end": 18.98
+  },
+  {
+   "w": "Se",
+   "line": 8,
+   "start": 19.2,
+   "end": 19.36
+  },
+  {
+   "w": "llama",
+   "line": 8,
+   "start": 19.36,
+   "end": 19.64
+  },
+  {
+   "w": "DevOps",
+   "line": 8,
+   "start": 19.64,
+   "end": 20.18
+  },
+  {
+   "w": "Exercises,",
+   "line": 8,
+   "start": 20.18,
+   "end": 21.02
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 21.16,
+   "end": 21.26
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 21.26,
+   "end": 21.44
+  },
+  {
+   "w": "gratis.",
+   "line": 8,
+   "start": 21.44,
+   "end": 21.86
+  },
+  {
+   "w": "Comenta",
+   "line": 9,
+   "start": 22.02,
+   "end": 22.38
+  },
+  {
+   "w": "DevOps",
+   "line": 9,
+   "start": 22.38,
+   "end": 22.8
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 22.8,
+   "end": 23.0
+  },
+  {
+   "w": "te",
+   "line": 9,
+   "start": 23.0,
+   "end": 23.18
+  },
+  {
+   "w": "paso",
+   "line": 9,
+   "start": 23.18,
+   "end": 23.36
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 23.36,
+   "end": 23.56
+  },
+  {
+   "w": "enlace.",
+   "line": 9,
+   "start": 23.56,
+   "end": 23.92
+  },
+  {
+   "w": "Sígueme",
+   "line": 10,
+   "start": 24.22,
+   "end": 24.5
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 24.5,
+   "end": 24.64
+  },
+  {
+   "w": "noticias",
+   "line": 10,
+   "start": 24.64,
+   "end": 24.98
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 24.98,
+   "end": 25.14
+  },
+  {
+   "w": "punto",
+   "line": 10,
+   "start": 25.14,
+   "end": 25.48
+  },
+  {
+   "w": "IA.",
+   "line": 10,
+   "start": 25.48,
+   "end": 25.88
+  }
+ ]
+}

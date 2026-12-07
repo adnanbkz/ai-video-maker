@@ -1,0 +1,3085 @@
+{
+"alarm/alarm_001.wav": [
+"pentest",
+"nsa",
+"g61",
+"ag2"
+],
+"alarm/alarm_002.wav": [
+"todo-a-rust",
+"inversa",
+"tortugas",
+"ag2",
+"t3code"
+],
+"alarm/alarm_003.wav": [
+"fzero",
+"roblox",
+"gtaleak",
+"openworks",
+"t3code"
+],
+"alarm/alarm_004.wav": [
+"osi",
+"roblox",
+"gtaleak",
+"ianr",
+"claude-apps"
+],
+"boom/boom_001.wav": [
+"fable"
+],
+"boom/boom_002.wav": [
+"bubble",
+"inversa"
+],
+"boom/boom_003.wav": [
+"fable"
+],
+"boom/boom_004.wav": [
+"todo-a-rust",
+"roblox"
+],
+"boom/boom_005.wav": [
+"pentest",
+"cali"
+],
+"boom/boom_006.wav": [
+"huggingbay"
+],
+"boom/boom_007.wav": [
+"top5db",
+"inversa"
+],
+"boom/boom_008.wav": [
+"switch",
+"tortugas"
+],
+"boom/boom_009.wav": [
+"switch"
+],
+"boom/boom_010.wav": [
+"switch"
+],
+"boom/boom_011.wav": [
+"switch",
+"negocios"
+],
+"boom/boom_012.wav": [
+"switch",
+"cheat-engine"
+],
+"boom/boom_013.wav": [
+"quick",
+"roblox"
+],
+"boom/boom_014.wav": [
+"pentest",
+"t3code"
+],
+"boom/boom_015.wav": [
+"pentest",
+"t3code"
+],
+"boom/boom_016.wav": [
+"pentest"
+],
+"boom/boom_017.wav": [
+"switch"
+],
+"camera/camera_001.wav": [
+"switch",
+"top5db",
+"tortugas"
+],
+"camera/camera_002.wav": [
+"pentest",
+"switch",
+"top5db"
+],
+"cash/cash_001.wav": [
+"pentest",
+"huggingbay",
+"t3code"
+],
+"cash/cash_002.wav": [
+"switch",
+"openworks"
+],
+"cash/cash_003.wav": [
+"todo-a-rust",
+"negocios"
+],
+"cash/cash_004.wav": [
+"fzero",
+"huggingbay",
+"claude_oauth"
+],
+"cash/cash_005.wav": [
+"pentest",
+"negocios",
+"claude_oauth"
+],
+"cash/cash_006.wav": [
+"ram",
+"ianr",
+"claude-apps"
+],
+"cash/cash_007.wav": [
+"fone",
+"openworks"
+],
+"cash/cash_008.wav": [
+"fone",
+"rmrf",
+"cheat-engine"
+],
+"cash/cash_009.wav": [
+"gta6",
+"tortugas",
+"ram-baja-2028"
+],
+"cash/cash_010.wav": [
+"oficina",
+"gaming",
+"t3code"
+],
+"cash/cash_011.wav": [
+"ram",
+"negocios"
+],
+"cash/cash_012.wav": [
+"fone",
+"rmrf",
+"claude_oauth"
+],
+"click/carson-microflip_01.wav": [
+"claude_oauth"
+],
+"click/ergo-mx_02.wav": [
+"claude_oauth"
+],
+"click/halo-soft_01.wav": [
+"claude_oauth"
+],
+"click/hi75-hard_01.wav": [
+"claude_oauth"
+],
+"click/hi75-soft_03.wav": [
+"claude-apple-watch"
+],
+"click/hi75-soft_07.wav": [
+"claude_oauth",
+"claude-apple-watch"
+],
+"click/ps5-snappy_06.wav": [
+"claude_oauth"
+],
+"click/raddy-medium_02.wav": [
+"claude_oauth"
+],
+"click/rival-3-middle_01.wav": [
+"claude_oauth"
+],
+"click/uhk-medium_07.wav": [
+"claude_oauth"
+],
+"ding/ding_001.wav": [
+"pentest",
+"roblox",
+"t3code"
+],
+"ding/ding_002.wav": [
+"bubble",
+"top5db"
+],
+"ding/ding_003.wav": [
+"xcode",
+"tortugas",
+"claude_oauth"
+],
+"ding/ding_004.wav": [
+"xcode",
+"inversa"
+],
+"ding/ding_005.wav": [
+"pentest",
+"negocios",
+"cheat-engine"
+],
+"ding/ding_006.wav": [
+"xcode",
+"repos",
+"gemma"
+],
+"ding/ding_007.wav": [
+"xcode",
+"roblox",
+"ram-baja-2028"
+],
+"ding/ding_008.wav": [
+"quick",
+"enter"
+],
+"ding/ding_009.wav": [
+"xcode",
+"chmod"
+],
+"ding/ding_010.wav": [
+"todo-a-rust",
+"top5db",
+"claude_oauth"
+],
+"ding/ding_011.wav": [
+"xcode",
+"negocios",
+"claude_oauth"
+],
+"ding/ding_012.wav": [
+"fone",
+"roblox",
+"claude_oauth"
+],
+"ding/ding_013.wav": [
+"bubble",
+"rmrf",
+"claude_oauth"
+],
+"ding/ding_014.wav": [
+"pentest",
+"rmrf"
+],
+"ding/ding_015.wav": [
+"fone",
+"chmod",
+"claude-apple-watch"
+],
+"ding/ding_016.wav": [
+"fone",
+"roblox",
+"claude_oauth"
+],
+"ding/ding_017.wav": [
+"quick",
+"rmrf"
+],
+"ding/ding_018.wav": [
+"osi",
+"roblox"
+],
+"ding/ding_019.wav": [
+"switch",
+"huggingbay",
+"rtx"
+],
+"ding/ding_020.wav": [
+"osi",
+"quick"
+],
+"ding/ding_021.wav": [
+"switch",
+"top5db"
+],
+"ding/ding_022.wav": [
+"fable",
+"inversa",
+"claude_oauth"
+],
+"ding/ding_023.wav": [
+"osi",
+"rmrf"
+],
+"ding/ding_024.wav": [
+"osi",
+"ianr",
+"claude-apple-watch"
+],
+"ding/ding_025.wav": [
+"switch",
+"mal"
+],
+"ding/ding_026.wav": [
+"xcode",
+"cali",
+"claude_oauth"
+],
+"ding/ding_027.wav": [
+"switch",
+"negocios"
+],
+"ding/ding_028.wav": [
+"xcode",
+"oficina",
+"rtx"
+],
+"ding/ding_029.wav": [
+"fzero",
+"roblox",
+"claude_oauth"
+],
+"ding/ding_030.wav": [
+"quick",
+"inversa",
+"rtx"
+],
+"ding/ding_031.wav": [
+"switch",
+"negocios",
+"claude-apps"
+],
+"ding/ding_032.wav": [
+"xcode",
+"negocios",
+"gemma"
+],
+"ding/ding_033.wav": [
+"todo-a-rust",
+"g61",
+"claude-apps"
+],
+"ding/ding_034.wav": [
+"xcode",
+"ram"
+],
+"ding/ding_035.wav": [
+"gta6",
+"roblox"
+],
+"ding/ding_036.wav": [
+"fone",
+"hackeo"
+],
+"ding/ding_037.wav": [
+"fone",
+"roblox",
+"nemotron"
+],
+"ding/ding_038.wav": [
+"bubble",
+"oficina",
+"claude_oauth"
+],
+"ding/ding_039.wav": [
+"fone",
+"huggingbay"
+],
+"ding/ding_040.wav": [
+"osi",
+"quick",
+"ram-baja-2028"
+],
+"ding/ding_041.wav": [
+"fable",
+"tortugas",
+"claude_oauth"
+],
+"ding/ding_042.wav": [
+"bubble",
+"openworks"
+],
+"ding/ding_043.wav": [
+"xcode",
+"gaming"
+],
+"ding/ding_044.wav": [
+"fzero",
+"ag2",
+"openworks"
+],
+"ding/ding_045.wav": [
+"quick",
+"gaming",
+"claude_oauth"
+],
+"ding/ding_046.wav": [
+"fzero",
+"ag2"
+],
+"ding/ding_047.wav": [
+"xcode",
+"inversa",
+"t3code"
+],
+"error/error_001.wav": [
+"osi",
+"roblox",
+"ianr",
+"claude-apple-watch"
+],
+"error/error_002.wav": [
+"fable",
+"xcode",
+"rtx",
+"claude-apple-watch"
+],
+"error/error_003.wav": [
+"fone",
+"rmrf",
+"openworks",
+"claude_oauth"
+],
+"error/error_004.wav": [
+"switch",
+"chmod",
+"claude-apps"
+],
+"error/error_005.wav": [
+"osi",
+"inversa",
+"t3code",
+"rtx"
+],
+"error/error_006.wav": [
+"fzero",
+"inversa",
+"g61",
+"gemma"
+],
+"error/error_007.wav": [
+"fone",
+"gta6",
+"t3code",
+"gemma"
+],
+"error/error_008.wav": [
+"osi",
+"ram",
+"g61"
+],
+"error/error_009.wav": [
+"fone",
+"huggingbay",
+"chmod",
+"claude_oauth"
+],
+"error/error_010.wav": [
+"fone",
+"fable",
+"gaming",
+"claude_oauth"
+],
+"error/error_011.wav": [
+"pentest",
+"chmod",
+"enter",
+"claude-apple-watch"
+],
+"error/error_012.wav": [
+"osi",
+"inversa",
+"cheat-engine"
+],
+"error/error_013.wav": [
+"fzero",
+"rmrf",
+"gaming"
+],
+"error/error_014.wav": [
+"osi",
+"ram",
+"gtaleak",
+"rtx"
+],
+"error/error_015.wav": [
+"osi",
+"xcode",
+"mal"
+],
+"error/error_016.wav": [
+"fone",
+"roblox",
+"nemotron",
+"gemma"
+],
+"error/error_017.wav": [
+"fone",
+"xcode",
+"negocios",
+"rtx"
+],
+"error/error_018.wav": [
+"fone",
+"todo-a-rust",
+"gtaleak"
+],
+"error/error_019.wav": [
+"fable",
+"inversa",
+"t3code",
+"ram-baja-2028"
+],
+"error/error_020.wav": [
+"fone",
+"rmrf",
+"t3code",
+"rtx"
+],
+"error/error_021.wav": [
+"fone",
+"todo-a-rust",
+"cali",
+"rtx"
+],
+"error/error_022.wav": [
+"switch",
+"rmrf",
+"cheat-engine"
+],
+"glitch/glitch_001.wav": [
+"osi",
+"rmrf"
+],
+"glitch/glitch_002.wav": [
+"fone",
+"enter",
+"cheat-engine"
+],
+"glitch/glitch_003.wav": [
+"roblox",
+"tortugas",
+"nemotron"
+],
+"glitch/glitch_004.wav": [
+"fable",
+"gtaleak"
+],
+"glitch/glitch_005.wav": [
+"fable",
+"gtaleak",
+"ag2"
+],
+"glitch/glitch_006.wav": [
+"gta6",
+"tortugas"
+],
+"glitch/glitch_007.wav": [
+"pentest",
+"mal",
+"claude-apple-watch"
+],
+"glitch/glitch_008.wav": [
+"fzero",
+"cali",
+"rtx"
+],
+"glitch/glitch_s01.wav": [
+"pentest",
+"g61",
+"t3code"
+],
+"glitch/glitch_s02.wav": [
+"huggingbay",
+"enter"
+],
+"glitch/glitch_s03.wav": [
+"todo-a-rust",
+"gtaleak",
+"ag2"
+],
+"glitch/glitch_s04.wav": [
+"xcode",
+"inversa",
+"ianr"
+],
+"glitch/glitch_s05.wav": [
+"fzero",
+"tortugas",
+"ag2"
+],
+"glitch/glitch_s06.wav": [
+"top5db",
+"nsa"
+],
+"glitch/glitch_s07.wav": [
+"fone",
+"negocios"
+],
+"glitch/glitch_s08.wav": [
+"switch",
+"enter"
+],
+"glitch/glitch_s09.wav": [
+"roblox",
+"cali"
+],
+"glitch/glitch_s10.wav": [
+"xcode",
+"inversa",
+"gemma"
+],
+"glitch/glitch_s11.wav": [
+"osi",
+"chmod"
+],
+"glitch/glitch_s12.wav": [
+"ram",
+"rmrf",
+"ianr"
+],
+"glitch/glitch_s13.wav": [
+"todo-a-rust",
+"gp",
+"ag2"
+],
+"glitch/glitch_s14.wav": [
+"xcode",
+"gtaleak",
+"t3code"
+],
+"glitch/glitch_s15.wav": [
+"pentest",
+"gtaleak",
+"t3code"
+],
+"glitch/glitch_s16.wav": [
+"fone",
+"gtaleak",
+"t3code"
+],
+"impact/impact_001.wav": [
+"roblox"
+],
+"impact/impact_002.wav": [
+"caidas",
+"repos"
+],
+"impact/impact_003.wav": [
+"mal"
+],
+"impact/impact_004.wav": [
+"t3code"
+],
+"impact/impact_005.wav": [
+"fone",
+"caidas",
+"repos"
+],
+"impact/impact_006.wav": [
+"gemma"
+],
+"impact/impact_007.wav": [
+"osi"
+],
+"impact/impact_008.wav": [
+"claude_oauth"
+],
+"impact/impact_009.wav": [
+"cali"
+],
+"impact/impact_010.wav": [
+"gtaleak"
+],
+"impact/impact_012.wav": [
+"osi"
+],
+"impact/impact_013.wav": [
+"tortugas"
+],
+"impact/impact_014.wav": [
+"fone"
+],
+"impact/impact_016.wav": [
+"fone"
+],
+"impact/impact_018.wav": [
+"fone"
+],
+"impact/impact_019.wav": [
+"top5db"
+],
+"impact/impact_020.wav": [
+"todo-a-rust"
+],
+"impact/impact_021.wav": [
+"ag2"
+],
+"impact/impact_022.wav": [
+"claude_oauth"
+],
+"impact/impact_023.wav": [
+"nsa"
+],
+"impact/impact_024.wav": [
+"xcode"
+],
+"impact/impact_025.wav": [
+"fable"
+],
+"impact/impact_026.wav": [
+"fone"
+],
+"impact/impact_028.wav": [
+"openworks"
+],
+"impact/impact_029.wav": [
+"fone"
+],
+"impact/impact_030.wav": [
+"fable"
+],
+"impact/impact_033.wav": [
+"nemotron"
+],
+"impact/impact_034.wav": [
+"rtx"
+],
+"impact/impact_035.wav": [
+"mal"
+],
+"impact/impact_036.wav": [
+"nsa"
+],
+"impact/impact_037.wav": [
+"inversa"
+],
+"impact/impact_038.wav": [
+"chmod"
+],
+"impact/impact_040.wav": [
+"rsa-2048"
+],
+"impact/impact_041.wav": [
+"roblox"
+],
+"impact/impact_043.wav": [
+"cali"
+],
+"impact/impact_045.wav": [
+"gta6"
+],
+"impact/impact_046.wav": [
+"fone"
+],
+"impact/impact_047.wav": [
+"ram-baja-2028"
+],
+"impact/impact_048.wav": [
+"rmrf"
+],
+"impact/impact_050.wav": [
+"claude-apple-watch"
+],
+"impact/impact_051.wav": [
+"openworks"
+],
+"impact/impact_052.wav": [
+"fable"
+],
+"impact/impact_056.wav": [
+"fone"
+],
+"impact/impact_057.wav": [
+"fone"
+],
+"impact/impact_058.wav": [
+"claude_oauth"
+],
+"impact/impact_059.wav": [
+"fable"
+],
+"impact/impact_060.wav": [
+"gaming"
+],
+"impact/impact_061.wav": [
+"fone"
+],
+"impact/impact_062.wav": [
+"fone"
+],
+"impact/impact_063.wav": [
+"rsa-2048"
+],
+"impact/impact_065.wav": [
+"cali"
+],
+"impact/impact_066.wav": [
+"fzero"
+],
+"impact/impact_067.wav": [
+"roblox"
+],
+"impact/impact_068.wav": [
+"tortugas"
+],
+"impact/impact_069.wav": [
+"roblox"
+],
+"impact/impact_070.wav": [
+"todo-a-rust"
+],
+"impact/impact_073.wav": [
+"huggingbay"
+],
+"impact/impact_076.wav": [
+"hackeo"
+],
+"impact/impact_078.wav": [
+"rtx"
+],
+"impact/impact_079.wav": [
+"ram"
+],
+"impact/impact_080.wav": [
+"fone"
+],
+"impact/impact_081.wav": [
+"claude_oauth"
+],
+"impact/impact_082.wav": [
+"inversa"
+],
+"impact/impact_083.wav": [
+"pentest"
+],
+"impact/impact_084.wav": [
+"fable"
+],
+"impact/impact_085.wav": [
+"fone"
+],
+"impact/impact_086.wav": [
+"roblox"
+],
+"impact/impact_088.wav": [
+"rtx"
+],
+"impact/impact_089.wav": [
+"gp"
+],
+"impact/impact_090.wav": [
+"osi"
+],
+"impact/impact_092.wav": [
+"xcode"
+],
+"impact/impact_093.wav": [
+"switch"
+],
+"impact/impact_094.wav": [
+"negocios"
+],
+"impact/impact_095.wav": [
+"switch"
+],
+"impact/impact_096.wav": [
+"switch"
+],
+"impact/impact_097.wav": [
+"switch"
+],
+"impact/impact_098.wav": [
+"cheat-engine"
+],
+"impact/impact_101.wav": [
+"claude-apps"
+],
+"impact/impact_103.wav": [
+"ianr"
+],
+"impact/impact_104.wav": [
+"ag2"
+],
+"impact/impact_107.wav": [
+"fable"
+],
+"impact/impact_108.wav": [
+"claude_oauth"
+],
+"impact/impact_109.wav": [
+"ag2"
+],
+"impact/impact_110.wav": [
+"inversa"
+],
+"impact/impact_111.wav": [
+"todo-a-rust"
+],
+"impact/impact_112.wav": [
+"ram-baja-2028"
+],
+"impact/impact_113.wav": [
+"nemotron"
+],
+"impact/impact_114.wav": [
+"roblox"
+],
+"impact/impact_116.wav": [
+"xcode"
+],
+"impact/impact_117.wav": [
+"huggingbay"
+],
+"impact/impact_118.wav": [
+"ram-baja-2028"
+],
+"impact/impact_119.wav": [
+"claude-apps"
+],
+"impact/impact_120.wav": [
+"fone"
+],
+"impact/impact_121.wav": [
+"t3code"
+],
+"impact/impact_122.wav": [
+"rsa-2048"
+],
+"impact/impact_124.wav": [
+"cheat-engine"
+],
+"impact/impact_125.wav": [
+"fable"
+],
+"impact/impact_126.wav": [
+"switch"
+],
+"impact/impact_127.wav": [
+"gtaleak"
+],
+"impact/impact_130.wav": [
+"fable"
+],
+"impact/impact_131.wav": [
+"gp"
+],
+"impact/impact_132.wav": [
+"top5db"
+],
+"impact/impact_133.wav": [
+"fone"
+],
+"impact/impact_134.wav": [
+"ag2"
+],
+"impact/impact_135.wav": [
+"inversa"
+],
+"impact/impact_137.wav": [
+"negocios"
+],
+"impact/impact_138.wav": [
+"fone"
+],
+"impact/impact_139.wav": [
+"rmrf"
+],
+"impact/impact_140.wav": [
+"claude_oauth"
+],
+"impact/impact_141.wav": [
+"todo-a-rust"
+],
+"impact/impact_142.wav": [
+"fone"
+],
+"impact/impact_143.wav": [
+"osi"
+],
+"impact/impact_144.wav": [
+"switch"
+],
+"impact/impact_145.wav": [
+"fone"
+],
+"laser/laser_001.wav": [
+"fone"
+],
+"laser/laser_007.wav": [
+"inversa"
+],
+"laser/laser_008.wav": [
+"fone"
+],
+"laser/laser_009.wav": [
+"pentest"
+],
+"laser/laser_010.wav": [
+"fzero"
+],
+"laser/laser_017.wav": [
+"pentest"
+],
+"laser/laser_018.wav": [
+"switch"
+],
+"laser/laser_021.wav": [
+"osi"
+],
+"laser/laser_022.wav": [
+"fzero"
+],
+"laser/laser_023.wav": [
+"osi"
+],
+"laser/laser_027.wav": [
+"gta6"
+],
+"laser/laser_028.wav": [
+"fable"
+],
+"laser/laser_029.wav": [
+"fone"
+],
+"laser/laser_030.wav": [
+"rsa-2048"
+],
+"laser/laser_031.wav": [
+"roblox"
+],
+"laser/laser_032.wav": [
+"cheat-engine"
+],
+"laser/laser_033.wav": [
+"top5db"
+],
+"laser/laser_034.wav": [
+"fable"
+],
+"laser/laser_035.wav": [
+"roblox"
+],
+"laser/laser_037.wav": [
+"todo-a-rust"
+],
+"laser/laser_038.wav": [
+"inversa"
+],
+"laser/laser_039.wav": [
+"t3code"
+],
+"laser/laser_040.wav": [
+"switch"
+],
+"laser/laser_042.wav": [
+"t3code"
+],
+"laser/laser_043.wav": [
+"switch"
+],
+"laser/laser_044.wav": [
+"switch"
+],
+"laser/laser_045.wav": [
+"pentest"
+],
+"pop/pop_001.wav": [
+"fone",
+"fable",
+"gta6",
+"ram",
+"roblox",
+"chmod",
+"g61",
+"enter",
+"rtx",
+"claude_oauth",
+"claude-apple-watch"
+],
+"pop/pop_002.wav": [
+"fone",
+"osi",
+"todo-a-rust",
+"oficina",
+"roblox",
+"hackeo",
+"g61",
+"ianr",
+"t3code",
+"rtx"
+],
+"pop/pop_003.wav": [
+"fone",
+"switch",
+"xcode",
+"top5db",
+"rmrf",
+"negocios",
+"caidas",
+"repos",
+"cheat-engine",
+"gemma",
+"ram-baja-2028"
+],
+"pop/pop_004.wav": [
+"osi",
+"switch",
+"todo-a-rust",
+"top5db",
+"roblox",
+"gaming",
+"gp",
+"mal",
+"openworks",
+"claude_oauth"
+],
+"pop/pop_005.wav": [
+"fzero",
+"osi",
+"pentest",
+"roblox",
+"inversa",
+"rmrf",
+"gtaleak",
+"mal",
+"openworks",
+"claude_oauth"
+],
+"pop/pop_006.wav": [
+"fone",
+"quick",
+"xcode",
+"huggingbay",
+"roblox",
+"chmod",
+"caidas",
+"mal",
+"nemotron",
+"gemma",
+"ram-baja-2028"
+],
+"pop/pop_007.wav": [
+"fzero",
+"pentest",
+"todo-a-rust",
+"huggingbay",
+"inversa",
+"negocios",
+"repos",
+"ianr",
+"claude-apps",
+"claude_oauth"
+],
+"pop/pop_008.wav": [
+"bubble",
+"fable",
+"xcode",
+"roblox",
+"rmrf",
+"negocios",
+"gtaleak",
+"enter",
+"claude-apps",
+"claude_oauth"
+],
+"pop/pop_009.wav": [
+"switch",
+"fable",
+"xcode",
+"huggingbay",
+"inversa",
+"hackeo",
+"gtaleak",
+"cali",
+"claude-apps",
+"gemma",
+"ram-baja-2028"
+],
+"pop/pop_010.wav": [
+"bubble",
+"fone",
+"xcode",
+"ram",
+"roblox",
+"nsa",
+"g61",
+"enter",
+"t3code",
+"rtx",
+"claude-apple-watch"
+],
+"pop/pop_011.wav": [
+"bubble",
+"pentest",
+"xcode",
+"top5db",
+"rmrf",
+"caidas",
+"repos",
+"mal",
+"t3code",
+"claude_oauth"
+],
+"pop/pop_012.wav": [
+"fone",
+"osi",
+"quick",
+"xcode",
+"rmrf",
+"gaming",
+"gp",
+"ianr",
+"t3code",
+"gemma"
+],
+"pop/pop_013.wav": [
+"fone",
+"osi",
+"quick",
+"top5db",
+"inversa",
+"gaming",
+"repos",
+"cali",
+"ag2",
+"claude_oauth",
+"claude-apple-watch"
+],
+"pop/pop_014.wav": [
+"fone",
+"switch",
+"todo-a-rust",
+"oficina",
+"inversa",
+"hackeo",
+"g61",
+"tortugas",
+"ag2",
+"claude_oauth",
+"claude-apple-watch"
+],
+"pop/pop_015.wav": [
+"fzero",
+"quick",
+"xcode",
+"ram",
+"inversa",
+"chmod",
+"gp",
+"mal",
+"nemotron",
+"claude_oauth",
+"ram-baja-2028"
+],
+"pop/pop_016.wav": [
+"quick",
+"switch",
+"xcode",
+"oficina",
+"rmrf",
+"nsa",
+"g61",
+"tortugas",
+"t3code",
+"claude_oauth",
+"claude-apple-watch"
+],
+"pop/pop_017.wav": [
+"switch",
+"fable",
+"xcode",
+"top5db",
+"rmrf",
+"negocios",
+"gp",
+"tortugas",
+"cheat-engine",
+"claude_oauth"
+],
+"pop/pop_018.wav": [
+"fone",
+"fable",
+"xcode",
+"huggingbay",
+"roblox",
+"negocios",
+"gtaleak",
+"ianr",
+"openworks",
+"rtx"
+],
+"pop/pop_019.wav": [
+"fzero",
+"osi",
+"pentest",
+"oficina",
+"roblox",
+"gaming",
+"caidas",
+"repos",
+"t3code",
+"claude_oauth"
+],
+"pop/pop_020.wav": [
+"fzero",
+"fable",
+"xcode",
+"huggingbay",
+"rmrf",
+"negocios",
+"gtaleak",
+"cali",
+"nemotron",
+"claude_oauth"
+],
+"pop/pop_021.wav": [
+"fzero",
+"quick",
+"fable",
+"oficina",
+"roblox",
+"chmod",
+"repos",
+"ianr",
+"nemotron",
+"rtx",
+"gemma"
+],
+"pop/pop_022.wav": [
+"bubble",
+"fable",
+"todo-a-rust",
+"ram",
+"rmrf",
+"chmod",
+"gp",
+"cali",
+"t3code",
+"claude_oauth"
+],
+"pop/pop_023.wav": [
+"fone",
+"pentest",
+"xcode",
+"huggingbay",
+"rmrf",
+"chmod",
+"g61",
+"enter",
+"t3code",
+"claude_oauth"
+],
+"pop/pop_024.wav": [
+"bubble",
+"fone",
+"xcode",
+"ram",
+"rmrf",
+"hackeo",
+"gtaleak",
+"tortugas",
+"t3code",
+"claude_oauth"
+],
+"pop/pop_025.wav": [
+"fone",
+"pentest",
+"fable",
+"top5db",
+"roblox",
+"gaming",
+"gp",
+"tortugas",
+"t3code",
+"claude_oauth",
+"claude-apple-watch"
+],
+"pop/pop_026.wav": [
+"bubble",
+"fone",
+"xcode",
+"oficina",
+"rmrf",
+"nsa",
+"gtaleak",
+"mal",
+"rtx",
+"claude_oauth"
+],
+"riser/riser_001.wav": [
+"todo-a-rust",
+"gaming"
+],
+"riser/riser_002.wav": [
+"xcode",
+"rtx"
+],
+"riser/riser_003.wav": [
+"pentest",
+"ag2"
+],
+"riser/riser_004.wav": [
+"fone",
+"huggingbay"
+],
+"riser/riser_005.wav": [
+"osi",
+"negocios"
+],
+"riser/riser_006.wav": [
+"fone",
+"rmrf"
+],
+"riser/riser_007.wav": [
+"fable",
+"roblox"
+],
+"riser/riser_008.wav": [
+"switch",
+"rmrf"
+],
+"riser/riser_009.wav": [
+"osi",
+"nemotron"
+],
+"riser/riser_010.wav": [
+"xcode",
+"roblox"
+],
+"riser/riser_011.wav": [
+"gta6",
+"ag2"
+],
+"riser/riser_012.wav": [
+"fone",
+"t3code"
+],
+"riser/riser_013.wav": [
+"xcode",
+"claude_oauth"
+],
+"riser/riser_014.wav": [
+"fone",
+"top5db"
+],
+"riser/riser_015.wav": [
+"fable",
+"huggingbay",
+"claude-apple-watch"
+],
+"riser/riser_s01.wav": [
+"fone",
+"gp",
+"ram-baja-2028"
+],
+"riser/riser_s02.wav": [
+"switch",
+"top5db"
+],
+"riser/riser_s03.wav": [
+"switch",
+"oficina"
+],
+"riser/riser_s04.wav": [
+"todo-a-rust",
+"top5db"
+],
+"riser/riser_s05.wav": [
+"fone",
+"gaming"
+],
+"riser/riser_s06.wav": [
+"fable",
+"inversa"
+],
+"riser/riser_s07.wav": [
+"todo-a-rust",
+"tortugas"
+],
+"riser/riser_s08.wav": [
+"fzero",
+"claude_oauth"
+],
+"riser/riser_s09.wav": [
+"fable",
+"ram"
+],
+"riser/riser_s10.wav": [
+"switch",
+"chmod"
+],
+"riser/riser_s11.wav": [
+"pentest",
+"t3code"
+],
+"riser/riser_s12.wav": [
+"pentest",
+"claude_oauth"
+],
+"stamp/stamp_001.wav": [
+"fone",
+"ram",
+"gp",
+"claude-apps",
+"claude-apple-watch"
+],
+"stamp/stamp_002.wav": [
+"fone",
+"top5db",
+"tortugas",
+"ag2"
+],
+"stamp/stamp_003.wav": [
+"switch",
+"negocios",
+"tortugas",
+"openworks",
+"ram-baja-2028"
+],
+"stamp/stamp_004.wav": [
+"fzero",
+"inversa",
+"cali",
+"t3code",
+"claude_oauth"
+],
+"stamp/stamp_005.wav": [
+"fone",
+"negocios",
+"caidas",
+"repos",
+"claude_oauth"
+],
+"stamp/stamp_006.wav": [
+"fone",
+"rmrf",
+"cali",
+"ag2",
+"ram-baja-2028"
+],
+"stamp/stamp_007.wav": [
+"switch",
+"gta6",
+"g61",
+"ag2"
+],
+"stamp/stamp_008.wav": [
+"fone",
+"xcode",
+"hackeo",
+"cheat-engine",
+"claude_oauth"
+],
+"stamp/stamp_009.wav": [
+"fable",
+"ram",
+"gtaleak",
+"nemotron"
+],
+"stamp/stamp_010.wav": [
+"fable",
+"ram",
+"g61",
+"rtx",
+"claude-apple-watch"
+],
+"stamp/stamp_011.wav": [
+"osi",
+"inversa",
+"repos",
+"t3code",
+"gemma"
+],
+"stamp/stamp_012.wav": [
+"fone",
+"ram",
+"gtaleak",
+"ianr",
+"claude_oauth"
+],
+"stamp/stamp_013.wav": [
+"fone",
+"gaming",
+"gp",
+"t3code",
+"claude_oauth"
+],
+"stamp/stamp_014.wav": [
+"fzero",
+"rmrf",
+"tortugas",
+"t3code",
+"claude_oauth"
+],
+"stamp/stamp_015.wav": [
+"switch",
+"xcode",
+"gtaleak",
+"openworks",
+"rtx"
+],
+"stamp/stamp_016.wav": [
+"fone",
+"chmod",
+"enter",
+"t3code",
+"claude_oauth"
+],
+"stamp/stamp_017.wav": [
+"osi",
+"todo-a-rust",
+"g61",
+"rtx",
+"claude_oauth"
+],
+"stamp/stamp_018.wav": [
+"fable",
+"ram",
+"nsa",
+"t3code"
+],
+"stamp/stamp_019.wav": [
+"pentest",
+"huggingbay",
+"cali",
+"cheat-engine"
+],
+"stamp/stamp_020.wav": [
+"fable",
+"xcode",
+"mal",
+"nemotron",
+"gemma"
+],
+"stamp/stamp_021.wav": [
+"fable",
+"todo-a-rust",
+"ianr",
+"t3code",
+"claude_oauth"
+],
+"stamp/stamp_022.wav": [
+"fable",
+"gta6",
+"gtaleak",
+"t3code",
+"gemma"
+],
+"stamp/stamp_023.wav": [
+"osi",
+"roblox",
+"ianr",
+"cheat-engine",
+"gemma"
+],
+"stamp/stamp_024.wav": [
+"fzero",
+"inversa",
+"enter",
+"nemotron",
+"claude_oauth"
+],
+"stamp/stamp_025.wav": [
+"pentest",
+"todo-a-rust",
+"gtaleak",
+"t3code",
+"claude_oauth"
+],
+"stamp/stamp_026.wav": [
+"osi",
+"huggingbay",
+"gtaleak",
+"cheat-engine",
+"gemma"
+],
+"stamp/stamp_027.wav": [
+"osi",
+"roblox",
+"nsa",
+"nemotron",
+"claude_oauth"
+],
+"stamp/stamp_028.wav": [
+"osi",
+"inversa",
+"gp",
+"openworks"
+],
+"stamp/stamp_029.wav": [
+"switch",
+"gaming",
+"cali",
+"t3code",
+"rtx"
+],
+"stamp/stamp_030.wav": [
+"fone",
+"ram",
+"hackeo",
+"ag2"
+],
+"success/success_001.wav": [
+"fzero",
+"nsa"
+],
+"success/success_002.wav": [
+"fone",
+"claude_oauth"
+],
+"success/success_003.wav": [
+"pentest",
+"top5db"
+],
+"success/success_004.wav": [
+"fable",
+"huggingbay"
+],
+"success/success_005.wav": [
+"fone",
+"openworks"
+],
+"success/success_006.wav": [
+"xcode",
+"rtx"
+],
+"success/success_007.wav": [
+"xcode",
+"inversa",
+"claude_oauth"
+],
+"success/success_008.wav": [
+"pentest",
+"roblox"
+],
+"success/success_009.wav": [
+"quick",
+"t3code"
+],
+"success/success_010.wav": [
+"pentest",
+"oficina"
+],
+"success/success_011.wav": [
+"fone",
+"xcode"
+],
+"success/success_012.wav": [
+"xcode",
+"claude_oauth"
+],
+"success/success_013.wav": [
+"todo-a-rust",
+"gaming",
+"gemma"
+],
+"success/success_014.wav": [
+"gta6",
+"claude_oauth"
+],
+"success/success_015.wav": [
+"switch",
+"cheat-engine"
+],
+"success/success_016.wav": [
+"xcode",
+"rmrf"
+],
+"success/success_017.wav": [
+"switch",
+"mal"
+],
+"success/success_018.wav": [
+"fzero",
+"t3code"
+],
+"success/success_019.wav": [
+"osi",
+"inversa"
+],
+"success/success_020.wav": [
+"fone",
+"rmrf"
+],
+"success/success_021.wav": [
+"fable",
+"chmod"
+],
+"success/success_022.wav": [
+"switch",
+"negocios"
+],
+"success/success_023.wav": [
+"fone",
+"top5db"
+],
+"success/success_024.wav": [
+"bubble",
+"t3code"
+],
+"success/success_025.wav": [
+"osi",
+"cheat-engine",
+"claude_oauth"
+],
+"success/success_026.wav": [
+"fable",
+"xcode"
+],
+"success/success_027.wav": [
+"fone",
+"huggingbay"
+],
+"success/success_028.wav": [
+"xcode",
+"negocios"
+],
+"success/success_029.wav": [
+"todo-a-rust",
+"t3code",
+"claude_oauth"
+],
+"success/success_030.wav": [
+"pentest",
+"xcode"
+],
+"success/success_031.wav": [
+"xcode",
+"nemotron"
+],
+"success/success_032.wav": [
+"fzero",
+"claude-apps"
+],
+"success/success_033.wav": [
+"osi",
+"hackeo"
+],
+"success/success_034.wav": [
+"fable",
+"roblox"
+],
+"swipe/swipe_001.wav": [
+"fone",
+"osi",
+"top5db",
+"huggingbay",
+"openworks",
+"t3code",
+"claude_oauth"
+],
+"swipe/swipe_002.wav": [
+"fone",
+"quick",
+"top5db",
+"roblox",
+"rmrf",
+"rtx",
+"gemma"
+],
+"swipe/swipe_003.wav": [
+"quick",
+"switch",
+"top5db",
+"roblox",
+"rmrf",
+"openworks",
+"claude_oauth"
+],
+"swipe/swipe_004.wav": [
+"bubble",
+"fable",
+"gta6",
+"huggingbay",
+"gaming",
+"rtx",
+"claude-apple-watch"
+],
+"swipe/swipe_005.wav": [
+"fone",
+"quick",
+"gta6",
+"roblox",
+"gaming",
+"openworks",
+"claude-apple-watch"
+],
+"swipe/swipe_006.wav": [
+"switch",
+"fable",
+"xcode",
+"inversa",
+"tortugas",
+"openworks",
+"gemma"
+],
+"swipe/swipe_007.wav": [
+"fone",
+"switch",
+"top5db",
+"huggingbay",
+"chmod",
+"rtx",
+"claude-apple-watch"
+],
+"swipe/swipe_008.wav": [
+"bubble",
+"fable",
+"xcode",
+"inversa",
+"rmrf",
+"t3code",
+"ram-baja-2028"
+],
+"swipe/swipe_009.wav": [
+"fone",
+"fable",
+"todo-a-rust",
+"oficina",
+"gaming",
+"nemotron",
+"claude-apple-watch"
+],
+"swipe/swipe_010.wav": [
+"bubble",
+"fone",
+"top5db",
+"roblox",
+"negocios",
+"nemotron",
+"claude_oauth"
+],
+"swipe/swipe_011.wav": [
+"fzero",
+"quick",
+"xcode",
+"roblox",
+"tortugas",
+"nemotron",
+"claude_oauth"
+],
+"swipe/swipe_012.wav": [
+"switch",
+"fable",
+"todo-a-rust",
+"roblox",
+"tortugas",
+"t3code",
+"claude_oauth"
+],
+"swipe/swipe_013.wav": [
+"bubble",
+"fone",
+"gta6",
+"roblox",
+"rmrf",
+"nemotron",
+"claude-apple-watch"
+],
+"swipe/swipe_014.wav": [
+"fone",
+"fzero",
+"xcode",
+"oficina",
+"mal",
+"t3code",
+"gemma"
+],
+"swipe/swipe_015.wav": [
+"bubble",
+"fable",
+"todo-a-rust",
+"roblox",
+"gaming",
+"rtx",
+"claude-apple-watch"
+],
+"swipe/swipe_016.wav": [
+"fone",
+"osi",
+"fable",
+"roblox",
+"ianr",
+"nemotron",
+"gemma"
+],
+"swipe/swipe_017.wav": [
+"fzero",
+"fable",
+"xcode",
+"roblox",
+"gp",
+"cheat-engine",
+"gemma"
+],
+"swipe/swipe_018.wav": [
+"fzero",
+"quick",
+"todo-a-rust",
+"huggingbay",
+"negocios",
+"cheat-engine",
+"rtx"
+],
+"swipe/swipe_019.wav": [
+"fone",
+"fzero",
+"ram",
+"roblox",
+"negocios",
+"claude-apps",
+"claude_oauth"
+],
+"swipe/swipe_020.wav": [
+"osi",
+"quick",
+"switch",
+"inversa",
+"gaming",
+"claude-apps",
+"ram-baja-2028"
+],
+"swipe/swipe_021.wav": [
+"bubble",
+"fone",
+"top5db",
+"inversa",
+"chmod",
+"claude-apps",
+"rtx"
+],
+"swipe/swipe_022.wav": [
+"fzero",
+"pentest",
+"xcode",
+"roblox",
+"gaming",
+"nemotron",
+"gemma"
+],
+"tap/tap_001.wav": [
+"rmrf",
+"caidas",
+"repos"
+],
+"tap/tap_002.wav": [
+"xcode",
+"claude_oauth"
+],
+"tap/tap_003.wav": [
+"rmrf"
+],
+"tap/tap_004.wav": [
+"ram"
+],
+"tap/tap_005.wav": [
+"roblox"
+],
+"tap/tap_006.wav": [
+"fable",
+"ram-baja-2028"
+],
+"tap/tap_007.wav": [
+"fzero",
+"claude_oauth"
+],
+"tap/tap_008.wav": [
+"xcode",
+"gp"
+],
+"tap/tap_009.wav": [
+"chmod"
+],
+"tap/tap_010.wav": [
+"xcode",
+"claude-apple-watch"
+],
+"tap/tap_011.wav": [
+"oficina"
+],
+"tap/tap_012.wav": [
+"bubble"
+],
+"tap/tap_013.wav": [
+"todo-a-rust"
+],
+"tap/tap_014.wav": [
+"fable"
+],
+"tap/tap_015.wav": [
+"rmrf"
+],
+"tap/tap_016.wav": [
+"fzero"
+],
+"tap/tap_017.wav": [
+"xcode"
+],
+"tap/tap_018.wav": [
+"quick",
+"negocios"
+],
+"tap/tap_019.wav": [
+"switch"
+],
+"tap/tap_020.wav": [
+"fable",
+"t3code"
+],
+"tap/tap_021.wav": [
+"inversa",
+"claude_oauth"
+],
+"tap/tap_022.wav": [
+"xcode",
+"gtaleak"
+],
+"tap/tap_023.wav": [
+"bubble",
+"gemma"
+],
+"tap/tap_024.wav": [
+"fable",
+"ag2"
+],
+"tap/tap_025.wav": [
+"chmod"
+],
+"tap/tap_026.wav": [
+"pentest"
+],
+"tap/tap_027.wav": [
+"rmrf"
+],
+"tap/tap_028.wav": [
+"fone",
+"enter"
+],
+"tap/tap_029.wav": [
+"fable",
+"gtaleak"
+],
+"tap/tap_030.wav": [
+"switch",
+"gaming"
+],
+"tap/tap_031.wav": [
+"ram"
+],
+"tap/tap_032.wav": [
+"oficina"
+],
+"tap/tap_033.wav": [
+"rmrf",
+"rtx"
+],
+"tap/tap_034.wav": [
+"todo-a-rust",
+"hackeo"
+],
+"tap/tap_035.wav": [
+"oficina"
+],
+"tap/tap_036.wav": [
+"rmrf",
+"gemma"
+],
+"tap/tap_037.wav": [
+"ram",
+"claude_oauth"
+],
+"tap/tap_038.wav": [
+"top5db"
+],
+"tap/tap_039.wav": [
+"fone",
+"claude_oauth"
+],
+"tap/tap_040.wav": [
+"fone"
+],
+"tap/tap_041.wav": [
+"top5db"
+],
+"tap/tap_042.wav": [
+"pentest"
+],
+"tap/tap_043.wav": [
+"top5db",
+"t3code"
+],
+"tap/tap_044.wav": [
+"fzero"
+],
+"tap/tap_045.wav": [
+"huggingbay",
+"claude-apple-watch"
+],
+"tap/tap_046.wav": [
+"pentest",
+"nemotron"
+],
+"tap/tap_047.wav": [
+"xcode"
+],
+"tap/tap_048.wav": [
+"fable"
+],
+"tap/tap_049.wav": [
+"roblox",
+"ram-baja-2028"
+],
+"tap/tap_050.wav": [
+"rmrf"
+],
+"tap/tap_051.wav": [
+"fzero"
+],
+"tap/tap_052.wav": [
+"fone"
+],
+"tap/tap_053.wav": [
+"ram"
+],
+"tap/tap_054.wav": [
+"fone",
+"negocios"
+],
+"tap/tap_055.wav": [
+"roblox"
+],
+"tap/tap_056.wav": [
+"inversa",
+"tortugas"
+],
+"tap/tap_057.wav": [
+"xcode"
+],
+"tap/tap_058.wav": [
+"xcode",
+"claude_oauth"
+],
+"tap/tap_059.wav": [
+"fone"
+],
+"tap/tap_060.wav": [
+"fable"
+],
+"tap/tap_061.wav": [
+"oficina"
+],
+"tap/tap_062.wav": [
+"fone"
+],
+"tap/tap_063.wav": [
+"bubble",
+"gaming"
+],
+"tap/tap_064.wav": [
+"switch",
+"ag2"
+],
+"tap/tap_065.wav": [
+"fzero"
+],
+"tap/tap_066.wav": [
+"fone"
+],
+"tap/tap_067.wav": [
+"inversa",
+"gp"
+],
+"tap/tap_068.wav": [
+"fable",
+"gaming"
+],
+"tap/tap_069.wav": [
+"roblox",
+"gtaleak"
+],
+"tap/tap_070.wav": [
+"fzero"
+],
+"tap/tap_071.wav": [
+"roblox",
+"rtx"
+],
+"tap/tap_072.wav": [
+"quick",
+"gp"
+],
+"tap/tap_073.wav": [
+"top5db",
+"claude_oauth"
+],
+"tap/tap_074.wav": [
+"rmrf"
+],
+"tap/tap_075.wav": [
+"xcode"
+],
+"tap/tap_076.wav": [
+"todo-a-rust"
+],
+"tap/tap_077.wav": [
+"oficina",
+"rtx"
+],
+"tap/tap_078.wav": [
+"rmrf"
+],
+"tap/tap_079.wav": [
+"huggingbay"
+],
+"tap/tap_080.wav": [
+"fone",
+"rtx"
+],
+"tap/tap_081.wav": [
+"ram"
+],
+"tap/tap_082.wav": [
+"bubble"
+],
+"tap/tap_083.wav": [
+"oficina"
+],
+"tap/tap_084.wav": [
+"roblox",
+"rtx"
+],
+"tap/tap_085.wav": [
+"bubble"
+],
+"tap/tap_086.wav": [
+"osi",
+"claude_oauth"
+],
+"tap/tap_087.wav": [
+"pentest",
+"claude_oauth"
+],
+"tap/tap_088.wav": [
+"roblox",
+"claude_oauth"
+],
+"tap/tap_089.wav": [
+"todo-a-rust",
+"t3code"
+],
+"tap/tap_090.wav": [
+"todo-a-rust",
+"claude_oauth"
+],
+"tap/tap_091.wav": [
+"rmrf",
+"enter"
+],
+"tap/tap_092.wav": [
+"gta6",
+"ianr"
+],
+"tap/tap_093.wav": [
+"top5db",
+"claude_oauth"
+],
+"tap/tap_094.wav": [
+"fone"
+],
+"tap/tap_095.wav": [
+"inversa"
+],
+"tap/tap_096.wav": [
+"fone",
+"claude-apple-watch"
+],
+"tap/tap_097.wav": [
+"xcode"
+],
+"tap/tap_098.wav": [
+"quick"
+],
+"tap/tap_099.wav": [
+"fone",
+"claude_oauth"
+],
+"tap/tap_100.wav": [
+"fone"
+],
+"tap/tap_101.wav": [
+"fable",
+"tortugas"
+],
+"tap/tap_102.wav": [
+"pentest",
+"gaming"
+],
+"tap/tap_103.wav": [
+"quick",
+"cali"
+],
+"tap/tap_104.wav": [
+"fable"
+],
+"tap/tap_105.wav": [
+"todo-a-rust",
+"claude_oauth"
+],
+"tap/tap_106.wav": [
+"fone"
+],
+"tap/tap_107.wav": [
+"fone"
+],
+"tap/tap_108.wav": [
+"inversa",
+"claude-apps"
+],
+"tap/tap_109.wav": [
+"gta6",
+"claude_oauth"
+],
+"tap/tap_110.wav": [
+"chmod",
+"t3code"
+],
+"tap/tap_111.wav": [
+"xcode",
+"nemotron"
+],
+"tap/tap_112.wav": [
+"fone",
+"claude_oauth"
+],
+"tap/tap_113.wav": [
+"rmrf"
+],
+"tap/tap_114.wav": [
+"roblox"
+],
+"tap/tap_115.wav": [
+"quick",
+"nemotron"
+],
+"tap/tap_116.wav": [
+"xcode",
+"ag2"
+],
+"tap/tap_117.wav": [
+"switch",
+"chmod"
+],
+"tap/tap_118.wav": [
+"fone",
+"claude_oauth"
+],
+"tap/tap_119.wav": [
+"gta6"
+],
+"tap/tap_120.wav": [
+"xcode",
+"gemma"
+],
+"tap/tap_121.wav": [
+"xcode",
+"claude_oauth"
+],
+"tap/tap_122.wav": [
+"fone",
+"enter"
+],
+"tap/tap_123.wav": [
+"chmod",
+"negocios"
+],
+"tap/tap_124.wav": [
+"top5db",
+"ag2"
+],
+"tap/tap_125.wav": [
+"osi",
+"rtx"
+],
+"tap/tap_126.wav": [
+"switch",
+"gemma"
+],
+"tap/tap_127.wav": [
+"osi",
+"claude-apps"
+],
+"tap/tap_128.wav": [
+"ram"
+],
+"tap/tap_129.wav": [
+"fable"
+],
+"tap/tap_130.wav": [
+"roblox"
+],
+"tap/tap_131.wav": [
+"xcode",
+"ag2"
+],
+"tap/tap_132.wav": [
+"roblox"
+],
+"tap/tap_133.wav": [
+"fable",
+"gp"
+],
+"tap/tap_134.wav": [
+"rmrf",
+"t3code"
+],
+"tap/tap_135.wav": [
+"osi",
+"g61"
+],
+"tap/tap_136.wav": [
+"chmod"
+],
+"tap/tap_137.wav": [
+"pentest",
+"ag2"
+],
+"tap/tap_138.wav": [
+"quick"
+],
+"tap/tap_139.wav": [
+"inversa"
+],
+"tap/tap_140.wav": [
+"switch"
+],
+"tap/tap_141.wav": [
+"osi",
+"claude-apps"
+],
+"tap/tap_142.wav": [
+"roblox",
+"gtaleak"
+],
+"tap/tap_143.wav": [
+"roblox"
+],
+"tap/tap_144.wav": [
+"osi",
+"t3code"
+],
+"tap/tap_145.wav": [
+"bubble"
+],
+"toggle/popper-empty_04.wav": [
+"ram-baja-2028"
+],
+"typing/typing_001.wav": [
+"osi",
+"pentest",
+"xcode",
+"negocios",
+"claude-apps"
+],
+"typing/typing_002.wav": [
+"fone",
+"fable",
+"xcode",
+"roblox",
+"t3code"
+],
+"typing/typing_003.wav": [
+"fone",
+"xcode",
+"top5db",
+"rmrf",
+"nemotron"
+],
+"typing/typing_004.wav": [
+"pentest",
+"switch",
+"xcode",
+"chmod",
+"t3code",
+"ram-baja-2028"
+],
+"typing/typing_005.wav": [
+"switch",
+"gta6",
+"xcode",
+"roblox",
+"t3code"
+],
+"typing/typing_006.wav": [
+"fzero",
+"fable",
+"xcode",
+"inversa",
+"ram-baja-2028"
+],
+"typing/typing_007.wav": [
+"fone",
+"xcode",
+"huggingbay",
+"inversa",
+"t3code"
+],
+"typing/typing_008.wav": [
+"osi",
+"pentest",
+"top5db",
+"openworks",
+"claude-apps"
+],
+"typing/typing_009.wav": [
+"fone",
+"xcode",
+"oficina",
+"roblox",
+"t3code"
+],
+"typing/typing_010.wav": [
+"fzero",
+"fable",
+"roblox",
+"cali",
+"gemma"
+],
+"typing/typing_s01.wav": [
+"fone",
+"todo-a-rust",
+"top5db",
+"roblox",
+"cheat-engine",
+"ram-baja-2028"
+],
+"typing/typing_s02.wav": [
+"fzero",
+"fable",
+"oficina",
+"inversa",
+"gemma"
+],
+"typing/typing_s03.wav": [
+"fone",
+"xcode",
+"huggingbay",
+"roblox",
+"cheat-engine"
+],
+"typing/typing_s04.wav": [
+"bubble",
+"xcode",
+"roblox",
+"rmrf",
+"claude-apps"
+],
+"typing/typing_s05.wav": [
+"fone",
+"fable",
+"oficina",
+"gaming",
+"t3code",
+"ram-baja-2028"
+],
+"typing/typing_s06.wav": [
+"fone",
+"fable",
+"roblox",
+"chmod",
+"ram-baja-2028"
+],
+"typing/typing_s07.wav": [
+"fone",
+"todo-a-rust",
+"roblox",
+"rmrf",
+"nemotron"
+],
+"typing/typing_s08.wav": [
+"quick",
+"xcode",
+"roblox",
+"rmrf",
+"cheat-engine"
+],
+"whoosh/whoosh_001.wav": [
+"fable",
+"gta6",
+"negocios",
+"ag2",
+"claude-apple-watch"
+],
+"whoosh/whoosh_002.wav": [
+"switch",
+"gta6",
+"g61",
+"ag2"
+],
+"whoosh/whoosh_003.wav": [
+"fable",
+"xcode",
+"rmrf",
+"mal",
+"claude-apple-watch"
+],
+"whoosh/whoosh_004.wav": [
+"todo-a-rust",
+"ram",
+"chmod",
+"caidas",
+"repos"
+],
+"whoosh/whoosh_005.wav": [
+"switch",
+"huggingbay",
+"negocios",
+"ag2",
+"ram-baja-2028"
+],
+"whoosh/whoosh_006.wav": [
+"switch",
+"top5db",
+"gp",
+"ag2",
+"claude_oauth"
+],
+"whoosh/whoosh_007.wav": [
+"quick",
+"roblox",
+"rmrf",
+"claude-apps",
+"gemma"
+],
+"whoosh/whoosh_008.wav": [
+"fone",
+"top5db",
+"gp",
+"t3code",
+"claude-apple-watch"
+],
+"whoosh/whoosh_009.wav": [
+"fzero",
+"roblox",
+"caidas",
+"repos",
+"claude_oauth"
+],
+"whoosh/whoosh_010.wav": [
+"bubble",
+"xcode",
+"inversa",
+"openworks",
+"claude_oauth"
+],
+"whoosh/whoosh_011.wav": [
+"todo-a-rust",
+"xcode",
+"mal",
+"ianr",
+"claude_oauth"
+],
+"whoosh/whoosh_012.wav": [
+"fable",
+"gta6",
+"repos",
+"rtx",
+"claude_oauth"
+],
+"whoosh/whoosh_013.wav": [
+"fable",
+"top5db",
+"negocios",
+"cheat-engine",
+"claude_oauth"
+],
+"whoosh/whoosh_014.wav": [
+"fone",
+"huggingbay",
+"gaming",
+"t3code",
+"claude_oauth"
+],
+"whoosh/whoosh_015.wav": [
+"fone",
+"xcode",
+"tortugas",
+"t3code",
+"ram-baja-2028"
+],
+"whoosh/whoosh_016.wav": [
+"fzero",
+"roblox",
+"gaming",
+"claude-apps"
+],
+"whoosh/whoosh_017.wav": [
+"fone",
+"roblox",
+"inversa",
+"t3code",
+"claude-apple-watch"
+],
+"whoosh/whoosh_018.wav": [
+"osi",
+"huggingbay",
+"chmod",
+"openworks"
+],
+"whoosh/whoosh_019.wav": [
+"pentest",
+"xcode",
+"rmrf",
+"cheat-engine",
+"gemma"
+],
+"whoosh/whoosh_020.wav": [
+"pentest",
+"xcode",
+"gp",
+"nemotron",
+"claude-apple-watch"
+],
+"whoosh/whoosh_021.wav": [
+"fone",
+"huggingbay",
+"tortugas",
+"ianr",
+"rtx"
+],
+"whoosh/whoosh_022.wav": [
+"fone",
+"oficina",
+"tortugas",
+"nemotron",
+"gemma"
+],
+"whoosh/whoosh_023.wav": [
+"fone",
+"xcode",
+"tortugas",
+"ag2",
+"rtx"
+],
+"whoosh/whoosh_024.wav": [
+"fone",
+"gta6",
+"negocios",
+"openworks"
+],
+"whoosh/whoosh_025.wav": [
+"osi",
+"pentest",
+"g61",
+"ianr",
+"gemma"
+],
+"whoosh/whoosh_026.wav": [
+"fone",
+"oficina",
+"tortugas",
+"ag2",
+"claude_oauth"
+],
+"whoosh/whoosh_027.wav": [
+"pentest",
+"ram",
+"gp",
+"ag2",
+"ram-baja-2028"
+],
+"whoosh/whoosh_028.wav": [
+"fone",
+"ram",
+"gaming",
+"t3code"
+],
+"whoosh/whoosh_029.wav": [
+"fzero",
+"oficina",
+"mal",
+"t3code",
+"ram-baja-2028"
+],
+"whoosh/whoosh_030.wav": [
+"pentest",
+"huggingbay",
+"inversa",
+"claude-apps",
+"rtx"
+],
+"whoosh/whoosh_031.wav": [
+"todo-a-rust",
+"roblox",
+"rmrf",
+"t3code",
+"gemma"
+],
+"whoosh/whoosh_032.wav": [
+"fzero",
+"roblox",
+"gp",
+"openworks",
+"rtx"
+],
+"whoosh/whoosh_033.wav": [
+"osi",
+"xcode",
+"mal",
+"nemotron"
+],
+"whoosh/whoosh_034.wav": [
+"fone",
+"xcode",
+"gp",
+"cheat-engine"
+],
+"whoosh/whoosh_035.wav": [
+"fone",
+"ram",
+"g61",
+"cali",
+"claude_oauth"
+],
+"whoosh/whoosh_036.wav": [
+"fable",
+"top5db",
+"nsa",
+"claude-apps",
+"claude_oauth"
+],
+"whoosh/whoosh_s01.wav": [
+"switch",
+"roblox",
+"hackeo",
+"claude-apps",
+"claude_oauth"
+],
+"whoosh/whoosh_s02.wav": [
+"todo-a-rust",
+"roblox",
+"hackeo",
+"nemotron"
+],
+"whoosh/whoosh_s03.wav": [
+"switch",
+"oficina",
+"rmrf",
+"ag2",
+"claude_oauth"
+],
+"whoosh/whoosh_s04.wav": [
+"pentest",
+"gta6",
+"rmrf",
+"openworks"
+],
+"whoosh/whoosh_s05.wav": [
+"fable",
+"gta6",
+"rmrf",
+"ag2",
+"claude_oauth"
+],
+"whoosh/whoosh_s06.wav": [
+"fzero",
+"xcode",
+"inversa",
+"cali"
+],
+"whoosh/whoosh_s07.wav": [
+"fone",
+"roblox",
+"negocios",
+"t3code"
+],
+"whoosh/whoosh_s08.wav": [
+"fone",
+"roblox",
+"negocios",
+"ag2",
+"claude_oauth"
+],
+"whoosh/whoosh_s09.wav": [
+"fable",
+"xcode",
+"enter",
+"t3code"
+],
+"whoosh/whoosh_s10.wav": [
+"osi",
+"xcode",
+"inversa",
+"t3code",
+"gemma"
+],
+"whoosh/whoosh_s11.wav": [
+"fable",
+"top5db",
+"chmod",
+"cali"
+],
+"whoosh/whoosh_s12.wav": [
+"fone",
+"xcode",
+"hackeo",
+"openworks",
+"ram-baja-2028"
+],
+"whoosh/whoosh_s13.wav": [
+"fone",
+"top5db",
+"g61",
+"nemotron",
+"claude_oauth"
+],
+"whoosh/whoosh_s14.wav": [
+"fone",
+"todo-a-rust",
+"gaming",
+"rtx",
+"claude_oauth"
+],
+"whoosh/whoosh_s15.wav": [
+"fable",
+"roblox",
+"gaming",
+"cali"
+],
+"whoosh/whoosh_s16.wav": [
+"fzero",
+"ram",
+"rmrf",
+"mal"
+],
+"whoosh/whoosh_s17.wav": [
+"fone",
+"huggingbay",
+"chmod",
+"nemotron"
+],
+"whoosh/whoosh_s18.wav": [
+"fable",
+"roblox",
+"gaming",
+"t3code",
+"ram-baja-2028"
+],
+"whoosh/whoosh_s19.wav": [
+"osi",
+"xcode",
+"gtaleak",
+"ag2",
+"claude_oauth"
+],
+"whoosh/whoosh_s20.wav": [
+"osi",
+"xcode",
+"mal",
+"ag2",
+"claude_oauth"
+],
+"whoosh/whoosh_s21.wav": [
+"fable",
+"xcode",
+"nsa",
+"cheat-engine"
+],
+"whoosh/whoosh_s22.wav": [
+"fable",
+"xcode",
+"enter",
+"t3code"
+],
+"whoosh/whoosh_s23.wav": [
+"todo-a-rust",
+"xcode",
+"inversa",
+"cali"
+],
+"whoosh/whoosh_s24.wav": [
+"switch",
+"ram",
+"gtaleak",
+"cali",
+"claude-apple-watch"
+]
+}

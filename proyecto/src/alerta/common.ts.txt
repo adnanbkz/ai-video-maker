@@ -1,0 +1,86 @@
+// ======================= ALERTA ROJA: CIFRADO POST-CUANTICO (2026-12-03) =======================
+const SKS: Record<string, [string, string, string]> = {
+  gancho: ["#1d0606", "#4a0f14", "#c8342e"],
+  github: ["#071425", "#123a5e", "#2f8fb0"],
+  giro: ["#120f2e", "#2a2a66", "#7a5ac8"],
+  granite: ["#0c0a1d", "#1c1450", "#3a76f0"],
+  final: ["#0e1a14", "#1f4a36", "#3aa070"],
+};
+// logo real sobre baldosa blanca
+const logoTile = (ctx: Ctx, k: ImgKey, x: number, y: number, size: number, s: number, rot = 0, dim = 0) => {
+  if (s <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  box(ctx, -size / 2, -size / 2, size, size, "#ffffff", OUT, 7, 18);
+  ctx.restore();
+  img(ctx, k, x, y, size * 0.72, size * 0.72, s);
+  if (dim > 0) { ctx.save(); ctx.globalAlpha = dim * 0.6; ctx.fillStyle = OUT; ctx.fillRect(x - size / 2 * s, y - size / 2 * s, size * s, size * s); ctx.restore(); }
+};
+// pantalla roja de alerta (parpadeo tipo sirena)
+const alarm = (ctx: Ctx, t: number, a: number) => {
+  if (a <= 0) return;
+  const k = 0.5 + 0.5 * Math.sin(t * 14);
+  ctx.save(); ctx.globalAlpha = a * (0.10 + 0.16 * k); ctx.fillStyle = RED; ctx.fillRect(-60, -60, W + 120, H + 120); ctx.restore();
+  ctx.save(); ctx.globalAlpha = a;
+  for (let i = 0; i < 2; i++) { const yy = i === 0 ? 70 : H - 330; ctx.fillStyle = OUT; ctx.fillRect(0, yy, W, 34); for (let j = -1; j < 14; j++) { ctx.fillStyle = (j % 2 === 0) ? RED : YEL; const x0 = j * 90 + ((t * 160) % 180); ctx.beginPath(); ctx.moveTo(x0, yy); ctx.lineTo(x0 + 60, yy); ctx.lineTo(x0 + 30, yy + 34); ctx.lineTo(x0 - 30, yy + 34); ctx.fill(); } }
+  ctx.restore();
+};
+const tlStep = (ctx: Ctx, n: string, label: string, x: number, y: number, s: number, col: string) => {
+  if (s <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.fillStyle = OUT; ctx.beginPath(); ctx.arc(0, 0, 54, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 0, 44, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+  ptxt(ctx, n, x, y + 4 * s, 52 * s, OUT === "#0b0d14" ? "#ffffff" : "#fff");
+  ptxt(ctx, label, x, y + 100 * s, 34 * s, "#ffffff");
+};
+const vsLine = (ctx: Ctx, t: number, x0: number, x1: number, y: number, a: number) => {
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = YEL; ctx.lineWidth = 10; ctx.lineCap = "round";
+  ctx.beginPath();
+  const n = 9; for (let i = 0; i <= n; i++) { const x = lerp(x0, x1, i / n); const yy = y + (i % 2 ? -34 : 34) * Math.sin(t * 20 + i); i ? ctx.lineTo(x, yy) : ctx.moveTo(x, yy); }
+  ctx.stroke(); ctx.restore();
+};
+const sceneDecor = (ctx: Ctx, t: number, sc: string) => {
+  drawSky(ctx, SKS[sc], t, 0, 1);
+  skyline(ctx, t, sc === "gancho" ? RED : sc === "github" ? CYAN : sc === "final" ? GRN : YEL, 0.55);
+  drawGround(ctx, sc === "github" ? 1 : sc === "gancho" ? 2 : sc === "granite" ? 3 : 0);
+  rain(ctx, t, sc === "gancho" ? 0.8 : 0.4);
+};
+const finish = (ctx: Ctx, t: number, frame: number, lastCut: number, ctaT: number) => {
+  ctx.save();
+  ctx.font = `700 24px ${PIX}`; ctx.fillStyle = "rgba(255,255,255,0.8)";
+  ctx.textAlign = "center"; ctx.fillText("noticiasde.ia", 540, 1690);
+  ctx.restore();
+  const fl = 1 - clamp((t - lastCut) / 0.25);
+  if (fl > 0 && lastCut > 0) { ctx.fillStyle = `rgba(255,255,255,${0.16 * fl})`; ctx.fillRect(-50, -50, W + 100, H + 100); }
+  const v = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.75);
+  v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,0.45)");
+  ctx.fillStyle = v; ctx.fillRect(-60, -60, W + 120, H + 120);
+  ctx.restore();
+  const r = rng(frame * 7 + 1);
+  ctx.fillStyle = "rgba(255,255,255,0.03)";
+  for (let i = 0; i < 900; i++) ctx.fillRect(r() * W, r() * H, 3, 3);
+  if (t < ctaT) captions(ctx, t);
+};
+const mascotRun = (ctx: Ctx, t: number, m0: number, ctaT: number, blocks: number[], points: number[], shrugs: [number, number][]) => {
+  if (t < m0 - 0.3 || t >= ctaT) return;
+  const inP = easeOut(clamp((t - m0 + 0.3) / 0.6));
+  const kb = blocks.filter((b) => t >= b).length;
+  const isLeft = (q: number) => q % 2 === 1;
+  const lastB = Math.max(-9, ...blocks.filter((b) => t >= b));
+  const sw = easeInOut(clamp((t - lastB) / 0.45));
+  const xT = (l: boolean) => (l ? 95 : 985);
+  const xNow = kb === 0 ? lerp(1200, 985, inP) : lerp(xT(isLeft(kb - 1)), xT(isLeft(kb)), sw);
+  const active = words.some((w) => t >= w.s && t <= w.e + 0.05);
+  let g = GEST.explain(t);
+  if (points.some((x) => t >= x && t < x + 1.0)) g = GEST.point(t);
+  else if (shrugs.some(([a, b]) => t > a && t < b)) g = GEST.shrug(t);
+  const dir = xNow < 540 ? 1 : -1;
+  mascot(ctx, { x: xNow, y: GROUND + 8, s: 0.2, t, talk: active ? 0.45 + 0.4 * Math.abs(Math.sin(t * 13)) : 0, dir, aura: 0.35, ...g, viento: 0.6 });
+};
+const cam = (ctx: Ctx, t: number, shakes: number[]) => {
+  const shs = shakes.map((x) => shake(t, x, 14, 0.45));
+  const skx = shs.reduce((a, b) => a + b.x, 0), sky = shs.reduce((a, b) => a + b.y, 0);
+  const breathe = 1 + 0.012 * Math.sin(t * 0.7);
+  ctx.translate(W / 2, H / 2); ctx.scale(breathe, breathe); ctx.translate(-W / 2 + skx, -H / 2 + sky);
+};

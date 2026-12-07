@@ -1,0 +1,467 @@
+{
+ "duration": 25.889683,
+ "words": [
+  {
+   "w": "Claude",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "programaba",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.76
+  },
+  {
+   "w": "tus",
+   "line": 0,
+   "start": 0.76,
+   "end": 0.9
+  },
+  {
+   "w": "apps",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.08
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.24
+  },
+  {
+   "w": "iPhone",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.58
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 1.58,
+   "end": 1.88
+  },
+  {
+   "w": "ciegas.",
+   "line": 0,
+   "start": 1.88,
+   "end": 2.32
+  },
+  {
+   "w": "No",
+   "line": 1,
+   "start": 2.48,
+   "end": 2.64
+  },
+  {
+   "w": "podía",
+   "line": 1,
+   "start": 2.64,
+   "end": 2.88
+  },
+  {
+   "w": "compilar",
+   "line": 1,
+   "start": 2.88,
+   "end": 3.38
+  },
+  {
+   "w": "ni",
+   "line": 1,
+   "start": 3.38,
+   "end": 3.58
+  },
+  {
+   "w": "ver",
+   "line": 1,
+   "start": 3.58,
+   "end": 3.72
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 3.72,
+   "end": 3.82
+  },
+  {
+   "w": "pantalla.",
+   "line": 1,
+   "start": 3.82,
+   "end": 4.18
+  },
+  {
+   "w": "Tú",
+   "line": 2,
+   "start": 4.46,
+   "end": 4.56
+  },
+  {
+   "w": "copiabas",
+   "line": 2,
+   "start": 4.56,
+   "end": 5.04
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 5.04,
+   "end": 5.14
+  },
+  {
+   "w": "error",
+   "line": 2,
+   "start": 5.14,
+   "end": 5.32
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 5.32,
+   "end": 5.52
+  },
+  {
+   "w": "Xcode,",
+   "line": 2,
+   "start": 5.52,
+   "end": 5.9
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 6.1,
+   "end": 6.26
+  },
+  {
+   "w": "pegabas",
+   "line": 2,
+   "start": 6.26,
+   "end": 6.8
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 6.8,
+   "end": 7.06
+  },
+  {
+   "w": "vuelta",
+   "line": 2,
+   "start": 7.06,
+   "end": 7.38
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 7.38,
+   "end": 7.56
+  },
+  {
+   "w": "empezar.",
+   "line": 2,
+   "start": 7.56,
+   "end": 7.86
+  },
+  {
+   "w": "Pero",
+   "line": 3,
+   "start": 8.26,
+   "end": 8.3
+  },
+  {
+   "w": "ahora",
+   "line": 3,
+   "start": 8.3,
+   "end": 8.5
+  },
+  {
+   "w": "Xcode",
+   "line": 3,
+   "start": 8.5,
+   "end": 9.0
+  },
+  {
+   "w": "le",
+   "line": 3,
+   "start": 9.0,
+   "end": 9.22
+  },
+  {
+   "w": "abre",
+   "line": 3,
+   "start": 9.22,
+   "end": 9.36
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 9.36,
+   "end": 9.52
+  },
+  {
+   "w": "puerta",
+   "line": 3,
+   "start": 9.52,
+   "end": 9.82
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 9.82,
+   "end": 10.26
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 10.26,
+   "end": 10.4
+  },
+  {
+   "w": "plugin",
+   "line": 3,
+   "start": 10.4,
+   "end": 10.72
+  },
+  {
+   "w": "oficial.",
+   "line": 3,
+   "start": 10.72,
+   "end": 11.1
+  },
+  {
+   "w": "¿Qué",
+   "line": 4,
+   "start": 11.5,
+   "end": 11.54
+  },
+  {
+   "w": "cambia?",
+   "line": 4,
+   "start": 11.54,
+   "end": 11.92
+  },
+  {
+   "w": "Compila,",
+   "line": 5,
+   "start": 12.1,
+   "end": 12.52
+  },
+  {
+   "w": "lanza",
+   "line": 5,
+   "start": 12.8,
+   "end": 13.04
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 13.04,
+   "end": 13.18
+  },
+  {
+   "w": "tests,",
+   "line": 5,
+   "start": 13.18,
+   "end": 13.5
+  },
+  {
+   "w": "abre",
+   "line": 5,
+   "start": 13.92,
+   "end": 14.1
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 14.1,
+   "end": 14.24
+  },
+  {
+   "w": "simulador",
+   "line": 5,
+   "start": 14.24,
+   "end": 14.7
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 14.7,
+   "end": 14.96
+  },
+  {
+   "w": "lee",
+   "line": 5,
+   "start": 14.96,
+   "end": 15.12
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 15.12,
+   "end": 15.34
+  },
+  {
+   "w": "errores",
+   "line": 5,
+   "start": 15.34,
+   "end": 15.76
+  },
+  {
+   "w": "él",
+   "line": 5,
+   "start": 15.76,
+   "end": 15.98
+  },
+  {
+   "w": "solo.",
+   "line": 5,
+   "start": 15.98,
+   "end": 16.28
+  },
+  {
+   "w": "En",
+   "line": 6,
+   "start": 16.54,
+   "end": 16.62
+  },
+  {
+   "w": "Claude",
+   "line": 6,
+   "start": 16.62,
+   "end": 16.88
+  },
+  {
+   "w": "Code",
+   "line": 6,
+   "start": 16.88,
+   "end": 17.22
+  },
+  {
+   "w": "escribe.",
+   "line": 6,
+   "start": 17.22,
+   "end": 17.76
+  },
+  {
+   "w": "Barra",
+   "line": 7,
+   "start": 18.04,
+   "end": 18.34
+  },
+  {
+   "w": "plugin",
+   "line": 7,
+   "start": 18.34,
+   "end": 18.66
+  },
+  {
+   "w": "install.",
+   "line": 7,
+   "start": 18.66,
+   "end": 19.1
+  },
+  {
+   "w": "Xcode",
+   "line": 8,
+   "start": 19.38,
+   "end": 19.84
+  },
+  {
+   "w": "arroba",
+   "line": 8,
+   "start": 19.84,
+   "end": 20.46
+  },
+  {
+   "w": "Claude",
+   "line": 8,
+   "start": 20.46,
+   "end": 20.86
+  },
+  {
+   "w": "Plugins",
+   "line": 8,
+   "start": 20.86,
+   "end": 21.38
+  },
+  {
+   "w": "official.",
+   "line": 8,
+   "start": 21.38,
+   "end": 21.8
+  },
+  {
+   "w": "Mándaselo",
+   "line": 9,
+   "start": 22.06,
+   "end": 22.5
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 22.5,
+   "end": 22.62
+  },
+  {
+   "w": "quien",
+   "line": 9,
+   "start": 22.62,
+   "end": 22.72
+  },
+  {
+   "w": "programe",
+   "line": 9,
+   "start": 22.72,
+   "end": 23.16
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 23.16,
+   "end": 23.34
+  },
+  {
+   "w": "iPhone.",
+   "line": 9,
+   "start": 23.34,
+   "end": 23.6
+  },
+  {
+   "w": "Sígueme",
+   "line": 10,
+   "start": 23.92,
+   "end": 24.34
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 24.34,
+   "end": 24.44
+  },
+  {
+   "w": "noticias",
+   "line": 10,
+   "start": 24.44,
+   "end": 24.8
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 24.8,
+   "end": 24.96
+  },
+  {
+   "w": "punto",
+   "line": 10,
+   "start": 24.96,
+   "end": 25.14
+  },
+  {
+   "w": "IA.",
+   "line": 10,
+   "start": 25.14,
+   "end": 25.64
+  }
+ ]
+}

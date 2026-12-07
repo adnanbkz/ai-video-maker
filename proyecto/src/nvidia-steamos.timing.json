@@ -1,0 +1,1007 @@
+{
+ "duration": 49.567234,
+ "words": [
+  {
+   "w": "7",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.36,
+   "end": 0.54
+  },
+  {
+   "w": "cada",
+   "line": 0,
+   "start": 0.54,
+   "end": 0.7
+  },
+  {
+   "w": "10",
+   "line": 0,
+   "start": 0.7,
+   "end": 0.88
+  },
+  {
+   "w": "jugadores",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.3
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.3,
+   "end": 1.48
+  },
+  {
+   "w": "Steam",
+   "line": 0,
+   "start": 1.48,
+   "end": 1.64
+  },
+  {
+   "w": "tienen",
+   "line": 0,
+   "start": 1.64,
+   "end": 1.94
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 1.94,
+   "end": 2.2
+  },
+  {
+   "w": "gráfica",
+   "line": 0,
+   "start": 2.2,
+   "end": 2.56
+  },
+  {
+   "w": "NVIDIA,",
+   "line": 0,
+   "start": 2.56,
+   "end": 2.94
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.1,
+   "end": 3.2
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 3.2,
+   "end": 3.3
+  },
+  {
+   "w": "sistema",
+   "line": 0,
+   "start": 3.3,
+   "end": 3.62
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 3.62,
+   "end": 3.82
+  },
+  {
+   "w": "Valve",
+   "line": 0,
+   "start": 3.82,
+   "end": 3.92
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 3.92,
+   "end": 4.22
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 4.22,
+   "end": 4.4
+  },
+  {
+   "w": "lleva",
+   "line": 0,
+   "start": 4.4,
+   "end": 4.58
+  },
+  {
+   "w": "con",
+   "line": 0,
+   "start": 4.58,
+   "end": 4.8
+  },
+  {
+   "w": "ella.",
+   "line": 0,
+   "start": 4.8,
+   "end": 5.0
+  },
+  {
+   "w": "¿Por",
+   "line": 1,
+   "start": 5.08,
+   "end": 5.28
+  },
+  {
+   "w": "qué?",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "w": "Muchos",
+   "line": 2,
+   "start": 5.56,
+   "end": 5.88
+  },
+  {
+   "w": "creen",
+   "line": 2,
+   "start": 5.88,
+   "end": 6.14
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 6.14,
+   "end": 6.28
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 6.28,
+   "end": 6.42
+  },
+  {
+   "w": "culpa",
+   "line": 2,
+   "start": 6.42,
+   "end": 6.66
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 6.66,
+   "end": 6.86
+  },
+  {
+   "w": "Linux,",
+   "line": 2,
+   "start": 6.86,
+   "end": 7.16
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 7.3,
+   "end": 7.44
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 7.44,
+   "end": 7.58
+  },
+  {
+   "w": "del",
+   "line": 2,
+   "start": 7.58,
+   "end": 7.72
+  },
+  {
+   "w": "todo.",
+   "line": 2,
+   "start": 7.72,
+   "end": 7.96
+  },
+  {
+   "w": "En",
+   "line": 3,
+   "start": 8.16,
+   "end": 8.24
+  },
+  {
+   "w": "Linux,",
+   "line": 3,
+   "start": 8.24,
+   "end": 8.66
+  },
+  {
+   "w": "NVIDIA",
+   "line": 3,
+   "start": 8.92,
+   "end": 9.42
+  },
+  {
+   "w": "siempre",
+   "line": 3,
+   "start": 9.42,
+   "end": 9.86
+  },
+  {
+   "w": "ha",
+   "line": 3,
+   "start": 9.86,
+   "end": 10.04
+  },
+  {
+   "w": "ido",
+   "line": 3,
+   "start": 10.04,
+   "end": 10.2
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 10.2,
+   "end": 10.42
+  },
+  {
+   "w": "medias,",
+   "line": 3,
+   "start": 10.42,
+   "end": 10.8
+  },
+  {
+   "w": "o",
+   "line": 3,
+   "start": 10.94,
+   "end": 11.16
+  },
+  {
+   "w": "drivers",
+   "line": 3,
+   "start": 11.16,
+   "end": 11.44
+  },
+  {
+   "w": "abiertos",
+   "line": 3,
+   "start": 11.44,
+   "end": 11.92
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 11.92,
+   "end": 12.06
+  },
+  {
+   "w": "rinden",
+   "line": 3,
+   "start": 12.06,
+   "end": 12.32
+  },
+  {
+   "w": "menos,",
+   "line": 3,
+   "start": 12.32,
+   "end": 12.68
+  },
+  {
+   "w": "o",
+   "line": 3,
+   "start": 12.84,
+   "end": 12.9
+  },
+  {
+   "w": "los",
+   "line": 3,
+   "start": 12.9,
+   "end": 13.16
+  },
+  {
+   "w": "oficiales",
+   "line": 3,
+   "start": 13.16,
+   "end": 13.8
+  },
+  {
+   "w": "cerrados",
+   "line": 3,
+   "start": 13.8,
+   "end": 14.24
+  },
+  {
+   "w": "como",
+   "line": 3,
+   "start": 14.24,
+   "end": 14.46
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 14.46,
+   "end": 14.62
+  },
+  {
+   "w": "caja",
+   "line": 3,
+   "start": 14.62,
+   "end": 14.82
+  },
+  {
+   "w": "fuerte.",
+   "line": 3,
+   "start": 14.82,
+   "end": 15.12
+  },
+  {
+   "w": "Pero",
+   "line": 4,
+   "start": 15.26,
+   "end": 15.48
+  },
+  {
+   "w": "ahora",
+   "line": 4,
+   "start": 15.48,
+   "end": 15.82
+  },
+  {
+   "w": "Valve",
+   "line": 4,
+   "start": 15.82,
+   "end": 16.14
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 16.14,
+   "end": 16.4
+  },
+  {
+   "w": "ha",
+   "line": 4,
+   "start": 16.4,
+   "end": 16.62
+  },
+  {
+   "w": "confirmado.",
+   "line": 4,
+   "start": 16.62,
+   "end": 17.06
+  },
+  {
+   "w": "El",
+   "line": 5,
+   "start": 17.16,
+   "end": 17.4
+  },
+  {
+   "w": "driver",
+   "line": 5,
+   "start": 17.4,
+   "end": 17.68
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 17.68,
+   "end": 17.88
+  },
+  {
+   "w": "NVIDIA",
+   "line": 5,
+   "start": 17.88,
+   "end": 18.38
+  },
+  {
+   "w": "ya",
+   "line": 5,
+   "start": 18.38,
+   "end": 18.7
+  },
+  {
+   "w": "está",
+   "line": 5,
+   "start": 18.7,
+   "end": 18.88
+  },
+  {
+   "w": "dentro",
+   "line": 5,
+   "start": 18.88,
+   "end": 19.2
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 19.2,
+   "end": 19.46
+  },
+  {
+   "w": "Steam",
+   "line": 5,
+   "start": 19.46,
+   "end": 19.72
+  },
+  {
+   "w": "OS.",
+   "line": 5,
+   "start": 19.72,
+   "end": 20.48
+  },
+  {
+   "w": "Lo",
+   "line": 6,
+   "start": 20.66,
+   "end": 20.78
+  },
+  {
+   "w": "ha",
+   "line": 6,
+   "start": 20.78,
+   "end": 20.92
+  },
+  {
+   "w": "dicho",
+   "line": 6,
+   "start": 20.92,
+   "end": 21.18
+  },
+  {
+   "w": "Pierre",
+   "line": 6,
+   "start": 21.18,
+   "end": 21.5
+  },
+  {
+   "w": "Lugrifé,",
+   "line": 6,
+   "start": 21.5,
+   "end": 22.0
+  },
+  {
+   "w": "ingeniero",
+   "line": 6,
+   "start": 22.26,
+   "end": 22.64
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 22.64,
+   "end": 22.8
+  },
+  {
+   "w": "Valve,",
+   "line": 6,
+   "start": 22.8,
+   "end": 23.0
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 23.1,
+   "end": 23.22
+  },
+  {
+   "w": "las",
+   "line": 6,
+   "start": 23.22,
+   "end": 23.46
+  },
+  {
+   "w": "gráficas",
+   "line": 6,
+   "start": 23.46,
+   "end": 23.92
+  },
+  {
+   "w": "ya",
+   "line": 6,
+   "start": 23.92,
+   "end": 24.24
+  },
+  {
+   "w": "arrancan",
+   "line": 6,
+   "start": 24.24,
+   "end": 24.72
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 24.72,
+   "end": 24.98
+  },
+  {
+   "w": "dan",
+   "line": 6,
+   "start": 24.98,
+   "end": 25.04
+  },
+  {
+   "w": "imagen.",
+   "line": 6,
+   "start": 25.04,
+   "end": 25.44
+  },
+  {
+   "w": "Vale,",
+   "line": 7,
+   "start": 25.44,
+   "end": 25.78
+  },
+  {
+   "w": "¿entonces",
+   "line": 7,
+   "start": 25.92,
+   "end": 26.4
+  },
+  {
+   "w": "ya",
+   "line": 7,
+   "start": 26.4,
+   "end": 26.56
+  },
+  {
+   "w": "puedo",
+   "line": 7,
+   "start": 26.56,
+   "end": 26.7
+  },
+  {
+   "w": "borrar",
+   "line": 7,
+   "start": 26.7,
+   "end": 27.02
+  },
+  {
+   "w": "Windows?",
+   "line": 7,
+   "start": 27.02,
+   "end": 27.36
+  },
+  {
+   "w": "Calma,",
+   "line": 8,
+   "start": 27.56,
+   "end": 27.92
+  },
+  {
+   "w": "hoy",
+   "line": 8,
+   "start": 28.04,
+   "end": 28.26
+  },
+  {
+   "w": "rinde",
+   "line": 8,
+   "start": 28.26,
+   "end": 28.58
+  },
+  {
+   "w": "menos",
+   "line": 8,
+   "start": 28.58,
+   "end": 28.82
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 28.82,
+   "end": 29.02
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 29.02,
+   "end": 29.14
+  },
+  {
+   "w": "mejor",
+   "line": 8,
+   "start": 29.14,
+   "end": 29.34
+  },
+  {
+   "w": "driver",
+   "line": 8,
+   "start": 29.34,
+   "end": 29.66
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 29.66,
+   "end": 29.86
+  },
+  {
+   "w": "NVIDIA.",
+   "line": 8,
+   "start": 29.86,
+   "end": 30.22
+  },
+  {
+   "w": "Y",
+   "line": 9,
+   "start": 30.38,
+   "end": 30.52
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 30.52,
+   "end": 30.6
+  },
+  {
+   "w": "propio",
+   "line": 9,
+   "start": 30.6,
+   "end": 30.84
+  },
+  {
+   "w": "Valve",
+   "line": 9,
+   "start": 30.84,
+   "end": 31.08
+  },
+  {
+   "w": "dice",
+   "line": 9,
+   "start": 31.08,
+   "end": 31.52
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 31.52,
+   "end": 31.76
+  },
+  {
+   "w": "esto",
+   "line": 9,
+   "start": 31.76,
+   "end": 31.94
+  },
+  {
+   "w": "lleva",
+   "line": 9,
+   "start": 31.94,
+   "end": 32.18
+  },
+  {
+   "w": "años.",
+   "line": 9,
+   "start": 32.18,
+   "end": 32.54
+  },
+  {
+   "w": "Lo",
+   "line": 10,
+   "start": 32.72,
+   "end": 32.92
+  },
+  {
+   "w": "importante",
+   "line": 10,
+   "start": 32.92,
+   "end": 33.4
+  },
+  {
+   "w": "es",
+   "line": 10,
+   "start": 33.4,
+   "end": 33.72
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 33.72,
+   "end": 33.88
+  },
+  {
+   "w": "dirección.",
+   "line": 10,
+   "start": 33.88,
+   "end": 34.28
+  },
+  {
+   "w": "Steam",
+   "line": 11,
+   "start": 34.54,
+   "end": 34.78
+  },
+  {
+   "w": "OS",
+   "line": 11,
+   "start": 34.78,
+   "end": 35.32
+  },
+  {
+   "w": "está",
+   "line": 11,
+   "start": 35.32,
+   "end": 35.7
+  },
+  {
+   "w": "basado",
+   "line": 11,
+   "start": 35.7,
+   "end": 36.18
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 36.18,
+   "end": 36.42
+  },
+  {
+   "w": "Arch",
+   "line": 11,
+   "start": 36.42,
+   "end": 36.66
+  },
+  {
+   "w": "Linux,",
+   "line": 11,
+   "start": 36.66,
+   "end": 37.02
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 37.28,
+   "end": 37.36
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 37.36,
+   "end": 37.48
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 37.48,
+   "end": 37.64
+  },
+  {
+   "w": "Valve",
+   "line": 11,
+   "start": 37.64,
+   "end": 37.86
+  },
+  {
+   "w": "mejora",
+   "line": 11,
+   "start": 37.86,
+   "end": 38.46
+  },
+  {
+   "w": "suele",
+   "line": 11,
+   "start": 38.46,
+   "end": 38.76
+  },
+  {
+   "w": "acabar",
+   "line": 11,
+   "start": 38.76,
+   "end": 39.04
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 39.04,
+   "end": 39.36
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 39.36,
+   "end": 39.46
+  },
+  {
+   "w": "resto",
+   "line": 11,
+   "start": 39.46,
+   "end": 39.68
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 39.68,
+   "end": 39.86
+  },
+  {
+   "w": "Linux.",
+   "line": 11,
+   "start": 39.86,
+   "end": 40.14
+  },
+  {
+   "w": "Windows",
+   "line": 12,
+   "start": 40.5,
+   "end": 40.8
+  },
+  {
+   "w": "sigue",
+   "line": 12,
+   "start": 40.8,
+   "end": 41.1
+  },
+  {
+   "w": "mandando,",
+   "line": 12,
+   "start": 41.1,
+   "end": 41.6
+  },
+  {
+   "w": "pero",
+   "line": 12,
+   "start": 41.74,
+   "end": 41.88
+  },
+  {
+   "w": "por",
+   "line": 12,
+   "start": 41.88,
+   "end": 42.14
+  },
+  {
+   "w": "primera",
+   "line": 12,
+   "start": 42.14,
+   "end": 42.34
+  },
+  {
+   "w": "vez",
+   "line": 12,
+   "start": 42.34,
+   "end": 42.56
+  },
+  {
+   "w": "tiene",
+   "line": 12,
+   "start": 42.56,
+   "end": 42.76
+  },
+  {
+   "w": "un",
+   "line": 12,
+   "start": 42.76,
+   "end": 42.96
+  },
+  {
+   "w": "rival",
+   "line": 12,
+   "start": 42.96,
+   "end": 43.2
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 43.2,
+   "end": 43.38
+  },
+  {
+   "w": "verdad",
+   "line": 12,
+   "start": 43.38,
+   "end": 43.56
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 43.56,
+   "end": 43.78
+  },
+  {
+   "w": "jugar.",
+   "line": 12,
+   "start": 43.78,
+   "end": 44.06
+  },
+  {
+   "w": "¿Te",
+   "line": 13,
+   "start": 44.18,
+   "end": 44.34
+  },
+  {
+   "w": "pasarías",
+   "line": 13,
+   "start": 44.34,
+   "end": 44.76
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 44.76,
+   "end": 44.96
+  },
+  {
+   "w": "Steam",
+   "line": 13,
+   "start": 44.96,
+   "end": 45.26
+  },
+  {
+   "w": "OS",
+   "line": 13,
+   "start": 45.26,
+   "end": 45.88
+  },
+  {
+   "w": "o",
+   "line": 13,
+   "start": 45.88,
+   "end": 46.14
+  },
+  {
+   "w": "Windows",
+   "line": 13,
+   "start": 46.14,
+   "end": 46.62
+  },
+  {
+   "w": "hasta",
+   "line": 13,
+   "start": 46.62,
+   "end": 46.94
+  },
+  {
+   "w": "la",
+   "line": 13,
+   "start": 46.94,
+   "end": 47.08
+  },
+  {
+   "w": "muerte?",
+   "line": 13,
+   "start": 47.08,
+   "end": 47.34
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 47.6,
+   "end": 47.98
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 47.98,
+   "end": 48.2
+  },
+  {
+   "w": "noticias",
+   "line": 14,
+   "start": 48.2,
+   "end": 48.58
+  },
+  {
+   "w": "de",
+   "line": 14,
+   "start": 48.58,
+   "end": 48.72
+  },
+  {
+   "w": "punto",
+   "line": 14,
+   "start": 48.72,
+   "end": 49.06
+  },
+  {
+   "w": "IA.",
+   "line": 14,
+   "start": 49.06,
+   "end": 49.4
+  }
+ ]
+}

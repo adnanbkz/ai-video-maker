@@ -1,0 +1,1061 @@
+{
+ "duration": 50.89322,
+ "words": [
+  {
+   "w": "Si",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "w": "haces",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "w": "esto",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.68
+  },
+  {
+   "w": "ya,",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.84
+  },
+  {
+   "w": "podrías",
+   "line": 0,
+   "start": 1.16,
+   "end": 1.38
+  },
+  {
+   "w": "perder",
+   "line": 0,
+   "start": 1.38,
+   "end": 1.66
+  },
+  {
+   "w": "tus",
+   "line": 0,
+   "start": 1.66,
+   "end": 1.86
+  },
+  {
+   "w": "aplicaciones",
+   "line": 0,
+   "start": 1.86,
+   "end": 2.36
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.36,
+   "end": 2.52
+  },
+  {
+   "w": "Google",
+   "line": 0,
+   "start": 2.52,
+   "end": 2.74
+  },
+  {
+   "w": "Play.",
+   "line": 0,
+   "start": 2.74,
+   "end": 3.06
+  },
+  {
+   "w": "Google",
+   "line": 1,
+   "start": 3.3,
+   "end": 3.52
+  },
+  {
+   "w": "Play",
+   "line": 1,
+   "start": 3.52,
+   "end": 3.86
+  },
+  {
+   "w": "pide",
+   "line": 1,
+   "start": 3.86,
+   "end": 4.08
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 4.08,
+   "end": 4.2
+  },
+  {
+   "w": "todos",
+   "line": 1,
+   "start": 4.2,
+   "end": 4.36
+  },
+  {
+   "w": "los",
+   "line": 1,
+   "start": 4.36,
+   "end": 4.56
+  },
+  {
+   "w": "desarrolladores",
+   "line": 1,
+   "start": 4.56,
+   "end": 5.12
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 5.12,
+   "end": 5.46
+  },
+  {
+   "w": "declaren",
+   "line": 1,
+   "start": 5.46,
+   "end": 5.86
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 5.86,
+   "end": 6.04
+  },
+  {
+   "w": "estado",
+   "line": 1,
+   "start": 6.04,
+   "end": 6.36
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 6.36,
+   "end": 6.54
+  },
+  {
+   "w": "operador,",
+   "line": 1,
+   "start": 6.54,
+   "end": 6.94
+  },
+  {
+   "w": "da",
+   "line": 1,
+   "start": 7.12,
+   "end": 7.26
+  },
+  {
+   "w": "igual",
+   "line": 1,
+   "start": 7.26,
+   "end": 7.44
+  },
+  {
+   "w": "donde",
+   "line": 1,
+   "start": 7.44,
+   "end": 7.62
+  },
+  {
+   "w": "publiques,",
+   "line": 1,
+   "start": 7.62,
+   "end": 8.16
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "start": 8.36,
+   "end": 8.56
+  },
+  {
+   "w": "si",
+   "line": 1,
+   "start": 8.56,
+   "end": 8.72
+  },
+  {
+   "w": "tienes",
+   "line": 1,
+   "start": 8.72,
+   "end": 8.94
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 8.94,
+   "end": 9.14
+  },
+  {
+   "w": "app",
+   "line": 1,
+   "start": 9.14,
+   "end": 9.38
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "start": 9.38,
+   "end": 9.62
+  },
+  {
+   "w": "100.",
+   "line": 1,
+   "start": 9.62,
+   "end": 9.8
+  },
+  {
+   "w": "Pero",
+   "line": 2,
+   "start": 10.02,
+   "end": 10.22
+  },
+  {
+   "w": "¿qué",
+   "line": 2,
+   "start": 10.22,
+   "end": 10.44
+  },
+  {
+   "w": "narices",
+   "line": 2,
+   "start": 10.44,
+   "end": 10.72
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 10.72,
+   "end": 10.92
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 10.92,
+   "end": 11.04
+  },
+  {
+   "w": "operador?",
+   "line": 2,
+   "start": 11.04,
+   "end": 11.4
+  },
+  {
+   "w": "Si",
+   "line": 3,
+   "start": 11.62,
+   "end": 11.76
+  },
+  {
+   "w": "ganas",
+   "line": 3,
+   "start": 11.76,
+   "end": 12.04
+  },
+  {
+   "w": "dinero",
+   "line": 3,
+   "start": 12.04,
+   "end": 12.22
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 12.22,
+   "end": 12.48
+  },
+  {
+   "w": "tus",
+   "line": 3,
+   "start": 12.48,
+   "end": 12.64
+  },
+  {
+   "w": "apps,",
+   "line": 3,
+   "start": 12.64,
+   "end": 12.88
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 13.16,
+   "end": 13.22
+  },
+  {
+   "w": "anuncios,",
+   "line": 3,
+   "start": 13.22,
+   "end": 13.84
+  },
+  {
+   "w": "compras",
+   "line": 3,
+   "start": 14.02,
+   "end": 14.48
+  },
+  {
+   "w": "o",
+   "line": 3,
+   "start": 14.48,
+   "end": 14.78
+  },
+  {
+   "w": "suscripciones,",
+   "line": 3,
+   "start": 14.78,
+   "end": 15.32
+  },
+  {
+   "w": "seguramente",
+   "line": 3,
+   "start": 15.64,
+   "end": 16.14
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 16.14,
+   "end": 16.34
+  },
+  {
+   "w": "eres.",
+   "line": 3,
+   "start": 16.34,
+   "end": 16.52
+  },
+  {
+   "w": "Si",
+   "line": 4,
+   "start": 16.8,
+   "end": 16.94
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 16.94,
+   "end": 17.06
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 17.06,
+   "end": 17.18
+  },
+  {
+   "w": "hobby",
+   "line": 4,
+   "start": 17.18,
+   "end": 17.42
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 17.42,
+   "end": 17.72
+  },
+  {
+   "w": "no",
+   "line": 4,
+   "start": 17.72,
+   "end": 17.82
+  },
+  {
+   "w": "ganas",
+   "line": 4,
+   "start": 17.82,
+   "end": 18.06
+  },
+  {
+   "w": "nada,",
+   "line": 4,
+   "start": 18.06,
+   "end": 18.26
+  },
+  {
+   "w": "eres",
+   "line": 4,
+   "start": 18.46,
+   "end": 18.72
+  },
+  {
+   "w": "no",
+   "line": 4,
+   "start": 18.72,
+   "end": 19.2
+  },
+  {
+   "w": "operador.",
+   "line": 4,
+   "start": 19.2,
+   "end": 19.92
+  },
+  {
+   "w": "¿Y",
+   "line": 5,
+   "start": 20.1,
+   "end": 20.18
+  },
+  {
+   "w": "qué",
+   "line": 5,
+   "start": 20.18,
+   "end": 20.28
+  },
+  {
+   "w": "cambia?",
+   "line": 5,
+   "start": 20.28,
+   "end": 20.64
+  },
+  {
+   "w": "Si",
+   "line": 6,
+   "start": 20.76,
+   "end": 20.94
+  },
+  {
+   "w": "eres",
+   "line": 6,
+   "start": 20.94,
+   "end": 21.08
+  },
+  {
+   "w": "operador,",
+   "line": 6,
+   "start": 21.08,
+   "end": 21.5
+  },
+  {
+   "w": "tus",
+   "line": 6,
+   "start": 21.7,
+   "end": 21.78
+  },
+  {
+   "w": "usuarios",
+   "line": 6,
+   "start": 21.78,
+   "end": 22.18
+  },
+  {
+   "w": "tienen",
+   "line": 6,
+   "start": 22.18,
+   "end": 22.5
+  },
+  {
+   "w": "derechos",
+   "line": 6,
+   "start": 22.5,
+   "end": 22.84
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 22.84,
+   "end": 23.0
+  },
+  {
+   "w": "consumidor.",
+   "line": 6,
+   "start": 23.0,
+   "end": 23.48
+  },
+  {
+   "w": "Si",
+   "line": 7,
+   "start": 23.64,
+   "end": 23.84
+  },
+  {
+   "w": "no,",
+   "line": 7,
+   "start": 23.84,
+   "end": 24.0
+  },
+  {
+   "w": "Google",
+   "line": 7,
+   "start": 24.22,
+   "end": 24.44
+  },
+  {
+   "w": "les",
+   "line": 7,
+   "start": 24.44,
+   "end": 24.68
+  },
+  {
+   "w": "avisa",
+   "line": 7,
+   "start": 24.68,
+   "end": 24.94
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 24.94,
+   "end": 25.08
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 25.08,
+   "end": 25.16
+  },
+  {
+   "w": "contigo",
+   "line": 7,
+   "start": 25.16,
+   "end": 25.58
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 25.58,
+   "end": 25.8
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 25.8,
+   "end": 25.96
+  },
+  {
+   "w": "tienen.",
+   "line": 7,
+   "start": 25.96,
+   "end": 26.2
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 26.2,
+   "end": 26.58
+  },
+  {
+   "w": "ojo,",
+   "line": 8,
+   "start": 26.58,
+   "end": 26.84
+  },
+  {
+   "w": "si",
+   "line": 8,
+   "start": 27.04,
+   "end": 27.14
+  },
+  {
+   "w": "eres",
+   "line": 8,
+   "start": 27.14,
+   "end": 27.3
+  },
+  {
+   "w": "operador",
+   "line": 8,
+   "start": 27.3,
+   "end": 27.74
+  },
+  {
+   "w": "con",
+   "line": 8,
+   "start": 27.74,
+   "end": 27.92
+  },
+  {
+   "w": "cuenta",
+   "line": 8,
+   "start": 27.92,
+   "end": 28.12
+  },
+  {
+   "w": "personal,",
+   "line": 8,
+   "start": 28.12,
+   "end": 28.54
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 28.76,
+   "end": 28.84
+  },
+  {
+   "w": "teléfono",
+   "line": 8,
+   "start": 28.84,
+   "end": 29.26
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 29.26,
+   "end": 29.38
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 29.38,
+   "end": 29.44
+  },
+  {
+   "w": "dirección",
+   "line": 8,
+   "start": 29.44,
+   "end": 29.82
+  },
+  {
+   "w": "saldrán",
+   "line": 8,
+   "start": 29.82,
+   "end": 30.34
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 30.34,
+   "end": 30.44
+  },
+  {
+   "w": "Google",
+   "line": 8,
+   "start": 30.44,
+   "end": 30.64
+  },
+  {
+   "w": "Play.",
+   "line": 8,
+   "start": 30.64,
+   "end": 31.0
+  },
+  {
+   "w": "Y",
+   "line": 9,
+   "start": 31.18,
+   "end": 31.28
+  },
+  {
+   "w": "si",
+   "line": 9,
+   "start": 31.28,
+   "end": 31.34
+  },
+  {
+   "w": "dices",
+   "line": 9,
+   "start": 31.34,
+   "end": 31.66
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 31.66,
+   "end": 31.86
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 31.86,
+   "end": 31.96
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 31.96,
+   "end": 32.08
+  },
+  {
+   "w": "eres",
+   "line": 9,
+   "start": 32.08,
+   "end": 32.26
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 32.26,
+   "end": 32.46
+  },
+  {
+   "w": "esconderlos,",
+   "line": 9,
+   "start": 32.46,
+   "end": 33.02
+  },
+  {
+   "w": "si",
+   "line": 9,
+   "start": 33.32,
+   "end": 33.44
+  },
+  {
+   "w": "mientes,",
+   "line": 9,
+   "start": 33.44,
+   "end": 33.74
+  },
+  {
+   "w": "Google",
+   "line": 9,
+   "start": 34.16,
+   "end": 34.42
+  },
+  {
+   "w": "puede",
+   "line": 9,
+   "start": 34.42,
+   "end": 34.72
+  },
+  {
+   "w": "cerrarte",
+   "line": 9,
+   "start": 34.72,
+   "end": 35.18
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 35.18,
+   "end": 35.28
+  },
+  {
+   "w": "cuenta.",
+   "line": 9,
+   "start": 35.28,
+   "end": 35.44
+  },
+  {
+   "w": "Y",
+   "line": 10,
+   "start": 35.86,
+   "end": 35.92
+  },
+  {
+   "w": "si",
+   "line": 10,
+   "start": 35.92,
+   "end": 36.02
+  },
+  {
+   "w": "no",
+   "line": 10,
+   "start": 36.02,
+   "end": 36.14
+  },
+  {
+   "w": "haces",
+   "line": 10,
+   "start": 36.14,
+   "end": 36.34
+  },
+  {
+   "w": "nada,",
+   "line": 10,
+   "start": 36.34,
+   "end": 36.56
+  },
+  {
+   "w": "tienes",
+   "line": 10,
+   "start": 36.74,
+   "end": 36.96
+  },
+  {
+   "w": "hasta",
+   "line": 10,
+   "start": 36.96,
+   "end": 37.2
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 37.2,
+   "end": 37.38
+  },
+  {
+   "w": "1",
+   "line": 10,
+   "start": 37.38,
+   "end": 37.5
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 37.5,
+   "end": 37.66
+  },
+  {
+   "w": "febrero",
+   "line": 10,
+   "start": 37.66,
+   "end": 38.02
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 38.02,
+   "end": 38.2
+  },
+  {
+   "w": "2027.",
+   "line": 10,
+   "start": 38.2,
+   "end": 38.98
+  },
+  {
+   "w": "Si",
+   "line": 11,
+   "start": 39.28,
+   "end": 39.44
+  },
+  {
+   "w": "no,",
+   "line": 11,
+   "start": 39.44,
+   "end": 39.58
+  },
+  {
+   "w": "pueden",
+   "line": 11,
+   "start": 39.78,
+   "end": 39.88
+  },
+  {
+   "w": "bloquear",
+   "line": 11,
+   "start": 39.88,
+   "end": 40.28
+  },
+  {
+   "w": "tus",
+   "line": 11,
+   "start": 40.28,
+   "end": 40.38
+  },
+  {
+   "w": "actualizaciones",
+   "line": 11,
+   "start": 40.38,
+   "end": 41.0
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 41.0,
+   "end": 41.34
+  },
+  {
+   "w": "quitar",
+   "line": 11,
+   "start": 41.34,
+   "end": 41.6
+  },
+  {
+   "w": "tus",
+   "line": 11,
+   "start": 41.6,
+   "end": 41.74
+  },
+  {
+   "w": "apps",
+   "line": 11,
+   "start": 41.74,
+   "end": 41.96
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 41.96,
+   "end": 42.12
+  },
+  {
+   "w": "todo",
+   "line": 11,
+   "start": 42.12,
+   "end": 42.28
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 42.28,
+   "end": 42.42
+  },
+  {
+   "w": "mundo.",
+   "line": 11,
+   "start": 42.42,
+   "end": 42.66
+  },
+  {
+   "w": "Entra",
+   "line": 12,
+   "start": 42.88,
+   "end": 43.16
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 43.16,
+   "end": 43.3
+  },
+  {
+   "w": "Play",
+   "line": 12,
+   "start": 43.3,
+   "end": 43.48
+  },
+  {
+   "w": "Console,",
+   "line": 12,
+   "start": 43.48,
+   "end": 43.86
+  },
+  {
+   "w": "información",
+   "line": 12,
+   "start": 44.16,
+   "end": 44.46
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 44.46,
+   "end": 44.8
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 44.8,
+   "end": 44.9
+  },
+  {
+   "w": "cuenta",
+   "line": 12,
+   "start": 44.9,
+   "end": 45.1
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 45.1,
+   "end": 45.56
+  },
+  {
+   "w": "decláralo.",
+   "line": 12,
+   "start": 45.56,
+   "end": 46.04
+  },
+  {
+   "w": "Comenta",
+   "line": 13,
+   "start": 46.26,
+   "end": 46.64
+  },
+  {
+   "w": "operador",
+   "line": 13,
+   "start": 46.64,
+   "end": 47.12
+  },
+  {
+   "w": "y",
+   "line": 13,
+   "start": 47.12,
+   "end": 47.34
+  },
+  {
+   "w": "te",
+   "line": 13,
+   "start": 47.34,
+   "end": 47.44
+  },
+  {
+   "w": "mando",
+   "line": 13,
+   "start": 47.44,
+   "end": 47.68
+  },
+  {
+   "w": "los",
+   "line": 13,
+   "start": 47.68,
+   "end": 47.76
+  },
+  {
+   "w": "detalles",
+   "line": 13,
+   "start": 47.76,
+   "end": 48.08
+  },
+  {
+   "w": "paso",
+   "line": 13,
+   "start": 48.08,
+   "end": 48.38
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 48.38,
+   "end": 48.54
+  },
+  {
+   "w": "paso.",
+   "line": 13,
+   "start": 48.54,
+   "end": 48.78
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 48.96,
+   "end": 49.34
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 49.34,
+   "end": 49.46
+  },
+  {
+   "w": "noticias",
+   "line": 14,
+   "start": 49.46,
+   "end": 49.8
+  },
+  {
+   "w": "de",
+   "line": 14,
+   "start": 49.8,
+   "end": 49.96
+  },
+  {
+   "w": "punto",
+   "line": 14,
+   "start": 49.96,
+   "end": 50.1
+  },
+  {
+   "w": "IA",
+   "line": 14,
+   "start": 50.1,
+   "end": 50.58
+  }
+ ]
+}

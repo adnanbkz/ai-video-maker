@@ -1,0 +1,1481 @@
+{
+ "duration": 83.400272,
+ "words": [
+  {
+   "w": "El",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "Flipper",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.66
+  },
+  {
+   "w": "One",
+   "line": 0,
+   "start": 0.66,
+   "end": 0.9
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.5
+  },
+  {
+   "w": "abre",
+   "line": 0,
+   "start": 1.5,
+   "end": 1.72
+  },
+  {
+   "w": "ni",
+   "line": 0,
+   "start": 1.72,
+   "end": 1.88
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 1.88,
+   "end": 2.04
+  },
+  {
+   "w": "puerta",
+   "line": 0,
+   "start": 2.04,
+   "end": 2.26
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.26,
+   "end": 2.48
+  },
+  {
+   "w": "garaje,",
+   "line": 0,
+   "start": 2.48,
+   "end": 2.84
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.12,
+   "end": 3.16
+  },
+  {
+   "w": "aún",
+   "line": 0,
+   "start": 3.16,
+   "end": 3.26
+  },
+  {
+   "w": "así,",
+   "line": 0,
+   "start": 3.26,
+   "end": 3.56
+  },
+  {
+   "w": "muchos",
+   "line": 0,
+   "start": 3.78,
+   "end": 4.0
+  },
+  {
+   "w": "me",
+   "line": 0,
+   "start": 4.0,
+   "end": 4.18
+  },
+  {
+   "w": "preguntasteis",
+   "line": 0,
+   "start": 4.18,
+   "end": 4.78
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 4.78,
+   "end": 4.88
+  },
+  {
+   "w": "comentarios",
+   "line": 0,
+   "start": 4.88,
+   "end": 5.26
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 5.26,
+   "end": 5.64
+  },
+  {
+   "w": "qué",
+   "line": 0,
+   "start": 5.64,
+   "end": 5.82
+  },
+  {
+   "w": "sirve.",
+   "line": 0,
+   "start": 5.82,
+   "end": 6.18
+  },
+  {
+   "w": "Mucha",
+   "line": 1,
+   "start": 6.42,
+   "end": 6.74
+  },
+  {
+   "w": "gente",
+   "line": 1,
+   "start": 6.74,
+   "end": 6.98
+  },
+  {
+   "w": "cree",
+   "line": 1,
+   "start": 6.98,
+   "end": 7.36
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 7.36,
+   "end": 7.8
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 7.8,
+   "end": 7.92
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 7.92,
+   "end": 8.06
+  },
+  {
+   "w": "Flipper",
+   "line": 1,
+   "start": 8.06,
+   "end": 8.46
+  },
+  {
+   "w": "Zero",
+   "line": 1,
+   "start": 8.46,
+   "end": 8.68
+  },
+  {
+   "w": "más",
+   "line": 1,
+   "start": 8.68,
+   "end": 8.96
+  },
+  {
+   "w": "potente.",
+   "line": 1,
+   "start": 8.96,
+   "end": 9.42
+  },
+  {
+   "w": "Pues",
+   "line": 2,
+   "start": 9.7,
+   "end": 9.9
+  },
+  {
+   "w": "no.",
+   "line": 2,
+   "start": 9.9,
+   "end": 10.1
+  },
+  {
+   "w": "Entonces",
+   "line": 3,
+   "start": 10.36,
+   "end": 10.74
+  },
+  {
+   "w": "¿qué",
+   "line": 3,
+   "start": 10.74,
+   "end": 11.0
+  },
+  {
+   "w": "es?",
+   "line": 3,
+   "start": 11.0,
+   "end": 11.24
+  },
+  {
+   "w": "¿Un",
+   "line": 4,
+   "start": 11.48,
+   "end": 11.66
+  },
+  {
+   "w": "móvil?",
+   "line": 4,
+   "start": 11.66,
+   "end": 12.02
+  },
+  {
+   "w": "¿Un",
+   "line": 5,
+   "start": 12.36,
+   "end": 12.52
+  },
+  {
+   "w": "mini",
+   "line": 5,
+   "start": 12.52,
+   "end": 12.76
+  },
+  {
+   "w": "PC?",
+   "line": 5,
+   "start": 12.76,
+   "end": 13.1
+  },
+  {
+   "w": "¿Un",
+   "line": 6,
+   "start": 13.46,
+   "end": 13.66
+  },
+  {
+   "w": "router?",
+   "line": 6,
+   "start": 13.66,
+   "end": 13.96
+  },
+  {
+   "w": "Pues",
+   "line": 7,
+   "start": 14.36,
+   "end": 14.48
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 14.48,
+   "end": 14.64
+  },
+  {
+   "w": "poco",
+   "line": 7,
+   "start": 14.64,
+   "end": 14.86
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 14.86,
+   "end": 15.04
+  },
+  {
+   "w": "todo.",
+   "line": 7,
+   "start": 15.04,
+   "end": 15.2
+  },
+  {
+   "w": "Te",
+   "line": 8,
+   "start": 15.46,
+   "end": 15.58
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 15.58,
+   "end": 15.66
+  },
+  {
+   "w": "explico",
+   "line": 8,
+   "start": 15.66,
+   "end": 16.12
+  },
+  {
+   "w": "con",
+   "line": 8,
+   "start": 16.12,
+   "end": 16.34
+  },
+  {
+   "w": "cinco",
+   "line": 8,
+   "start": 16.34,
+   "end": 16.58
+  },
+  {
+   "w": "usos.",
+   "line": 8,
+   "start": 16.58,
+   "end": 16.98
+  },
+  {
+   "w": "Uso",
+   "line": 9,
+   "start": 17.3,
+   "end": 17.56
+  },
+  {
+   "w": "uno.",
+   "line": 9,
+   "start": 17.56,
+   "end": 17.78
+  },
+  {
+   "w": "Revisar",
+   "line": 10,
+   "start": 18.26,
+   "end": 18.6
+  },
+  {
+   "w": "redes.",
+   "line": 10,
+   "start": 18.6,
+   "end": 18.86
+  },
+  {
+   "w": "Tiene",
+   "line": 11,
+   "start": 19.26,
+   "end": 19.5
+  },
+  {
+   "w": "dos",
+   "line": 11,
+   "start": 19.5,
+   "end": 19.76
+  },
+  {
+   "w": "puertos",
+   "line": 11,
+   "start": 19.76,
+   "end": 20.14
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 20.14,
+   "end": 20.34
+  },
+  {
+   "w": "red.",
+   "line": 11,
+   "start": 20.34,
+   "end": 20.52
+  },
+  {
+   "w": "Lo",
+   "line": 12,
+   "start": 20.74,
+   "end": 20.86
+  },
+  {
+   "w": "pones",
+   "line": 12,
+   "start": 20.86,
+   "end": 21.08
+  },
+  {
+   "w": "entre",
+   "line": 12,
+   "start": 21.08,
+   "end": 21.38
+  },
+  {
+   "w": "el",
+   "line": 12,
+   "start": 21.38,
+   "end": 21.54
+  },
+  {
+   "w": "router",
+   "line": 12,
+   "start": 21.54,
+   "end": 21.8
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 21.8,
+   "end": 22.14
+  },
+  {
+   "w": "un",
+   "line": 12,
+   "start": 22.14,
+   "end": 22.24
+  },
+  {
+   "w": "ordenador.",
+   "line": 12,
+   "start": 22.24,
+   "end": 22.68
+  },
+  {
+   "w": "Y",
+   "line": 13,
+   "start": 23.02,
+   "end": 23.1
+  },
+  {
+   "w": "ves",
+   "line": 13,
+   "start": 23.1,
+   "end": 23.26
+  },
+  {
+   "w": "todo",
+   "line": 13,
+   "start": 23.26,
+   "end": 23.6
+  },
+  {
+   "w": "lo",
+   "line": 13,
+   "start": 23.6,
+   "end": 23.78
+  },
+  {
+   "w": "que",
+   "line": 13,
+   "start": 23.78,
+   "end": 23.9
+  },
+  {
+   "w": "pasa",
+   "line": 13,
+   "start": 23.9,
+   "end": 24.08
+  },
+  {
+   "w": "por",
+   "line": 13,
+   "start": 24.08,
+   "end": 24.3
+  },
+  {
+   "w": "el",
+   "line": 13,
+   "start": 24.3,
+   "end": 24.4
+  },
+  {
+   "w": "cable.",
+   "line": 13,
+   "start": 24.4,
+   "end": 24.62
+  },
+  {
+   "w": "Así",
+   "line": 14,
+   "start": 24.92,
+   "end": 25.14
+  },
+  {
+   "w": "buscan",
+   "line": 14,
+   "start": 25.14,
+   "end": 25.5
+  },
+  {
+   "w": "fallos",
+   "line": 14,
+   "start": 25.5,
+   "end": 25.84
+  },
+  {
+   "w": "los",
+   "line": 14,
+   "start": 25.84,
+   "end": 25.98
+  },
+  {
+   "w": "auditores.",
+   "line": 14,
+   "start": 25.98,
+   "end": 26.48
+  },
+  {
+   "w": "Siempre",
+   "line": 15,
+   "start": 26.48,
+   "end": 27.22
+  },
+  {
+   "w": "con",
+   "line": 15,
+   "start": 27.22,
+   "end": 27.42
+  },
+  {
+   "w": "permiso.",
+   "line": 15,
+   "start": 27.42,
+   "end": 27.86
+  },
+  {
+   "w": "Uso",
+   "line": 16,
+   "start": 28.12,
+   "end": 28.38
+  },
+  {
+   "w": "dos.",
+   "line": 16,
+   "start": 28.38,
+   "end": 28.66
+  },
+  {
+   "w": "Router",
+   "line": 17,
+   "start": 29.0,
+   "end": 29.34
+  },
+  {
+   "w": "de",
+   "line": 17,
+   "start": 29.34,
+   "end": 29.6
+  },
+  {
+   "w": "bolsillo.",
+   "line": 17,
+   "start": 29.6,
+   "end": 29.96
+  },
+  {
+   "w": "Llegas",
+   "line": 18,
+   "start": 30.26,
+   "end": 30.58
+  },
+  {
+   "w": "a",
+   "line": 18,
+   "start": 30.58,
+   "end": 30.7
+  },
+  {
+   "w": "un",
+   "line": 18,
+   "start": 30.7,
+   "end": 30.82
+  },
+  {
+   "w": "hotel.",
+   "line": 18,
+   "start": 30.82,
+   "end": 31.02
+  },
+  {
+   "w": "Lo",
+   "line": 19,
+   "start": 31.46,
+   "end": 31.6
+  },
+  {
+   "w": "conectas.",
+   "line": 19,
+   "start": 31.6,
+   "end": 32.16
+  },
+  {
+   "w": "Y",
+   "line": 20,
+   "start": 32.52,
+   "end": 32.6
+  },
+  {
+   "w": "todo",
+   "line": 20,
+   "start": 32.6,
+   "end": 32.88
+  },
+  {
+   "w": "tu",
+   "line": 20,
+   "start": 32.88,
+   "end": 33.06
+  },
+  {
+   "w": "tráfico",
+   "line": 20,
+   "start": 33.06,
+   "end": 33.48
+  },
+  {
+   "w": "sale",
+   "line": 20,
+   "start": 33.48,
+   "end": 33.72
+  },
+  {
+   "w": "por",
+   "line": 20,
+   "start": 33.72,
+   "end": 33.94
+  },
+  {
+   "w": "tu",
+   "line": 20,
+   "start": 33.94,
+   "end": 34.08
+  },
+  {
+   "w": "propia",
+   "line": 20,
+   "start": 34.08,
+   "end": 34.4
+  },
+  {
+   "w": "VPN.",
+   "line": 20,
+   "start": 34.4,
+   "end": 34.8
+  },
+  {
+   "w": "Vale.",
+   "line": 21,
+   "start": 35.52,
+   "end": 35.62
+  },
+  {
+   "w": "Y",
+   "line": 22,
+   "start": 35.98,
+   "end": 36.12
+  },
+  {
+   "w": "si",
+   "line": 22,
+   "start": 36.12,
+   "end": 36.2
+  },
+  {
+   "w": "no",
+   "line": 22,
+   "start": 36.2,
+   "end": 36.32
+  },
+  {
+   "w": "hay",
+   "line": 22,
+   "start": 36.32,
+   "end": 36.42
+  },
+  {
+   "w": "ni",
+   "line": 22,
+   "start": 36.42,
+   "end": 36.58
+  },
+  {
+   "w": "cable",
+   "line": 22,
+   "start": 36.58,
+   "end": 36.8
+  },
+  {
+   "w": "ni",
+   "line": 22,
+   "start": 36.8,
+   "end": 37.02
+  },
+  {
+   "w": "wifi.",
+   "line": 22,
+   "start": 37.02,
+   "end": 37.24
+  },
+  {
+   "w": "Uso",
+   "line": 23,
+   "start": 37.64,
+   "end": 37.9
+  },
+  {
+   "w": "tres.",
+   "line": 23,
+   "start": 37.9,
+   "end": 38.18
+  },
+  {
+   "w": "Tiene",
+   "line": 24,
+   "start": 38.54,
+   "end": 38.68
+  },
+  {
+   "w": "hueco",
+   "line": 24,
+   "start": 38.68,
+   "end": 39.02
+  },
+  {
+   "w": "para",
+   "line": 24,
+   "start": 39.02,
+   "end": 39.24
+  },
+  {
+   "w": "un",
+   "line": 24,
+   "start": 39.24,
+   "end": 39.38
+  },
+  {
+   "w": "módem",
+   "line": 24,
+   "start": 39.38,
+   "end": 39.72
+  },
+  {
+   "w": "5G.",
+   "line": 24,
+   "start": 39.72,
+   "end": 40.32
+  },
+  {
+   "w": "Internet",
+   "line": 25,
+   "start": 40.56,
+   "end": 41.02
+  },
+  {
+   "w": "donde",
+   "line": 25,
+   "start": 41.02,
+   "end": 41.42
+  },
+  {
+   "w": "sea.",
+   "line": 25,
+   "start": 41.42,
+   "end": 41.76
+  },
+  {
+   "w": "Uso",
+   "line": 26,
+   "start": 42.04,
+   "end": 42.28
+  },
+  {
+   "w": "cuatro.",
+   "line": 26,
+   "start": 42.28,
+   "end": 42.58
+  },
+  {
+   "w": "Lo",
+   "line": 27,
+   "start": 43.02,
+   "end": 43.08
+  },
+  {
+   "w": "enchufas",
+   "line": 27,
+   "start": 43.08,
+   "end": 43.5
+  },
+  {
+   "w": "a",
+   "line": 27,
+   "start": 43.5,
+   "end": 43.66
+  },
+  {
+   "w": "una",
+   "line": 27,
+   "start": 43.66,
+   "end": 43.78
+  },
+  {
+   "w": "tele",
+   "line": 27,
+   "start": 43.78,
+   "end": 44.02
+  },
+  {
+   "w": "por",
+   "line": 27,
+   "start": 44.02,
+   "end": 44.3
+  },
+  {
+   "w": "HDMI.",
+   "line": 27,
+   "start": 44.3,
+   "end": 45.04
+  },
+  {
+   "w": "Y",
+   "line": 28,
+   "start": 45.5,
+   "end": 45.66
+  },
+  {
+   "w": "es",
+   "line": 28,
+   "start": 45.66,
+   "end": 45.76
+  },
+  {
+   "w": "un",
+   "line": 28,
+   "start": 45.76,
+   "end": 45.88
+  },
+  {
+   "w": "ordenador",
+   "line": 28,
+   "start": 45.88,
+   "end": 46.26
+  },
+  {
+   "w": "con",
+   "line": 28,
+   "start": 46.26,
+   "end": 46.46
+  },
+  {
+   "w": "Linux",
+   "line": 28,
+   "start": 46.46,
+   "end": 46.74
+  },
+  {
+   "w": "completo.",
+   "line": 28,
+   "start": 46.74,
+   "end": 47.2
+  },
+  {
+   "w": "Teclado,",
+   "line": 29,
+   "start": 47.6,
+   "end": 48.0
+  },
+  {
+   "w": "ratón",
+   "line": 29,
+   "start": 48.16,
+   "end": 48.48
+  },
+  {
+   "w": "y",
+   "line": 29,
+   "start": 48.48,
+   "end": 48.74
+  },
+  {
+   "w": "a",
+   "line": 29,
+   "start": 48.74,
+   "end": 48.82
+  },
+  {
+   "w": "programar.",
+   "line": 29,
+   "start": 48.82,
+   "end": 49.3
+  },
+  {
+   "w": "Y",
+   "line": 30,
+   "start": 49.56,
+   "end": 49.64
+  },
+  {
+   "w": "el",
+   "line": 30,
+   "start": 49.64,
+   "end": 49.76
+  },
+  {
+   "w": "quinto,",
+   "line": 30,
+   "start": 49.76,
+   "end": 50.08
+  },
+  {
+   "w": "el",
+   "line": 30,
+   "start": 50.32,
+   "end": 50.42
+  },
+  {
+   "w": "más",
+   "line": 30,
+   "start": 50.42,
+   "end": 50.64
+  },
+  {
+   "w": "loco.",
+   "line": 30,
+   "start": 50.64,
+   "end": 50.98
+  },
+  {
+   "w": "Un",
+   "line": 31,
+   "start": 51.24,
+   "end": 51.44
+  },
+  {
+   "w": "chip",
+   "line": 31,
+   "start": 51.44,
+   "end": 51.74
+  },
+  {
+   "w": "de",
+   "line": 31,
+   "start": 51.74,
+   "end": 51.98
+  },
+  {
+   "w": "IA",
+   "line": 31,
+   "start": 51.98,
+   "end": 52.3
+  },
+  {
+   "w": "pensado",
+   "line": 31,
+   "start": 52.3,
+   "end": 52.88
+  },
+  {
+   "w": "para",
+   "line": 31,
+   "start": 52.88,
+   "end": 53.08
+  },
+  {
+   "w": "usar",
+   "line": 31,
+   "start": 53.08,
+   "end": 53.26
+  },
+  {
+   "w": "modelos",
+   "line": 31,
+   "start": 53.26,
+   "end": 53.8
+  },
+  {
+   "w": "sin",
+   "line": 31,
+   "start": 53.8,
+   "end": 53.92
+  },
+  {
+   "w": "internet.",
+   "line": 31,
+   "start": 53.92,
+   "end": 54.4
+  },
+  {
+   "w": "Además",
+   "line": 32,
+   "start": 54.66,
+   "end": 55.06
+  },
+  {
+   "w": "es",
+   "line": 32,
+   "start": 55.06,
+   "end": 55.42
+  },
+  {
+   "w": "modular.",
+   "line": 32,
+   "start": 55.42,
+   "end": 55.9
+  },
+  {
+   "w": "Le",
+   "line": 33,
+   "start": 56.3,
+   "end": 56.4
+  },
+  {
+   "w": "puedes",
+   "line": 33,
+   "start": 56.4,
+   "end": 56.62
+  },
+  {
+   "w": "meter",
+   "line": 33,
+   "start": 56.62,
+   "end": 56.9
+  },
+  {
+   "w": "un",
+   "line": 33,
+   "start": 56.9,
+   "end": 57.06
+  },
+  {
+   "w": "disco,",
+   "line": 33,
+   "start": 57.06,
+   "end": 57.36
+  },
+  {
+   "w": "una",
+   "line": 33,
+   "start": 57.82,
+   "end": 57.98
+  },
+  {
+   "w": "radio",
+   "line": 33,
+   "start": 57.98,
+   "end": 58.34
+  },
+  {
+   "w": "SDR",
+   "line": 33,
+   "start": 58.34,
+   "end": 58.86
+  },
+  {
+   "w": "o",
+   "line": 33,
+   "start": 58.86,
+   "end": 59.38
+  },
+  {
+   "w": "un",
+   "line": 33,
+   "start": 59.38,
+   "end": 59.52
+  },
+  {
+   "w": "acelerador",
+   "line": 33,
+   "start": 59.52,
+   "end": 60.0
+  },
+  {
+   "w": "de",
+   "line": 33,
+   "start": 60.0,
+   "end": 60.16
+  },
+  {
+   "w": "IA.",
+   "line": 33,
+   "start": 60.16,
+   "end": 60.66
+  },
+  {
+   "w": "Así",
+   "line": 34,
+   "start": 60.84,
+   "end": 61.12
+  },
+  {
+   "w": "que",
+   "line": 34,
+   "start": 61.12,
+   "end": 61.36
+  },
+  {
+   "w": "el",
+   "line": 34,
+   "start": 61.36,
+   "end": 61.5
+  },
+  {
+   "w": "Flipper",
+   "line": 34,
+   "start": 61.5,
+   "end": 61.82
+  },
+  {
+   "w": "One",
+   "line": 34,
+   "start": 61.82,
+   "end": 62.04
+  },
+  {
+   "w": "no",
+   "line": 34,
+   "start": 62.04,
+   "end": 62.46
+  },
+  {
+   "w": "es",
+   "line": 34,
+   "start": 62.46,
+   "end": 62.62
+  },
+  {
+   "w": "para",
+   "line": 34,
+   "start": 62.62,
+   "end": 62.74
+  },
+  {
+   "w": "hackear",
+   "line": 34,
+   "start": 62.74,
+   "end": 63.26
+  },
+  {
+   "w": "mandos.",
+   "line": 34,
+   "start": 63.26,
+   "end": 63.76
+  },
+  {
+   "w": "Es",
+   "line": 35,
+   "start": 64.04,
+   "end": 64.18
+  },
+  {
+   "w": "una",
+   "line": 35,
+   "start": 64.18,
+   "end": 64.34
+  },
+  {
+   "w": "navaja",
+   "line": 35,
+   "start": 64.34,
+   "end": 64.64
+  },
+  {
+   "w": "suiza",
+   "line": 35,
+   "start": 64.64,
+   "end": 65.0
+  },
+  {
+   "w": "para",
+   "line": 35,
+   "start": 65.0,
+   "end": 65.24
+  },
+  {
+   "w": "redes.",
+   "line": 35,
+   "start": 65.24,
+   "end": 65.5
+  },
+  {
+   "w": "Con",
+   "line": 36,
+   "start": 66.0,
+   "end": 66.16
+  },
+  {
+   "w": "un",
+   "line": 36,
+   "start": 66.16,
+   "end": 66.32
+  },
+  {
+   "w": "ordenador",
+   "line": 36,
+   "start": 66.32,
+   "end": 66.78
+  },
+  {
+   "w": "dentro.",
+   "line": 36,
+   "start": 66.78,
+   "end": 67.06
+  },
+  {
+   "w": "El",
+   "line": 37,
+   "start": 67.48,
+   "end": 67.62
+  },
+  {
+   "w": "Zero",
+   "line": 37,
+   "start": 67.62,
+   "end": 67.9
+  },
+  {
+   "w": "habla",
+   "line": 37,
+   "start": 67.9,
+   "end": 68.24
+  },
+  {
+   "w": "con",
+   "line": 37,
+   "start": 68.24,
+   "end": 68.46
+  },
+  {
+   "w": "aparatos.",
+   "line": 37,
+   "start": 68.46,
+   "end": 69.06
+  },
+  {
+   "w": "El",
+   "line": 38,
+   "start": 69.32,
+   "end": 69.42
+  },
+  {
+   "w": "One,",
+   "line": 38,
+   "start": 69.42,
+   "end": 69.68
+  },
+  {
+   "w": "con",
+   "line": 38,
+   "start": 70.02,
+   "end": 70.18
+  },
+  {
+   "w": "redes",
+   "line": 38,
+   "start": 70.18,
+   "end": 70.48
+  },
+  {
+   "w": "enteras.",
+   "line": 38,
+   "start": 70.48,
+   "end": 71.12
+  },
+  {
+   "w": "Desde",
+   "line": 39,
+   "start": 71.44,
+   "end": 71.64
+  },
+  {
+   "w": "el",
+   "line": 39,
+   "start": 71.64,
+   "end": 71.92
+  },
+  {
+   "w": "3",
+   "line": 39,
+   "start": 71.92,
+   "end": 72.06
+  },
+  {
+   "w": "de",
+   "line": 39,
+   "start": 72.06,
+   "end": 72.22
+  },
+  {
+   "w": "noviembre,",
+   "line": 39,
+   "start": 72.22,
+   "end": 72.7
+  },
+  {
+   "w": "con",
+   "line": 39,
+   "start": 72.96,
+   "end": 73.16
+  },
+  {
+   "w": "un",
+   "line": 39,
+   "start": 73.16,
+   "end": 73.28
+  },
+  {
+   "w": "cupón",
+   "line": 39,
+   "start": 73.28,
+   "end": 73.68
+  },
+  {
+   "w": "de",
+   "line": 39,
+   "start": 73.68,
+   "end": 73.78
+  },
+  {
+   "w": "20",
+   "line": 39,
+   "start": 73.78,
+   "end": 74.0
+  },
+  {
+   "w": "dólares,",
+   "line": 39,
+   "start": 74.0,
+   "end": 74.38
+  },
+  {
+   "w": "te",
+   "line": 39,
+   "start": 74.78,
+   "end": 74.84
+  },
+  {
+   "w": "guardas",
+   "line": 39,
+   "start": 74.84,
+   "end": 75.2
+  },
+  {
+   "w": "el",
+   "line": 39,
+   "start": 75.2,
+   "end": 75.32
+  },
+  {
+   "w": "precio.",
+   "line": 39,
+   "start": 75.32,
+   "end": 75.58
+  },
+  {
+   "w": "379.",
+   "line": 40,
+   "start": 76.6,
+   "end": 77.12
+  },
+  {
+   "w": "¿Te",
+   "line": 41,
+   "start": 77.44,
+   "end": 77.54
+  },
+  {
+   "w": "lo",
+   "line": 41,
+   "start": 77.54,
+   "end": 77.66
+  },
+  {
+   "w": "comprarías?",
+   "line": 41,
+   "start": 77.66,
+   "end": 78.14
+  },
+  {
+   "w": "¿O",
+   "line": 42,
+   "start": 78.36,
+   "end": 78.46
+  },
+  {
+   "w": "te",
+   "line": 42,
+   "start": 78.46,
+   "end": 78.58
+  },
+  {
+   "w": "quedas",
+   "line": 42,
+   "start": 78.58,
+   "end": 78.8
+  },
+  {
+   "w": "con",
+   "line": 42,
+   "start": 78.8,
+   "end": 78.96
+  },
+  {
+   "w": "el",
+   "line": 42,
+   "start": 78.96,
+   "end": 79.08
+  },
+  {
+   "w": "Zero?",
+   "line": 42,
+   "start": 79.08,
+   "end": 79.28
+  },
+  {
+   "w": "Te",
+   "line": 43,
+   "start": 79.54,
+   "end": 79.66
+  },
+  {
+   "w": "leo",
+   "line": 43,
+   "start": 79.66,
+   "end": 79.9
+  },
+  {
+   "w": "en",
+   "line": 43,
+   "start": 79.9,
+   "end": 80.0
+  },
+  {
+   "w": "comentarios.",
+   "line": 43,
+   "start": 80.0,
+   "end": 80.44
+  },
+  {
+   "w": "Sígueme",
+   "line": 44,
+   "start": 80.92,
+   "end": 81.4
+  },
+  {
+   "w": "en",
+   "line": 44,
+   "start": 81.4,
+   "end": 81.52
+  },
+  {
+   "w": "Noticias",
+   "line": 44,
+   "start": 81.52,
+   "end": 81.9
+  },
+  {
+   "w": "de",
+   "line": 44,
+   "start": 81.9,
+   "end": 82.06
+  },
+  {
+   "w": "punto",
+   "line": 44,
+   "start": 82.06,
+   "end": 82.28
+  },
+  {
+   "w": "IA.",
+   "line": 44,
+   "start": 82.28,
+   "end": 83.04
+  }
+ ]
+}

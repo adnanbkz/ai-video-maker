@@ -1,0 +1,551 @@
+{
+ "duration": 28.112517,
+ "words": [
+  {
+   "w": "Vas",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.248
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.248,
+   "end": 0.4
+  },
+  {
+   "w": "poder",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.61
+  },
+  {
+   "w": "jugar",
+   "line": 0,
+   "start": 0.61,
+   "end": 0.952
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.952,
+   "end": 1.333
+  },
+  {
+   "w": "GTA",
+   "line": 0,
+   "start": 1.333,
+   "end": 1.714
+  },
+  {
+   "w": "6",
+   "line": 0,
+   "start": 1.714,
+   "end": 2.21
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.21,
+   "end": 2.514
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 2.514,
+   "end": 2.705
+  },
+  {
+   "w": "Xbox",
+   "line": 0,
+   "start": 2.705,
+   "end": 3.181
+  },
+  {
+   "w": "One",
+   "line": 0,
+   "start": 3.181,
+   "end": 3.429
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 3.429,
+   "end": 3.657
+  },
+  {
+   "w": "hace",
+   "line": 0,
+   "start": 3.657,
+   "end": 3.848
+  },
+  {
+   "w": "13",
+   "line": 0,
+   "start": 3.848,
+   "end": 4.19
+  },
+  {
+   "w": "años.",
+   "line": 0,
+   "start": 4.19,
+   "end": 4.71
+  },
+  {
+   "w": "¿Cómo?",
+   "line": 1,
+   "start": 4.71,
+   "end": 5.076
+  },
+  {
+   "w": "Si",
+   "line": 2,
+   "start": 5.177,
+   "end": 5.424
+  },
+  {
+   "w": "esa",
+   "line": 2,
+   "start": 5.424,
+   "end": 5.634
+  },
+  {
+   "w": "consola",
+   "line": 2,
+   "start": 5.634,
+   "end": 6.034
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 6.034,
+   "end": 6.205
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 6.205,
+   "end": 6.358
+  },
+  {
+   "w": "movería",
+   "line": 2,
+   "start": 6.358,
+   "end": 6.777
+  },
+  {
+   "w": "ni",
+   "line": 2,
+   "start": 6.777,
+   "end": 6.967
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 6.967,
+   "end": 7.158
+  },
+  {
+   "w": "broma.",
+   "line": 2,
+   "start": 7.158,
+   "end": 7.42
+  },
+  {
+   "w": "Y",
+   "line": 3,
+   "start": 7.47,
+   "end": 7.641
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 7.641,
+   "end": 7.775
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 7.775,
+   "end": 7.908
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 7.908,
+   "end": 8.06
+  },
+  {
+   "w": "rumor,",
+   "line": 3,
+   "start": 8.06,
+   "end": 8.308
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 8.434,
+   "end": 8.587
+  },
+  {
+   "w": "ha",
+   "line": 3,
+   "start": 8.587,
+   "end": 8.777
+  },
+  {
+   "w": "confirmado",
+   "line": 3,
+   "start": 8.777,
+   "end": 9.215
+  },
+  {
+   "w": "Microsoft",
+   "line": 3,
+   "start": 9.215,
+   "end": 9.825
+  },
+  {
+   "w": "desde",
+   "line": 3,
+   "start": 9.825,
+   "end": 10.276
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 10.276,
+   "end": 10.485
+  },
+  {
+   "w": "19",
+   "line": 3,
+   "start": 10.485,
+   "end": 10.904
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.904,
+   "end": 11.095
+  },
+  {
+   "w": "noviembre.",
+   "line": 3,
+   "start": 11.095,
+   "end": 11.553
+  },
+  {
+   "w": "Entonces",
+   "line": 4,
+   "start": 11.714,
+   "end": 12.133
+  },
+  {
+   "w": "¿quién",
+   "line": 4,
+   "start": 12.133,
+   "end": 12.457
+  },
+  {
+   "w": "mueve",
+   "line": 4,
+   "start": 12.457,
+   "end": 12.705
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 12.705,
+   "end": 12.876
+  },
+  {
+   "w": "juego?",
+   "line": 4,
+   "start": 12.876,
+   "end": 13.124
+  },
+  {
+   "w": "Los",
+   "line": 5,
+   "start": 13.288,
+   "end": 13.555
+  },
+  {
+   "w": "servidores",
+   "line": 5,
+   "start": 13.555,
+   "end": 13.993
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 13.993,
+   "end": 14.202
+  },
+  {
+   "w": "Microsoft.",
+   "line": 5,
+   "start": 14.202,
+   "end": 14.698
+  },
+  {
+   "w": "Se",
+   "line": 6,
+   "start": 14.894,
+   "end": 15.084
+  },
+  {
+   "w": "juega",
+   "line": 6,
+   "start": 15.084,
+   "end": 15.37
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 15.37,
+   "end": 15.522
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 15.522,
+   "end": 15.618
+  },
+  {
+   "w": "nube",
+   "line": 6,
+   "start": 15.618,
+   "end": 15.875
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 15.875,
+   "end": 16.081
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 16.081,
+   "end": 16.158
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 16.158,
+   "end": 16.31
+  },
+  {
+   "w": "consola",
+   "line": 6,
+   "start": 16.31,
+   "end": 16.881
+  },
+  {
+   "w": "solo",
+   "line": 6,
+   "start": 16.881,
+   "end": 17.205
+  },
+  {
+   "w": "le",
+   "line": 6,
+   "start": 17.205,
+   "end": 17.434
+  },
+  {
+   "w": "llega",
+   "line": 6,
+   "start": 17.434,
+   "end": 17.567
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 17.567,
+   "end": 17.758
+  },
+  {
+   "w": "vídeo.",
+   "line": 6,
+   "start": 17.758,
+   "end": 18.081
+  },
+  {
+   "w": "Con",
+   "line": 7,
+   "start": 18.179,
+   "end": 18.408
+  },
+  {
+   "w": "Game",
+   "line": 7,
+   "start": 18.408,
+   "end": 18.693
+  },
+  {
+   "w": "Pass",
+   "line": 7,
+   "start": 18.693,
+   "end": 18.846
+  },
+  {
+   "w": "Premium",
+   "line": 7,
+   "start": 18.846,
+   "end": 19.246
+  },
+  {
+   "w": "tienes",
+   "line": 7,
+   "start": 19.246,
+   "end": 19.588
+  },
+  {
+   "w": "10",
+   "line": 7,
+   "start": 19.588,
+   "end": 19.855
+  },
+  {
+   "w": "horas",
+   "line": 7,
+   "start": 19.855,
+   "end": 20.065
+  },
+  {
+   "w": "al",
+   "line": 7,
+   "start": 20.065,
+   "end": 20.236
+  },
+  {
+   "w": "mes",
+   "line": 7,
+   "start": 20.236,
+   "end": 20.484
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 20.484,
+   "end": 20.763
+  },
+  {
+   "w": "luego",
+   "line": 7,
+   "start": 20.763,
+   "end": 21.182
+  },
+  {
+   "w": "unos",
+   "line": 7,
+   "start": 21.182,
+   "end": 21.411
+  },
+  {
+   "w": "40",
+   "line": 7,
+   "start": 21.411,
+   "end": 21.792
+  },
+  {
+   "w": "céntimos",
+   "line": 7,
+   "start": 21.792,
+   "end": 22.23
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 22.23,
+   "end": 22.439
+  },
+  {
+   "w": "hora.",
+   "line": 7,
+   "start": 22.439,
+   "end": 22.687
+  },
+  {
+   "w": "El",
+   "line": 8,
+   "start": 22.721,
+   "end": 22.968
+  },
+  {
+   "w": "juego,",
+   "line": 8,
+   "start": 22.968,
+   "end": 23.292
+  },
+  {
+   "w": "eso",
+   "line": 8,
+   "start": 23.406,
+   "end": 23.578
+  },
+  {
+   "w": "sí,",
+   "line": 8,
+   "start": 23.578,
+   "end": 23.806
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 24.054,
+   "end": 24.245
+  },
+  {
+   "w": "compras",
+   "line": 8,
+   "start": 24.245,
+   "end": 24.549
+  },
+  {
+   "w": "aparte.",
+   "line": 8,
+   "start": 24.549,
+   "end": 25.063
+  },
+  {
+   "w": "Sígueme",
+   "line": 9,
+   "start": 25.178,
+   "end": 25.559
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 25.559,
+   "end": 25.787
+  },
+  {
+   "w": "noticias",
+   "line": 9,
+   "start": 25.787,
+   "end": 26.263
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 26.263,
+   "end": 26.435
+  },
+  {
+   "w": "punto",
+   "line": 9,
+   "start": 26.435,
+   "end": 26.854
+  },
+  {
+   "w": "IA.",
+   "line": 9,
+   "start": 26.854,
+   "end": 27.311
+  }
+ ]
+}

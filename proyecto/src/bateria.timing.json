@@ -1,0 +1,1127 @@
+{
+ "duration": 50.136893,
+ "words": [
+  {
+   "w": "¿Cómo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "sabe",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.34
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 0.34,
+   "end": 0.46
+  },
+  {
+   "w": "móvil",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.72
+  },
+  {
+   "w": "cuánta",
+   "line": 0,
+   "start": 0.72,
+   "end": 1.1
+  },
+  {
+   "w": "batería",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.4
+  },
+  {
+   "w": "le",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.54
+  },
+  {
+   "w": "queda?",
+   "line": 0,
+   "start": 1.54,
+   "end": 1.7
+  },
+  {
+   "w": "Spoiler",
+   "line": 1,
+   "start": 2.0,
+   "end": 2.42
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 2.42,
+   "end": 2.68
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 2.68,
+   "end": 2.78
+  },
+  {
+   "w": "sabe,",
+   "line": 1,
+   "start": 2.78,
+   "end": 3.02
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 3.3,
+   "end": 3.52
+  },
+  {
+   "w": "adivina.",
+   "line": 1,
+   "start": 3.52,
+   "end": 3.84
+  },
+  {
+   "w": "Dentro",
+   "line": 2,
+   "start": 4.3,
+   "end": 4.68
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 4.68,
+   "end": 4.76
+  },
+  {
+   "w": "una",
+   "line": 2,
+   "start": 4.76,
+   "end": 4.84
+  },
+  {
+   "w": "batería",
+   "line": 2,
+   "start": 4.84,
+   "end": 5.16
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 5.16,
+   "end": 5.26
+  },
+  {
+   "w": "litio",
+   "line": 2,
+   "start": 5.26,
+   "end": 5.52
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 5.52,
+   "end": 5.66
+  },
+  {
+   "w": "hay",
+   "line": 2,
+   "start": 5.66,
+   "end": 5.74
+  },
+  {
+   "w": "ningún",
+   "line": 2,
+   "start": 5.74,
+   "end": 5.9
+  },
+  {
+   "w": "medidor,",
+   "line": 2,
+   "start": 5.9,
+   "end": 6.28
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 6.52,
+   "end": 6.6
+  },
+  {
+   "w": "único",
+   "line": 2,
+   "start": 6.6,
+   "end": 6.74
+  },
+  {
+   "w": "fácil",
+   "line": 2,
+   "start": 6.74,
+   "end": 7.04
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 7.04,
+   "end": 7.18
+  },
+  {
+   "w": "medir",
+   "line": 2,
+   "start": 7.18,
+   "end": 7.4
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 7.4,
+   "end": 7.5
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 7.5,
+   "end": 7.62
+  },
+  {
+   "w": "voltaje.",
+   "line": 2,
+   "start": 7.62,
+   "end": 8.0
+  },
+  {
+   "w": "Esta",
+   "line": 3,
+   "start": 8.2,
+   "end": 8.44
+  },
+  {
+   "w": "batería",
+   "line": 3,
+   "start": 8.44,
+   "end": 8.82
+  },
+  {
+   "w": "llena",
+   "line": 3,
+   "start": 8.82,
+   "end": 9.1
+  },
+  {
+   "w": "está",
+   "line": 3,
+   "start": 9.1,
+   "end": 9.4
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 9.4,
+   "end": 9.64
+  },
+  {
+   "w": "unos",
+   "line": 3,
+   "start": 9.64,
+   "end": 9.78
+  },
+  {
+   "w": "4,2",
+   "line": 3,
+   "start": 9.78,
+   "end": 10.46
+  },
+  {
+   "w": "voltios,",
+   "line": 3,
+   "start": 10.46,
+   "end": 10.9
+  },
+  {
+   "w": "vacía",
+   "line": 3,
+   "start": 11.06,
+   "end": 11.52
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 11.52,
+   "end": 11.8
+  },
+  {
+   "w": "unos",
+   "line": 3,
+   "start": 11.8,
+   "end": 11.92
+  },
+  {
+   "w": "3,",
+   "line": 3,
+   "start": 11.92,
+   "end": 12.22
+  },
+  {
+   "w": "entonces",
+   "line": 3,
+   "start": 12.5,
+   "end": 12.88
+  },
+  {
+   "w": "¿basta",
+   "line": 3,
+   "start": 12.88,
+   "end": 13.54
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 13.54,
+   "end": 13.76
+  },
+  {
+   "w": "mirar",
+   "line": 3,
+   "start": 13.76,
+   "end": 13.96
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 13.96,
+   "end": 14.08
+  },
+  {
+   "w": "voltaje?",
+   "line": 3,
+   "start": 14.08,
+   "end": 14.46
+  },
+  {
+   "w": "Aquí",
+   "line": 4,
+   "start": 14.68,
+   "end": 14.86
+  },
+  {
+   "w": "viene",
+   "line": 4,
+   "start": 14.86,
+   "end": 15.04
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 15.04,
+   "end": 15.16
+  },
+  {
+   "w": "raro,",
+   "line": 4,
+   "start": 15.16,
+   "end": 15.44
+  },
+  {
+   "w": "no.",
+   "line": 4,
+   "start": 15.72,
+   "end": 15.98
+  },
+  {
+   "w": "Durante",
+   "line": 5,
+   "start": 16.46,
+   "end": 16.7
+  },
+  {
+   "w": "casi",
+   "line": 5,
+   "start": 16.7,
+   "end": 16.9
+  },
+  {
+   "w": "toda",
+   "line": 5,
+   "start": 16.9,
+   "end": 17.08
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 17.08,
+   "end": 17.18
+  },
+  {
+   "w": "descarga",
+   "line": 5,
+   "start": 17.18,
+   "end": 17.6
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 17.6,
+   "end": 17.72
+  },
+  {
+   "w": "voltaje",
+   "line": 5,
+   "start": 17.72,
+   "end": 18.04
+  },
+  {
+   "w": "apenas",
+   "line": 5,
+   "start": 18.04,
+   "end": 18.18
+  },
+  {
+   "w": "se",
+   "line": 5,
+   "start": 18.18,
+   "end": 18.42
+  },
+  {
+   "w": "mueve,",
+   "line": 5,
+   "start": 18.42,
+   "end": 18.68
+  },
+  {
+   "w": "se",
+   "line": 5,
+   "start": 18.9,
+   "end": 19.04
+  },
+  {
+   "w": "queda",
+   "line": 5,
+   "start": 19.04,
+   "end": 19.2
+  },
+  {
+   "w": "plano,",
+   "line": 5,
+   "start": 19.2,
+   "end": 19.5
+  },
+  {
+   "w": "cerca",
+   "line": 5,
+   "start": 19.8,
+   "end": 19.98
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 19.98,
+   "end": 20.14
+  },
+  {
+   "w": "3,7,",
+   "line": 5,
+   "start": 20.14,
+   "end": 20.7
+  },
+  {
+   "w": "al",
+   "line": 5,
+   "start": 21.14,
+   "end": 21.3
+  },
+  {
+   "w": "50",
+   "line": 5,
+   "start": 21.3,
+   "end": 21.52
+  },
+  {
+   "w": "%",
+   "line": 5,
+   "start": 21.52,
+   "end": 21.86
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 21.86,
+   "end": 22.1
+  },
+  {
+   "w": "al",
+   "line": 5,
+   "start": 22.1,
+   "end": 22.16
+  },
+  {
+   "w": "80",
+   "line": 5,
+   "start": 22.16,
+   "end": 22.36
+  },
+  {
+   "w": "%",
+   "line": 5,
+   "start": 22.36,
+   "end": 22.8
+  },
+  {
+   "w": "marca",
+   "line": 5,
+   "start": 22.8,
+   "end": 23.08
+  },
+  {
+   "w": "casi",
+   "line": 5,
+   "start": 23.08,
+   "end": 23.36
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 23.36,
+   "end": 23.48
+  },
+  {
+   "w": "mismo.",
+   "line": 5,
+   "start": 23.48,
+   "end": 23.72
+  },
+  {
+   "w": "Y",
+   "line": 6,
+   "start": 24.14,
+   "end": 24.3
+  },
+  {
+   "w": "cuando",
+   "line": 6,
+   "start": 24.3,
+   "end": 24.48
+  },
+  {
+   "w": "le",
+   "line": 6,
+   "start": 24.48,
+   "end": 24.62
+  },
+  {
+   "w": "pides",
+   "line": 6,
+   "start": 24.62,
+   "end": 24.76
+  },
+  {
+   "w": "mucha",
+   "line": 6,
+   "start": 24.76,
+   "end": 25.0
+  },
+  {
+   "w": "potencia,",
+   "line": 6,
+   "start": 25.0,
+   "end": 25.42
+  },
+  {
+   "w": "jugando",
+   "line": 6,
+   "start": 25.78,
+   "end": 26.08
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 26.08,
+   "end": 26.26
+  },
+  {
+   "w": "ejemplo,",
+   "line": 6,
+   "start": 26.26,
+   "end": 26.52
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 26.86,
+   "end": 26.94
+  },
+  {
+   "w": "voltaje",
+   "line": 6,
+   "start": 26.94,
+   "end": 27.26
+  },
+  {
+   "w": "cae",
+   "line": 6,
+   "start": 27.26,
+   "end": 27.48
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 27.48,
+   "end": 27.56
+  },
+  {
+   "w": "golpe,",
+   "line": 6,
+   "start": 27.56,
+   "end": 27.8
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 27.8,
+   "end": 28.16
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 28.16,
+   "end": 28.26
+  },
+  {
+   "w": "batería",
+   "line": 6,
+   "start": 28.26,
+   "end": 28.6
+  },
+  {
+   "w": "parece",
+   "line": 6,
+   "start": 28.6,
+   "end": 28.76
+  },
+  {
+   "w": "más",
+   "line": 6,
+   "start": 28.76,
+   "end": 28.98
+  },
+  {
+   "w": "vacía",
+   "line": 6,
+   "start": 28.98,
+   "end": 29.28
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 29.28,
+   "end": 29.36
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 29.36,
+   "end": 29.46
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 29.46,
+   "end": 29.54
+  },
+  {
+   "w": "está.",
+   "line": 6,
+   "start": 29.54,
+   "end": 29.74
+  },
+  {
+   "w": "Por",
+   "line": 7,
+   "start": 30.06,
+   "end": 30.06
+  },
+  {
+   "w": "eso",
+   "line": 7,
+   "start": 30.06,
+   "end": 30.28
+  },
+  {
+   "w": "hay",
+   "line": 7,
+   "start": 30.28,
+   "end": 30.46
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 30.46,
+   "end": 30.56
+  },
+  {
+   "w": "chip",
+   "line": 7,
+   "start": 30.56,
+   "end": 30.72
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 30.72,
+   "end": 30.88
+  },
+  {
+   "w": "solo",
+   "line": 7,
+   "start": 30.88,
+   "end": 31.04
+  },
+  {
+   "w": "hace",
+   "line": 7,
+   "start": 31.04,
+   "end": 31.22
+  },
+  {
+   "w": "esto,",
+   "line": 7,
+   "start": 31.22,
+   "end": 31.46
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 31.74,
+   "end": 31.84
+  },
+  {
+   "w": "medidor",
+   "line": 7,
+   "start": 31.84,
+   "end": 32.14
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 32.14,
+   "end": 32.28
+  },
+  {
+   "w": "carga.",
+   "line": 7,
+   "start": 32.28,
+   "end": 32.46
+  },
+  {
+   "w": "Lleva",
+   "line": 8,
+   "start": 32.78,
+   "end": 33.0
+  },
+  {
+   "w": "dentro",
+   "line": 8,
+   "start": 33.0,
+   "end": 33.16
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 33.16,
+   "end": 33.34
+  },
+  {
+   "w": "modelo",
+   "line": 8,
+   "start": 33.34,
+   "end": 33.54
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 33.54,
+   "end": 33.72
+  },
+  {
+   "w": "cómo",
+   "line": 8,
+   "start": 33.72,
+   "end": 33.88
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 33.88,
+   "end": 34.0
+  },
+  {
+   "w": "comporta",
+   "line": 8,
+   "start": 34.0,
+   "end": 34.44
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 34.44,
+   "end": 34.48
+  },
+  {
+   "w": "litio,",
+   "line": 8,
+   "start": 34.48,
+   "end": 34.8
+  },
+  {
+   "w": "vigila",
+   "line": 8,
+   "start": 34.98,
+   "end": 35.28
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 35.28,
+   "end": 35.32
+  },
+  {
+   "w": "voltaje",
+   "line": 8,
+   "start": 35.32,
+   "end": 35.72
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 35.72,
+   "end": 35.8
+  },
+  {
+   "w": "cómo",
+   "line": 8,
+   "start": 35.8,
+   "end": 35.98
+  },
+  {
+   "w": "cambia,",
+   "line": 8,
+   "start": 35.98,
+   "end": 36.4
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 36.56,
+   "end": 36.6
+  },
+  {
+   "w": "con",
+   "line": 8,
+   "start": 36.6,
+   "end": 36.74
+  },
+  {
+   "w": "eso",
+   "line": 8,
+   "start": 36.74,
+   "end": 36.92
+  },
+  {
+   "w": "calcula",
+   "line": 8,
+   "start": 36.92,
+   "end": 37.32
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 37.32,
+   "end": 37.36
+  },
+  {
+   "w": "porcentaje",
+   "line": 8,
+   "start": 37.36,
+   "end": 37.8
+  },
+  {
+   "w": "real",
+   "line": 8,
+   "start": 37.8,
+   "end": 38.06
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 38.06,
+   "end": 38.4
+  },
+  {
+   "w": "gasta",
+   "line": 8,
+   "start": 38.4,
+   "end": 38.68
+  },
+  {
+   "w": "tan",
+   "line": 8,
+   "start": 38.68,
+   "end": 38.84
+  },
+  {
+   "w": "poquito",
+   "line": 8,
+   "start": 38.84,
+   "end": 39.12
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 39.12,
+   "end": 39.38
+  },
+  {
+   "w": "casi",
+   "line": 8,
+   "start": 39.38,
+   "end": 39.56
+  },
+  {
+   "w": "ni",
+   "line": 8,
+   "start": 39.56,
+   "end": 39.72
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 39.72,
+   "end": 39.8
+  },
+  {
+   "w": "nota.",
+   "line": 8,
+   "start": 39.8,
+   "end": 40.0
+  },
+  {
+   "w": "Por",
+   "line": 9,
+   "start": 40.62,
+   "end": 40.74
+  },
+  {
+   "w": "eso",
+   "line": 9,
+   "start": 40.74,
+   "end": 40.98
+  },
+  {
+   "w": "muchas",
+   "line": 9,
+   "start": 40.98,
+   "end": 41.22
+  },
+  {
+   "w": "veces",
+   "line": 9,
+   "start": 41.22,
+   "end": 41.58
+  },
+  {
+   "w": "tu",
+   "line": 9,
+   "start": 41.58,
+   "end": 41.82
+  },
+  {
+   "w": "móvil",
+   "line": 9,
+   "start": 41.82,
+   "end": 42.04
+  },
+  {
+   "w": "salta",
+   "line": 9,
+   "start": 42.04,
+   "end": 42.34
+  },
+  {
+   "w": "del",
+   "line": 9,
+   "start": 42.34,
+   "end": 42.5
+  },
+  {
+   "w": "20",
+   "line": 9,
+   "start": 42.5,
+   "end": 42.76
+  },
+  {
+   "w": "al",
+   "line": 9,
+   "start": 42.76,
+   "end": 42.96
+  },
+  {
+   "w": "5",
+   "line": 9,
+   "start": 42.96,
+   "end": 43.16
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 43.16,
+   "end": 43.3
+  },
+  {
+   "w": "golpe,",
+   "line": 9,
+   "start": 43.3,
+   "end": 43.5
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 43.82,
+   "end": 43.94
+  },
+  {
+   "w": "cálculo",
+   "line": 9,
+   "start": 43.94,
+   "end": 44.38
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 44.38,
+   "end": 44.7
+  },
+  {
+   "w": "fue",
+   "line": 9,
+   "start": 44.7,
+   "end": 44.86
+  },
+  {
+   "w": "correcto",
+   "line": 9,
+   "start": 44.86,
+   "end": 45.26
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 45.26,
+   "end": 45.3
+  },
+  {
+   "w": "falló.",
+   "line": 9,
+   "start": 45.3,
+   "end": 45.6
+  },
+  {
+   "w": "¿Te",
+   "line": 10,
+   "start": 45.78,
+   "end": 45.86
+  },
+  {
+   "w": "ha",
+   "line": 10,
+   "start": 45.86,
+   "end": 45.92
+  },
+  {
+   "w": "pasado",
+   "line": 10,
+   "start": 45.92,
+   "end": 46.1
+  },
+  {
+   "w": "alguna",
+   "line": 10,
+   "start": 46.1,
+   "end": 46.32
+  },
+  {
+   "w": "vez?",
+   "line": 10,
+   "start": 46.32,
+   "end": 46.54
+  },
+  {
+   "w": "Estoy",
+   "line": 11,
+   "start": 46.66,
+   "end": 46.76
+  },
+  {
+   "w": "seguro",
+   "line": 11,
+   "start": 46.76,
+   "end": 47.0
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 47.0,
+   "end": 47.16
+  },
+  {
+   "w": "sí.",
+   "line": 11,
+   "start": 47.16,
+   "end": 47.34
+  },
+  {
+   "w": "Te",
+   "line": 12,
+   "start": 47.58,
+   "end": 47.64
+  },
+  {
+   "w": "leo",
+   "line": 12,
+   "start": 47.64,
+   "end": 47.8
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 47.8,
+   "end": 47.84
+  },
+  {
+   "w": "comentarios.",
+   "line": 12,
+   "start": 47.84,
+   "end": 48.2
+  },
+  {
+   "w": "Sígueme",
+   "line": 13,
+   "start": 48.66,
+   "end": 49.02
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 49.02,
+   "end": 49.1
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 13,
+   "start": 49.1,
+   "end": 49.76
+  }
+ ]
+}

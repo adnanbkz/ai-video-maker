@@ -1,0 +1,2093 @@
+{
+ "duration": 100.631406,
+ "words": [
+  {
+   "w": "Sony",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "quiere",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.46
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.6
+  },
+  {
+   "w": "dejes",
+   "line": 0,
+   "start": 0.6,
+   "end": 0.82
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.82,
+   "end": 0.9
+  },
+  {
+   "w": "tener",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.02
+  },
+  {
+   "w": "tus",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.18
+  },
+  {
+   "w": "juegos,",
+   "line": 0,
+   "start": 1.18,
+   "end": 1.46
+  },
+  {
+   "w": "así",
+   "line": 0,
+   "start": 1.72,
+   "end": 1.86
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.86,
+   "end": 1.96
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 1.96,
+   "end": 2.06
+  },
+  {
+   "w": "comunidad",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.36
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 2.36,
+   "end": 2.68
+  },
+  {
+   "w": "construido",
+   "line": 0,
+   "start": 2.68,
+   "end": 3.04
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 3.04,
+   "end": 3.18
+  },
+  {
+   "w": "PS5,",
+   "line": 0,
+   "start": 3.18,
+   "end": 3.76
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 4.0,
+   "end": 4.12
+  },
+  {
+   "w": "código",
+   "line": 0,
+   "start": 4.12,
+   "end": 4.3
+  },
+  {
+   "w": "abierto.",
+   "line": 0,
+   "start": 4.3,
+   "end": 4.68
+  },
+  {
+   "w": "GTA",
+   "line": 1,
+   "start": 5.14,
+   "end": 5.42
+  },
+  {
+   "w": "5,",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.66
+  },
+  {
+   "w": "Spider-Man",
+   "line": 1,
+   "start": 5.92,
+   "end": 6.28
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 6.28,
+   "end": 6.44
+  },
+  {
+   "w": "Silent",
+   "line": 1,
+   "start": 6.44,
+   "end": 6.6
+  },
+  {
+   "w": "Hill",
+   "line": 1,
+   "start": 6.6,
+   "end": 6.88
+  },
+  {
+   "w": "ya",
+   "line": 1,
+   "start": 6.88,
+   "end": 7.1
+  },
+  {
+   "w": "arrancan",
+   "line": 1,
+   "start": 7.1,
+   "end": 7.3
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 7.3,
+   "end": 7.46
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 7.46,
+   "end": 7.54
+  },
+  {
+   "w": "PC,",
+   "line": 1,
+   "start": 7.54,
+   "end": 7.76
+  },
+  {
+   "w": "con",
+   "line": 1,
+   "start": 8.02,
+   "end": 8.14
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 8.14,
+   "end": 8.28
+  },
+  {
+   "w": "emulador",
+   "line": 1,
+   "start": 8.28,
+   "end": 8.58
+  },
+  {
+   "w": "gratis",
+   "line": 1,
+   "start": 8.58,
+   "end": 9.0
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 9.0,
+   "end": 9.08
+  },
+  {
+   "w": "se",
+   "line": 1,
+   "start": 9.08,
+   "end": 9.2
+  },
+  {
+   "w": "llama",
+   "line": 1,
+   "start": 9.2,
+   "end": 9.32
+  },
+  {
+   "w": "KytyPS5,",
+   "line": 1,
+   "start": 9.32,
+   "end": 10.28
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 10.58,
+   "end": 10.74
+  },
+  {
+   "w": "otro",
+   "line": 1,
+   "start": 10.74,
+   "end": 10.88
+  },
+  {
+   "w": "proyecto",
+   "line": 1,
+   "start": 10.88,
+   "end": 11.2
+  },
+  {
+   "w": "se",
+   "line": 1,
+   "start": 11.2,
+   "end": 11.48
+  },
+  {
+   "w": "salta",
+   "line": 1,
+   "start": 11.48,
+   "end": 11.72
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 11.72,
+   "end": 11.8
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 11.8,
+   "end": 11.84
+  },
+  {
+   "w": "emulador",
+   "line": 1,
+   "start": 11.84,
+   "end": 12.08
+  },
+  {
+   "w": "directamente.",
+   "line": 1,
+   "start": 12.08,
+   "end": 12.44
+  },
+  {
+   "w": "Pero",
+   "line": 2,
+   "start": 12.94,
+   "end": 13.06
+  },
+  {
+   "w": "primero,",
+   "line": 2,
+   "start": 13.06,
+   "end": 13.32
+  },
+  {
+   "w": "esto",
+   "line": 2,
+   "start": 13.86,
+   "end": 14.06
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 14.06,
+   "end": 14.14
+  },
+  {
+   "w": "posible.",
+   "line": 2,
+   "start": 14.14,
+   "end": 14.5
+  },
+  {
+   "w": "En",
+   "line": 3,
+   "start": 14.84,
+   "end": 14.92
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 14.92,
+   "end": 15.04
+  },
+  {
+   "w": "PS3,",
+   "line": 3,
+   "start": 15.04,
+   "end": 15.62
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 15.88,
+   "end": 15.98
+  },
+  {
+   "w": "procesador",
+   "line": 3,
+   "start": 15.98,
+   "end": 16.48
+  },
+  {
+   "w": "era",
+   "line": 3,
+   "start": 16.48,
+   "end": 16.82
+  },
+  {
+   "w": "totalmente",
+   "line": 3,
+   "start": 16.82,
+   "end": 17.18
+  },
+  {
+   "w": "distinto",
+   "line": 3,
+   "start": 17.18,
+   "end": 17.6
+  },
+  {
+   "w": "del",
+   "line": 3,
+   "start": 17.6,
+   "end": 17.78
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 17.78,
+   "end": 17.86
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 17.86,
+   "end": 17.92
+  },
+  {
+   "w": "PC.",
+   "line": 3,
+   "start": 17.92,
+   "end": 18.14
+  },
+  {
+   "w": "Cada",
+   "line": 4,
+   "start": 18.42,
+   "end": 18.6
+  },
+  {
+   "w": "línea",
+   "line": 4,
+   "start": 18.6,
+   "end": 18.78
+  },
+  {
+   "w": "del",
+   "line": 4,
+   "start": 18.78,
+   "end": 18.98
+  },
+  {
+   "w": "código",
+   "line": 4,
+   "start": 18.98,
+   "end": 19.18
+  },
+  {
+   "w": "había",
+   "line": 4,
+   "start": 19.18,
+   "end": 19.44
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 19.44,
+   "end": 19.6
+  },
+  {
+   "w": "traducirla.",
+   "line": 4,
+   "start": 19.6,
+   "end": 20.16
+  },
+  {
+   "w": "La",
+   "line": 5,
+   "start": 20.34,
+   "end": 20.46
+  },
+  {
+   "w": "PS5",
+   "line": 5,
+   "start": 20.46,
+   "end": 21.04
+  },
+  {
+   "w": "usa",
+   "line": 5,
+   "start": 21.04,
+   "end": 21.26
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 21.26,
+   "end": 21.38
+  },
+  {
+   "w": "misma",
+   "line": 5,
+   "start": 21.38,
+   "end": 21.54
+  },
+  {
+   "w": "familia",
+   "line": 5,
+   "start": 21.54,
+   "end": 21.9
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 21.9,
+   "end": 22.02
+  },
+  {
+   "w": "procesador",
+   "line": 5,
+   "start": 22.02,
+   "end": 22.5
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 22.5,
+   "end": 22.62
+  },
+  {
+   "w": "tu",
+   "line": 5,
+   "start": 22.62,
+   "end": 22.74
+  },
+  {
+   "w": "PC,",
+   "line": 5,
+   "start": 22.74,
+   "end": 22.96
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 23.44,
+   "end": 23.52
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 23.52,
+   "end": 23.64
+  },
+  {
+   "w": "Intel",
+   "line": 5,
+   "start": 23.64,
+   "end": 23.86
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 23.86,
+   "end": 24.14
+  },
+  {
+   "w": "AMD,",
+   "line": 5,
+   "start": 24.14,
+   "end": 24.32
+  },
+  {
+   "w": "mismo",
+   "line": 5,
+   "start": 24.68,
+   "end": 24.92
+  },
+  {
+   "w": "idioma.",
+   "line": 5,
+   "start": 24.92,
+   "end": 25.3
+  },
+  {
+   "w": "Así",
+   "line": 6,
+   "start": 25.56,
+   "end": 25.74
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 25.74,
+   "end": 25.9
+  },
+  {
+   "w": "casi",
+   "line": 6,
+   "start": 25.9,
+   "end": 26.08
+  },
+  {
+   "w": "todo",
+   "line": 6,
+   "start": 26.08,
+   "end": 26.28
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 26.28,
+   "end": 26.4
+  },
+  {
+   "w": "juego",
+   "line": 6,
+   "start": 26.4,
+   "end": 26.6
+  },
+  {
+   "w": "funciona",
+   "line": 6,
+   "start": 26.6,
+   "end": 26.94
+  },
+  {
+   "w": "tal",
+   "line": 6,
+   "start": 26.94,
+   "end": 27.14
+  },
+  {
+   "w": "cual",
+   "line": 6,
+   "start": 27.14,
+   "end": 27.38
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 27.38,
+   "end": 27.54
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 27.54,
+   "end": 27.62
+  },
+  {
+   "w": "ordenador.",
+   "line": 6,
+   "start": 27.62,
+   "end": 27.98
+  },
+  {
+   "w": "Lo",
+   "line": 7,
+   "start": 27.98,
+   "end": 28.62
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 28.62,
+   "end": 28.74
+  },
+  {
+   "w": "falta",
+   "line": 7,
+   "start": 28.74,
+   "end": 28.94
+  },
+  {
+   "w": "es",
+   "line": 7,
+   "start": 28.94,
+   "end": 29.1
+  },
+  {
+   "w": "lo",
+   "line": 7,
+   "start": 29.1,
+   "end": 29.2
+  },
+  {
+   "w": "demás.",
+   "line": 7,
+   "start": 29.2,
+   "end": 29.44
+  },
+  {
+   "w": "Un",
+   "line": 8,
+   "start": 29.76,
+   "end": 29.94
+  },
+  {
+   "w": "juego",
+   "line": 8,
+   "start": 29.94,
+   "end": 30.16
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 30.16,
+   "end": 30.48
+  },
+  {
+   "w": "pasa",
+   "line": 8,
+   "start": 30.48,
+   "end": 30.64
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 30.64,
+   "end": 30.84
+  },
+  {
+   "w": "rato",
+   "line": 8,
+   "start": 30.84,
+   "end": 30.9
+  },
+  {
+   "w": "pidiéndole",
+   "line": 8,
+   "start": 30.9,
+   "end": 31.38
+  },
+  {
+   "w": "cosas",
+   "line": 8,
+   "start": 31.38,
+   "end": 31.52
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 31.52,
+   "end": 31.64
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 31.64,
+   "end": 31.74
+  },
+  {
+   "w": "PS5.",
+   "line": 8,
+   "start": 31.74,
+   "end": 32.3
+  },
+  {
+   "w": "Guarda",
+   "line": 9,
+   "start": 32.46,
+   "end": 32.66
+  },
+  {
+   "w": "mi",
+   "line": 9,
+   "start": 32.66,
+   "end": 32.76
+  },
+  {
+   "w": "partida,",
+   "line": 9,
+   "start": 32.76,
+   "end": 33.12
+  },
+  {
+   "w": "pon",
+   "line": 9,
+   "start": 33.36,
+   "end": 33.42
+  },
+  {
+   "w": "este",
+   "line": 9,
+   "start": 33.42,
+   "end": 33.54
+  },
+  {
+   "w": "sonido.",
+   "line": 9,
+   "start": 33.54,
+   "end": 33.92
+  },
+  {
+   "w": "¿Qué",
+   "line": 10,
+   "start": 34.38,
+   "end": 34.46
+  },
+  {
+   "w": "hace",
+   "line": 10,
+   "start": 34.46,
+   "end": 34.64
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 34.64,
+   "end": 34.76
+  },
+  {
+   "w": "mando?",
+   "line": 10,
+   "start": 34.76,
+   "end": 35.04
+  },
+  {
+   "w": "En",
+   "line": 11,
+   "start": 35.34,
+   "end": 35.46
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 35.46,
+   "end": 35.54
+  },
+  {
+   "w": "PC",
+   "line": 11,
+   "start": 35.54,
+   "end": 35.76
+  },
+  {
+   "w": "nadie",
+   "line": 11,
+   "start": 35.76,
+   "end": 36.3
+  },
+  {
+   "w": "contesta.",
+   "line": 11,
+   "start": 36.3,
+   "end": 36.78
+  },
+  {
+   "w": "KytyPS5",
+   "line": 12,
+   "start": 37.58,
+   "end": 38.02
+  },
+  {
+   "w": "arregla",
+   "line": 12,
+   "start": 38.02,
+   "end": 38.42
+  },
+  {
+   "w": "eso.",
+   "line": 12,
+   "start": 38.42,
+   "end": 38.66
+  },
+  {
+   "w": "Cada",
+   "line": 13,
+   "start": 39.02,
+   "end": 39.12
+  },
+  {
+   "w": "vez",
+   "line": 13,
+   "start": 39.12,
+   "end": 39.28
+  },
+  {
+   "w": "que",
+   "line": 13,
+   "start": 39.28,
+   "end": 39.4
+  },
+  {
+   "w": "el",
+   "line": 13,
+   "start": 39.4,
+   "end": 39.5
+  },
+  {
+   "w": "juego",
+   "line": 13,
+   "start": 39.5,
+   "end": 39.64
+  },
+  {
+   "w": "le",
+   "line": 13,
+   "start": 39.64,
+   "end": 39.78
+  },
+  {
+   "w": "pregunta",
+   "line": 13,
+   "start": 39.78,
+   "end": 40.06
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 40.06,
+   "end": 40.2
+  },
+  {
+   "w": "la",
+   "line": 13,
+   "start": 40.2,
+   "end": 40.22
+  },
+  {
+   "w": "PS5,",
+   "line": 13,
+   "start": 40.22,
+   "end": 40.76
+  },
+  {
+   "w": "KytyPS5",
+   "line": 13,
+   "start": 40.9,
+   "end": 41.54
+  },
+  {
+   "w": "responde",
+   "line": 13,
+   "start": 41.54,
+   "end": 42.02
+  },
+  {
+   "w": "con",
+   "line": 13,
+   "start": 42.02,
+   "end": 42.12
+  },
+  {
+   "w": "su",
+   "line": 13,
+   "start": 42.12,
+   "end": 42.28
+  },
+  {
+   "w": "propia",
+   "line": 13,
+   "start": 42.28,
+   "end": 42.62
+  },
+  {
+   "w": "copia",
+   "line": 13,
+   "start": 42.62,
+   "end": 43.04
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 43.04,
+   "end": 43.14
+  },
+  {
+   "w": "esa",
+   "line": 13,
+   "start": 43.14,
+   "end": 43.28
+  },
+  {
+   "w": "función.",
+   "line": 13,
+   "start": 43.28,
+   "end": 43.56
+  },
+  {
+   "w": "Y",
+   "line": 14,
+   "start": 43.86,
+   "end": 43.92
+  },
+  {
+   "w": "los",
+   "line": 14,
+   "start": 43.92,
+   "end": 44.04
+  },
+  {
+   "w": "gráficos",
+   "line": 14,
+   "start": 44.04,
+   "end": 44.4
+  },
+  {
+   "w": "se",
+   "line": 14,
+   "start": 44.4,
+   "end": 44.54
+  },
+  {
+   "w": "dibujan",
+   "line": 14,
+   "start": 44.54,
+   "end": 44.96
+  },
+  {
+   "w": "con",
+   "line": 14,
+   "start": 44.96,
+   "end": 45.22
+  },
+  {
+   "w": "programitas",
+   "line": 14,
+   "start": 45.22,
+   "end": 45.74
+  },
+  {
+   "w": "llamados",
+   "line": 14,
+   "start": 45.74,
+   "end": 46.1
+  },
+  {
+   "w": "shaders,",
+   "line": 14,
+   "start": 46.1,
+   "end": 46.54
+  },
+  {
+   "w": "que",
+   "line": 14,
+   "start": 46.7,
+   "end": 46.82
+  },
+  {
+   "w": "tu",
+   "line": 14,
+   "start": 46.82,
+   "end": 46.92
+  },
+  {
+   "w": "tarjeta",
+   "line": 14,
+   "start": 46.92,
+   "end": 47.22
+  },
+  {
+   "w": "gráfica",
+   "line": 14,
+   "start": 47.22,
+   "end": 47.5
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 47.5,
+   "end": 47.64
+  },
+  {
+   "w": "entiende.",
+   "line": 14,
+   "start": 47.64,
+   "end": 47.94
+  },
+  {
+   "w": "KytyPS5",
+   "line": 15,
+   "start": 48.4,
+   "end": 48.84
+  },
+  {
+   "w": "los",
+   "line": 15,
+   "start": 48.84,
+   "end": 48.98
+  },
+  {
+   "w": "traduce",
+   "line": 15,
+   "start": 48.98,
+   "end": 49.26
+  },
+  {
+   "w": "a",
+   "line": 15,
+   "start": 49.26,
+   "end": 49.36
+  },
+  {
+   "w": "Vulkan.",
+   "line": 15,
+   "start": 49.36,
+   "end": 49.7
+  },
+  {
+   "w": "Un",
+   "line": 16,
+   "start": 50.18,
+   "end": 50.32
+  },
+  {
+   "w": "idioma",
+   "line": 16,
+   "start": 50.32,
+   "end": 50.58
+  },
+  {
+   "w": "que",
+   "line": 16,
+   "start": 50.58,
+   "end": 50.72
+  },
+  {
+   "w": "tu",
+   "line": 16,
+   "start": 50.72,
+   "end": 50.82
+  },
+  {
+   "w": "gráfica",
+   "line": 16,
+   "start": 50.82,
+   "end": 51.28
+  },
+  {
+   "w": "sí",
+   "line": 16,
+   "start": 51.28,
+   "end": 51.54
+  },
+  {
+   "w": "habla.",
+   "line": 16,
+   "start": 51.54,
+   "end": 51.74
+  },
+  {
+   "w": "¿Y",
+   "line": 17,
+   "start": 52.2,
+   "end": 52.38
+  },
+  {
+   "w": "esto",
+   "line": 17,
+   "start": 52.38,
+   "end": 52.62
+  },
+  {
+   "w": "funciona?",
+   "line": 17,
+   "start": 52.62,
+   "end": 52.94
+  },
+  {
+   "w": "Sí,",
+   "line": 18,
+   "start": 52.94,
+   "end": 53.44
+  },
+  {
+   "w": "juegos",
+   "line": 18,
+   "start": 53.78,
+   "end": 53.94
+  },
+  {
+   "w": "grandes",
+   "line": 18,
+   "start": 53.94,
+   "end": 54.24
+  },
+  {
+   "w": "ya",
+   "line": 18,
+   "start": 54.24,
+   "end": 54.4
+  },
+  {
+   "w": "son",
+   "line": 18,
+   "start": 54.4,
+   "end": 54.54
+  },
+  {
+   "w": "jugables,",
+   "line": 18,
+   "start": 54.54,
+   "end": 54.88
+  },
+  {
+   "w": "Silent",
+   "line": 18,
+   "start": 55.2,
+   "end": 55.52
+  },
+  {
+   "w": "Hill",
+   "line": 18,
+   "start": 55.52,
+   "end": 55.78
+  },
+  {
+   "w": "2",
+   "line": 18,
+   "start": 55.78,
+   "end": 56.24
+  },
+  {
+   "w": "a",
+   "line": 18,
+   "start": 56.24,
+   "end": 56.6
+  },
+  {
+   "w": "6",
+   "line": 18,
+   "start": 56.6,
+   "end": 56.84
+  },
+  {
+   "w": "imágenes",
+   "line": 18,
+   "start": 56.84,
+   "end": 57.18
+  },
+  {
+   "w": "por",
+   "line": 18,
+   "start": 57.18,
+   "end": 57.38
+  },
+  {
+   "w": "segundo.",
+   "line": 18,
+   "start": 57.38,
+   "end": 57.72
+  },
+  {
+   "w": "Todavía",
+   "line": 19,
+   "start": 58.04,
+   "end": 58.4
+  },
+  {
+   "w": "hay",
+   "line": 19,
+   "start": 58.4,
+   "end": 58.56
+  },
+  {
+   "w": "fallos",
+   "line": 19,
+   "start": 58.56,
+   "end": 58.78
+  },
+  {
+   "w": "y",
+   "line": 19,
+   "start": 58.78,
+   "end": 58.9
+  },
+  {
+   "w": "cierres",
+   "line": 19,
+   "start": 58.9,
+   "end": 59.26
+  },
+  {
+   "w": "y",
+   "line": 19,
+   "start": 59.26,
+   "end": 59.6
+  },
+  {
+   "w": "llegar",
+   "line": 19,
+   "start": 59.6,
+   "end": 59.76
+  },
+  {
+   "w": "a",
+   "line": 19,
+   "start": 59.76,
+   "end": 59.86
+  },
+  {
+   "w": "una",
+   "line": 19,
+   "start": 59.86,
+   "end": 59.94
+  },
+  {
+   "w": "escena",
+   "line": 19,
+   "start": 59.94,
+   "end": 60.2
+  },
+  {
+   "w": "no",
+   "line": 19,
+   "start": 60.2,
+   "end": 60.38
+  },
+  {
+   "w": "es",
+   "line": 19,
+   "start": 60.38,
+   "end": 60.5
+  },
+  {
+   "w": "terminarse",
+   "line": 19,
+   "start": 60.5,
+   "end": 61.08
+  },
+  {
+   "w": "el",
+   "line": 19,
+   "start": 61.08,
+   "end": 61.18
+  },
+  {
+   "w": "juego.",
+   "line": 19,
+   "start": 61.18,
+   "end": 61.36
+  },
+  {
+   "w": "AnyPS5",
+   "line": 20,
+   "start": 62.32,
+   "end": 62.76
+  },
+  {
+   "w": "lo",
+   "line": 20,
+   "start": 62.76,
+   "end": 63.04
+  },
+  {
+   "w": "hace",
+   "line": 20,
+   "start": 63.04,
+   "end": 63.18
+  },
+  {
+   "w": "antes",
+   "line": 20,
+   "start": 63.18,
+   "end": 63.36
+  },
+  {
+   "w": "de",
+   "line": 20,
+   "start": 63.36,
+   "end": 63.48
+  },
+  {
+   "w": "jugar.",
+   "line": 20,
+   "start": 63.48,
+   "end": 63.78
+  },
+  {
+   "w": "Convierte",
+   "line": 21,
+   "start": 64.06,
+   "end": 64.36
+  },
+  {
+   "w": "el",
+   "line": 21,
+   "start": 64.36,
+   "end": 64.5
+  },
+  {
+   "w": "propio",
+   "line": 21,
+   "start": 64.5,
+   "end": 64.66
+  },
+  {
+   "w": "juego",
+   "line": 21,
+   "start": 64.66,
+   "end": 64.98
+  },
+  {
+   "w": "en",
+   "line": 21,
+   "start": 64.98,
+   "end": 65.12
+  },
+  {
+   "w": "un",
+   "line": 21,
+   "start": 65.12,
+   "end": 65.2
+  },
+  {
+   "w": "programa",
+   "line": 21,
+   "start": 65.2,
+   "end": 65.42
+  },
+  {
+   "w": "normal",
+   "line": 21,
+   "start": 65.42,
+   "end": 65.74
+  },
+  {
+   "w": "de",
+   "line": 21,
+   "start": 65.74,
+   "end": 65.9
+  },
+  {
+   "w": "Windows,",
+   "line": 21,
+   "start": 65.9,
+   "end": 66.18
+  },
+  {
+   "w": "sin",
+   "line": 21,
+   "start": 66.38,
+   "end": 66.58
+  },
+  {
+   "w": "emulador,",
+   "line": 21,
+   "start": 66.58,
+   "end": 66.94
+  },
+  {
+   "w": "doble",
+   "line": 21,
+   "start": 67.22,
+   "end": 67.54
+  },
+  {
+   "w": "clic",
+   "line": 21,
+   "start": 67.54,
+   "end": 67.8
+  },
+  {
+   "w": "como",
+   "line": 21,
+   "start": 67.8,
+   "end": 68.08
+  },
+  {
+   "w": "cualquier",
+   "line": 21,
+   "start": 68.08,
+   "end": 68.42
+  },
+  {
+   "w": "app",
+   "line": 21,
+   "start": 68.42,
+   "end": 68.6
+  },
+  {
+   "w": "y",
+   "line": 21,
+   "start": 68.6,
+   "end": 68.82
+  },
+  {
+   "w": "arranca.",
+   "line": 21,
+   "start": 68.82,
+   "end": 69.18
+  },
+  {
+   "w": "Por",
+   "line": 22,
+   "start": 69.36,
+   "end": 69.46
+  },
+  {
+   "w": "eso",
+   "line": 22,
+   "start": 69.46,
+   "end": 69.6
+  },
+  {
+   "w": "dice",
+   "line": 22,
+   "start": 69.6,
+   "end": 69.78
+  },
+  {
+   "w": "que",
+   "line": 22,
+   "start": 69.78,
+   "end": 69.94
+  },
+  {
+   "w": "no",
+   "line": 22,
+   "start": 69.94,
+   "end": 70.04
+  },
+  {
+   "w": "es",
+   "line": 22,
+   "start": 70.04,
+   "end": 70.12
+  },
+  {
+   "w": "un",
+   "line": 22,
+   "start": 70.12,
+   "end": 70.22
+  },
+  {
+   "w": "emulador,",
+   "line": 22,
+   "start": 70.22,
+   "end": 70.58
+  },
+  {
+   "w": "sino",
+   "line": 22,
+   "start": 70.84,
+   "end": 71.04
+  },
+  {
+   "w": "una",
+   "line": 22,
+   "start": 71.04,
+   "end": 71.22
+  },
+  {
+   "w": "herramienta",
+   "line": 22,
+   "start": 71.22,
+   "end": 71.62
+  },
+  {
+   "w": "de",
+   "line": 22,
+   "start": 71.62,
+   "end": 71.7
+  },
+  {
+   "w": "porteo.",
+   "line": 22,
+   "start": 71.7,
+   "end": 72.16
+  },
+  {
+   "w": "De",
+   "line": 23,
+   "start": 72.34,
+   "end": 72.4
+  },
+  {
+   "w": "momento",
+   "line": 23,
+   "start": 72.4,
+   "end": 72.7
+  },
+  {
+   "w": "tiene",
+   "line": 23,
+   "start": 72.7,
+   "end": 72.96
+  },
+  {
+   "w": "un",
+   "line": 23,
+   "start": 72.96,
+   "end": 73.06
+  },
+  {
+   "w": "solo",
+   "line": 23,
+   "start": 73.06,
+   "end": 73.2
+  },
+  {
+   "w": "juego,",
+   "line": 23,
+   "start": 73.2,
+   "end": 73.46
+  },
+  {
+   "w": "Dreaming",
+   "line": 23,
+   "start": 73.78,
+   "end": 74.06
+  },
+  {
+   "w": "Sarah,",
+   "line": 23,
+   "start": 74.06,
+   "end": 74.3
+  },
+  {
+   "w": "un",
+   "line": 23,
+   "start": 74.58,
+   "end": 74.72
+  },
+  {
+   "w": "2D",
+   "line": 23,
+   "start": 74.72,
+   "end": 74.98
+  },
+  {
+   "w": "pequeñito",
+   "line": 23,
+   "start": 74.98,
+   "end": 75.5
+  },
+  {
+   "w": "a",
+   "line": 23,
+   "start": 75.5,
+   "end": 75.66
+  },
+  {
+   "w": "60",
+   "line": 23,
+   "start": 75.66,
+   "end": 75.84
+  },
+  {
+   "w": "imágenes",
+   "line": 23,
+   "start": 75.84,
+   "end": 76.2
+  },
+  {
+   "w": "por",
+   "line": 23,
+   "start": 76.2,
+   "end": 76.42
+  },
+  {
+   "w": "segundo,",
+   "line": 23,
+   "start": 76.42,
+   "end": 76.76
+  },
+  {
+   "w": "en",
+   "line": 23,
+   "start": 76.98,
+   "end": 77.18
+  },
+  {
+   "w": "una",
+   "line": 23,
+   "start": 77.18,
+   "end": 77.32
+  },
+  {
+   "w": "GTX",
+   "line": 23,
+   "start": 77.32,
+   "end": 77.86
+  },
+  {
+   "w": "1050.",
+   "line": 23,
+   "start": 77.86,
+   "end": 78.66
+  },
+  {
+   "w": "Y",
+   "line": 24,
+   "start": 79.0,
+   "end": 79.14
+  },
+  {
+   "w": "esto",
+   "line": 24,
+   "start": 79.14,
+   "end": 79.36
+  },
+  {
+   "w": "va",
+   "line": 24,
+   "start": 79.36,
+   "end": 79.52
+  },
+  {
+   "w": "cada",
+   "line": 24,
+   "start": 79.52,
+   "end": 79.7
+  },
+  {
+   "w": "vez",
+   "line": 24,
+   "start": 79.7,
+   "end": 79.88
+  },
+  {
+   "w": "más",
+   "line": 24,
+   "start": 79.88,
+   "end": 80.02
+  },
+  {
+   "w": "rápido.",
+   "line": 24,
+   "start": 80.02,
+   "end": 80.28
+  },
+  {
+   "w": "En",
+   "line": 25,
+   "start": 80.28,
+   "end": 80.74
+  },
+  {
+   "w": "julio,",
+   "line": 25,
+   "start": 80.74,
+   "end": 81.32
+  },
+  {
+   "w": "KytyPS5",
+   "line": 25,
+   "start": 81.46,
+   "end": 82.14
+  },
+  {
+   "w": "sacaba",
+   "line": 25,
+   "start": 82.14,
+   "end": 82.58
+  },
+  {
+   "w": "2",
+   "line": 25,
+   "start": 82.58,
+   "end": 82.76
+  },
+  {
+   "w": "o",
+   "line": 25,
+   "start": 82.76,
+   "end": 82.86
+  },
+  {
+   "w": "3",
+   "line": 25,
+   "start": 82.86,
+   "end": 83.04
+  },
+  {
+   "w": "versiones",
+   "line": 25,
+   "start": 83.04,
+   "end": 83.4
+  },
+  {
+   "w": "al",
+   "line": 25,
+   "start": 83.4,
+   "end": 83.46
+  },
+  {
+   "w": "día,",
+   "line": 25,
+   "start": 83.46,
+   "end": 83.64
+  },
+  {
+   "w": "desde",
+   "line": 25,
+   "start": 84.04,
+   "end": 84.06
+  },
+  {
+   "w": "septiembre",
+   "line": 25,
+   "start": 84.06,
+   "end": 84.56
+  },
+  {
+   "w": "más",
+   "line": 25,
+   "start": 84.56,
+   "end": 84.76
+  },
+  {
+   "w": "de",
+   "line": 25,
+   "start": 84.76,
+   "end": 84.88
+  },
+  {
+   "w": "7.",
+   "line": 25,
+   "start": 84.88,
+   "end": 85.1
+  },
+  {
+   "w": "Ya",
+   "line": 26,
+   "start": 85.36,
+   "end": 85.48
+  },
+  {
+   "w": "son",
+   "line": 26,
+   "start": 85.48,
+   "end": 85.6
+  },
+  {
+   "w": "más",
+   "line": 26,
+   "start": 85.6,
+   "end": 85.74
+  },
+  {
+   "w": "de",
+   "line": 26,
+   "start": 85.74,
+   "end": 85.82
+  },
+  {
+   "w": "80",
+   "line": 26,
+   "start": 85.82,
+   "end": 86.0
+  },
+  {
+   "w": "personas",
+   "line": 26,
+   "start": 86.0,
+   "end": 86.36
+  },
+  {
+   "w": "trabajando",
+   "line": 26,
+   "start": 86.36,
+   "end": 86.64
+  },
+  {
+   "w": "en",
+   "line": 26,
+   "start": 86.64,
+   "end": 86.88
+  },
+  {
+   "w": "él.",
+   "line": 26,
+   "start": 86.88,
+   "end": 87.02
+  },
+  {
+   "w": "Eso",
+   "line": 27,
+   "start": 87.2,
+   "end": 87.36
+  },
+  {
+   "w": "sí,",
+   "line": 27,
+   "start": 87.36,
+   "end": 87.56
+  },
+  {
+   "w": "ninguno",
+   "line": 27,
+   "start": 87.82,
+   "end": 88.16
+  },
+  {
+   "w": "te",
+   "line": 27,
+   "start": 88.16,
+   "end": 88.28
+  },
+  {
+   "w": "da",
+   "line": 27,
+   "start": 88.28,
+   "end": 88.38
+  },
+  {
+   "w": "juegos,",
+   "line": 27,
+   "start": 88.38,
+   "end": 88.62
+  },
+  {
+   "w": "necesitas",
+   "line": 27,
+   "start": 88.92,
+   "end": 89.34
+  },
+  {
+   "w": "los",
+   "line": 27,
+   "start": 89.34,
+   "end": 89.46
+  },
+  {
+   "w": "tuyos,",
+   "line": 27,
+   "start": 89.46,
+   "end": 89.9
+  },
+  {
+   "w": "copiados",
+   "line": 27,
+   "start": 90.02,
+   "end": 90.36
+  },
+  {
+   "w": "de",
+   "line": 27,
+   "start": 90.36,
+   "end": 90.5
+  },
+  {
+   "w": "tu",
+   "line": 27,
+   "start": 90.5,
+   "end": 90.58
+  },
+  {
+   "w": "propia",
+   "line": 27,
+   "start": 90.58,
+   "end": 90.84
+  },
+  {
+   "w": "PS5",
+   "line": 27,
+   "start": 90.84,
+   "end": 91.44
+  },
+  {
+   "w": "legalmente.",
+   "line": 27,
+   "start": 91.44,
+   "end": 92.06
+  },
+  {
+   "w": "Mándale",
+   "line": 28,
+   "start": 92.5,
+   "end": 92.9
+  },
+  {
+   "w": "este",
+   "line": 28,
+   "start": 92.9,
+   "end": 93.12
+  },
+  {
+   "w": "vídeo",
+   "line": 28,
+   "start": 93.12,
+   "end": 93.36
+  },
+  {
+   "w": "a",
+   "line": 28,
+   "start": 93.36,
+   "end": 93.54
+  },
+  {
+   "w": "tu",
+   "line": 28,
+   "start": 93.54,
+   "end": 93.62
+  },
+  {
+   "w": "amigo",
+   "line": 28,
+   "start": 93.62,
+   "end": 93.8
+  },
+  {
+   "w": "cabezón",
+   "line": 28,
+   "start": 93.8,
+   "end": 94.26
+  },
+  {
+   "w": "que",
+   "line": 28,
+   "start": 94.26,
+   "end": 94.44
+  },
+  {
+   "w": "no",
+   "line": 28,
+   "start": 94.44,
+   "end": 94.62
+  },
+  {
+   "w": "se",
+   "line": 28,
+   "start": 94.62,
+   "end": 94.74
+  },
+  {
+   "w": "va",
+   "line": 28,
+   "start": 94.74,
+   "end": 94.84
+  },
+  {
+   "w": "a",
+   "line": 28,
+   "start": 94.84,
+   "end": 94.88
+  },
+  {
+   "w": "comprar",
+   "line": 28,
+   "start": 94.88,
+   "end": 95.08
+  },
+  {
+   "w": "la",
+   "line": 28,
+   "start": 95.08,
+   "end": 95.28
+  },
+  {
+   "w": "Play,",
+   "line": 28,
+   "start": 95.28,
+   "end": 95.46
+  },
+  {
+   "w": "y",
+   "line": 28,
+   "start": 95.76,
+   "end": 95.86
+  },
+  {
+   "w": "comenta",
+   "line": 28,
+   "start": 95.86,
+   "end": 96.18
+  },
+  {
+   "w": "\"PS5\"",
+   "line": 28,
+   "start": 96.18,
+   "end": 96.76
+  },
+  {
+   "w": "que",
+   "line": 28,
+   "start": 96.76,
+   "end": 96.94
+  },
+  {
+   "w": "te",
+   "line": 28,
+   "start": 96.94,
+   "end": 97.04
+  },
+  {
+   "w": "paso",
+   "line": 28,
+   "start": 97.04,
+   "end": 97.22
+  },
+  {
+   "w": "las",
+   "line": 28,
+   "start": 97.22,
+   "end": 97.4
+  },
+  {
+   "w": "dos",
+   "line": 28,
+   "start": 97.4,
+   "end": 97.5
+  },
+  {
+   "w": "páginas",
+   "line": 28,
+   "start": 97.5,
+   "end": 97.92
+  },
+  {
+   "w": "oficiales",
+   "line": 28,
+   "start": 97.92,
+   "end": 98.32
+  },
+  {
+   "w": "de",
+   "line": 28,
+   "start": 98.32,
+   "end": 98.36
+  },
+  {
+   "w": "GitHub.",
+   "line": 28,
+   "start": 98.36,
+   "end": 98.58
+  },
+  {
+   "w": "Sígueme",
+   "line": 29,
+   "start": 98.9,
+   "end": 99.3
+  },
+  {
+   "w": "en",
+   "line": 29,
+   "start": 99.3,
+   "end": 99.58
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 29,
+   "start": 99.58,
+   "end": 100.22
+  }
+ ]
+}

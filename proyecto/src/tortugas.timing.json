@@ -1,0 +1,893 @@
+{
+ "duration": 46.864694,
+ "words": [
+  {
+   "w": "unas",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "tortugas",
+   "line": 0,
+   "start": 0.18,
+   "end": 0.6
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.6,
+   "end": 0.74
+  },
+  {
+   "w": "México",
+   "line": 0,
+   "start": 0.74,
+   "end": 1.04
+  },
+  {
+   "w": "acaban",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.48
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.48,
+   "end": 1.56
+  },
+  {
+   "w": "atacar",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.84
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "w": "Elon",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.06
+  },
+  {
+   "w": "Musk.",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.44
+  },
+  {
+   "w": "Bueno,",
+   "line": 1,
+   "start": 2.66,
+   "end": 2.9
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 3.26,
+   "end": 3.36
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 3.36,
+   "end": 3.52
+  },
+  {
+   "w": "cohete.",
+   "line": 1,
+   "start": 3.52,
+   "end": 3.88
+  },
+  {
+   "w": "En",
+   "line": 2,
+   "start": 4.2,
+   "end": 4.34
+  },
+  {
+   "w": "Playa",
+   "line": 2,
+   "start": 4.34,
+   "end": 4.72
+  },
+  {
+   "w": "Bagdad,",
+   "line": 2,
+   "start": 4.72,
+   "end": 5.18
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 5.5,
+   "end": 5.62
+  },
+  {
+   "w": "Tamaulipas,",
+   "line": 2,
+   "start": 5.62,
+   "end": 6.28
+  },
+  {
+   "w": "han",
+   "line": 2,
+   "start": 6.46,
+   "end": 6.52
+  },
+  {
+   "w": "encontrado",
+   "line": 2,
+   "start": 6.52,
+   "end": 6.94
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 6.94,
+   "end": 7.12
+  },
+  {
+   "w": "trozo",
+   "line": 2,
+   "start": 7.12,
+   "end": 7.38
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 7.38,
+   "end": 7.52
+  },
+  {
+   "w": "plástico",
+   "line": 2,
+   "start": 7.52,
+   "end": 7.96
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 7.96,
+   "end": 8.2
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 8.2,
+   "end": 8.34
+  },
+  {
+   "w": "etiqueta",
+   "line": 2,
+   "start": 8.34,
+   "end": 8.78
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 8.78,
+   "end": 9.02
+  },
+  {
+   "w": "SpaceX",
+   "line": 2,
+   "start": 9.02,
+   "end": 9.76
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 9.76,
+   "end": 10.4
+  },
+  {
+   "w": "tiene",
+   "line": 2,
+   "start": 10.4,
+   "end": 10.58
+  },
+  {
+   "w": "mordiscos",
+   "line": 2,
+   "start": 10.58,
+   "end": 11.08
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 11.08,
+   "end": 11.18
+  },
+  {
+   "w": "tortuga",
+   "line": 2,
+   "start": 11.18,
+   "end": 11.52
+  },
+  {
+   "w": "marina.",
+   "line": 2,
+   "start": 11.52,
+   "end": 11.88
+  },
+  {
+   "w": "Pero",
+   "line": 3,
+   "start": 12.12,
+   "end": 12.2
+  },
+  {
+   "w": "ese",
+   "line": 3,
+   "start": 12.2,
+   "end": 12.32
+  },
+  {
+   "w": "trozo",
+   "line": 3,
+   "start": 12.32,
+   "end": 12.6
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 12.6,
+   "end": 12.74
+  },
+  {
+   "w": "estaba",
+   "line": 3,
+   "start": 12.74,
+   "end": 12.92
+  },
+  {
+   "w": "solo.",
+   "line": 3,
+   "start": 12.92,
+   "end": 13.22
+  },
+  {
+   "w": "El",
+   "line": 4,
+   "start": 13.46,
+   "end": 13.6
+  },
+  {
+   "w": "martes",
+   "line": 4,
+   "start": 13.6,
+   "end": 14.02
+  },
+  {
+   "w": "llegaron",
+   "line": 4,
+   "start": 14.02,
+   "end": 14.38
+  },
+  {
+   "w": "más",
+   "line": 4,
+   "start": 14.38,
+   "end": 14.6
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 14.6,
+   "end": 14.72
+  },
+  {
+   "w": "1500",
+   "line": 4,
+   "start": 14.72,
+   "end": 15.24
+  },
+  {
+   "w": "fragmentos",
+   "line": 4,
+   "start": 15.24,
+   "end": 16.16
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 16.16,
+   "end": 16.28
+  },
+  {
+   "w": "esa",
+   "line": 4,
+   "start": 16.28,
+   "end": 16.42
+  },
+  {
+   "w": "misma",
+   "line": 4,
+   "start": 16.42,
+   "end": 16.7
+  },
+  {
+   "w": "playa,",
+   "line": 4,
+   "start": 16.7,
+   "end": 17.2
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 17.28,
+   "end": 17.38
+  },
+  {
+   "w": "SpaceX",
+   "line": 4,
+   "start": 17.38,
+   "end": 17.66
+  },
+  {
+   "w": "dice",
+   "line": 4,
+   "start": 17.66,
+   "end": 18.24
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 18.24,
+   "end": 18.46
+  },
+  {
+   "w": "todo",
+   "line": 4,
+   "start": 18.46,
+   "end": 18.68
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 18.68,
+   "end": 18.86
+  },
+  {
+   "w": "mentira.",
+   "line": 4,
+   "start": 18.86,
+   "end": 19.24
+  },
+  {
+   "w": "Y",
+   "line": 5,
+   "start": 19.5,
+   "end": 19.58
+  },
+  {
+   "w": "cómo",
+   "line": 5,
+   "start": 19.58,
+   "end": 19.8
+  },
+  {
+   "w": "acaba",
+   "line": 5,
+   "start": 19.8,
+   "end": 20.08
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 20.08,
+   "end": 20.3
+  },
+  {
+   "w": "cohete",
+   "line": 5,
+   "start": 20.3,
+   "end": 20.62
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 20.62,
+   "end": 20.76
+  },
+  {
+   "w": "Texas",
+   "line": 5,
+   "start": 20.76,
+   "end": 21.08
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 21.08,
+   "end": 21.32
+  },
+  {
+   "w": "una",
+   "line": 5,
+   "start": 21.32,
+   "end": 21.46
+  },
+  {
+   "w": "playa",
+   "line": 5,
+   "start": 21.46,
+   "end": 21.78
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 21.78,
+   "end": 21.88
+  },
+  {
+   "w": "México.",
+   "line": 5,
+   "start": 21.88,
+   "end": 22.2
+  },
+  {
+   "w": "El",
+   "line": 6,
+   "start": 22.46,
+   "end": 22.62
+  },
+  {
+   "w": "13",
+   "line": 6,
+   "start": 22.62,
+   "end": 22.82
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 22.82,
+   "end": 22.98
+  },
+  {
+   "w": "noviembre",
+   "line": 6,
+   "start": 22.98,
+   "end": 23.36
+  },
+  {
+   "w": "despegó",
+   "line": 6,
+   "start": 23.36,
+   "end": 23.86
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 23.86,
+   "end": 24.0
+  },
+  {
+   "w": "vuelo",
+   "line": 6,
+   "start": 24.0,
+   "end": 24.3
+  },
+  {
+   "w": "15",
+   "line": 6,
+   "start": 24.3,
+   "end": 24.54
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 24.54,
+   "end": 24.78
+  },
+  {
+   "w": "Starship.",
+   "line": 6,
+   "start": 24.78,
+   "end": 25.28
+  },
+  {
+   "w": "Su",
+   "line": 7,
+   "start": 25.52,
+   "end": 25.64
+  },
+  {
+   "w": "propulsor",
+   "line": 7,
+   "start": 25.64,
+   "end": 26.16
+  },
+  {
+   "w": "gigante",
+   "line": 7,
+   "start": 26.16,
+   "end": 26.58
+  },
+  {
+   "w": "acabó",
+   "line": 7,
+   "start": 26.58,
+   "end": 27.04
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 27.04,
+   "end": 27.16
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 27.16,
+   "end": 27.28
+  },
+  {
+   "w": "mar,",
+   "line": 7,
+   "start": 27.28,
+   "end": 27.44
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 27.72,
+   "end": 27.82
+  },
+  {
+   "w": "pocos",
+   "line": 7,
+   "start": 27.82,
+   "end": 28.1
+  },
+  {
+   "w": "kilómetros",
+   "line": 7,
+   "start": 28.1,
+   "end": 28.54
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 28.54,
+   "end": 28.7
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 28.7,
+   "end": 28.82
+  },
+  {
+   "w": "frontera.",
+   "line": 7,
+   "start": 28.82,
+   "end": 29.22
+  },
+  {
+   "w": "Cuatro",
+   "line": 8,
+   "start": 29.42,
+   "end": 29.72
+  },
+  {
+   "w": "días",
+   "line": 8,
+   "start": 29.72,
+   "end": 29.92
+  },
+  {
+   "w": "después,",
+   "line": 8,
+   "start": 29.92,
+   "end": 30.32
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 30.58,
+   "end": 30.7
+  },
+  {
+   "w": "mar",
+   "line": 8,
+   "start": 30.7,
+   "end": 30.86
+  },
+  {
+   "w": "trajo",
+   "line": 8,
+   "start": 30.86,
+   "end": 31.26
+  },
+  {
+   "w": "los",
+   "line": 8,
+   "start": 31.26,
+   "end": 31.38
+  },
+  {
+   "w": "restos.",
+   "line": 8,
+   "start": 31.38,
+   "end": 31.84
+  },
+  {
+   "w": "SpaceX",
+   "line": 9,
+   "start": 32.0,
+   "end": 32.42
+  },
+  {
+   "w": "dice",
+   "line": 9,
+   "start": 32.42,
+   "end": 32.82
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 32.82,
+   "end": 33.0
+  },
+  {
+   "w": "son",
+   "line": 9,
+   "start": 33.0,
+   "end": 33.14
+  },
+  {
+   "w": "muy",
+   "line": 9,
+   "start": 33.14,
+   "end": 33.36
+  },
+  {
+   "w": "pocos",
+   "line": 9,
+   "start": 33.36,
+   "end": 33.78
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 33.78,
+   "end": 33.88
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 33.88,
+   "end": 33.98
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 33.98,
+   "end": 34.1
+  },
+  {
+   "w": "son",
+   "line": 9,
+   "start": 34.1,
+   "end": 34.28
+  },
+  {
+   "w": "tóxicos,",
+   "line": 9,
+   "start": 34.28,
+   "end": 34.74
+  },
+  {
+   "w": "pero",
+   "line": 9,
+   "start": 34.9,
+   "end": 35.14
+  },
+  {
+   "w": "Profepa",
+   "line": 9,
+   "start": 35.14,
+   "end": 35.66
+  },
+  {
+   "w": "ya",
+   "line": 9,
+   "start": 35.66,
+   "end": 35.86
+  },
+  {
+   "w": "ha",
+   "line": 9,
+   "start": 35.86,
+   "end": 35.94
+  },
+  {
+   "w": "recogido",
+   "line": 9,
+   "start": 35.94,
+   "end": 36.42
+  },
+  {
+   "w": "casi",
+   "line": 9,
+   "start": 36.42,
+   "end": 36.62
+  },
+  {
+   "w": "6",
+   "line": 9,
+   "start": 36.62,
+   "end": 37.06
+  },
+  {
+   "w": "kilos",
+   "line": 9,
+   "start": 37.06,
+   "end": 37.36
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 37.36,
+   "end": 37.9
+  },
+  {
+   "w": "quiere",
+   "line": 9,
+   "start": 37.9,
+   "end": 38.12
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 38.12,
+   "end": 38.26
+  },
+  {
+   "w": "SpaceX",
+   "line": 9,
+   "start": 38.26,
+   "end": 38.74
+  },
+  {
+   "w": "se",
+   "line": 9,
+   "start": 38.74,
+   "end": 39.14
+  },
+  {
+   "w": "haga",
+   "line": 9,
+   "start": 39.14,
+   "end": 39.26
+  },
+  {
+   "w": "responsable",
+   "line": 9,
+   "start": 39.26,
+   "end": 39.9
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 39.9,
+   "end": 40.22
+  },
+  {
+   "w": "pide",
+   "line": 9,
+   "start": 40.22,
+   "end": 40.54
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 40.54,
+   "end": 40.68
+  },
+  {
+   "w": "tocar",
+   "line": 9,
+   "start": 40.68,
+   "end": 40.86
+  },
+  {
+   "w": "nada.",
+   "line": 9,
+   "start": 40.86,
+   "end": 41.16
+  },
+  {
+   "w": "¿Quién",
+   "line": 10,
+   "start": 41.5,
+   "end": 41.68
+  },
+  {
+   "w": "tiene",
+   "line": 10,
+   "start": 41.68,
+   "end": 41.82
+  },
+  {
+   "w": "razón?",
+   "line": 10,
+   "start": 41.82,
+   "end": 42.1
+  },
+  {
+   "w": "Las",
+   "line": 11,
+   "start": 42.48,
+   "end": 42.62
+  },
+  {
+   "w": "tortugas",
+   "line": 11,
+   "start": 42.62,
+   "end": 43.26
+  },
+  {
+   "w": "o",
+   "line": 11,
+   "start": 43.26,
+   "end": 43.38
+  },
+  {
+   "w": "Elon.",
+   "line": 11,
+   "start": 43.38,
+   "end": 43.58
+  },
+  {
+   "w": "Te",
+   "line": 12,
+   "start": 43.88,
+   "end": 43.96
+  },
+  {
+   "w": "leo",
+   "line": 12,
+   "start": 43.96,
+   "end": 44.16
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 44.16,
+   "end": 44.26
+  },
+  {
+   "w": "comentarios.",
+   "line": 12,
+   "start": 44.26,
+   "end": 44.68
+  },
+  {
+   "w": "Sígueme",
+   "line": 13,
+   "start": 45.1,
+   "end": 45.44
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 45.44,
+   "end": 45.58
+  },
+  {
+   "w": "noticiasdepuntoia.",
+   "line": 13,
+   "start": 45.58,
+   "end": 46.52
+  }
+ ]
+}

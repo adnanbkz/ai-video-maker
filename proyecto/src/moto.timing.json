@@ -1,0 +1,743 @@
+{
+ "duration": 41.994989,
+ "words": [
+  {
+   "w": "Motorola",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "w": "acaba",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.86
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "w": "sacar",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.2
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "w": "móvil",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.66
+  },
+  {
+   "w": "más",
+   "line": 0,
+   "start": 1.66,
+   "end": 1.88
+  },
+  {
+   "w": "caro",
+   "line": 0,
+   "start": 1.88,
+   "end": 2.14
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 2.14,
+   "end": 2.26
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 2.26,
+   "end": 2.36
+  },
+  {
+   "w": "iPhone",
+   "line": 0,
+   "start": 2.36,
+   "end": 2.5
+  },
+  {
+   "w": "18",
+   "line": 0,
+   "start": 2.5,
+   "end": 3.06
+  },
+  {
+   "w": "Pro",
+   "line": 0,
+   "start": 3.06,
+   "end": 3.3
+  },
+  {
+   "w": "Max,",
+   "line": 0,
+   "start": 3.3,
+   "end": 3.6
+  },
+  {
+   "w": "1.600",
+   "line": 0,
+   "start": 3.94,
+   "end": 4.62
+  },
+  {
+   "w": "dólares.",
+   "line": 0,
+   "start": 4.62,
+   "end": 5.18
+  },
+  {
+   "w": "Su",
+   "line": 1,
+   "start": 5.64,
+   "end": 5.76
+  },
+  {
+   "w": "pantalla",
+   "line": 1,
+   "start": 5.76,
+   "end": 6.04
+  },
+  {
+   "w": "tiene",
+   "line": 1,
+   "start": 6.04,
+   "end": 6.32
+  },
+  {
+   "w": "dos",
+   "line": 1,
+   "start": 6.32,
+   "end": 6.56
+  },
+  {
+   "w": "capas",
+   "line": 1,
+   "start": 6.56,
+   "end": 6.9
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 6.9,
+   "end": 7.0
+  },
+  {
+   "w": "luz",
+   "line": 1,
+   "start": 7.0,
+   "end": 7.18
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 7.18,
+   "end": 7.58
+  },
+  {
+   "w": "llega",
+   "line": 1,
+   "start": 7.58,
+   "end": 7.78
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 7.78,
+   "end": 7.92
+  },
+  {
+   "w": "12.000",
+   "line": 1,
+   "start": 7.92,
+   "end": 8.42
+  },
+  {
+   "w": "nits",
+   "line": 1,
+   "start": 8.42,
+   "end": 8.74
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 8.74,
+   "end": 8.9
+  },
+  {
+   "w": "brillo,",
+   "line": 1,
+   "start": 8.9,
+   "end": 9.28
+  },
+  {
+   "w": "pero",
+   "line": 1,
+   "start": 9.42,
+   "end": 9.6
+  },
+  {
+   "w": "eso",
+   "line": 1,
+   "start": 9.6,
+   "end": 9.8
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 9.8,
+   "end": 9.96
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 9.96,
+   "end": 10.04
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 10.04,
+   "end": 10.12
+  },
+  {
+   "w": "raro.",
+   "line": 1,
+   "start": 10.12,
+   "end": 10.38
+  },
+  {
+   "w": "Detrás",
+   "line": 2,
+   "start": 10.86,
+   "end": 11.28
+  },
+  {
+   "w": "lleva",
+   "line": 2,
+   "start": 11.28,
+   "end": 11.82
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 11.82,
+   "end": 12.02
+  },
+  {
+   "w": "teleobjetivo",
+   "line": 2,
+   "start": 12.02,
+   "end": 12.66
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 12.66,
+   "end": 12.8
+  },
+  {
+   "w": "200",
+   "line": 2,
+   "start": 12.8,
+   "end": 13.22
+  },
+  {
+   "w": "megapíxeles",
+   "line": 2,
+   "start": 13.22,
+   "end": 14.08
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 14.08,
+   "end": 14.72
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 14.72,
+   "end": 14.86
+  },
+  {
+   "w": "sensor",
+   "line": 2,
+   "start": 14.86,
+   "end": 15.22
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 15.22,
+   "end": 15.44
+  },
+  {
+   "w": "ningún",
+   "line": 2,
+   "start": 15.44,
+   "end": 15.72
+  },
+  {
+   "w": "móvil",
+   "line": 2,
+   "start": 15.72,
+   "end": 16.1
+  },
+  {
+   "w": "había",
+   "line": 2,
+   "start": 16.1,
+   "end": 16.34
+  },
+  {
+   "w": "tenido,",
+   "line": 2,
+   "start": 16.34,
+   "end": 16.66
+  },
+  {
+   "w": "uno",
+   "line": 2,
+   "start": 17.32,
+   "end": 17.5
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 17.5,
+   "end": 17.68
+  },
+  {
+   "w": "solo",
+   "line": 2,
+   "start": 17.68,
+   "end": 17.84
+  },
+  {
+   "w": "ve",
+   "line": 2,
+   "start": 17.84,
+   "end": 18.02
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 18.02,
+   "end": 18.1
+  },
+  {
+   "w": "movimiento",
+   "line": 2,
+   "start": 18.1,
+   "end": 18.46
+  },
+  {
+   "w": "para",
+   "line": 2,
+   "start": 18.46,
+   "end": 18.74
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 18.74,
+   "end": 18.86
+  },
+  {
+   "w": "las",
+   "line": 2,
+   "start": 18.86,
+   "end": 19.02
+  },
+  {
+   "w": "fotos",
+   "line": 2,
+   "start": 19.02,
+   "end": 19.22
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 19.22,
+   "end": 19.4
+  },
+  {
+   "w": "noche",
+   "line": 2,
+   "start": 19.4,
+   "end": 19.58
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 19.58,
+   "end": 19.8
+  },
+  {
+   "w": "salgan",
+   "line": 2,
+   "start": 19.8,
+   "end": 20.14
+  },
+  {
+   "w": "movidas.",
+   "line": 2,
+   "start": 20.14,
+   "end": 20.52
+  },
+  {
+   "w": "Batería",
+   "line": 3,
+   "start": 21.1,
+   "end": 21.58
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 21.58,
+   "end": 21.72
+  },
+  {
+   "w": "7.000",
+   "line": 3,
+   "start": 21.72,
+   "end": 22.14
+  },
+  {
+   "w": "miliamperios,",
+   "line": 3,
+   "start": 22.14,
+   "end": 22.86
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 23.12,
+   "end": 23.26
+  },
+  {
+   "w": "chip",
+   "line": 3,
+   "start": 23.26,
+   "end": 23.48
+  },
+  {
+   "w": "más",
+   "line": 3,
+   "start": 23.48,
+   "end": 23.66
+  },
+  {
+   "w": "potente",
+   "line": 3,
+   "start": 23.66,
+   "end": 24.02
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 24.02,
+   "end": 24.18
+  },
+  {
+   "w": "Qualcomm",
+   "line": 3,
+   "start": 24.18,
+   "end": 24.56
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 24.56,
+   "end": 25.04
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 25.04,
+   "end": 25.12
+  },
+  {
+   "w": "más",
+   "line": 3,
+   "start": 25.12,
+   "end": 25.26
+  },
+  {
+   "w": "raro",
+   "line": 3,
+   "start": 25.26,
+   "end": 25.5
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 25.5,
+   "end": 25.64
+  },
+  {
+   "w": "todo",
+   "line": 3,
+   "start": 25.64,
+   "end": 25.84
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 25.84,
+   "end": 26.48
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 26.48,
+   "end": 26.72
+  },
+  {
+   "w": "primer",
+   "line": 3,
+   "start": 26.72,
+   "end": 26.92
+  },
+  {
+   "w": "móvil,",
+   "line": 3,
+   "start": 26.92,
+   "end": 27.28
+  },
+  {
+   "w": "aparte",
+   "line": 3,
+   "start": 27.36,
+   "end": 27.7
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 27.7,
+   "end": 27.76
+  },
+  {
+   "w": "los",
+   "line": 3,
+   "start": 27.76,
+   "end": 27.88
+  },
+  {
+   "w": "Pixel",
+   "line": 3,
+   "start": 27.88,
+   "end": 28.28
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 28.28,
+   "end": 28.4
+  },
+  {
+   "w": "Google,",
+   "line": 3,
+   "start": 28.4,
+   "end": 28.6
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 29.06,
+   "end": 29.14
+  },
+  {
+   "w": "admite",
+   "line": 3,
+   "start": 29.14,
+   "end": 29.56
+  },
+  {
+   "w": "GrapheneOS,",
+   "line": 3,
+   "start": 29.56,
+   "end": 31.08
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 31.96,
+   "end": 32.2
+  },
+  {
+   "w": "Android",
+   "line": 3,
+   "start": 32.2,
+   "end": 32.58
+  },
+  {
+   "w": "más",
+   "line": 3,
+   "start": 32.58,
+   "end": 33.02
+  },
+  {
+   "w": "privado",
+   "line": 3,
+   "start": 33.02,
+   "end": 33.42
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 33.42,
+   "end": 33.56
+  },
+  {
+   "w": "existe.",
+   "line": 3,
+   "start": 33.56,
+   "end": 33.88
+  },
+  {
+   "w": "Sale",
+   "line": 4,
+   "start": 34.44,
+   "end": 34.68
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 34.68,
+   "end": 34.84
+  },
+  {
+   "w": "26",
+   "line": 4,
+   "start": 34.84,
+   "end": 35.3
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 35.3,
+   "end": 35.5
+  },
+  {
+   "w": "noviembre,",
+   "line": 4,
+   "start": 35.5,
+   "end": 35.92
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 36.06,
+   "end": 36.1
+  },
+  {
+   "w": "momento",
+   "line": 4,
+   "start": 36.1,
+   "end": 36.36
+  },
+  {
+   "w": "solo",
+   "line": 4,
+   "start": 36.36,
+   "end": 36.72
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 36.72,
+   "end": 36.94
+  },
+  {
+   "w": "Estados",
+   "line": 4,
+   "start": 36.94,
+   "end": 37.18
+  },
+  {
+   "w": "Unidos.",
+   "line": 4,
+   "start": 37.18,
+   "end": 37.62
+  },
+  {
+   "w": "¿Lo",
+   "line": 5,
+   "start": 38.18,
+   "end": 38.26
+  },
+  {
+   "w": "cambiarías",
+   "line": 5,
+   "start": 38.26,
+   "end": 38.74
+  },
+  {
+   "w": "por",
+   "line": 5,
+   "start": 38.74,
+   "end": 38.92
+  },
+  {
+   "w": "tu",
+   "line": 5,
+   "start": 38.92,
+   "end": 39.08
+  },
+  {
+   "w": "iPhone?",
+   "line": 5,
+   "start": 39.08,
+   "end": 39.28
+  },
+  {
+   "w": "Sígueme",
+   "line": 6,
+   "start": 40.0,
+   "end": 40.46
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 40.46,
+   "end": 40.62
+  },
+  {
+   "w": "noticias",
+   "line": 6,
+   "start": 40.62,
+   "end": 41.04
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 41.04,
+   "end": 41.22
+  },
+  {
+   "w": "punto",
+   "line": 6,
+   "start": 41.22,
+   "end": 41.44
+  },
+  {
+   "w": "IA.",
+   "line": 6,
+   "start": 41.44,
+   "end": 41.9
+  }
+ ]
+}

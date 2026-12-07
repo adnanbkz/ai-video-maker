@@ -1,0 +1,497 @@
+{
+ "duration": 28.353175,
+ "words": [
+  {
+   "w": "la",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 0.18,
+   "end": 0.44
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 0.44,
+   "end": 0.68
+  },
+  {
+   "w": "sale",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.88
+  },
+  {
+   "w": "rentable.",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.38
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 1.62,
+   "end": 1.7
+  },
+  {
+   "w": "ya",
+   "line": 1,
+   "start": 1.7,
+   "end": 1.8
+  },
+  {
+   "w": "hay",
+   "line": 1,
+   "start": 1.8,
+   "end": 1.88
+  },
+  {
+   "w": "consecuencias.",
+   "line": 1,
+   "start": 1.88,
+   "end": 2.48
+  },
+  {
+   "w": "OpenAI",
+   "line": 2,
+   "start": 2.74,
+   "end": 3.14
+  },
+  {
+   "w": "facturó",
+   "line": 2,
+   "start": 3.14,
+   "end": 3.72
+  },
+  {
+   "w": "10.000",
+   "line": 2,
+   "start": 3.72,
+   "end": 4.12
+  },
+  {
+   "w": "millones",
+   "line": 2,
+   "start": 4.12,
+   "end": 4.36
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 4.36,
+   "end": 4.66
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 4.66,
+   "end": 4.76
+  },
+  {
+   "w": "trimestre,",
+   "line": 2,
+   "start": 4.76,
+   "end": 5.2
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 5.4,
+   "end": 5.56
+  },
+  {
+   "w": "50%",
+   "line": 2,
+   "start": 5.56,
+   "end": 6.34
+  },
+  {
+   "w": "más.",
+   "line": 2,
+   "start": 6.34,
+   "end": 6.8
+  },
+  {
+   "w": "Suena",
+   "line": 3,
+   "start": 7.02,
+   "end": 7.2
+  },
+  {
+   "w": "brutal,",
+   "line": 3,
+   "start": 7.2,
+   "end": 7.52
+  },
+  {
+   "w": "pero",
+   "line": 3,
+   "start": 7.82,
+   "end": 7.96
+  },
+  {
+   "w": "perdió",
+   "line": 3,
+   "start": 7.96,
+   "end": 8.32
+  },
+  {
+   "w": "10.900",
+   "line": 3,
+   "start": 8.32,
+   "end": 8.92
+  },
+  {
+   "w": "millones,",
+   "line": 3,
+   "start": 8.92,
+   "end": 9.54
+  },
+  {
+   "w": "pierde",
+   "line": 3,
+   "start": 9.8,
+   "end": 10.12
+  },
+  {
+   "w": "más",
+   "line": 3,
+   "start": 10.12,
+   "end": 10.28
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.28,
+   "end": 10.4
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 10.4,
+   "end": 10.5
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 10.5,
+   "end": 10.64
+  },
+  {
+   "w": "ingresa.",
+   "line": 3,
+   "start": 10.64,
+   "end": 11.06
+  },
+  {
+   "w": "Y",
+   "line": 4,
+   "start": 11.26,
+   "end": 11.32
+  },
+  {
+   "w": "ojo,",
+   "line": 4,
+   "start": 11.32,
+   "end": 11.54
+  },
+  {
+   "w": "no",
+   "line": 4,
+   "start": 11.66,
+   "end": 11.74
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 11.74,
+   "end": 11.86
+  },
+  {
+   "w": "solo",
+   "line": 4,
+   "start": 11.86,
+   "end": 12.02
+  },
+  {
+   "w": "OpenAI.",
+   "line": 4,
+   "start": 12.02,
+   "end": 12.52
+  },
+  {
+   "w": "En",
+   "line": 5,
+   "start": 12.86,
+   "end": 12.96
+  },
+  {
+   "w": "China,",
+   "line": 5,
+   "start": 12.96,
+   "end": 13.16
+  },
+  {
+   "w": "Tencent,",
+   "line": 5,
+   "start": 13.44,
+   "end": 13.74
+  },
+  {
+   "w": "Alibaba",
+   "line": 5,
+   "start": 14.04,
+   "end": 14.42
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 14.42,
+   "end": 14.78
+  },
+  {
+   "w": "Baidu,",
+   "line": 5,
+   "start": 14.78,
+   "end": 15.16
+  },
+  {
+   "w": "queman",
+   "line": 5,
+   "start": 15.36,
+   "end": 15.54
+  },
+  {
+   "w": "miles",
+   "line": 5,
+   "start": 15.54,
+   "end": 15.74
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 15.74,
+   "end": 15.92
+  },
+  {
+   "w": "millones",
+   "line": 5,
+   "start": 15.92,
+   "end": 16.18
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 16.18,
+   "end": 16.44
+  },
+  {
+   "w": "IA,",
+   "line": 5,
+   "start": 16.44,
+   "end": 16.68
+  },
+  {
+   "w": "ya",
+   "line": 5,
+   "start": 16.78,
+   "end": 16.88
+  },
+  {
+   "w": "gastan",
+   "line": 5,
+   "start": 16.88,
+   "end": 17.22
+  },
+  {
+   "w": "más",
+   "line": 5,
+   "start": 17.22,
+   "end": 17.6
+  },
+  {
+   "w": "dinero",
+   "line": 5,
+   "start": 17.6,
+   "end": 17.92
+  },
+  {
+   "w": "del",
+   "line": 5,
+   "start": 17.92,
+   "end": 18.08
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 18.08,
+   "end": 18.2
+  },
+  {
+   "w": "generan.",
+   "line": 5,
+   "start": 18.2,
+   "end": 18.6
+  },
+  {
+   "w": "Tencent,",
+   "line": 6,
+   "start": 18.74,
+   "end": 19.2
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 19.26,
+   "end": 19.38
+  },
+  {
+   "w": "primera",
+   "line": 6,
+   "start": 19.38,
+   "end": 19.64
+  },
+  {
+   "w": "vez",
+   "line": 6,
+   "start": 19.64,
+   "end": 19.86
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 19.86,
+   "end": 20.02
+  },
+  {
+   "w": "su",
+   "line": 6,
+   "start": 20.02,
+   "end": 20.14
+  },
+  {
+   "w": "historia.",
+   "line": 6,
+   "start": 20.14,
+   "end": 20.46
+  },
+  {
+   "w": "Las",
+   "line": 7,
+   "start": 20.78,
+   "end": 20.86
+  },
+  {
+   "w": "consecuencias,",
+   "line": 7,
+   "start": 20.86,
+   "end": 21.48
+  },
+  {
+   "w": "márgenes",
+   "line": 7,
+   "start": 21.7,
+   "end": 22.04
+  },
+  {
+   "w": "hundidos",
+   "line": 7,
+   "start": 22.04,
+   "end": 22.5
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 22.5,
+   "end": 22.78
+  },
+  {
+   "w": "menos",
+   "line": 7,
+   "start": 22.78,
+   "end": 22.98
+  },
+  {
+   "w": "dinero",
+   "line": 7,
+   "start": 22.98,
+   "end": 23.28
+  },
+  {
+   "w": "para",
+   "line": 7,
+   "start": 23.28,
+   "end": 23.48
+  },
+  {
+   "w": "sus",
+   "line": 7,
+   "start": 23.48,
+   "end": 23.64
+  },
+  {
+   "w": "accionistas.",
+   "line": 7,
+   "start": 23.64,
+   "end": 24.18
+  },
+  {
+   "w": "Burbuja",
+   "line": 8,
+   "start": 24.18,
+   "end": 24.9
+  },
+  {
+   "w": "o",
+   "line": 8,
+   "start": 24.9,
+   "end": 25.08
+  },
+  {
+   "w": "apuesta",
+   "line": 8,
+   "start": 25.08,
+   "end": 25.4
+  },
+  {
+   "w": "ganadora?",
+   "line": 8,
+   "start": 25.4,
+   "end": 25.82
+  },
+  {
+   "w": "Te",
+   "line": 9,
+   "start": 26.08,
+   "end": 26.1
+  },
+  {
+   "w": "leo.",
+   "line": 9,
+   "start": 26.1,
+   "end": 26.34
+  },
+  {
+   "w": "Sígueme",
+   "line": 10,
+   "start": 26.46,
+   "end": 26.82
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 26.82,
+   "end": 26.94
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 10,
+   "start": 26.94,
+   "end": 27.96
+  }
+ ]
+}

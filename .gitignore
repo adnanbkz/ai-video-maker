@@ -1,0 +1,7 @@
+proyecto/node_modules/
+proyecto/out/
+proyecto/voice_src/
+__pycache__/
+*.pyc
+.DS_Store
+.env

@@ -1,0 +1,635 @@
+{
+ "duration": 32.809592,
+ "words": [
+  {
+   "w": "Lo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "primero",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.4
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "w": "hace",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 0.74,
+   "end": 0.9
+  },
+  {
+   "w": "ladrón",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.24
+  },
+  {
+   "w": "al",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.36
+  },
+  {
+   "w": "robarte",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.7
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 1.7,
+   "end": 1.86
+  },
+  {
+   "w": "iPhone",
+   "line": 0,
+   "start": 1.86,
+   "end": 2.1
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 2.1,
+   "end": 2.6
+  },
+  {
+   "w": "poner",
+   "line": 0,
+   "start": 2.6,
+   "end": 2.82
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 2.82,
+   "end": 3.0
+  },
+  {
+   "w": "modo",
+   "line": 0,
+   "start": 3.0,
+   "end": 3.16
+  },
+  {
+   "w": "avión,",
+   "line": 0,
+   "start": 3.16,
+   "end": 3.54
+  },
+  {
+   "w": "así",
+   "line": 0,
+   "start": 3.98,
+   "end": 4.2
+  },
+  {
+   "w": "deja",
+   "line": 0,
+   "start": 4.2,
+   "end": 4.46
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 4.46,
+   "end": 4.56
+  },
+  {
+   "w": "enviar",
+   "line": 0,
+   "start": 4.56,
+   "end": 4.84
+  },
+  {
+   "w": "su",
+   "line": 0,
+   "start": 4.84,
+   "end": 5.02
+  },
+  {
+   "w": "ubicación",
+   "line": 0,
+   "start": 5.02,
+   "end": 5.48
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 5.48,
+   "end": 5.62
+  },
+  {
+   "w": "Buscar",
+   "line": 0,
+   "start": 5.62,
+   "end": 5.96
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 5.96,
+   "end": 6.38
+  },
+  {
+   "w": "ya",
+   "line": 0,
+   "start": 6.38,
+   "end": 6.46
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 6.46,
+   "end": 6.56
+  },
+  {
+   "w": "sabes",
+   "line": 0,
+   "start": 6.56,
+   "end": 6.74
+  },
+  {
+   "w": "dónde",
+   "line": 0,
+   "start": 6.74,
+   "end": 6.92
+  },
+  {
+   "w": "está,",
+   "line": 0,
+   "start": 6.92,
+   "end": 7.24
+  },
+  {
+   "w": "pero",
+   "line": 0,
+   "start": 7.82,
+   "end": 7.98
+  },
+  {
+   "w": "con",
+   "line": 0,
+   "start": 7.98,
+   "end": 8.16
+  },
+  {
+   "w": "dos",
+   "line": 0,
+   "start": 8.16,
+   "end": 8.3
+  },
+  {
+   "w": "ajustes",
+   "line": 0,
+   "start": 8.3,
+   "end": 8.8
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 8.8,
+   "end": 8.9
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 8.9,
+   "end": 8.98
+  },
+  {
+   "w": "pones",
+   "line": 0,
+   "start": 8.98,
+   "end": 9.2
+  },
+  {
+   "w": "muy",
+   "line": 0,
+   "start": 9.2,
+   "end": 9.42
+  },
+  {
+   "w": "difícil.",
+   "line": 0,
+   "start": 9.42,
+   "end": 9.78
+  },
+  {
+   "w": "Uno:",
+   "line": 1,
+   "start": 10.4,
+   "end": 10.54
+  },
+  {
+   "w": "En",
+   "line": 1,
+   "start": 11.08,
+   "end": 11.24
+  },
+  {
+   "w": "ajustes,",
+   "line": 1,
+   "start": 11.24,
+   "end": 11.8
+  },
+  {
+   "w": "Face",
+   "line": 1,
+   "start": 12.04,
+   "end": 12.2
+  },
+  {
+   "w": "ID",
+   "line": 1,
+   "start": 12.2,
+   "end": 12.5
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 12.5,
+   "end": 13.26
+  },
+  {
+   "w": "código,",
+   "line": 1,
+   "start": 13.26,
+   "end": 13.54
+  },
+  {
+   "w": "desactiva",
+   "line": 1,
+   "start": 13.9,
+   "end": 14.4
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 14.4,
+   "end": 14.52
+  },
+  {
+   "w": "centro",
+   "line": 1,
+   "start": 14.52,
+   "end": 14.74
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 14.74,
+   "end": 14.88
+  },
+  {
+   "w": "control",
+   "line": 1,
+   "start": 14.88,
+   "end": 15.22
+  },
+  {
+   "w": "con",
+   "line": 1,
+   "start": 15.22,
+   "end": 15.42
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 15.42,
+   "end": 15.54
+  },
+  {
+   "w": "móvil",
+   "line": 1,
+   "start": 15.54,
+   "end": 15.76
+  },
+  {
+   "w": "bloqueado,",
+   "line": 1,
+   "start": 15.76,
+   "end": 16.28
+  },
+  {
+   "w": "sin",
+   "line": 1,
+   "start": 16.5,
+   "end": 16.72
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 16.72,
+   "end": 16.94
+  },
+  {
+   "w": "cara",
+   "line": 1,
+   "start": 16.94,
+   "end": 17.2
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "start": 17.2,
+   "end": 17.46
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 17.46,
+   "end": 17.58
+  },
+  {
+   "w": "código",
+   "line": 1,
+   "start": 17.58,
+   "end": 17.92
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 17.92,
+   "end": 18.48
+  },
+  {
+   "w": "podrá",
+   "line": 1,
+   "start": 18.48,
+   "end": 18.78
+  },
+  {
+   "w": "tocar",
+   "line": 1,
+   "start": 18.78,
+   "end": 18.98
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 18.98,
+   "end": 19.16
+  },
+  {
+   "w": "modo",
+   "line": 1,
+   "start": 19.16,
+   "end": 19.3
+  },
+  {
+   "w": "avión.",
+   "line": 1,
+   "start": 19.3,
+   "end": 19.64
+  },
+  {
+   "w": "Y",
+   "line": 2,
+   "start": 20.06,
+   "end": 20.24
+  },
+  {
+   "w": "si",
+   "line": 2,
+   "start": 20.24,
+   "end": 20.36
+  },
+  {
+   "w": "te",
+   "line": 2,
+   "start": 20.36,
+   "end": 20.5
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 20.5,
+   "end": 20.62
+  },
+  {
+   "w": "quitan",
+   "line": 2,
+   "start": 20.62,
+   "end": 20.88
+  },
+  {
+   "w": "desbloqueado,",
+   "line": 2,
+   "start": 20.88,
+   "end": 21.58
+  },
+  {
+   "w": "abre",
+   "line": 2,
+   "start": 21.8,
+   "end": 21.94
+  },
+  {
+   "w": "atajos,",
+   "line": 2,
+   "start": 21.94,
+   "end": 22.42
+  },
+  {
+   "w": "automatización",
+   "line": 2,
+   "start": 22.42,
+   "end": 23.12
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 23.12,
+   "end": 23.6
+  },
+  {
+   "w": "elige",
+   "line": 2,
+   "start": 23.6,
+   "end": 23.82
+  },
+  {
+   "w": "modo",
+   "line": 2,
+   "start": 23.82,
+   "end": 24.06
+  },
+  {
+   "w": "avión.",
+   "line": 2,
+   "start": 24.06,
+   "end": 24.42
+  },
+  {
+   "w": "Cuando",
+   "line": 3,
+   "start": 24.8,
+   "end": 25.04
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 25.04,
+   "end": 25.2
+  },
+  {
+   "w": "active",
+   "line": 3,
+   "start": 25.2,
+   "end": 25.5
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 25.5,
+   "end": 25.68
+  },
+  {
+   "w": "desactive",
+   "line": 3,
+   "start": 25.68,
+   "end": 26.12
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 26.12,
+   "end": 26.34
+  },
+  {
+   "w": "modo",
+   "line": 3,
+   "start": 26.34,
+   "end": 26.5
+  },
+  {
+   "w": "avión",
+   "line": 3,
+   "start": 26.5,
+   "end": 26.86
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 26.86,
+   "end": 27.0
+  },
+  {
+   "w": "bloquee",
+   "line": 3,
+   "start": 27.0,
+   "end": 27.34
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 27.34,
+   "end": 27.44
+  },
+  {
+   "w": "pantalla",
+   "line": 3,
+   "start": 27.44,
+   "end": 27.88
+  },
+  {
+   "w": "sin",
+   "line": 3,
+   "start": 27.88,
+   "end": 28.1
+  },
+  {
+   "w": "preguntar,",
+   "line": 3,
+   "start": 28.1,
+   "end": 28.64
+  },
+  {
+   "w": "guárdalo",
+   "line": 3,
+   "start": 29.14,
+   "end": 29.44
+  },
+  {
+   "w": "antes",
+   "line": 3,
+   "start": 29.44,
+   "end": 29.74
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 29.74,
+   "end": 29.9
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 29.9,
+   "end": 29.98
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 29.98,
+   "end": 30.1
+  },
+  {
+   "w": "necesites.",
+   "line": 3,
+   "start": 30.1,
+   "end": 30.64
+  },
+  {
+   "w": "Sígueme",
+   "line": 4,
+   "start": 30.96,
+   "end": 31.38
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 31.38,
+   "end": 31.5
+  },
+  {
+   "w": "Noticias",
+   "line": 4,
+   "start": 31.5,
+   "end": 31.86
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 31.86,
+   "end": 32.04
+  },
+  {
+   "w": "punto",
+   "line": 4,
+   "start": 32.04,
+   "end": 32.26
+  },
+  {
+   "w": "IA.",
+   "line": 4,
+   "start": 32.26,
+   "end": 32.78
+  }
+ ]
+}

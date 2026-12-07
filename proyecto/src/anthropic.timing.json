@@ -1,0 +1,977 @@
+{
+ "duration": 53.24585,
+ "words": [
+  {
+   "w": "Han",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.145
+  },
+  {
+   "w": "hackeado",
+   "line": 0,
+   "start": 0.218,
+   "end": 0.655
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.691,
+   "end": 0.727
+  },
+  {
+   "w": "Anthropic,",
+   "line": 0,
+   "start": 0.836,
+   "end": 1.6
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 1.636,
+   "end": 1.673
+  },
+  {
+   "w": "empresa",
+   "line": 0,
+   "start": 1.745,
+   "end": 2.109
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 2.182,
+   "end": 2.255
+  },
+  {
+   "w": "crea",
+   "line": 0,
+   "start": 2.327,
+   "end": 2.473
+  },
+  {
+   "w": "Claude…",
+   "line": 0,
+   "start": 2.545,
+   "end": 2.949
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 3.058,
+   "end": 3.167
+  },
+  {
+   "w": "menos",
+   "line": 0,
+   "start": 3.24,
+   "end": 3.531
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 3.604,
+   "end": 3.676
+  },
+  {
+   "w": "doce",
+   "line": 0,
+   "start": 3.822,
+   "end": 4.113
+  },
+  {
+   "w": "horas.",
+   "line": 0,
+   "start": 4.186,
+   "end": 4.622
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 4.726,
+   "end": 4.799
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 4.872,
+   "end": 4.944
+  },
+  {
+   "w": "más",
+   "line": 1,
+   "start": 4.981,
+   "end": 5.09
+  },
+  {
+   "w": "loco:",
+   "line": 1,
+   "start": 5.162,
+   "end": 5.59
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 5.663,
+   "end": 5.736
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 5.809,
+   "end": 5.881
+  },
+  {
+   "w": "hizo",
+   "line": 1,
+   "start": 5.918,
+   "end": 6.099
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 6.172,
+   "end": 6.245
+  },
+  {
+   "w": "persona.",
+   "line": 1,
+   "start": 6.318,
+   "end": 6.822
+  },
+  {
+   "w": "Lo",
+   "line": 2,
+   "start": 6.897,
+   "end": 6.97
+  },
+  {
+   "w": "hicieron",
+   "line": 2,
+   "start": 7.042,
+   "end": 7.333
+  },
+  {
+   "w": "agentes",
+   "line": 2,
+   "start": 7.479,
+   "end": 7.988
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 8.061,
+   "end": 8.133
+  },
+  {
+   "w": "IA.",
+   "line": 2,
+   "start": 8.206,
+   "end": 8.642
+  },
+  {
+   "w": "Detrás",
+   "line": 3,
+   "start": 8.78,
+   "end": 9.216
+  },
+  {
+   "w": "está",
+   "line": 3,
+   "start": 9.289,
+   "end": 9.507
+  },
+  {
+   "w": "Cathedral,",
+   "line": 3,
+   "start": 9.653,
+   "end": 10.245
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 10.303,
+   "end": 10.448
+  },
+  {
+   "w": "startup",
+   "line": 3,
+   "start": 10.521,
+   "end": 10.884
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.957,
+   "end": 10.993
+  },
+  {
+   "w": "ciberseguridad",
+   "line": 3,
+   "start": 11.03,
+   "end": 11.757
+  },
+  {
+   "w": "fundada",
+   "line": 3,
+   "start": 11.83,
+   "end": 12.121
+  },
+  {
+   "w": "por",
+   "line": 3,
+   "start": 12.193,
+   "end": 12.339
+  },
+  {
+   "w": "cuatro",
+   "line": 3,
+   "start": 12.412,
+   "end": 12.703
+  },
+  {
+   "w": "ex",
+   "line": 3,
+   "start": 12.775,
+   "end": 12.993
+  },
+  {
+   "w": "del",
+   "line": 3,
+   "start": 13.103,
+   "end": 13.212
+  },
+  {
+   "w": "DOGE,",
+   "line": 3,
+   "start": 13.284,
+   "end": 13.679
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 13.751,
+   "end": 13.824
+  },
+  {
+   "w": "equipo",
+   "line": 3,
+   "start": 13.897,
+   "end": 14.115
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 14.188,
+   "end": 14.26
+  },
+  {
+   "w": "Elon",
+   "line": 3,
+   "start": 14.333,
+   "end": 14.478
+  },
+  {
+   "w": "Musk",
+   "line": 3,
+   "start": 14.551,
+   "end": 14.842
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 14.915,
+   "end": 14.988
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 15.024,
+   "end": 15.06
+  },
+  {
+   "w": "Gobierno",
+   "line": 3,
+   "start": 15.133,
+   "end": 15.497
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 15.533,
+   "end": 15.569
+  },
+  {
+   "w": "Estados",
+   "line": 3,
+   "start": 15.642,
+   "end": 16.006
+  },
+  {
+   "w": "Unidos.",
+   "line": 3,
+   "start": 16.078,
+   "end": 16.568
+  },
+  {
+   "w": "Primero",
+   "line": 4,
+   "start": 16.614,
+   "end": 16.905
+  },
+  {
+   "w": "intentaron",
+   "line": 4,
+   "start": 17.051,
+   "end": 17.414
+  },
+  {
+   "w": "atacar",
+   "line": 4,
+   "start": 17.487,
+   "end": 17.705
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 17.742,
+   "end": 17.778
+  },
+  {
+   "w": "Claude",
+   "line": 4,
+   "start": 17.851,
+   "end": 18.142
+  },
+  {
+   "w": "directamente",
+   "line": 4,
+   "start": 18.214,
+   "end": 18.796
+  },
+  {
+   "w": "durante",
+   "line": 4,
+   "start": 18.869,
+   "end": 19.233
+  },
+  {
+   "w": "días.",
+   "line": 4,
+   "start": 19.305,
+   "end": 19.794
+  },
+  {
+   "w": "Y",
+   "line": 5,
+   "start": 19.865,
+   "end": 19.938
+  },
+  {
+   "w": "nada.",
+   "line": 5,
+   "start": 20.011,
+   "end": 20.375
+  },
+  {
+   "w": "Así",
+   "line": 6,
+   "start": 20.4,
+   "end": 20.618
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 20.691,
+   "end": 20.764
+  },
+  {
+   "w": "cambiaron",
+   "line": 6,
+   "start": 20.837,
+   "end": 21.273
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 21.309,
+   "end": 21.346
+  },
+  {
+   "w": "plan:",
+   "line": 6,
+   "start": 21.418,
+   "end": 21.854
+  },
+  {
+   "w": "entraron",
+   "line": 6,
+   "start": 21.963,
+   "end": 22.29
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 22.363,
+   "end": 22.436
+  },
+  {
+   "w": "programas",
+   "line": 6,
+   "start": 22.509,
+   "end": 22.945
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 22.981,
+   "end": 23.018
+  },
+  {
+   "w": "otras",
+   "line": 6,
+   "start": 23.09,
+   "end": 23.309
+  },
+  {
+   "w": "empresas",
+   "line": 6,
+   "start": 23.381,
+   "end": 23.818
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 23.89,
+   "end": 23.963
+  },
+  {
+   "w": "Anthropic",
+   "line": 6,
+   "start": 24.072,
+   "end": 24.545
+  },
+  {
+   "w": "usa",
+   "line": 6,
+   "start": 24.618,
+   "end": 24.763
+  },
+  {
+   "w": "para",
+   "line": 6,
+   "start": 24.836,
+   "end": 24.981
+  },
+  {
+   "w": "ventas,",
+   "line": 6,
+   "start": 25.2,
+   "end": 25.49
+  },
+  {
+   "w": "recursos",
+   "line": 6,
+   "start": 25.563,
+   "end": 26.0
+  },
+  {
+   "w": "humanos",
+   "line": 6,
+   "start": 26.109,
+   "end": 26.363
+  },
+  {
+   "w": "e",
+   "line": 6,
+   "start": 26.436,
+   "end": 26.509
+  },
+  {
+   "w": "informática.",
+   "line": 6,
+   "start": 26.69,
+   "end": 27.311
+  },
+  {
+   "w": "Según",
+   "line": 7,
+   "start": 27.368,
+   "end": 27.586
+  },
+  {
+   "w": "su",
+   "line": 7,
+   "start": 27.659,
+   "end": 27.732
+  },
+  {
+   "w": "informe,",
+   "line": 7,
+   "start": 27.913,
+   "end": 28.386
+  },
+  {
+   "w": "llegaron",
+   "line": 7,
+   "start": 28.459,
+   "end": 28.75
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 28.823,
+   "end": 28.895
+  },
+  {
+   "w": "sueldos,",
+   "line": 7,
+   "start": 28.968,
+   "end": 29.477
+  },
+  {
+   "w": "ofertas",
+   "line": 7,
+   "start": 29.55,
+   "end": 29.913
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 29.986,
+   "end": 30.023
+  },
+  {
+   "w": "trabajo,",
+   "line": 7,
+   "start": 30.059,
+   "end": 30.568
+  },
+  {
+   "w": "transcripciones",
+   "line": 7,
+   "start": 30.713,
+   "end": 31.295
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 31.332,
+   "end": 31.368
+  },
+  {
+   "w": "reuniones",
+   "line": 7,
+   "start": 31.441,
+   "end": 31.95
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 32.023,
+   "end": 32.095
+  },
+  {
+   "w": "mensajes",
+   "line": 7,
+   "start": 32.168,
+   "end": 32.677
+  },
+  {
+   "w": "internos",
+   "line": 7,
+   "start": 32.859,
+   "end": 33.186
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 33.223,
+   "end": 33.259
+  },
+  {
+   "w": "Slack.",
+   "line": 7,
+   "start": 33.332,
+   "end": 33.762
+  },
+  {
+   "w": "Ahora,",
+   "line": 8,
+   "start": 33.803,
+   "end": 34.384
+  },
+  {
+   "w": "tranquilo:",
+   "line": 8,
+   "start": 34.494,
+   "end": 35.034
+  },
+  {
+   "w": "Anthropic",
+   "line": 8,
+   "start": 35.107,
+   "end": 35.616
+  },
+  {
+   "w": "dice",
+   "line": 8,
+   "start": 35.689,
+   "end": 35.834
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 35.907,
+   "end": 35.98
+  },
+  {
+   "w": "tus",
+   "line": 8,
+   "start": 36.016,
+   "end": 36.125
+  },
+  {
+   "w": "chats",
+   "line": 8,
+   "start": 36.198,
+   "end": 36.416
+  },
+  {
+   "w": "con",
+   "line": 8,
+   "start": 36.489,
+   "end": 36.562
+  },
+  {
+   "w": "Claude,",
+   "line": 8,
+   "start": 36.634,
+   "end": 37.071
+  },
+  {
+   "w": "su",
+   "line": 8,
+   "start": 37.107,
+   "end": 37.143
+  },
+  {
+   "w": "código",
+   "line": 8,
+   "start": 37.216,
+   "end": 37.58
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 37.616,
+   "end": 37.652
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 37.689,
+   "end": 37.725
+  },
+  {
+   "w": "modelo",
+   "line": 8,
+   "start": 37.798,
+   "end": 38.162
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "start": 38.38,
+   "end": 38.452
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 38.525,
+   "end": 38.598
+  },
+  {
+   "w": "tocaron.",
+   "line": 8,
+   "start": 38.671,
+   "end": 39.137
+  },
+  {
+   "w": "Que",
+   "line": 9,
+   "start": 39.159,
+   "end": 39.232
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 39.268,
+   "end": 39.305
+  },
+  {
+   "w": "detectó,",
+   "line": 9,
+   "start": 39.378,
+   "end": 39.959
+  },
+  {
+   "w": "les",
+   "line": 9,
+   "start": 40.068,
+   "end": 40.178
+  },
+  {
+   "w": "cortó",
+   "line": 9,
+   "start": 40.25,
+   "end": 40.432
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 40.468,
+   "end": 40.541
+  },
+  {
+   "w": "acceso",
+   "line": 9,
+   "start": 40.614,
+   "end": 40.905
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 40.978,
+   "end": 41.05
+  },
+  {
+   "w": "mismo",
+   "line": 9,
+   "start": 41.123,
+   "end": 41.341
+  },
+  {
+   "w": "día,",
+   "line": 9,
+   "start": 41.414,
+   "end": 41.721
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 41.757,
+   "end": 41.793
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 41.866,
+   "end": 41.939
+  },
+  {
+   "w": "Cathedral",
+   "line": 9,
+   "start": 41.975,
+   "end": 42.448
+  },
+  {
+   "w": "se",
+   "line": 9,
+   "start": 42.521,
+   "end": 42.593
+  },
+  {
+   "w": "saltó",
+   "line": 9,
+   "start": 42.703,
+   "end": 42.884
+  },
+  {
+   "w": "las",
+   "line": 9,
+   "start": 42.957,
+   "end": 43.03
+  },
+  {
+   "w": "reglas",
+   "line": 9,
+   "start": 43.103,
+   "end": 43.321
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 43.393,
+   "end": 43.43
+  },
+  {
+   "w": "su",
+   "line": 9,
+   "start": 43.466,
+   "end": 43.539
+  },
+  {
+   "w": "programa",
+   "line": 9,
+   "start": 43.612,
+   "end": 43.939
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 43.975,
+   "end": 44.048
+  },
+  {
+   "w": "recompensas.",
+   "line": 9,
+   "start": 44.121,
+   "end": 44.866
+  },
+  {
+   "w": "La",
+   "line": 10,
+   "start": 44.968,
+   "end": 45.041
+  },
+  {
+   "w": "lección:",
+   "line": 10,
+   "start": 45.077,
+   "end": 45.653
+  },
+  {
+   "w": "da",
+   "line": 10,
+   "start": 45.726,
+   "end": 45.798
+  },
+  {
+   "w": "igual",
+   "line": 10,
+   "start": 45.871,
+   "end": 46.162
+  },
+  {
+   "w": "lo",
+   "line": 10,
+   "start": 46.198,
+   "end": 46.235
+  },
+  {
+   "w": "blindada",
+   "line": 10,
+   "start": 46.308,
+   "end": 46.671
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 46.744,
+   "end": 46.817
+  },
+  {
+   "w": "esté",
+   "line": 10,
+   "start": 46.889,
+   "end": 47.035
+  },
+  {
+   "w": "tu",
+   "line": 10,
+   "start": 47.108,
+   "end": 47.18
+  },
+  {
+   "w": "puerta",
+   "line": 10,
+   "start": 47.217,
+   "end": 47.544
+  },
+  {
+   "w": "si",
+   "line": 10,
+   "start": 47.689,
+   "end": 47.762
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 47.798,
+   "end": 47.835
+  },
+  {
+   "w": "vecino",
+   "line": 10,
+   "start": 47.908,
+   "end": 48.271
+  },
+  {
+   "w": "deja",
+   "line": 10,
+   "start": 48.344,
+   "end": 48.635
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 48.671,
+   "end": 48.708
+  },
+  {
+   "w": "suya",
+   "line": 10,
+   "start": 48.78,
+   "end": 49.071
+  },
+  {
+   "w": "abierta.",
+   "line": 10,
+   "start": 49.144,
+   "end": 49.63
+  },
+  {
+   "w": "¿Tú",
+   "line": 11,
+   "start": 49.672,
+   "end": 49.745
+  },
+  {
+   "w": "seguirías",
+   "line": 11,
+   "start": 49.817,
+   "end": 50.254
+  },
+  {
+   "w": "usando",
+   "line": 11,
+   "start": 50.326,
+   "end": 50.545
+  },
+  {
+   "w": "Claude?",
+   "line": 11,
+   "start": 50.617,
+   "end": 50.981
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 51.018,
+   "end": 51.345
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 51.418,
+   "end": 51.491
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 12,
+   "start": 51.563,
+   "end": 53.236
+  }
+ ]
+}

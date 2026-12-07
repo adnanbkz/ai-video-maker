@@ -2,7 +2,8 @@
 
 ## Qué se entrega con cada vídeo
 
-1. **MP4** (`_video.mp4` y `_video-calidad-maxima.mp4`).
+1. **MP4 a máxima calidad** (`_video-calidad-maxima.mp4`, el render final tal cual, sin recomprimir). Nada de
+   versiones de 22 MB, previews ni demos en la entrega (2026-12-04).
 2. **Miniatura** 1080×1920 PNG (`_miniatura.png`).
 3. **Descripción** (`_descripcion.md`): descripción de Instagram con hashtags + sección aparte `## Tags de YouTube`
    (una línea, separados por comas, sin `#` ni comillas, ~15–25 tags; nunca dentro de la descripción). Enlace al
@@ -11,26 +12,33 @@
    siempre la descripción en el chat").
 5. Decir en el mensaje qué imágenes se usaron y de dónde (no en el vídeo).
 
-## Dónde
+## Dónde: SOLO Google Drive (instrucción del proyecto, 2026-12-03 y 2026-12-04)
 
-- **Mac (instrucción del proyecto):** `~/Documents/noticiasde.ia.videos/AAAA-MM-DD_slug/` con el vídeo (nombre
-  descriptivo), la miniatura y la descripción dentro.
-- **Google Drive:** carpeta `VIDEOS`, mismo formato `AAAA-MM-DD_slug/`, siempre con la versión de calidad máxima.
-- **Proyecto:** `/mnt/project-files/entregas/AAAA-MM-DD_slug/` y adjunto en el chat. Cuando ya esté en el Mac y en
-  Drive, se pueden borrar los vídeos de aquí (la nube se llena).
-- **Si el Mac no está conectado, decirle claramente que NO está en el Mac todavía** y dejarlo apuntado como pendiente.
+> "Guarda todos los vídeos pesados en Google Drive, no lo hagas en el Mac."
+> "Pon los vídeos de máxima calidad solo, en el Drive."
+
+- **Google Drive**, carpeta `VIDEOS`, subcarpeta `AAAA-MM-DD_slug/` con el vídeo (nombre descriptivo), la miniatura y
+  la descripción (.md) dentro. **Solo el render a máxima calidad.**
+- **Nunca en el Mac.** Ni copia, ni carpeta `noticiasde.ia.videos` para vídeos nuevos.
+- **Proyecto/chat:** el vídeo también se puede adjuntar en el hilo para revisarlo; cuando ya está en Drive, se pueden
+  borrar de la nube los vídeos pesados (el espacio se llena).
+- Si no se puede subir a Drive (Mac apagado), **decir claramente que NO está en Drive todavía** y dejarlo apuntado.
 
 ## Cómo (técnico)
 
-- Mejor camino: subir a Drive para escritorio del Mac y copiar esa carpeta al Mac con `device_bash` (`cp` local, sin
-  límite de tamaño, calidad máxima).
-- `device_commit_files` admite ≤ 25 MB por archivo; más grande → partes de 20 MB y `cat` en el Mac.
-- El conector de Drive desde la nube solo sube archivos pequeños (~3 MB): sirve para miniatura y descripción, no para
-  vídeos.
-- Comprobar con el md5 del `mdat` (`tools/mdat_md5.py`): la carpeta del proyecto reescribe la caja C2PA de los mp4.
+- El conector de Google Drive desde la nube solo sube ~3 MB por llamada: vale para **miniatura y descripción**, no
+  para el vídeo.
+- El vídeo va por **Google Drive para escritorio del Mac** (el Mac solo hace de puente, el vídeo no se queda ahí):
+  1. Con el Mac conectado y acceso a `~/Library/CloudStorage`: `device_commit_files` en partes de ≤ 22 MB a
+     `~/Library/CloudStorage/.tmp_sync/` (fuera de la cuenta de Drive, no se sincroniza).
+  2. `cat` de las partes en `device_bash` hacia `.../GoogleDrive-<cuenta>/My Drive/VIDEOS/AAAA-MM-DD_slug/<nombre>.mp4`.
+  3. Comprobar que decodifica (ffmpeg) y el md5 del final del archivo o del `mdat` (`proyecto/tools/mdat_md5.py`): la
+     carpeta de proyecto de Claude reescribe la cabecera C2PA de los mp4, así que el md5 entero no coincide.
+  4. Borrar las partes con Desktop Commander (`rm` en `device_bash` está bloqueado).
+- Drive sincroniza solo.
 
 ## Nombres
 
-`AAAA-MM-DD_<tema>_<qué-es>.<ext>` en minúsculas con guiones: `_video.mp4`, `_video-calidad-maxima.mp4`,
+`AAAA-MM-DD_<tema>_<qué-es>.<ext>` en minúsculas con guiones: `_video-calidad-maxima.mp4`,
 `_miniatura.png`, `_descripcion.md`, `_guion.md`, `_texto-para-grabar.txt`, `_audio-para-aprobar-tu-voz.m4a`,
 `_fotogramas.png`. Nunca `video.mp4` o `descripcion.md` a secas.

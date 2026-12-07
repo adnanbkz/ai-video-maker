@@ -1,0 +1,581 @@
+{
+ "duration": 35.675624,
+ "words": [
+  {
+   "w": "¿Alguien",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "w": "está",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.54
+  },
+  {
+   "w": "espiando",
+   "line": 0,
+   "start": 0.54,
+   "end": 0.9
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.02
+  },
+  {
+   "w": "iPhone?",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.26
+  },
+  {
+   "w": "mira",
+   "line": 1,
+   "start": 1.84,
+   "end": 2.04
+  },
+  {
+   "w": "estos",
+   "line": 1,
+   "start": 2.04,
+   "end": 2.28
+  },
+  {
+   "w": "cuatro",
+   "line": 1,
+   "start": 2.28,
+   "end": 2.52
+  },
+  {
+   "w": "ajustes,",
+   "line": 1,
+   "start": 2.52,
+   "end": 3.08
+  },
+  {
+   "w": "Uno:",
+   "line": 1,
+   "start": 3.42,
+   "end": 3.68
+  },
+  {
+   "w": "Ajustes,",
+   "line": 1,
+   "start": 4.06,
+   "end": 4.4
+  },
+  {
+   "w": "General,",
+   "line": 1,
+   "start": 4.48,
+   "end": 4.74
+  },
+  {
+   "w": "VPN",
+   "line": 1,
+   "start": 5.02,
+   "end": 5.56
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.56,
+   "end": 6.2
+  },
+  {
+   "w": "gestión",
+   "line": 1,
+   "start": 6.2,
+   "end": 6.54
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 6.54,
+   "end": 6.64
+  },
+  {
+   "w": "dispositivos,",
+   "line": 1,
+   "start": 6.64,
+   "end": 7.26
+  },
+  {
+   "w": "si",
+   "line": 1,
+   "start": 7.58,
+   "end": 7.74
+  },
+  {
+   "w": "ves",
+   "line": 1,
+   "start": 7.74,
+   "end": 7.86
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 7.86,
+   "end": 8.0
+  },
+  {
+   "w": "perfil",
+   "line": 1,
+   "start": 8.0,
+   "end": 8.34
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 8.34,
+   "end": 8.5
+  },
+  {
+   "w": "tú",
+   "line": 1,
+   "start": 8.5,
+   "end": 8.64
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 8.64,
+   "end": 8.74
+  },
+  {
+   "w": "instalaste,",
+   "line": 1,
+   "start": 8.74,
+   "end": 9.28
+  },
+  {
+   "w": "mala",
+   "line": 1,
+   "start": 9.48,
+   "end": 9.62
+  },
+  {
+   "w": "señal,",
+   "line": 1,
+   "start": 9.62,
+   "end": 10.0
+  },
+  {
+   "w": "Dos:",
+   "line": 1,
+   "start": 10.7,
+   "end": 11.04
+  },
+  {
+   "w": "Tiempo",
+   "line": 1,
+   "start": 11.6,
+   "end": 11.82
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 11.82,
+   "end": 11.98
+  },
+  {
+   "w": "uso,",
+   "line": 1,
+   "start": 11.98,
+   "end": 12.2
+  },
+  {
+   "w": "Restricciones",
+   "line": 1,
+   "start": 12.78,
+   "end": 13.36
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 13.36,
+   "end": 13.54
+  },
+  {
+   "w": "contenido",
+   "line": 1,
+   "start": 13.54,
+   "end": 13.98
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 13.98,
+   "end": 14.34
+  },
+  {
+   "w": "privacidad,",
+   "line": 1,
+   "start": 14.34,
+   "end": 14.94
+  },
+  {
+   "w": "Si",
+   "line": 1,
+   "start": 15.4,
+   "end": 15.54
+  },
+  {
+   "w": "está",
+   "line": 1,
+   "start": 15.54,
+   "end": 15.72
+  },
+  {
+   "w": "activado",
+   "line": 1,
+   "start": 15.72,
+   "end": 16.14
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 16.14,
+   "end": 16.28
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 16.28,
+   "end": 16.38
+  },
+  {
+   "w": "fuiste",
+   "line": 1,
+   "start": 16.38,
+   "end": 16.64
+  },
+  {
+   "w": "tú,",
+   "line": 1,
+   "start": 16.64,
+   "end": 16.86
+  },
+  {
+   "w": "alguien",
+   "line": 1,
+   "start": 17.26,
+   "end": 17.5
+  },
+  {
+   "w": "ha",
+   "line": 1,
+   "start": 17.5,
+   "end": 17.66
+  },
+  {
+   "w": "tocado",
+   "line": 1,
+   "start": 17.66,
+   "end": 17.92
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 17.92,
+   "end": 18.1
+  },
+  {
+   "w": "móvil,",
+   "line": 1,
+   "start": 18.1,
+   "end": 18.38
+  },
+  {
+   "w": "Tres:",
+   "line": 1,
+   "start": 18.76,
+   "end": 19.1
+  },
+  {
+   "w": "Teléfono,",
+   "line": 1,
+   "start": 19.64,
+   "end": 19.9
+  },
+  {
+   "w": "Desvío",
+   "line": 1,
+   "start": 20.18,
+   "end": 20.46
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 20.46,
+   "end": 20.6
+  },
+  {
+   "w": "llamadas,",
+   "line": 1,
+   "start": 20.6,
+   "end": 21.06
+  },
+  {
+   "w": "Tiene",
+   "line": 1,
+   "start": 21.48,
+   "end": 21.78
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 21.78,
+   "end": 21.9
+  },
+  {
+   "w": "estar",
+   "line": 1,
+   "start": 21.9,
+   "end": 22.06
+  },
+  {
+   "w": "apagado",
+   "line": 1,
+   "start": 22.06,
+   "end": 22.52
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "start": 22.52,
+   "end": 22.8
+  },
+  {
+   "w": "tus",
+   "line": 1,
+   "start": 22.8,
+   "end": 22.94
+  },
+  {
+   "w": "llamadas",
+   "line": 1,
+   "start": 22.94,
+   "end": 23.28
+  },
+  {
+   "w": "acaban",
+   "line": 1,
+   "start": 23.28,
+   "end": 23.7
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 23.7,
+   "end": 23.78
+  },
+  {
+   "w": "otro",
+   "line": 1,
+   "start": 23.78,
+   "end": 23.94
+  },
+  {
+   "w": "número,",
+   "line": 1,
+   "start": 23.94,
+   "end": 24.22
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 24.46,
+   "end": 24.82
+  },
+  {
+   "w": "cuatro:",
+   "line": 1,
+   "start": 24.82,
+   "end": 25.06
+  },
+  {
+   "w": "Privacidad",
+   "line": 1,
+   "start": 25.8,
+   "end": 26.18
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 26.18,
+   "end": 26.32
+  },
+  {
+   "w": "seguridad,",
+   "line": 1,
+   "start": 26.32,
+   "end": 26.7
+  },
+  {
+   "w": "Informe",
+   "line": 1,
+   "start": 27.22,
+   "end": 27.62
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 27.62,
+   "end": 27.7
+  },
+  {
+   "w": "privacidad",
+   "line": 1,
+   "start": 27.7,
+   "end": 28.22
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 28.22,
+   "end": 28.38
+  },
+  {
+   "w": "apps,",
+   "line": 1,
+   "start": 28.38,
+   "end": 28.56
+  },
+  {
+   "w": "Ahí",
+   "line": 1,
+   "start": 29.06,
+   "end": 29.2
+  },
+  {
+   "w": "ves",
+   "line": 1,
+   "start": 29.2,
+   "end": 29.38
+  },
+  {
+   "w": "qué",
+   "line": 1,
+   "start": 29.38,
+   "end": 29.56
+  },
+  {
+   "w": "app",
+   "line": 1,
+   "start": 29.56,
+   "end": 29.72
+  },
+  {
+   "w": "ha",
+   "line": 1,
+   "start": 29.72,
+   "end": 29.84
+  },
+  {
+   "w": "usado",
+   "line": 1,
+   "start": 29.84,
+   "end": 30.22
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 30.22,
+   "end": 30.36
+  },
+  {
+   "w": "micro,",
+   "line": 1,
+   "start": 30.36,
+   "end": 30.6
+  },
+  {
+   "w": "tus",
+   "line": 1,
+   "start": 30.84,
+   "end": 30.92
+  },
+  {
+   "w": "fotos",
+   "line": 1,
+   "start": 30.92,
+   "end": 31.24
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "start": 31.24,
+   "end": 31.66
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 31.66,
+   "end": 31.8
+  },
+  {
+   "w": "ubicación,",
+   "line": 1,
+   "start": 31.8,
+   "end": 32.32
+  },
+  {
+   "w": "guárdalo",
+   "line": 1,
+   "start": 32.74,
+   "end": 33.2
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 33.2,
+   "end": 33.54
+  },
+  {
+   "w": "sígueme",
+   "line": 1,
+   "start": 33.54,
+   "end": 33.94
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 33.89,
+   "end": 33.94
+  },
+  {
+   "w": "noticias",
+   "line": 1,
+   "start": 33.94,
+   "end": 34.46
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 34.46,
+   "end": 34.66
+  },
+  {
+   "w": "punto",
+   "line": 1,
+   "start": 34.66,
+   "end": 34.88
+  },
+  {
+   "w": "IA",
+   "line": 1,
+   "start": 34.88,
+   "end": 35.52
+  }
+ ]
+}

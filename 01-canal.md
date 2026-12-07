@@ -7,7 +7,8 @@
 
 - Público: gente de habla hispana (España) interesada en tecnología, no necesariamente experta. Todo tiene que
   entenderse sin saber de IA.
-- Tono: directo, cañero, segunda persona, presente, como un amigo que te cuenta algo bestia.
+- Tono: directo, segunda persona, presente, como un amigo que te cuenta algo que flipa. Ritmo tranquilo en pantalla
+  (2026-12-07).
 - Formato: 9:16, 1080×1920, 30 fps, 30–60 s normalmente (máximo 1:30).
 
 ## Redes
@@ -22,10 +23,10 @@
 
 ## Quién es Adnan (para la web y las bios)
 
-Desarrollador Full Stack (Java/Maven) que programa cobots de soldadura de Universal Robots (URScript, PLC,
-comunicación con la fuente de soldadura). Proyectos: MultiLayer, Touch Sensing, Matrix Replica, FinallyLoseWeight
+Enfoque (2026-12-03): **IoT + IA + Datos**. Programa cobots de Universal Robots (URScript, PLC). **Nunca mencionar
+soldadura.** Proyectos: MultiLayer, Touch Sensing, Matrix Replica, FinallyLoseWeight
 (React/.NET/Postgres/Azure PWA) y la "fábrica de reels". Meta 2027: ingeniería informática → Cloud Engineer
-(Azure/AWS) + IA. GitHub: github.com/adnanbkz.
+(Azure/AWS) + IA. GitHub: github.com/adnanbkz · LinkedIn adnan-boukhzar-576b28200 · X @adnanboukhzar · ORCID 0009-0005-8703-029X.
 
 ## Web y artículos
 

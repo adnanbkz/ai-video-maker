@@ -1,0 +1,573 @@
+{
+ "duration": 37.521,
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.222,
+   "who": "narrador"
+  },
+  {
+   "w": "Wi",
+   "start": 0.222,
+   "end": 0.407,
+   "who": "narrador"
+  },
+  {
+   "w": "-Fi",
+   "start": 0.407,
+   "end": 0.574,
+   "who": "narrador"
+  },
+  {
+   "w": "va",
+   "start": 0.574,
+   "end": 0.722,
+   "who": "narrador"
+  },
+  {
+   "w": "en",
+   "start": 0.722,
+   "end": 0.87,
+   "who": "narrador"
+  },
+  {
+   "w": "su",
+   "start": 0.87,
+   "end": 0.944,
+   "who": "narrador"
+  },
+  {
+   "w": "móvil,",
+   "start": 0.944,
+   "end": 1.407,
+   "who": "narrador"
+  },
+  {
+   "w": "en",
+   "start": 1.63,
+   "end": 1.759,
+   "who": "narrador"
+  },
+  {
+   "w": "su",
+   "start": 1.759,
+   "end": 1.944,
+   "who": "narrador"
+  },
+  {
+   "w": "portátil,",
+   "start": 1.944,
+   "end": 2.556,
+   "who": "narrador"
+  },
+  {
+   "w": "no.",
+   "start": 2.685,
+   "end": 2.907,
+   "who": "narrador"
+  },
+  {
+   "w": "Pone",
+   "start": 3.183,
+   "end": 3.498,
+   "who": "laura"
+  },
+  {
+   "w": "conectado",
+   "start": 3.498,
+   "end": 4.053,
+   "who": "laura"
+  },
+  {
+   "w": "pero",
+   "start": 4.053,
+   "end": 4.276,
+   "who": "laura"
+  },
+  {
+   "w": "sin",
+   "start": 4.276,
+   "end": 4.479,
+   "who": "laura"
+  },
+  {
+   "w": "internet",
+   "start": 4.479,
+   "end": 4.998,
+   "who": "laura"
+  },
+  {
+   "w": "Abre",
+   "start": 5.283,
+   "end": 5.412,
+   "who": "tu"
+  },
+  {
+   "w": "la",
+   "start": 5.412,
+   "end": 5.579,
+   "who": "tu"
+  },
+  {
+   "w": "terminal.",
+   "start": 5.579,
+   "end": 5.968,
+   "who": "tu"
+  },
+  {
+   "w": "¿Qué",
+   "start": 6.394,
+   "end": 6.69,
+   "who": "tu"
+  },
+  {
+   "w": "IP",
+   "start": 6.69,
+   "end": 7.042,
+   "who": "tu"
+  },
+  {
+   "w": "te",
+   "start": 7.042,
+   "end": 7.338,
+   "who": "tu"
+  },
+  {
+   "w": "sale?",
+   "start": 7.338,
+   "end": 7.56,
+   "who": "tu"
+  },
+  {
+   "w": "254.",
+   "start": 8.891,
+   "end": 10.243,
+   "who": "laura"
+  },
+  {
+   "w": "¿Eso",
+   "start": 10.428,
+   "end": 10.614,
+   "who": "laura"
+  },
+  {
+   "w": "es",
+   "start": 10.614,
+   "end": 10.817,
+   "who": "laura"
+  },
+  {
+   "w": "malo?",
+   "start": 10.817,
+   "end": 11.04,
+   "who": "laura"
+  },
+  {
+   "w": "¿Qué",
+   "start": 11.428,
+   "end": 11.595,
+   "who": "narrador"
+  },
+  {
+   "w": "harías",
+   "start": 11.595,
+   "end": 11.966,
+   "who": "narrador"
+  },
+  {
+   "w": "tú?",
+   "start": 11.966,
+   "end": 12.225,
+   "who": "narrador"
+  },
+  {
+   "w": "C.",
+   "start": 17.404,
+   "end": 17.886,
+   "who": "narrador"
+  },
+  {
+   "w": "Pedir",
+   "start": 18.293,
+   "end": 18.775,
+   "who": "narrador"
+  },
+  {
+   "w": "una",
+   "start": 18.775,
+   "end": 18.978,
+   "who": "narrador"
+  },
+  {
+   "w": "IP",
+   "start": 18.978,
+   "end": 19.293,
+   "who": "narrador"
+  },
+  {
+   "w": "nueva.",
+   "start": 19.293,
+   "end": 19.682,
+   "who": "narrador"
+  },
+  {
+   "w": "Esa",
+   "start": 20.062,
+   "end": 20.284,
+   "who": "narrador"
+  },
+  {
+   "w": "IP",
+   "start": 20.284,
+   "end": 20.525,
+   "who": "narrador"
+  },
+  {
+   "w": "se",
+   "start": 20.525,
+   "end": 20.71,
+   "who": "narrador"
+  },
+  {
+   "w": "la",
+   "start": 20.71,
+   "end": 20.784,
+   "who": "narrador"
+  },
+  {
+   "w": "ha",
+   "start": 20.784,
+   "end": 20.932,
+   "who": "narrador"
+  },
+  {
+   "w": "inventado",
+   "start": 20.932,
+   "end": 21.266,
+   "who": "narrador"
+  },
+  {
+   "w": "el",
+   "start": 21.266,
+   "end": 21.377,
+   "who": "narrador"
+  },
+  {
+   "w": "portátil.",
+   "start": 21.377,
+   "end": 21.858,
+   "who": "narrador"
+  },
+  {
+   "w": "El",
+   "start": 22.173,
+   "end": 22.395,
+   "who": "narrador"
+  },
+  {
+   "w": "router",
+   "start": 22.395,
+   "end": 22.636,
+   "who": "narrador"
+  },
+  {
+   "w": "nunca",
+   "start": 22.636,
+   "end": 23.006,
+   "who": "narrador"
+  },
+  {
+   "w": "le",
+   "start": 23.006,
+   "end": 23.247,
+   "who": "narrador"
+  },
+  {
+   "w": "contestó.",
+   "start": 23.247,
+   "end": 23.691,
+   "who": "narrador"
+  },
+  {
+   "w": "Con",
+   "start": 24.053,
+   "end": 24.349,
+   "who": "narrador"
+  },
+  {
+   "w": "ipconfig",
+   "start": 24.349,
+   "end": 24.941,
+   "who": "narrador"
+  },
+  {
+   "w": "barra",
+   "start": 24.941,
+   "end": 25.293,
+   "who": "narrador"
+  },
+  {
+   "w": "release",
+   "start": 25.293,
+   "end": 25.534,
+   "who": "narrador"
+  },
+  {
+   "w": "y",
+   "start": 25.534,
+   "end": 25.793,
+   "who": "narrador"
+  },
+  {
+   "w": "barra",
+   "start": 25.793,
+   "end": 26.071,
+   "who": "narrador"
+  },
+  {
+   "w": "renew,",
+   "start": 26.071,
+   "end": 26.349,
+   "who": "narrador"
+  },
+  {
+   "w": "pide",
+   "start": 26.682,
+   "end": 26.83,
+   "who": "narrador"
+  },
+  {
+   "w": "otra",
+   "start": 26.83,
+   "end": 27.071,
+   "who": "narrador"
+  },
+  {
+   "w": "y",
+   "start": 27.071,
+   "end": 27.33,
+   "who": "narrador"
+  },
+  {
+   "w": "vuelve",
+   "start": 27.33,
+   "end": 27.59,
+   "who": "narrador"
+  },
+  {
+   "w": "a",
+   "start": 27.59,
+   "end": 27.719,
+   "who": "narrador"
+  },
+  {
+   "w": "internet.",
+   "start": 27.719,
+   "end": 27.997,
+   "who": "narrador"
+  },
+  {
+   "w": "Y",
+   "start": 28.34,
+   "end": 28.488,
+   "who": "narrador"
+  },
+  {
+   "w": "sin",
+   "start": 28.488,
+   "end": 28.654,
+   "who": "narrador"
+  },
+  {
+   "w": "reiniciar",
+   "start": 28.654,
+   "end": 29.136,
+   "who": "narrador"
+  },
+  {
+   "w": "el",
+   "start": 29.136,
+   "end": 29.266,
+   "who": "narrador"
+  },
+  {
+   "w": "router,",
+   "start": 29.266,
+   "end": 29.506,
+   "who": "narrador"
+  },
+  {
+   "w": "el",
+   "start": 29.914,
+   "end": 30.062,
+   "who": "narrador"
+  },
+  {
+   "w": "móvil",
+   "start": 30.062,
+   "end": 30.432,
+   "who": "narrador"
+  },
+  {
+   "w": "ya",
+   "start": 30.432,
+   "end": 30.599,
+   "who": "narrador"
+  },
+  {
+   "w": "te",
+   "start": 30.599,
+   "end": 30.803,
+   "who": "narrador"
+  },
+  {
+   "w": "decía",
+   "start": 30.803,
+   "end": 30.969,
+   "who": "narrador"
+  },
+  {
+   "w": "que",
+   "start": 30.969,
+   "end": 31.154,
+   "who": "narrador"
+  },
+  {
+   "w": "la",
+   "start": 31.154,
+   "end": 31.321,
+   "who": "narrador"
+  },
+  {
+   "w": "red",
+   "start": 31.321,
+   "end": 31.469,
+   "who": "narrador"
+  },
+  {
+   "w": "iba",
+   "start": 31.469,
+   "end": 31.71,
+   "who": "narrador"
+  },
+  {
+   "w": "bien.",
+   "start": 31.71,
+   "end": 31.951,
+   "who": "narrador"
+  },
+  {
+   "w": "¿Tú",
+   "start": 32.403,
+   "end": 32.551,
+   "who": "narrador"
+  },
+  {
+   "w": "lo",
+   "start": 32.551,
+   "end": 32.717,
+   "who": "narrador"
+  },
+  {
+   "w": "habías",
+   "start": 32.717,
+   "end": 32.94,
+   "who": "narrador"
+  },
+  {
+   "w": "acertado?",
+   "start": 32.94,
+   "end": 33.366,
+   "who": "narrador"
+  },
+  {
+   "w": "Sígueme",
+   "start": 33.903,
+   "end": 34.421,
+   "who": "narrador"
+  },
+  {
+   "w": "en",
+   "start": 34.421,
+   "end": 34.643,
+   "who": "narrador"
+  },
+  {
+   "w": "noticias",
+   "start": 34.643,
+   "end": 34.903,
+   "who": "narrador"
+  },
+  {
+   "w": "de",
+   "start": 34.903,
+   "end": 35.051,
+   "who": "narrador"
+  },
+  {
+   "w": "punto",
+   "start": 35.051,
+   "end": 35.403,
+   "who": "narrador"
+  },
+  {
+   "w": "IA.",
+   "start": 35.403,
+   "end": 35.791,
+   "who": "narrador"
+  }
+ ],
+ "segs": [
+  {
+   "who": "narrador",
+   "from": 0.0,
+   "to": 2.963
+  },
+  {
+   "who": "laura",
+   "from": 3.183,
+   "to": 4.988
+  },
+  {
+   "who": "tu",
+   "from": 5.208,
+   "to": 7.616
+  },
+  {
+   "who": "laura",
+   "from": 7.836,
+   "to": 11.123
+  },
+  {
+   "who": "narrador",
+   "from": 11.373,
+   "to": 12.299
+  },
+  {
+   "who": "narrador",
+   "from": 17.349,
+   "to": 19.738
+  },
+  {
+   "who": "narrador",
+   "from": 19.988,
+   "to": 23.747
+  },
+  {
+   "who": "narrador",
+   "from": 23.997,
+   "to": 28.034
+  },
+  {
+   "who": "narrador",
+   "from": 28.284,
+   "to": 32.006
+  },
+  {
+   "who": "narrador",
+   "from": 32.356,
+   "to": 35.921
+  }
+ ]
+}

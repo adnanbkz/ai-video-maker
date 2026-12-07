@@ -1,0 +1,2369 @@
+{
+ "duration": 112.996281,
+ "words": [
+  {
+   "w": "¿Qué",
+   "line": 0,
+   "start": 0.05,
+   "end": 0.17
+  },
+  {
+   "w": "hay",
+   "line": 0,
+   "start": 0.17,
+   "end": 0.31
+  },
+  {
+   "w": "detrás",
+   "line": 0,
+   "start": 0.31,
+   "end": 0.59
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.59,
+   "end": 0.73
+  },
+  {
+   "w": "todo",
+   "line": 0,
+   "start": 0.73,
+   "end": 0.81
+  },
+  {
+   "w": "Internet?",
+   "line": 0,
+   "start": 0.81,
+   "end": 1.19
+  },
+  {
+   "w": "Cada",
+   "line": 1,
+   "start": 1.37,
+   "end": 1.59
+  },
+  {
+   "w": "vez",
+   "line": 1,
+   "start": 1.59,
+   "end": 1.73
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 1.73,
+   "end": 1.85
+  },
+  {
+   "w": "mandas",
+   "line": 1,
+   "start": 1.85,
+   "end": 2.03
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 2.03,
+   "end": 2.19
+  },
+  {
+   "w": "WhatsApp,",
+   "line": 1,
+   "start": 2.19,
+   "end": 2.43
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 2.55,
+   "end": 2.61
+  },
+  {
+   "w": "mensaje",
+   "line": 1,
+   "start": 2.61,
+   "end": 2.87
+  },
+  {
+   "w": "hace",
+   "line": 1,
+   "start": 2.87,
+   "end": 3.01
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 3.01,
+   "end": 3.15
+  },
+  {
+   "w": "viaje",
+   "line": 1,
+   "start": 3.15,
+   "end": 3.39
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 3.39,
+   "end": 3.61
+  },
+  {
+   "w": "casi",
+   "line": 1,
+   "start": 3.61,
+   "end": 3.83
+  },
+  {
+   "w": "nadie",
+   "line": 1,
+   "start": 3.83,
+   "end": 4.03
+  },
+  {
+   "w": "ve.",
+   "line": 1,
+   "start": 4.03,
+   "end": 4.17
+  },
+  {
+   "w": "Vamos",
+   "line": 2,
+   "start": 4.41,
+   "end": 4.61
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 4.61,
+   "end": 4.73
+  },
+  {
+   "w": "montarlo",
+   "line": 2,
+   "start": 4.73,
+   "end": 4.99
+  },
+  {
+   "w": "desde",
+   "line": 2,
+   "start": 4.99,
+   "end": 5.19
+  },
+  {
+   "w": "cero.",
+   "line": 2,
+   "start": 5.19,
+   "end": 5.55
+  },
+  {
+   "w": "Imagina",
+   "line": 3,
+   "start": 5.77,
+   "end": 6.13
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 6.13,
+   "end": 6.31
+  },
+  {
+   "w": "creas",
+   "line": 3,
+   "start": 6.31,
+   "end": 6.51
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 6.51,
+   "end": 6.65
+  },
+  {
+   "w": "app",
+   "line": 3,
+   "start": 6.65,
+   "end": 6.75
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 6.75,
+   "end": 6.97
+  },
+  {
+   "w": "mensajes.",
+   "line": 3,
+   "start": 6.97,
+   "end": 7.45
+  },
+  {
+   "w": "Mandas",
+   "line": 4,
+   "start": 7.69,
+   "end": 8.03
+  },
+  {
+   "w": "un,",
+   "line": 4,
+   "start": 8.03,
+   "end": 8.31
+  },
+  {
+   "w": "llego",
+   "line": 4,
+   "start": 8.43,
+   "end": 8.49
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 8.49,
+   "end": 8.59
+  },
+  {
+   "w": "5",
+   "line": 4,
+   "start": 8.59,
+   "end": 8.73
+  },
+  {
+   "w": "minutos.",
+   "line": 4,
+   "start": 8.73,
+   "end": 9.15
+  },
+  {
+   "w": "Ese",
+   "line": 5,
+   "start": 9.47,
+   "end": 9.63
+  },
+  {
+   "w": "mensaje",
+   "line": 5,
+   "start": 9.63,
+   "end": 10.01
+  },
+  {
+   "w": "tiene",
+   "line": 5,
+   "start": 10.01,
+   "end": 10.17
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 10.17,
+   "end": 10.29
+  },
+  {
+   "w": "llegar",
+   "line": 5,
+   "start": 10.29,
+   "end": 10.57
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 10.57,
+   "end": 10.75
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 10.75,
+   "end": 10.87
+  },
+  {
+   "w": "servidor.",
+   "line": 5,
+   "start": 10.87,
+   "end": 11.35
+  },
+  {
+   "w": "El",
+   "line": 6,
+   "start": 11.45,
+   "end": 11.57
+  },
+  {
+   "w": "servidor",
+   "line": 6,
+   "start": 11.57,
+   "end": 11.93
+  },
+  {
+   "w": "tiene",
+   "line": 6,
+   "start": 11.93,
+   "end": 12.09
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 12.09,
+   "end": 12.25
+  },
+  {
+   "w": "saber",
+   "line": 6,
+   "start": 12.25,
+   "end": 12.45
+  },
+  {
+   "w": "quién",
+   "line": 6,
+   "start": 12.45,
+   "end": 12.63
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 12.63,
+   "end": 12.81
+  },
+  {
+   "w": "manda,",
+   "line": 6,
+   "start": 12.81,
+   "end": 13.05
+  },
+  {
+   "w": "guardarlo,",
+   "line": 6,
+   "start": 13.19,
+   "end": 13.51
+  },
+  {
+   "w": "encontrar",
+   "line": 6,
+   "start": 13.71,
+   "end": 13.93
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 13.93,
+   "end": 14.11
+  },
+  {
+   "w": "quién",
+   "line": 6,
+   "start": 14.11,
+   "end": 14.23
+  },
+  {
+   "w": "va",
+   "line": 6,
+   "start": 14.23,
+   "end": 14.37
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 14.37,
+   "end": 14.55
+  },
+  {
+   "w": "entregárselo.",
+   "line": 6,
+   "start": 14.55,
+   "end": 15.09
+  },
+  {
+   "w": "Eso",
+   "line": 7,
+   "start": 15.17,
+   "end": 15.33
+  },
+  {
+   "w": "es",
+   "line": 7,
+   "start": 15.33,
+   "end": 15.47
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 15.47,
+   "end": 15.61
+  },
+  {
+   "w": "backend.",
+   "line": 7,
+   "start": 15.61,
+   "end": 15.83
+  },
+  {
+   "w": "1:",
+   "line": 8,
+   "start": 16.07,
+   "end": 16.33
+  },
+  {
+   "w": "El",
+   "line": 8,
+   "start": 16.51,
+   "end": 16.71
+  },
+  {
+   "w": "servidor,",
+   "line": 8,
+   "start": 16.71,
+   "end": 17.15
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 17.21,
+   "end": 17.41
+  },
+  {
+   "w": "backend,",
+   "line": 8,
+   "start": 17.41,
+   "end": 17.61
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 17.69,
+   "end": 17.81
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 17.81,
+   "end": 17.89
+  },
+  {
+   "w": "programa",
+   "line": 8,
+   "start": 17.89,
+   "end": 18.13
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 18.13,
+   "end": 18.35
+  },
+  {
+   "w": "corre",
+   "line": 8,
+   "start": 18.35,
+   "end": 18.53
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 18.53,
+   "end": 18.81
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 18.81,
+   "end": 18.95
+  },
+  {
+   "w": "ordenador,",
+   "line": 8,
+   "start": 18.95,
+   "end": 19.41
+  },
+  {
+   "w": "escrito",
+   "line": 8,
+   "start": 19.61,
+   "end": 19.79
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 19.79,
+   "end": 19.99
+  },
+  {
+   "w": "Java,",
+   "line": 8,
+   "start": 19.99,
+   "end": 20.21
+  },
+  {
+   "w": "Go,",
+   "line": 8,
+   "start": 20.43,
+   "end": 20.67
+  },
+  {
+   "w": "Python,",
+   "line": 8,
+   "start": 20.71,
+   "end": 21.15
+  },
+  {
+   "w": "JavaScript",
+   "line": 8,
+   "start": 21.37,
+   "end": 21.89
+  },
+  {
+   "w": "o",
+   "line": 8,
+   "start": 21.89,
+   "end": 22.03
+  },
+  {
+   "w": "más",
+   "line": 8,
+   "start": 22.03,
+   "end": 22.17
+  },
+  {
+   "w": "lenguajes.",
+   "line": 8,
+   "start": 22.17,
+   "end": 22.63
+  },
+  {
+   "w": "2:",
+   "line": 9,
+   "start": 22.91,
+   "end": 23.27
+  },
+  {
+   "w": "La",
+   "line": 9,
+   "start": 23.41,
+   "end": 23.61
+  },
+  {
+   "w": "API.",
+   "line": 9,
+   "start": 23.61,
+   "end": 23.81
+  },
+  {
+   "w": "Es",
+   "line": 10,
+   "start": 24.07,
+   "end": 24.21
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 24.21,
+   "end": 24.33
+  },
+  {
+   "w": "idioma",
+   "line": 10,
+   "start": 24.33,
+   "end": 24.63
+  },
+  {
+   "w": "con",
+   "line": 10,
+   "start": 24.63,
+   "end": 24.79
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 24.79,
+   "end": 24.91
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 24.91,
+   "end": 24.95
+  },
+  {
+   "w": "tu",
+   "line": 10,
+   "start": 24.95,
+   "end": 25.07
+  },
+  {
+   "w": "móvil",
+   "line": 10,
+   "start": 25.07,
+   "end": 25.39
+  },
+  {
+   "w": "habla",
+   "line": 10,
+   "start": 25.39,
+   "end": 25.57
+  },
+  {
+   "w": "con",
+   "line": 10,
+   "start": 25.57,
+   "end": 25.73
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 25.73,
+   "end": 25.85
+  },
+  {
+   "w": "servidor.",
+   "line": 10,
+   "start": 25.85,
+   "end": 26.15
+  },
+  {
+   "w": "Tu",
+   "line": 11,
+   "start": 26.15,
+   "end": 26.41
+  },
+  {
+   "w": "móvil",
+   "line": 11,
+   "start": 26.41,
+   "end": 26.71
+  },
+  {
+   "w": "manda",
+   "line": 11,
+   "start": 26.71,
+   "end": 26.93
+  },
+  {
+   "w": "una",
+   "line": 11,
+   "start": 26.93,
+   "end": 27.05
+  },
+  {
+   "w": "petición",
+   "line": 11,
+   "start": 27.05,
+   "end": 27.55
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 27.55,
+   "end": 27.73
+  },
+  {
+   "w": "mensajes",
+   "line": 11,
+   "start": 27.73,
+   "end": 28.15
+  },
+  {
+   "w": "con",
+   "line": 11,
+   "start": 28.15,
+   "end": 28.35
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 28.35,
+   "end": 28.49
+  },
+  {
+   "w": "destinatario",
+   "line": 11,
+   "start": 28.49,
+   "end": 28.91
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 28.91,
+   "end": 29.07
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 29.07,
+   "end": 29.15
+  },
+  {
+   "w": "texto.",
+   "line": 11,
+   "start": 29.15,
+   "end": 29.43
+  },
+  {
+   "w": "El",
+   "line": 12,
+   "start": 29.63,
+   "end": 29.81
+  },
+  {
+   "w": "backend",
+   "line": 12,
+   "start": 29.81,
+   "end": 30.05
+  },
+  {
+   "w": "comprueba",
+   "line": 12,
+   "start": 30.05,
+   "end": 30.49
+  },
+  {
+   "w": "quién",
+   "line": 12,
+   "start": 30.49,
+   "end": 30.73
+  },
+  {
+   "w": "eres",
+   "line": 12,
+   "start": 30.73,
+   "end": 30.97
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 30.97,
+   "end": 31.11
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 31.11,
+   "end": 31.33
+  },
+  {
+   "w": "procesa.",
+   "line": 12,
+   "start": 31.33,
+   "end": 31.87
+  },
+  {
+   "w": "3:",
+   "line": 13,
+   "start": 32.07,
+   "end": 32.15
+  },
+  {
+   "w": "La",
+   "line": 13,
+   "start": 32.23,
+   "end": 32.39
+  },
+  {
+   "w": "base",
+   "line": 13,
+   "start": 32.39,
+   "end": 32.49
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 32.49,
+   "end": 32.65
+  },
+  {
+   "w": "datos.",
+   "line": 13,
+   "start": 32.65,
+   "end": 32.89
+  },
+  {
+   "w": "PostgreSQL,",
+   "line": 14,
+   "start": 33.19,
+   "end": 33.59
+  },
+  {
+   "w": "MySQL,",
+   "line": 14,
+   "start": 33.83,
+   "end": 34.27
+  },
+  {
+   "w": "MongoDB,",
+   "line": 14,
+   "start": 34.49,
+   "end": 34.95
+  },
+  {
+   "w": "etc.",
+   "line": 14,
+   "start": 35.21,
+   "end": 35.49
+  },
+  {
+   "w": "Guardan",
+   "line": 15,
+   "start": 35.83,
+   "end": 36.03
+  },
+  {
+   "w": "usuarios,",
+   "line": 15,
+   "start": 36.03,
+   "end": 36.51
+  },
+  {
+   "w": "mensajes",
+   "line": 15,
+   "start": 36.71,
+   "end": 36.97
+  },
+  {
+   "w": "y",
+   "line": 15,
+   "start": 36.97,
+   "end": 37.11
+  },
+  {
+   "w": "chats",
+   "line": 15,
+   "start": 37.11,
+   "end": 37.33
+  },
+  {
+   "w": "para",
+   "line": 15,
+   "start": 37.33,
+   "end": 37.61
+  },
+  {
+   "w": "leerlos",
+   "line": 15,
+   "start": 37.61,
+   "end": 38.01
+  },
+  {
+   "w": "después.",
+   "line": 15,
+   "start": 38.01,
+   "end": 38.31
+  },
+  {
+   "w": "Pero",
+   "line": 16,
+   "start": 38.51,
+   "end": 38.65
+  },
+  {
+   "w": "aquí",
+   "line": 16,
+   "start": 38.65,
+   "end": 38.81
+  },
+  {
+   "w": "viene",
+   "line": 16,
+   "start": 38.81,
+   "end": 38.91
+  },
+  {
+   "w": "el",
+   "line": 16,
+   "start": 38.91,
+   "end": 39.03
+  },
+  {
+   "w": "problema.",
+   "line": 16,
+   "start": 39.03,
+   "end": 39.37
+  },
+  {
+   "w": "Millones",
+   "line": 17,
+   "start": 39.57,
+   "end": 39.87
+  },
+  {
+   "w": "de",
+   "line": 17,
+   "start": 39.87,
+   "end": 40.09
+  },
+  {
+   "w": "personas",
+   "line": 17,
+   "start": 40.09,
+   "end": 40.29
+  },
+  {
+   "w": "abriendo",
+   "line": 17,
+   "start": 40.29,
+   "end": 40.63
+  },
+  {
+   "w": "el",
+   "line": 17,
+   "start": 40.63,
+   "end": 40.71
+  },
+  {
+   "w": "mismo",
+   "line": 17,
+   "start": 40.71,
+   "end": 40.93
+  },
+  {
+   "w": "chat",
+   "line": 17,
+   "start": 40.93,
+   "end": 41.13
+  },
+  {
+   "w": "una",
+   "line": 17,
+   "start": 41.13,
+   "end": 41.31
+  },
+  {
+   "w": "y",
+   "line": 17,
+   "start": 41.31,
+   "end": 41.41
+  },
+  {
+   "w": "otra",
+   "line": 17,
+   "start": 41.41,
+   "end": 41.55
+  },
+  {
+   "w": "vez.",
+   "line": 17,
+   "start": 41.55,
+   "end": 41.71
+  },
+  {
+   "w": "La",
+   "line": 18,
+   "start": 41.85,
+   "end": 41.95
+  },
+  {
+   "w": "base",
+   "line": 18,
+   "start": 41.95,
+   "end": 42.15
+  },
+  {
+   "w": "de",
+   "line": 18,
+   "start": 42.15,
+   "end": 42.29
+  },
+  {
+   "w": "datos",
+   "line": 18,
+   "start": 42.29,
+   "end": 42.45
+  },
+  {
+   "w": "se",
+   "line": 18,
+   "start": 42.45,
+   "end": 42.69
+  },
+  {
+   "w": "ahoga.",
+   "line": 18,
+   "start": 42.69,
+   "end": 42.99
+  },
+  {
+   "w": "4:",
+   "line": 19,
+   "start": 43.21,
+   "end": 43.55
+  },
+  {
+   "w": "La",
+   "line": 19,
+   "start": 43.63,
+   "end": 43.79
+  },
+  {
+   "w": "caché.",
+   "line": 19,
+   "start": 43.79,
+   "end": 44.21
+  },
+  {
+   "w": "Redis",
+   "line": 20,
+   "start": 44.55,
+   "end": 44.75
+  },
+  {
+   "w": "guarda",
+   "line": 20,
+   "start": 44.75,
+   "end": 45.07
+  },
+  {
+   "w": "en memoria",
+   "line": 20,
+   "start": 45.07,
+   "end": 45.45
+  },
+  {
+   "w": "lo",
+   "line": 20,
+   "start": 45.45,
+   "end": 45.53
+  },
+  {
+   "w": "que",
+   "line": 20,
+   "start": 45.53,
+   "end": 45.61
+  },
+  {
+   "w": "más",
+   "line": 20,
+   "start": 45.61,
+   "end": 45.75
+  },
+  {
+   "w": "se",
+   "line": 20,
+   "start": 45.75,
+   "end": 45.87
+  },
+  {
+   "w": "usa",
+   "line": 20,
+   "start": 45.87,
+   "end": 46.11
+  },
+  {
+   "w": "y",
+   "line": 20,
+   "start": 46.11,
+   "end": 46.35
+  },
+  {
+   "w": "va",
+   "line": 20,
+   "start": 46.35,
+   "end": 46.49
+  },
+  {
+   "w": "muchísimo",
+   "line": 20,
+   "start": 46.49,
+   "end": 46.83
+  },
+  {
+   "w": "más",
+   "line": 20,
+   "start": 46.83,
+   "end": 47.01
+  },
+  {
+   "w": "rápido.",
+   "line": 20,
+   "start": 47.01,
+   "end": 47.31
+  },
+  {
+   "w": "El",
+   "line": 21,
+   "start": 47.53,
+   "end": 47.67
+  },
+  {
+   "w": "truco",
+   "line": 21,
+   "start": 47.67,
+   "end": 47.87
+  },
+  {
+   "w": "es",
+   "line": 21,
+   "start": 47.87,
+   "end": 47.95
+  },
+  {
+   "w": "que",
+   "line": 21,
+   "start": 47.95,
+   "end": 48.07
+  },
+  {
+   "w": "nadie",
+   "line": 21,
+   "start": 48.07,
+   "end": 48.23
+  },
+  {
+   "w": "vea",
+   "line": 21,
+   "start": 48.23,
+   "end": 48.47
+  },
+  {
+   "w": "datos",
+   "line": 21,
+   "start": 48.47,
+   "end": 48.67
+  },
+  {
+   "w": "viejos.",
+   "line": 21,
+   "start": 48.67,
+   "end": 49.03
+  },
+  {
+   "w": "5:",
+   "line": 22,
+   "start": 49.15,
+   "end": 49.55
+  },
+  {
+   "w": "WebSockets.",
+   "line": 22,
+   "start": 49.99,
+   "end": 50.39
+  },
+  {
+   "w": "Una",
+   "line": 23,
+   "start": 50.51,
+   "end": 50.65
+  },
+  {
+   "w": "conexión",
+   "line": 23,
+   "start": 50.65,
+   "end": 51.01
+  },
+  {
+   "w": "que",
+   "line": 23,
+   "start": 51.01,
+   "end": 51.17
+  },
+  {
+   "w": "se",
+   "line": 23,
+   "start": 51.17,
+   "end": 51.27
+  },
+  {
+   "w": "queda",
+   "line": 23,
+   "start": 51.27,
+   "end": 51.39
+  },
+  {
+   "w": "abierta",
+   "line": 23,
+   "start": 51.39,
+   "end": 51.81
+  },
+  {
+   "w": "para",
+   "line": 23,
+   "start": 51.81,
+   "end": 52.03
+  },
+  {
+   "w": "que",
+   "line": 23,
+   "start": 52.03,
+   "end": 52.13
+  },
+  {
+   "w": "los",
+   "line": 23,
+   "start": 52.13,
+   "end": 52.31
+  },
+  {
+   "w": "mensajes",
+   "line": 23,
+   "start": 52.31,
+   "end": 52.61
+  },
+  {
+   "w": "lleguen",
+   "line": 23,
+   "start": 52.61,
+   "end": 52.83
+  },
+  {
+   "w": "al",
+   "line": 23,
+   "start": 52.83,
+   "end": 53.01
+  },
+  {
+   "w": "instante,",
+   "line": 23,
+   "start": 53.01,
+   "end": 53.35
+  },
+  {
+   "w": "en",
+   "line": 23,
+   "start": 53.47,
+   "end": 53.65
+  },
+  {
+   "w": "los",
+   "line": 23,
+   "start": 53.65,
+   "end": 53.77
+  },
+  {
+   "w": "dos",
+   "line": 23,
+   "start": 53.77,
+   "end": 53.85
+  },
+  {
+   "w": "sentidos.",
+   "line": 23,
+   "start": 53.85,
+   "end": 54.29
+  },
+  {
+   "w": "¿Y",
+   "line": 24,
+   "start": 54.37,
+   "end": 54.55
+  },
+  {
+   "w": "si",
+   "line": 24,
+   "start": 54.55,
+   "end": 54.69
+  },
+  {
+   "w": "tu",
+   "line": 24,
+   "start": 54.69,
+   "end": 54.81
+  },
+  {
+   "w": "amigo",
+   "line": 24,
+   "start": 54.81,
+   "end": 55.01
+  },
+  {
+   "w": "está",
+   "line": 24,
+   "start": 55.01,
+   "end": 55.19
+  },
+  {
+   "w": "desconectado?",
+   "line": 24,
+   "start": 55.19,
+   "end": 55.73
+  },
+  {
+   "w": "Pues",
+   "line": 25,
+   "start": 55.73,
+   "end": 56.17
+  },
+  {
+   "w": "bueno,",
+   "line": 25,
+   "start": 56.17,
+   "end": 56.37
+  },
+  {
+   "w": "hay",
+   "line": 25,
+   "start": 56.45,
+   "end": 56.53
+  },
+  {
+   "w": "que",
+   "line": 25,
+   "start": 56.53,
+   "end": 56.63
+  },
+  {
+   "w": "mandarle",
+   "line": 25,
+   "start": 56.63,
+   "end": 56.85
+  },
+  {
+   "w": "una",
+   "line": 25,
+   "start": 56.85,
+   "end": 56.97
+  },
+  {
+   "w": "notificación.",
+   "line": 25,
+   "start": 56.97,
+   "end": 57.55
+  },
+  {
+   "w": "Pero",
+   "line": 26,
+   "start": 57.75,
+   "end": 57.87
+  },
+  {
+   "w": "tú",
+   "line": 26,
+   "start": 57.87,
+   "end": 58.17
+  },
+  {
+   "w": "no",
+   "line": 26,
+   "start": 58.17,
+   "end": 58.45
+  },
+  {
+   "w": "puedes",
+   "line": 26,
+   "start": 58.45,
+   "end": 58.63
+  },
+  {
+   "w": "quedarte",
+   "line": 26,
+   "start": 58.63,
+   "end": 58.95
+  },
+  {
+   "w": "esperando.",
+   "line": 26,
+   "start": 58.95,
+   "end": 59.41
+  },
+  {
+   "w": "6:",
+   "line": 27,
+   "start": 60.05,
+   "end": 60.25
+  },
+  {
+   "w": "La",
+   "line": 27,
+   "start": 60.57,
+   "end": 60.77
+  },
+  {
+   "w": "cola",
+   "line": 27,
+   "start": 60.77,
+   "end": 60.87
+  },
+  {
+   "w": "de",
+   "line": 27,
+   "start": 60.87,
+   "end": 61.07
+  },
+  {
+   "w": "mensajes.",
+   "line": 27,
+   "start": 61.07,
+   "end": 61.53
+  },
+  {
+   "w": "RabbitMQ",
+   "line": 28,
+   "start": 61.99,
+   "end": 62.39
+  },
+  {
+   "w": "o",
+   "line": 28,
+   "start": 62.39,
+   "end": 62.69
+  },
+  {
+   "w": "Kafka",
+   "line": 28,
+   "start": 62.69,
+   "end": 62.97
+  },
+  {
+   "w": "le",
+   "line": 28,
+   "start": 62.97,
+   "end": 63.17
+  },
+  {
+   "w": "pasan",
+   "line": 28,
+   "start": 63.17,
+   "end": 63.45
+  },
+  {
+   "w": "ese",
+   "line": 28,
+   "start": 63.45,
+   "end": 63.55
+  },
+  {
+   "w": "trabajo",
+   "line": 28,
+   "start": 63.55,
+   "end": 63.81
+  },
+  {
+   "w": "un",
+   "line": 28,
+   "start": 63.81,
+   "end": 63.97
+  },
+  {
+   "w": "proceso",
+   "line": 28,
+   "start": 63.97,
+   "end": 64.17
+  },
+  {
+   "w": "que",
+   "line": 28,
+   "start": 64.17,
+   "end": 64.31
+  },
+  {
+   "w": "lo",
+   "line": 28,
+   "start": 64.31,
+   "end": 64.39
+  },
+  {
+   "w": "hace",
+   "line": 28,
+   "start": 64.39,
+   "end": 64.49
+  },
+  {
+   "w": "por",
+   "line": 28,
+   "start": 64.49,
+   "end": 64.67
+  },
+  {
+   "w": "detrás.",
+   "line": 28,
+   "start": 64.67,
+   "end": 65.05
+  },
+  {
+   "w": "7:",
+   "line": 29,
+   "start": 65.19,
+   "end": 65.59
+  },
+  {
+   "w": "Tu",
+   "line": 29,
+   "start": 65.71,
+   "end": 65.85
+  },
+  {
+   "w": "app",
+   "line": 29,
+   "start": 65.85,
+   "end": 65.97
+  },
+  {
+   "w": "crece",
+   "line": 29,
+   "start": 65.97,
+   "end": 66.31
+  },
+  {
+   "w": "y",
+   "line": 29,
+   "start": 66.31,
+   "end": 66.47
+  },
+  {
+   "w": "un",
+   "line": 29,
+   "start": 66.47,
+   "end": 66.61
+  },
+  {
+   "w": "servidor",
+   "line": 29,
+   "start": 66.61,
+   "end": 66.99
+  },
+  {
+   "w": "no",
+   "line": 29,
+   "start": 66.99,
+   "end": 67.13
+  },
+  {
+   "w": "da",
+   "line": 29,
+   "start": 67.13,
+   "end": 67.27
+  },
+  {
+   "w": "abasto.",
+   "line": 29,
+   "start": 67.27,
+   "end": 67.65
+  },
+  {
+   "w": "Pones",
+   "line": 30,
+   "start": 67.79,
+   "end": 67.93
+  },
+  {
+   "w": "varios",
+   "line": 30,
+   "start": 67.93,
+   "end": 68.25
+  },
+  {
+   "w": "y",
+   "line": 30,
+   "start": 68.25,
+   "end": 68.39
+  },
+  {
+   "w": "un",
+   "line": 30,
+   "start": 68.39,
+   "end": 68.49
+  },
+  {
+   "w": "balanceador",
+   "line": 30,
+   "start": 68.49,
+   "end": 69.01
+  },
+  {
+   "w": "de",
+   "line": 30,
+   "start": 69.01,
+   "end": 69.19
+  },
+  {
+   "w": "carga",
+   "line": 30,
+   "start": 69.19,
+   "end": 69.37
+  },
+  {
+   "w": "reparte",
+   "line": 30,
+   "start": 69.37,
+   "end": 69.75
+  },
+  {
+   "w": "el",
+   "line": 30,
+   "start": 69.75,
+   "end": 69.89
+  },
+  {
+   "w": "tráfico",
+   "line": 30,
+   "start": 69.89,
+   "end": 70.13
+  },
+  {
+   "w": "entre",
+   "line": 30,
+   "start": 70.13,
+   "end": 70.31
+  },
+  {
+   "w": "ellos.",
+   "line": 30,
+   "start": 70.31,
+   "end": 70.61
+  },
+  {
+   "w": "8:",
+   "line": 31,
+   "start": 70.81,
+   "end": 71.21
+  },
+  {
+   "w": "Contenedores.",
+   "line": 31,
+   "start": 71.57,
+   "end": 71.97
+  },
+  {
+   "w": "Docker",
+   "line": 32,
+   "start": 72.35,
+   "end": 72.59
+  },
+  {
+   "w": "empaqueta",
+   "line": 32,
+   "start": 72.59,
+   "end": 72.97
+  },
+  {
+   "w": "el",
+   "line": 32,
+   "start": 72.97,
+   "end": 73.09
+  },
+  {
+   "w": "paquete",
+   "line": 32,
+   "start": 73.09,
+   "end": 73.37
+  },
+  {
+   "w": "con",
+   "line": 32,
+   "start": 73.37,
+   "end": 73.55
+  },
+  {
+   "w": "todo",
+   "line": 32,
+   "start": 73.55,
+   "end": 73.65
+  },
+  {
+   "w": "lo",
+   "line": 32,
+   "start": 73.65,
+   "end": 73.73
+  },
+  {
+   "w": "que",
+   "line": 32,
+   "start": 73.73,
+   "end": 73.91
+  },
+  {
+   "w": "necesitas.",
+   "line": 32,
+   "start": 73.91,
+   "end": 74.29
+  },
+  {
+   "w": "Y",
+   "line": 33,
+   "start": 74.43,
+   "end": 74.57
+  },
+  {
+   "w": "Kubernetes",
+   "line": 33,
+   "start": 74.57,
+   "end": 74.99
+  },
+  {
+   "w": "la",
+   "line": 33,
+   "start": 74.99,
+   "end": 75.27
+  },
+  {
+   "w": "reparte",
+   "line": 33,
+   "start": 75.27,
+   "end": 75.53
+  },
+  {
+   "w": "entre",
+   "line": 33,
+   "start": 75.53,
+   "end": 75.75
+  },
+  {
+   "w": "muchas",
+   "line": 33,
+   "start": 75.75,
+   "end": 75.95
+  },
+  {
+   "w": "máquinas.",
+   "line": 33,
+   "start": 75.95,
+   "end": 76.37
+  },
+  {
+   "w": "9:",
+   "line": 34,
+   "start": 76.61,
+   "end": 77.01
+  },
+  {
+   "w": "Arquitectura.",
+   "line": 34,
+   "start": 77.35,
+   "end": 77.75
+  },
+  {
+   "w": "Al",
+   "line": 35,
+   "start": 77.95,
+   "end": 78.13
+  },
+  {
+   "w": "principio",
+   "line": 35,
+   "start": 78.13,
+   "end": 78.45
+  },
+  {
+   "w": "todo",
+   "line": 35,
+   "start": 78.45,
+   "end": 78.73
+  },
+  {
+   "w": "es",
+   "line": 35,
+   "start": 78.73,
+   "end": 78.85
+  },
+  {
+   "w": "solo",
+   "line": 35,
+   "start": 78.85,
+   "end": 79.03
+  },
+  {
+   "w": "una",
+   "line": 35,
+   "start": 79.03,
+   "end": 79.23
+  },
+  {
+   "w": "app,",
+   "line": 35,
+   "start": 79.23,
+   "end": 79.39
+  },
+  {
+   "w": "un",
+   "line": 35,
+   "start": 79.51,
+   "end": 79.65
+  },
+  {
+   "w": "monolito.",
+   "line": 35,
+   "start": 79.65,
+   "end": 80.09
+  },
+  {
+   "w": "Y",
+   "line": 36,
+   "start": 80.33,
+   "end": 80.43
+  },
+  {
+   "w": "no",
+   "line": 36,
+   "start": 80.43,
+   "end": 80.55
+  },
+  {
+   "w": "pasa",
+   "line": 36,
+   "start": 80.55,
+   "end": 80.67
+  },
+  {
+   "w": "nada.",
+   "line": 36,
+   "start": 80.67,
+   "end": 80.91
+  },
+  {
+   "w": "Si",
+   "line": 37,
+   "start": 80.91,
+   "end": 81.29
+  },
+  {
+   "w": "crece,",
+   "line": 37,
+   "start": 81.29,
+   "end": 81.69
+  },
+  {
+   "w": "la",
+   "line": 37,
+   "start": 81.79,
+   "end": 81.91
+  },
+  {
+   "w": "partes",
+   "line": 37,
+   "start": 81.91,
+   "end": 82.21
+  },
+  {
+   "w": "en",
+   "line": 37,
+   "start": 82.21,
+   "end": 82.31
+  },
+  {
+   "w": "microservicios,",
+   "line": 37,
+   "start": 82.31,
+   "end": 82.97
+  },
+  {
+   "w": "login,",
+   "line": 37,
+   "start": 83.25,
+   "end": 83.47
+  },
+  {
+   "w": "mensajes,",
+   "line": 37,
+   "start": 83.73,
+   "end": 83.97
+  },
+  {
+   "w": "notificaciones,",
+   "line": 37,
+   "start": 84.11,
+   "end": 84.75
+  },
+  {
+   "w": "pagos,",
+   "line": 37,
+   "start": 85.07,
+   "end": 85.55
+  },
+  {
+   "w": "etc.",
+   "line": 37,
+   "start": 85.67,
+   "end": 85.95
+  },
+  {
+   "w": "Pero",
+   "line": 38,
+   "start": 86.19,
+   "end": 86.31
+  },
+  {
+   "w": "cuidado,",
+   "line": 38,
+   "start": 86.31,
+   "end": 86.69
+  },
+  {
+   "w": "no",
+   "line": 38,
+   "start": 86.77,
+   "end": 86.91
+  },
+  {
+   "w": "son",
+   "line": 38,
+   "start": 86.91,
+   "end": 87.03
+  },
+  {
+   "w": "mejores",
+   "line": 38,
+   "start": 87.03,
+   "end": 87.29
+  },
+  {
+   "w": "por",
+   "line": 38,
+   "start": 87.29,
+   "end": 87.51
+  },
+  {
+   "w": "defecto.",
+   "line": 38,
+   "start": 87.51,
+   "end": 88.07
+  },
+  {
+   "w": "Añaden",
+   "line": 39,
+   "start": 88.13,
+   "end": 88.45
+  },
+  {
+   "w": "complejidad.",
+   "line": 39,
+   "start": 88.45,
+   "end": 89.11
+  },
+  {
+   "w": "10:",
+   "line": 40,
+   "start": 89.39,
+   "end": 89.61
+  },
+  {
+   "w": "Observabilidad.",
+   "line": 40,
+   "start": 90.33,
+   "end": 90.77
+  },
+  {
+   "w": "Prometheus",
+   "line": 41,
+   "start": 90.95,
+   "end": 91.31
+  },
+  {
+   "w": "y",
+   "line": 41,
+   "start": 91.31,
+   "end": 91.43
+  },
+  {
+   "w": "Grafana",
+   "line": 41,
+   "start": 91.43,
+   "end": 91.75
+  },
+  {
+   "w": "te",
+   "line": 41,
+   "start": 91.75,
+   "end": 91.95
+  },
+  {
+   "w": "enseñan",
+   "line": 41,
+   "start": 91.95,
+   "end": 92.13
+  },
+  {
+   "w": "qué",
+   "line": 41,
+   "start": 92.13,
+   "end": 92.25
+  },
+  {
+   "w": "pasa",
+   "line": 41,
+   "start": 92.25,
+   "end": 92.43
+  },
+  {
+   "w": "dentro.",
+   "line": 41,
+   "start": 92.43,
+   "end": 92.77
+  },
+  {
+   "w": "Métricas,",
+   "line": 42,
+   "start": 93.07,
+   "end": 93.51
+  },
+  {
+   "w": "logs",
+   "line": 42,
+   "start": 93.59,
+   "end": 93.83
+  },
+  {
+   "w": "y",
+   "line": 42,
+   "start": 93.83,
+   "end": 94.07
+  },
+  {
+   "w": "trazas.",
+   "line": 42,
+   "start": 94.07,
+   "end": 94.39
+  },
+  {
+   "w": "Así",
+   "line": 43,
+   "start": 94.55,
+   "end": 94.69
+  },
+  {
+   "w": "que",
+   "line": 43,
+   "start": 94.69,
+   "end": 94.77
+  },
+  {
+   "w": "la",
+   "line": 43,
+   "start": 94.77,
+   "end": 94.91
+  },
+  {
+   "w": "próxima",
+   "line": 43,
+   "start": 94.91,
+   "end": 95.13
+  },
+  {
+   "w": "vez",
+   "line": 43,
+   "start": 95.13,
+   "end": 95.31
+  },
+  {
+   "w": "que",
+   "line": 43,
+   "start": 95.31,
+   "end": 95.47
+  },
+  {
+   "w": "mandes",
+   "line": 43,
+   "start": 95.47,
+   "end": 95.63
+  },
+  {
+   "w": "un",
+   "line": 43,
+   "start": 95.63,
+   "end": 95.77
+  },
+  {
+   "w": "mensaje,",
+   "line": 43,
+   "start": 95.77,
+   "end": 96.29
+  },
+  {
+   "w": "piensa.",
+   "line": 43,
+   "start": 96.43,
+   "end": 96.81
+  },
+  {
+   "w": "API,",
+   "line": 44,
+   "start": 97.25,
+   "end": 97.25
+  },
+  {
+   "w": "base",
+   "line": 44,
+   "start": 97.49,
+   "end": 97.65
+  },
+  {
+   "w": "de",
+   "line": 44,
+   "start": 97.65,
+   "end": 97.81
+  },
+  {
+   "w": "datos,",
+   "line": 44,
+   "start": 97.81,
+   "end": 98.05
+  },
+  {
+   "w": "caché,",
+   "line": 44,
+   "start": 98.43,
+   "end": 98.71
+  },
+  {
+   "w": "WebSockets,",
+   "line": 44,
+   "start": 98.91,
+   "end": 99.47
+  },
+  {
+   "w": "colas,",
+   "line": 44,
+   "start": 99.77,
+   "end": 100.13
+  },
+  {
+   "w": "balanceador,",
+   "line": 44,
+   "start": 100.31,
+   "end": 100.85
+  },
+  {
+   "w": "Docker",
+   "line": 44,
+   "start": 101.13,
+   "end": 101.37
+  },
+  {
+   "w": "y",
+   "line": 44,
+   "start": 101.37,
+   "end": 101.67
+  },
+  {
+   "w": "monitorización.",
+   "line": 44,
+   "start": 101.67,
+   "end": 102.35
+  },
+  {
+   "w": "Todo",
+   "line": 45,
+   "start": 102.51,
+   "end": 102.83
+  },
+  {
+   "w": "en",
+   "line": 45,
+   "start": 102.83,
+   "end": 103.05
+  },
+  {
+   "w": "un",
+   "line": 45,
+   "start": 103.05,
+   "end": 103.25
+  },
+  {
+   "w": "abrir",
+   "line": 45,
+   "start": 103.25,
+   "end": 103.37
+  },
+  {
+   "w": "y",
+   "line": 45,
+   "start": 103.37,
+   "end": 103.51
+  },
+  {
+   "w": "cerrar",
+   "line": 45,
+   "start": 103.51,
+   "end": 103.73
+  },
+  {
+   "w": "de",
+   "line": 45,
+   "start": 103.73,
+   "end": 103.87
+  },
+  {
+   "w": "ojos.",
+   "line": 45,
+   "start": 103.87,
+   "end": 104.09
+  },
+  {
+   "w": "El",
+   "line": 46,
+   "start": 104.35,
+   "end": 104.51
+  },
+  {
+   "w": "backend",
+   "line": 46,
+   "start": 104.51,
+   "end": 104.75
+  },
+  {
+   "w": "no",
+   "line": 46,
+   "start": 104.75,
+   "end": 104.91
+  },
+  {
+   "w": "es",
+   "line": 46,
+   "start": 104.91,
+   "end": 105.01
+  },
+  {
+   "w": "solo",
+   "line": 46,
+   "start": 105.01,
+   "end": 105.17
+  },
+  {
+   "w": "escribir",
+   "line": 46,
+   "start": 105.17,
+   "end": 105.41
+  },
+  {
+   "w": "código.",
+   "line": 46,
+   "start": 105.41,
+   "end": 105.69
+  },
+  {
+   "w": "Es",
+   "line": 47,
+   "start": 105.87,
+   "end": 105.97
+  },
+  {
+   "w": "diseñar",
+   "line": 47,
+   "start": 105.97,
+   "end": 106.25
+  },
+  {
+   "w": "sistemas",
+   "line": 47,
+   "start": 106.25,
+   "end": 106.57
+  },
+  {
+   "w": "seguros",
+   "line": 47,
+   "start": 106.57,
+   "end": 106.93
+  },
+  {
+   "w": "fiables",
+   "line": 47,
+   "start": 106.93,
+   "end": 107.35
+  },
+  {
+   "w": "y",
+   "line": 47,
+   "start": 107.35,
+   "end": 107.53
+  },
+  {
+   "w": "rápidos",
+   "line": 47,
+   "start": 107.53,
+   "end": 107.85
+  },
+  {
+   "w": "para",
+   "line": 47,
+   "start": 107.85,
+   "end": 108.05
+  },
+  {
+   "w": "millones",
+   "line": 47,
+   "start": 108.05,
+   "end": 108.21
+  },
+  {
+   "w": "de",
+   "line": 47,
+   "start": 108.21,
+   "end": 108.49
+  },
+  {
+   "w": "personas.",
+   "line": 47,
+   "start": 108.49,
+   "end": 108.73
+  },
+  {
+   "w": "¿En",
+   "line": 48,
+   "start": 108.87,
+   "end": 109.03
+  },
+  {
+   "w": "qué",
+   "line": 48,
+   "start": 109.03,
+   "end": 109.19
+  },
+  {
+   "w": "parada",
+   "line": 48,
+   "start": 109.19,
+   "end": 109.45
+  },
+  {
+   "w": "de",
+   "line": 48,
+   "start": 109.45,
+   "end": 109.51
+  },
+  {
+   "w": "las",
+   "line": 48,
+   "start": 109.51,
+   "end": 109.63
+  },
+  {
+   "w": "10",
+   "line": 48,
+   "start": 109.63,
+   "end": 109.77
+  },
+  {
+   "w": "estás",
+   "line": 48,
+   "start": 109.77,
+   "end": 109.97
+  },
+  {
+   "w": "tú?",
+   "line": 48,
+   "start": 109.97,
+   "end": 110.19
+  },
+  {
+   "w": "Te leo",
+   "line": 49,
+   "start": 110.19,
+   "end": 110.49
+  },
+  {
+   "w": "en",
+   "line": 49,
+   "start": 110.49,
+   "end": 110.65
+  },
+  {
+   "w": "comentarios.",
+   "line": 49,
+   "start": 110.65,
+   "end": 111.25
+  },
+  {
+   "w": "Sígueme",
+   "line": 50,
+   "start": 111.51,
+   "end": 111.85
+  },
+  {
+   "w": "en",
+   "line": 50,
+   "start": 111.85,
+   "end": 112.05
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 50,
+   "start": 112.05,
+   "end": 112.67
+  }
+ ]
+}

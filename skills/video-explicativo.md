@@ -5,6 +5,10 @@ description: Hacer un reel explicativo de noticiasde.ia (IA, software, cibersegu
 
 # video-explicativo: reels de noticiasde.ia con todas las reglas
 
+> **Desde 2026-12-04 los guiones los escribe Claude Haiku 5.5** (subagente con model `haiku`) siguiendo esta skill y
+> el pase humanize. Prohibido "y es gratis" (2026-12-05) y "aquí viene lo bestia" / "lo más curioso" (2026-12-03).
+> Reel de referencia = solo fuente: guion 100 % original.
+
 Proyecto: `/mnt/project-files/noticiasde-ia/` (copiar a `~/noticiasde-ia`, sin node_modules, y `npm install`; al
 terminar volver a copiar código, guiones, tools y mix). **Leer `CLAUDE.md` entero antes de nada**: si algo de esta skill
 choca con el CLAUDE.md o con lo que Adnan diga en el chat, manda lo más reciente. Todo en español y en 2ª persona.
@@ -20,7 +24,7 @@ choca con el CLAUDE.md o con lo que Adnan diga en el chat, manda lo más recient
 5. Transcribir con faster-whisper local → `from_transcript.py` → `envelope.py`.
 6. Mezcla con SFX del banco (`tools/mix_plantilla.py` → `tools/mix_<tema>.py`).
 7. Montaje Remotion anclado a palabras → mosaico de revisión → corregir → render final.
-8. Entrega (Mac + Drive + proyecto) con descripción y tags pegados en el chat.
+8. Entrega SOLO en Drive (máxima calidad) con descripción y tags pegados en el chat.
 9. Publicación solo con confirmación explícita (ver §9).
 
 ## 1. Elegir el formato
@@ -42,8 +46,8 @@ choca con el CLAUDE.md o con lo que Adnan diga en el chat, manda lo más recient
 - Duración ideal **30–40 s** (máximo 1:30). ~3,5 palabras/s → 35 s ≈ 120–135 palabras.
 - **Gancho ≤ 12 palabras y < 3 s**, lo más bestia primero, sin "¿sabías que…?", sin saludo, sin contexto, sin pausas
   dramáticas. Ideal: objeto físico/imaginable + marca grande + premio o shock ("NVIDIA ha metido una IA en un
-  pendrive. Y es gratis.").
-- Frases de 3–10 palabras, presente, 2ª persona, verbos fuertes. Un re-gancho cada ~7 s ("pero aquí viene lo bestia",
+  pendrive.") [nunca "y es gratis"].
+- Frases de 3–10 palabras, presente, 2ª persona, verbos fuertes. Un re-gancho cada ~7 s (nunca "aquí viene lo bestia" ni "lo más curioso";
   una cifra nueva, un giro de identidad). Beneficios que tocan al espectador (gratis, privado, sin internet, ahorro).
 - Si se puede, la respuesta es **algo que puede hacer hoy** (tutorial de 3 pasos imperativos: descargas / buscas /
   pulsas) o una consecuencia práctica clara.
@@ -81,8 +85,8 @@ choca con el CLAUDE.md o con lo que Adnan diga en el chat, manda lo más recient
 - **MATERIAL REAL PRIMERO**: capturas y grabaciones de webs reales (Playwright o su Mac/navegador), vídeos y animaciones
   reales, fotos reales (Wikimedia), logos PNG transparentes de calidad. Nada de generar ilustraciones propias si existe
   lo real. Cada dato con su prueba en pantalla: zoom al sitio exacto + recuadro de color en la palabra.
-- **Ritmo**: corte duro cada ~2 s (1,5–2 s), algo se mueve cada ≤ 1 s, primer cambio antes de 1,5 s, nada quieto más
-  de 2 s, sacudida/zoom en cada cifra y golpe, 3–4 sellos máximo por reel.
+- **Ritmo TRANQUILO** (2026-12-07, sustituye al "corte cada ~2 s"): cada elemento se queda hasta poder leerlo, como
+  el reel del Flipper One; rápido solo si Adnan lo pide. Zoom/resaltado en cada cifra, 2–3 sellos máximo por reel.
 - Fondo nunca negro plano: degradado de color con profundidad, grano y capas desenfocadas, **cambia de color en cada
   bloque** (el re-gancho en rojo/alerta).
 - **Poca letra**: subtítulos TikTok de 1–3 palabras, Montserrat 900 blanco con borde negro, palabras clave en
@@ -108,18 +112,16 @@ choca con el CLAUDE.md o con lo que Adnan diga en el chat, manda lo más recient
   `--gl=angle`).
 
 ## 8. Entrega
-- Carpeta `AAAA-MM-DD_<tema>/` con `_video.mp4`, `_video-calidad-maxima.mp4`, `_miniatura.png`, `_descripcion.md`
-  (nombres descriptivos, nunca `video.mp4` a secas), en:
-  - **Mac**: `~/Documents/noticiasde.ia.videos/AAAA-MM-DD_<tema>/`.
-  - **Google Drive** carpeta VIDEOS (vía Drive para escritorio del Mac), comprobar md5 del `mdat`.
-  - Proyecto: `/mnt/project-files/entregas/AAAA-MM-DD_<tema>/` (borrar vídeos de aquí cuando estén en Mac y Drive).
-  - Si el Mac está desconectado, decirlo claramente: NO está en el Mac todavía.
+- **SOLO Google Drive** (2026-12-03/04), carpeta VIDEOS/`AAAA-MM-DD_<tema>/` con `_video-calidad-maxima.mp4` (solo
+  el render a máxima calidad, nada de previews ni comprimidos), `_miniatura.png` y `_descripcion.md`. **Nunca en el
+  Mac.** Vídeo vía Drive para escritorio del Mac (ver 11-entrega.md del manual). Si no se puede, decir claramente que
+  NO está en Drive todavía.
 - **Miniatura** 1080×1920 estilo pegatina colorida (morado → ámbar; rojo si es peligro), objeto protagonista grande,
   mascota grande con gesto, titular de 2–4 palabras (kit `src/kit/thumb.ts`).
 - **Pegar SIEMPRE en el mensaje** la descripción de Instagram (con hashtags, sin créditos de imágenes) y los tags de
   YouTube (una línea separada por comas, 15–25, fuera de la descripción), en bloque de código.
 - Decir en el mensaje qué imágenes se usaron y de dónde (nunca en el vídeo).
-- Recursos reutilizables (fotos, banners, muñecos) a "noticIAs Misc" (Drive + Mac).
+- Recursos reutilizables (fotos, banners, muñecos) a "noticIAs Misc" (Drive).
 
 ## 9. Publicación (vidIQ)
 - **Por defecto: Instagram como TRIAL con graduación AUTOMÁTICA**; TikTok y YouTube SOLO cuando el Trial funcione bien.
@@ -135,7 +137,7 @@ choca con el CLAUDE.md o con lo que Adnan diga en el chat, manda lo más recient
 - [ ] 5 bloques, gancho ≤ 3 s, 30–40 s, sin relleno, CTA.
 - [ ] Audio aprobado, sin pausas > 0,30 s, final entero, pronunciación correcta.
 - [ ] Primer fotograma = gancho; mascota explicando; material real con zoom/resaltado.
-- [ ] Corte cada ~2 s, nada quieto, fondo de color por bloque, nada solapado, sin incoherencias en los fotogramas.
+- [ ] Ritmo tranquilo (todo legible), fondo de color por bloque, nada solapado, sin incoherencias en los fotogramas.
 - [ ] Sin música, SFX del banco bajos.
-- [ ] Mac + Drive + proyecto, miniatura, descripción y tags pegados en el chat.
+- [ ] Solo Drive (máxima calidad), miniatura, descripción y tags pegados en el chat.
 - [ ] Publicación solo con confirmación explícita (IG Trial auto por defecto).

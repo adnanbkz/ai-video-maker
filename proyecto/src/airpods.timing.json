@@ -1,0 +1,1271 @@
+{
+ "duration": 58.6522,
+ "words": [
+  {
+   "w": "Tus",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "AirPods",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.74
+  },
+  {
+   "w": "pueden",
+   "line": 0,
+   "start": 0.74,
+   "end": 1.22
+  },
+  {
+   "w": "apagar",
+   "line": 0,
+   "start": 1.22,
+   "end": 1.54
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 1.54,
+   "end": 1.7
+  },
+  {
+   "w": "motor",
+   "line": 0,
+   "start": 1.7,
+   "end": 1.9
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.9,
+   "end": 2.08
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 2.08,
+   "end": 2.2
+  },
+  {
+   "w": "avión,",
+   "line": 0,
+   "start": 2.2,
+   "end": 2.48
+  },
+  {
+   "w": "sin",
+   "line": 0,
+   "start": 2.72,
+   "end": 2.9
+  },
+  {
+   "w": "taparte",
+   "line": 0,
+   "start": 2.9,
+   "end": 3.24
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 3.24,
+   "end": 3.42
+  },
+  {
+   "w": "oído,",
+   "line": 0,
+   "start": 3.42,
+   "end": 3.64
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.94,
+   "end": 4.04
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 4.04,
+   "end": 4.1
+  },
+  {
+   "w": "dónde",
+   "line": 0,
+   "start": 4.1,
+   "end": 4.26
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 4.26,
+   "end": 4.48
+  },
+  {
+   "w": "va",
+   "line": 0,
+   "start": 4.48,
+   "end": 4.6
+  },
+  {
+   "w": "ese",
+   "line": 0,
+   "start": 4.6,
+   "end": 4.78
+  },
+  {
+   "w": "ruido,",
+   "line": 0,
+   "start": 4.78,
+   "end": 5.08
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 5.26,
+   "end": 5.38
+  },
+  {
+   "w": "ningún",
+   "line": 0,
+   "start": 5.38,
+   "end": 5.56
+  },
+  {
+   "w": "sitio,",
+   "line": 0,
+   "start": 5.56,
+   "end": 5.88
+  },
+  {
+   "w": "porque",
+   "line": 0,
+   "start": 6.18,
+   "end": 6.34
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 6.34,
+   "end": 6.48
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 6.48,
+   "end": 6.58
+  },
+  {
+   "w": "quitan,",
+   "line": 0,
+   "start": 6.58,
+   "end": 6.86
+  },
+  {
+   "w": "le",
+   "line": 0,
+   "start": 7.14,
+   "end": 7.24
+  },
+  {
+   "w": "ponen",
+   "line": 0,
+   "start": 7.24,
+   "end": 7.5
+  },
+  {
+   "w": "otro",
+   "line": 0,
+   "start": 7.5,
+   "end": 7.66
+  },
+  {
+   "w": "sonido",
+   "line": 0,
+   "start": 7.66,
+   "end": 8.02
+  },
+  {
+   "w": "encima.",
+   "line": 0,
+   "start": 8.02,
+   "end": 8.36
+  },
+  {
+   "w": "Uno,",
+   "line": 1,
+   "start": 8.62,
+   "end": 8.82
+  },
+  {
+   "w": "exactamente",
+   "line": 1,
+   "start": 9.22,
+   "end": 9.5
+  },
+  {
+   "w": "al",
+   "line": 1,
+   "start": 9.5,
+   "end": 9.88
+  },
+  {
+   "w": "revés,",
+   "line": 1,
+   "start": 9.88,
+   "end": 10.2
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 10.44,
+   "end": 10.54
+  },
+  {
+   "w": "sonido",
+   "line": 1,
+   "start": 10.54,
+   "end": 10.96
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 10.96,
+   "end": 11.22
+  },
+  {
+   "w": "aire",
+   "line": 1,
+   "start": 11.22,
+   "end": 11.38
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 11.38,
+   "end": 11.58
+  },
+  {
+   "w": "empuja",
+   "line": 1,
+   "start": 11.58,
+   "end": 12.06
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 12.06,
+   "end": 12.24
+  },
+  {
+   "w": "tira",
+   "line": 1,
+   "start": 12.24,
+   "end": 12.48
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 12.48,
+   "end": 12.6
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 12.6,
+   "end": 12.72
+  },
+  {
+   "w": "tímpano,",
+   "line": 1,
+   "start": 12.72,
+   "end": 13.1
+  },
+  {
+   "w": "cientos",
+   "line": 1,
+   "start": 13.36,
+   "end": 13.66
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 13.66,
+   "end": 13.86
+  },
+  {
+   "w": "veces",
+   "line": 1,
+   "start": 13.86,
+   "end": 14.08
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 14.08,
+   "end": 14.32
+  },
+  {
+   "w": "segundo,",
+   "line": 1,
+   "start": 14.32,
+   "end": 14.66
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 14.94,
+   "end": 15.12
+  },
+  {
+   "w": "fuera",
+   "line": 1,
+   "start": 15.12,
+   "end": 15.32
+  },
+  {
+   "w": "del",
+   "line": 1,
+   "start": 15.32,
+   "end": 15.52
+  },
+  {
+   "w": "auricular",
+   "line": 1,
+   "start": 15.52,
+   "end": 15.9
+  },
+  {
+   "w": "hay",
+   "line": 1,
+   "start": 15.9,
+   "end": 16.24
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 16.24,
+   "end": 16.36
+  },
+  {
+   "w": "micrófono",
+   "line": 1,
+   "start": 16.36,
+   "end": 16.8
+  },
+  {
+   "w": "diminuto",
+   "line": 1,
+   "start": 16.8,
+   "end": 17.32
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 17.32,
+   "end": 17.48
+  },
+  {
+   "w": "oye",
+   "line": 1,
+   "start": 17.48,
+   "end": 17.66
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 17.66,
+   "end": 17.8
+  },
+  {
+   "w": "motor",
+   "line": 1,
+   "start": 17.8,
+   "end": 18.02
+  },
+  {
+   "w": "justo",
+   "line": 1,
+   "start": 18.02,
+   "end": 18.38
+  },
+  {
+   "w": "antes",
+   "line": 1,
+   "start": 18.38,
+   "end": 18.78
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 18.78,
+   "end": 19.0
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 19.0,
+   "end": 19.1
+  },
+  {
+   "w": "llegue",
+   "line": 1,
+   "start": 19.1,
+   "end": 19.42
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 19.42,
+   "end": 19.52
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 19.52,
+   "end": 19.62
+  },
+  {
+   "w": "oído.",
+   "line": 1,
+   "start": 19.62,
+   "end": 19.94
+  },
+  {
+   "w": "Un",
+   "line": 2,
+   "start": 20.16,
+   "end": 20.38
+  },
+  {
+   "w": "chip",
+   "line": 2,
+   "start": 20.38,
+   "end": 20.64
+  },
+  {
+   "w": "coge",
+   "line": 2,
+   "start": 20.64,
+   "end": 21.06
+  },
+  {
+   "w": "esa",
+   "line": 2,
+   "start": 21.06,
+   "end": 21.28
+  },
+  {
+   "w": "onda",
+   "line": 2,
+   "start": 21.28,
+   "end": 21.5
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 21.5,
+   "end": 21.64
+  },
+  {
+   "w": "le",
+   "line": 2,
+   "start": 21.64,
+   "end": 21.72
+  },
+  {
+   "w": "da",
+   "line": 2,
+   "start": 21.72,
+   "end": 21.82
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 21.82,
+   "end": 21.92
+  },
+  {
+   "w": "vuelta,",
+   "line": 2,
+   "start": 21.92,
+   "end": 22.2
+  },
+  {
+   "w": "donde",
+   "line": 2,
+   "start": 22.44,
+   "end": 22.66
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 22.66,
+   "end": 22.82
+  },
+  {
+   "w": "motor",
+   "line": 2,
+   "start": 22.82,
+   "end": 23.04
+  },
+  {
+   "w": "empuja,",
+   "line": 2,
+   "start": 23.04,
+   "end": 23.56
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 23.88,
+   "end": 23.98
+  },
+  {
+   "w": "altavoz",
+   "line": 2,
+   "start": 23.98,
+   "end": 24.34
+  },
+  {
+   "w": "tira,",
+   "line": 2,
+   "start": 24.34,
+   "end": 24.66
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 24.88,
+   "end": 25.0
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 25.0,
+   "end": 25.12
+  },
+  {
+   "w": "misma",
+   "line": 2,
+   "start": 25.12,
+   "end": 25.38
+  },
+  {
+   "w": "fuerza.",
+   "line": 2,
+   "start": 25.38,
+   "end": 25.76
+  },
+  {
+   "w": "Apple",
+   "line": 3,
+   "start": 25.76,
+   "end": 26.3
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 26.3,
+   "end": 26.48
+  },
+  {
+   "w": "llama",
+   "line": 3,
+   "start": 26.48,
+   "end": 26.72
+  },
+  {
+   "w": "antirruido,",
+   "line": 3,
+   "start": 26.72,
+   "end": 27.36
+  },
+  {
+   "w": "las",
+   "line": 3,
+   "start": 27.62,
+   "end": 27.78
+  },
+  {
+   "w": "dos",
+   "line": 3,
+   "start": 27.78,
+   "end": 27.94
+  },
+  {
+   "w": "ondas",
+   "line": 3,
+   "start": 27.94,
+   "end": 28.24
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 28.24,
+   "end": 28.4
+  },
+  {
+   "w": "chocan",
+   "line": 3,
+   "start": 28.4,
+   "end": 28.72
+  },
+  {
+   "w": "dentro",
+   "line": 3,
+   "start": 28.72,
+   "end": 29.02
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 29.02,
+   "end": 29.2
+  },
+  {
+   "w": "tu",
+   "line": 3,
+   "start": 29.2,
+   "end": 29.32
+  },
+  {
+   "w": "oído",
+   "line": 3,
+   "start": 29.32,
+   "end": 29.6
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 29.6,
+   "end": 29.98
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 29.98,
+   "end": 30.1
+  },
+  {
+   "w": "anulan,",
+   "line": 3,
+   "start": 30.1,
+   "end": 30.34
+  },
+  {
+   "w": "tu",
+   "line": 3,
+   "start": 30.64,
+   "end": 30.76
+  },
+  {
+   "w": "tímpano",
+   "line": 3,
+   "start": 30.76,
+   "end": 31.08
+  },
+  {
+   "w": "casi",
+   "line": 3,
+   "start": 31.08,
+   "end": 31.42
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 31.42,
+   "end": 31.64
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 31.64,
+   "end": 31.76
+  },
+  {
+   "w": "mueve,",
+   "line": 3,
+   "start": 31.76,
+   "end": 32.06
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 32.26,
+   "end": 32.36
+  },
+  {
+   "w": "eso",
+   "line": 3,
+   "start": 32.36,
+   "end": 32.58
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 32.58,
+   "end": 32.72
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 32.72,
+   "end": 32.82
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 32.82,
+   "end": 32.94
+  },
+  {
+   "w": "tú",
+   "line": 3,
+   "start": 32.94,
+   "end": 33.12
+  },
+  {
+   "w": "oyes",
+   "line": 3,
+   "start": 33.12,
+   "end": 33.38
+  },
+  {
+   "w": "como",
+   "line": 3,
+   "start": 33.38,
+   "end": 33.66
+  },
+  {
+   "w": "silencio.",
+   "line": 3,
+   "start": 33.66,
+   "end": 34.18
+  },
+  {
+   "w": "Y",
+   "line": 4,
+   "start": 34.46,
+   "end": 34.48
+  },
+  {
+   "w": "como",
+   "line": 4,
+   "start": 34.48,
+   "end": 34.64
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 34.64,
+   "end": 34.78
+  },
+  {
+   "w": "copia",
+   "line": 4,
+   "start": 34.78,
+   "end": 35.1
+  },
+  {
+   "w": "nunca",
+   "line": 4,
+   "start": 35.1,
+   "end": 35.28
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 35.28,
+   "end": 35.56
+  },
+  {
+   "w": "perfecta,",
+   "line": 4,
+   "start": 35.56,
+   "end": 36.1
+  },
+  {
+   "w": "otro",
+   "line": 4,
+   "start": 36.34,
+   "end": 36.56
+  },
+  {
+   "w": "micrófono",
+   "line": 4,
+   "start": 36.56,
+   "end": 37.06
+  },
+  {
+   "w": "por",
+   "line": 4,
+   "start": 37.06,
+   "end": 37.24
+  },
+  {
+   "w": "dentro",
+   "line": 4,
+   "start": 37.24,
+   "end": 37.48
+  },
+  {
+   "w": "escucha",
+   "line": 4,
+   "start": 37.48,
+   "end": 37.96
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 37.96,
+   "end": 38.06
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 38.06,
+   "end": 38.14
+  },
+  {
+   "w": "sobra",
+   "line": 4,
+   "start": 38.14,
+   "end": 38.46
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 38.46,
+   "end": 38.56
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 38.56,
+   "end": 38.66
+  },
+  {
+   "w": "corrige.",
+   "line": 4,
+   "start": 38.66,
+   "end": 39.02
+  },
+  {
+   "w": "En",
+   "line": 5,
+   "start": 39.26,
+   "end": 39.36
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 39.36,
+   "end": 39.48
+  },
+  {
+   "w": "primeros",
+   "line": 5,
+   "start": 39.48,
+   "end": 39.88
+  },
+  {
+   "w": "AirPods",
+   "line": 5,
+   "start": 39.88,
+   "end": 40.2
+  },
+  {
+   "w": "Pro,",
+   "line": 5,
+   "start": 40.2,
+   "end": 40.6
+  },
+  {
+   "w": "200",
+   "line": 5,
+   "start": 40.98,
+   "end": 41.18
+  },
+  {
+   "w": "veces",
+   "line": 5,
+   "start": 41.18,
+   "end": 41.62
+  },
+  {
+   "w": "por",
+   "line": 5,
+   "start": 41.62,
+   "end": 41.9
+  },
+  {
+   "w": "segundo,",
+   "line": 5,
+   "start": 41.9,
+   "end": 42.24
+  },
+  {
+   "w": "por",
+   "line": 5,
+   "start": 42.52,
+   "end": 42.64
+  },
+  {
+   "w": "eso",
+   "line": 5,
+   "start": 42.64,
+   "end": 42.8
+  },
+  {
+   "w": "borra",
+   "line": 5,
+   "start": 42.8,
+   "end": 43.04
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 43.04,
+   "end": 43.18
+  },
+  {
+   "w": "avión,",
+   "line": 5,
+   "start": 43.18,
+   "end": 43.42
+  },
+  {
+   "w": "pero",
+   "line": 5,
+   "start": 43.6,
+   "end": 43.74
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 43.74,
+   "end": 43.9
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 43.9,
+   "end": 43.98
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 43.98,
+   "end": 44.04
+  },
+  {
+   "w": "persona",
+   "line": 5,
+   "start": 44.04,
+   "end": 44.32
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 44.32,
+   "end": 44.5
+  },
+  {
+   "w": "te",
+   "line": 5,
+   "start": 44.5,
+   "end": 44.62
+  },
+  {
+   "w": "habla",
+   "line": 5,
+   "start": 44.62,
+   "end": 44.82
+  },
+  {
+   "w": "al",
+   "line": 5,
+   "start": 44.82,
+   "end": 45.02
+  },
+  {
+   "w": "lado.",
+   "line": 5,
+   "start": 45.02,
+   "end": 45.18
+  },
+  {
+   "w": "Un",
+   "line": 6,
+   "start": 45.4,
+   "end": 45.54
+  },
+  {
+   "w": "zumbido",
+   "line": 6,
+   "start": 45.54,
+   "end": 45.88
+  },
+  {
+   "w": "grave",
+   "line": 6,
+   "start": 45.88,
+   "end": 46.16
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 46.16,
+   "end": 46.36
+  },
+  {
+   "w": "constante",
+   "line": 6,
+   "start": 46.36,
+   "end": 46.72
+  },
+  {
+   "w": "es",
+   "line": 6,
+   "start": 46.72,
+   "end": 47.04
+  },
+  {
+   "w": "fácil",
+   "line": 6,
+   "start": 47.04,
+   "end": 47.32
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 47.32,
+   "end": 47.48
+  },
+  {
+   "w": "adivinar,",
+   "line": 6,
+   "start": 47.48,
+   "end": 47.82
+  },
+  {
+   "w": "una",
+   "line": 6,
+   "start": 48.06,
+   "end": 48.24
+  },
+  {
+   "w": "voz",
+   "line": 6,
+   "start": 48.24,
+   "end": 48.44
+  },
+  {
+   "w": "cambia",
+   "line": 6,
+   "start": 48.44,
+   "end": 48.76
+  },
+  {
+   "w": "demasiado",
+   "line": 6,
+   "start": 48.76,
+   "end": 49.16
+  },
+  {
+   "w": "rápido,",
+   "line": 6,
+   "start": 49.16,
+   "end": 49.6
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 49.88,
+   "end": 49.98
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 49.98,
+   "end": 50.14
+  },
+  {
+   "w": "eso",
+   "line": 6,
+   "start": 50.14,
+   "end": 50.3
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 50.3,
+   "end": 50.44
+  },
+  {
+   "w": "almohadilla",
+   "line": 6,
+   "start": 50.44,
+   "end": 50.88
+  },
+  {
+   "w": "tiene",
+   "line": 6,
+   "start": 50.88,
+   "end": 51.14
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 51.14,
+   "end": 51.28
+  },
+  {
+   "w": "sellar",
+   "line": 6,
+   "start": 51.28,
+   "end": 51.6
+  },
+  {
+   "w": "bien.",
+   "line": 6,
+   "start": 51.6,
+   "end": 51.82
+  },
+  {
+   "w": "En",
+   "line": 7,
+   "start": 51.82,
+   "end": 52.14
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 52.14,
+   "end": 52.26
+  },
+  {
+   "w": "ajustes",
+   "line": 7,
+   "start": 52.26,
+   "end": 52.66
+  },
+  {
+   "w": "del",
+   "line": 7,
+   "start": 52.66,
+   "end": 52.78
+  },
+  {
+   "w": "iPhone",
+   "line": 7,
+   "start": 52.78,
+   "end": 53.0
+  },
+  {
+   "w": "hay",
+   "line": 7,
+   "start": 53.0,
+   "end": 53.2
+  },
+  {
+   "w": "una",
+   "line": 7,
+   "start": 53.2,
+   "end": 53.34
+  },
+  {
+   "w": "prueba",
+   "line": 7,
+   "start": 53.34,
+   "end": 53.54
+  },
+  {
+   "w": "para",
+   "line": 7,
+   "start": 53.54,
+   "end": 53.76
+  },
+  {
+   "w": "comprobarlo.",
+   "line": 7,
+   "start": 53.76,
+   "end": 54.36
+  },
+  {
+   "w": "Mándaselo",
+   "line": 8,
+   "start": 54.6,
+   "end": 55.04
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 55.04,
+   "end": 55.14
+  },
+  {
+   "w": "quien",
+   "line": 8,
+   "start": 55.14,
+   "end": 55.24
+  },
+  {
+   "w": "nunca",
+   "line": 8,
+   "start": 55.24,
+   "end": 55.52
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 55.52,
+   "end": 55.7
+  },
+  {
+   "w": "quita",
+   "line": 8,
+   "start": 55.7,
+   "end": 55.94
+  },
+  {
+   "w": "los",
+   "line": 8,
+   "start": 55.94,
+   "end": 56.06
+  },
+  {
+   "w": "AirPods,",
+   "line": 8,
+   "start": 56.06,
+   "end": 56.34
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 56.74,
+   "end": 56.8
+  },
+  {
+   "w": "sígueme",
+   "line": 8,
+   "start": 56.8,
+   "end": 57.14
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 57.14,
+   "end": 57.24
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 8,
+   "start": 57.24,
+   "end": 58.42
+  }
+ ]
+}

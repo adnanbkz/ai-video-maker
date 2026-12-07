@@ -1,0 +1,1073 @@
+{
+ "duration": 55.484218,
+ "words": [
+  {
+   "w": "¿Quieres",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "w": "ser",
+   "line": 0,
+   "start": 0.42,
+   "end": 0.68
+  },
+  {
+   "w": "buen",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.94
+  },
+  {
+   "w": "programador",
+   "line": 0,
+   "start": 0.94,
+   "end": 1.5
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 1.5,
+   "end": 1.74
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "w": "sabes",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.12
+  },
+  {
+   "w": "por",
+   "line": 0,
+   "start": 2.12,
+   "end": 2.34
+  },
+  {
+   "w": "dónde",
+   "line": 0,
+   "start": 2.34,
+   "end": 2.52
+  },
+  {
+   "w": "empezar?",
+   "line": 0,
+   "start": 2.52,
+   "end": 2.86
+  },
+  {
+   "w": "Quédate",
+   "line": 1,
+   "start": 3.06,
+   "end": 3.44
+  },
+  {
+   "w": "hasta",
+   "line": 1,
+   "start": 3.44,
+   "end": 3.64
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 3.64,
+   "end": 3.8
+  },
+  {
+   "w": "final,",
+   "line": 1,
+   "start": 3.8,
+   "end": 4.02
+  },
+  {
+   "w": "te",
+   "line": 1,
+   "start": 4.16,
+   "end": 4.42
+  },
+  {
+   "w": "enseño",
+   "line": 1,
+   "start": 4.42,
+   "end": 4.68
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 4.68,
+   "end": 4.82
+  },
+  {
+   "w": "mejor",
+   "line": 1,
+   "start": 4.82,
+   "end": 5.12
+  },
+  {
+   "w": "guía",
+   "line": 1,
+   "start": 5.12,
+   "end": 5.34
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 5.34,
+   "end": 5.62
+  },
+  {
+   "w": "existe.",
+   "line": 1,
+   "start": 5.62,
+   "end": 5.86
+  },
+  {
+   "w": "Y",
+   "line": 2,
+   "start": 6.1,
+   "end": 6.28
+  },
+  {
+   "w": "encima,",
+   "line": 2,
+   "start": 6.28,
+   "end": 6.52
+  },
+  {
+   "w": "según",
+   "line": 2,
+   "start": 6.7,
+   "end": 6.82
+  },
+  {
+   "w": "tu",
+   "line": 2,
+   "start": 6.82,
+   "end": 6.98
+  },
+  {
+   "w": "nicho.",
+   "line": 2,
+   "start": 6.98,
+   "end": 7.38
+  },
+  {
+   "w": "Porque",
+   "line": 3,
+   "start": 7.44,
+   "end": 7.7
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 7.7,
+   "end": 7.94
+  },
+  {
+   "w": "problema",
+   "line": 3,
+   "start": 7.94,
+   "end": 8.26
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 8.26,
+   "end": 8.5
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 8.5,
+   "end": 8.62
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 8.62,
+   "end": 8.76
+  },
+  {
+   "w": "falte",
+   "line": 3,
+   "start": 8.76,
+   "end": 8.94
+  },
+  {
+   "w": "información,",
+   "line": 3,
+   "start": 8.94,
+   "end": 9.46
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 9.66,
+   "end": 9.84
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 9.84,
+   "end": 10.0
+  },
+  {
+   "w": "sobra,",
+   "line": 3,
+   "start": 10.0,
+   "end": 10.26
+  },
+  {
+   "w": "abres",
+   "line": 3,
+   "start": 10.48,
+   "end": 10.64
+  },
+  {
+   "w": "YouTube",
+   "line": 3,
+   "start": 10.64,
+   "end": 10.98
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 10.98,
+   "end": 11.3
+  },
+  {
+   "w": "hay",
+   "line": 3,
+   "start": 11.3,
+   "end": 11.48
+  },
+  {
+   "w": "mil",
+   "line": 3,
+   "start": 11.48,
+   "end": 11.66
+  },
+  {
+   "w": "tutoriales.",
+   "line": 3,
+   "start": 11.66,
+   "end": 12.36
+  },
+  {
+   "w": "Uno",
+   "line": 4,
+   "start": 12.48,
+   "end": 12.66
+  },
+  {
+   "w": "te",
+   "line": 4,
+   "start": 12.66,
+   "end": 12.86
+  },
+  {
+   "w": "dice",
+   "line": 4,
+   "start": 12.86,
+   "end": 13.0
+  },
+  {
+   "w": "Python,",
+   "line": 4,
+   "start": 13.0,
+   "end": 13.42
+  },
+  {
+   "w": "otro",
+   "line": 4,
+   "start": 13.66,
+   "end": 13.9
+  },
+  {
+   "w": "JavaScript,",
+   "line": 4,
+   "start": 13.9,
+   "end": 14.42
+  },
+  {
+   "w": "otro",
+   "line": 4,
+   "start": 14.68,
+   "end": 14.9
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 14.9,
+   "end": 15.06
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 15.06,
+   "end": 15.26
+  },
+  {
+   "w": "IA",
+   "line": 4,
+   "start": 15.26,
+   "end": 15.5
+  },
+  {
+   "w": "ya",
+   "line": 4,
+   "start": 15.5,
+   "end": 15.82
+  },
+  {
+   "w": "programa",
+   "line": 4,
+   "start": 15.82,
+   "end": 15.98
+  },
+  {
+   "w": "por",
+   "line": 4,
+   "start": 15.98,
+   "end": 16.2
+  },
+  {
+   "w": "ti,",
+   "line": 4,
+   "start": 16.2,
+   "end": 16.34
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 16.5,
+   "end": 16.66
+  },
+  {
+   "w": "acabas",
+   "line": 4,
+   "start": 16.66,
+   "end": 16.92
+  },
+  {
+   "w": "saltando",
+   "line": 4,
+   "start": 16.92,
+   "end": 17.3
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 17.3,
+   "end": 17.5
+  },
+  {
+   "w": "curso",
+   "line": 4,
+   "start": 17.5,
+   "end": 17.68
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 17.68,
+   "end": 17.86
+  },
+  {
+   "w": "curso",
+   "line": 4,
+   "start": 17.86,
+   "end": 18.24
+  },
+  {
+   "w": "sin",
+   "line": 4,
+   "start": 18.24,
+   "end": 18.6
+  },
+  {
+   "w": "terminar",
+   "line": 4,
+   "start": 18.6,
+   "end": 19.06
+  },
+  {
+   "w": "ninguno.",
+   "line": 4,
+   "start": 19.06,
+   "end": 19.46
+  },
+  {
+   "w": "Pero",
+   "line": 5,
+   "start": 19.58,
+   "end": 19.78
+  },
+  {
+   "w": "aquí",
+   "line": 5,
+   "start": 19.78,
+   "end": 19.98
+  },
+  {
+   "w": "viene",
+   "line": 5,
+   "start": 19.98,
+   "end": 20.16
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 20.16,
+   "end": 20.36
+  },
+  {
+   "w": "bueno.",
+   "line": 5,
+   "start": 20.36,
+   "end": 20.54
+  },
+  {
+   "w": "Hay",
+   "line": 6,
+   "start": 20.68,
+   "end": 20.84
+  },
+  {
+   "w": "una",
+   "line": 6,
+   "start": 20.84,
+   "end": 21.02
+  },
+  {
+   "w": "web",
+   "line": 6,
+   "start": 21.02,
+   "end": 21.2
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 21.2,
+   "end": 21.4
+  },
+  {
+   "w": "ya",
+   "line": 6,
+   "start": 21.4,
+   "end": 21.52
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 21.52,
+   "end": 21.64
+  },
+  {
+   "w": "ha",
+   "line": 6,
+   "start": 21.64,
+   "end": 21.72
+  },
+  {
+   "w": "ordenado",
+   "line": 6,
+   "start": 21.72,
+   "end": 22.16
+  },
+  {
+   "w": "todo",
+   "line": 6,
+   "start": 22.16,
+   "end": 22.34
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 22.34,
+   "end": 22.52
+  },
+  {
+   "w": "ti.",
+   "line": 6,
+   "start": 22.52,
+   "end": 22.68
+  },
+  {
+   "w": "Tiene",
+   "line": 7,
+   "start": 22.86,
+   "end": 23.06
+  },
+  {
+   "w": "más",
+   "line": 7,
+   "start": 23.06,
+   "end": 23.26
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 23.26,
+   "end": 23.46
+  },
+  {
+   "w": "300.000",
+   "line": 7,
+   "start": 23.46,
+   "end": 24.1
+  },
+  {
+   "w": "estrellas",
+   "line": 7,
+   "start": 24.1,
+   "end": 24.56
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 24.56,
+   "end": 24.7
+  },
+  {
+   "w": "GitHub.",
+   "line": 7,
+   "start": 24.7,
+   "end": 25.06
+  },
+  {
+   "w": "Está",
+   "line": 8,
+   "start": 25.36,
+   "end": 25.52
+  },
+  {
+   "w": "entre",
+   "line": 8,
+   "start": 25.52,
+   "end": 25.76
+  },
+  {
+   "w": "los",
+   "line": 8,
+   "start": 25.76,
+   "end": 25.98
+  },
+  {
+   "w": "10",
+   "line": 8,
+   "start": 25.98,
+   "end": 26.12
+  },
+  {
+   "w": "proyectos",
+   "line": 8,
+   "start": 26.12,
+   "end": 26.58
+  },
+  {
+   "w": "más",
+   "line": 8,
+   "start": 26.58,
+   "end": 26.84
+  },
+  {
+   "w": "populares",
+   "line": 8,
+   "start": 26.84,
+   "end": 27.26
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 27.26,
+   "end": 27.5
+  },
+  {
+   "w": "toda",
+   "line": 8,
+   "start": 27.5,
+   "end": 27.62
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 27.62,
+   "end": 27.82
+  },
+  {
+   "w": "plataforma.",
+   "line": 8,
+   "start": 27.82,
+   "end": 28.18
+  },
+  {
+   "w": "Vale,",
+   "line": 9,
+   "start": 28.18,
+   "end": 28.6
+  },
+  {
+   "w": "pero",
+   "line": 9,
+   "start": 29.02,
+   "end": 29.02
+  },
+  {
+   "w": "¿cómo",
+   "line": 9,
+   "start": 29.02,
+   "end": 29.28
+  },
+  {
+   "w": "te",
+   "line": 9,
+   "start": 29.28,
+   "end": 29.46
+  },
+  {
+   "w": "ayuda",
+   "line": 9,
+   "start": 29.46,
+   "end": 29.68
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 29.68,
+   "end": 29.82
+  },
+  {
+   "w": "ti?",
+   "line": 9,
+   "start": 29.82,
+   "end": 29.9
+  },
+  {
+   "w": "Primero",
+   "line": 10,
+   "start": 30.1,
+   "end": 30.52
+  },
+  {
+   "w": "eliges",
+   "line": 10,
+   "start": 30.52,
+   "end": 30.84
+  },
+  {
+   "w": "tu",
+   "line": 10,
+   "start": 30.84,
+   "end": 31.0
+  },
+  {
+   "w": "camino.",
+   "line": 10,
+   "start": 31.0,
+   "end": 31.32
+  },
+  {
+   "w": "Frontend,",
+   "line": 11,
+   "start": 31.62,
+   "end": 32.06
+  },
+  {
+   "w": "backend,",
+   "line": 11,
+   "start": 32.44,
+   "end": 32.72
+  },
+  {
+   "w": "ciberseguridad,",
+   "line": 11,
+   "start": 33.06,
+   "end": 33.82
+  },
+  {
+   "w": "inteligencia",
+   "line": 11,
+   "start": 34.16,
+   "end": 34.6
+  },
+  {
+   "w": "artificial,",
+   "line": 11,
+   "start": 34.6,
+   "end": 35.1
+  },
+  {
+   "w": "videojuegos…",
+   "line": 11,
+   "start": 35.62,
+   "end": 36.44
+  },
+  {
+   "w": "Hay",
+   "line": 12,
+   "start": 36.44,
+   "end": 36.68
+  },
+  {
+   "w": "casi",
+   "line": 12,
+   "start": 36.68,
+   "end": 36.94
+  },
+  {
+   "w": "100.",
+   "line": 12,
+   "start": 36.94,
+   "end": 37.2
+  },
+  {
+   "w": "Y",
+   "line": 13,
+   "start": 37.4,
+   "end": 37.66
+  },
+  {
+   "w": "cada",
+   "line": 13,
+   "start": 37.66,
+   "end": 37.8
+  },
+  {
+   "w": "camino",
+   "line": 13,
+   "start": 37.8,
+   "end": 38.1
+  },
+  {
+   "w": "es",
+   "line": 13,
+   "start": 38.1,
+   "end": 38.42
+  },
+  {
+   "w": "un",
+   "line": 13,
+   "start": 38.42,
+   "end": 38.6
+  },
+  {
+   "w": "mapa.",
+   "line": 13,
+   "start": 38.6,
+   "end": 38.8
+  },
+  {
+   "w": "¿Qué",
+   "line": 14,
+   "start": 38.98,
+   "end": 39.16
+  },
+  {
+   "w": "aprender?",
+   "line": 14,
+   "start": 39.16,
+   "end": 39.6
+  },
+  {
+   "w": "¿En",
+   "line": 15,
+   "start": 39.82,
+   "end": 40.12
+  },
+  {
+   "w": "qué",
+   "line": 15,
+   "start": 40.12,
+   "end": 40.22
+  },
+  {
+   "w": "orden?",
+   "line": 15,
+   "start": 40.22,
+   "end": 40.6
+  },
+  {
+   "w": "¿Y",
+   "line": 16,
+   "start": 40.82,
+   "end": 41.08
+  },
+  {
+   "w": "qué",
+   "line": 16,
+   "start": 41.08,
+   "end": 41.18
+  },
+  {
+   "w": "es",
+   "line": 16,
+   "start": 41.18,
+   "end": 41.44
+  },
+  {
+   "w": "opcional?",
+   "line": 16,
+   "start": 41.44,
+   "end": 41.82
+  },
+  {
+   "w": "Se",
+   "line": 17,
+   "start": 42.04,
+   "end": 42.26
+  },
+  {
+   "w": "llama",
+   "line": 17,
+   "start": 42.26,
+   "end": 42.48
+  },
+  {
+   "w": "roadmap.sh",
+   "line": 17,
+   "start": 42.48,
+   "end": 44.14
+  },
+  {
+   "w": "Pinchas",
+   "line": 17,
+   "start": 44.36,
+   "end": 44.76
+  },
+  {
+   "w": "en",
+   "line": 17,
+   "start": 44.76,
+   "end": 44.94
+  },
+  {
+   "w": "cada",
+   "line": 17,
+   "start": 44.94,
+   "end": 45.08
+  },
+  {
+   "w": "tema",
+   "line": 17,
+   "start": 45.08,
+   "end": 45.32
+  },
+  {
+   "w": "y",
+   "line": 17,
+   "start": 45.32,
+   "end": 45.6
+  },
+  {
+   "w": "te",
+   "line": 17,
+   "start": 45.6,
+   "end": 45.74
+  },
+  {
+   "w": "da",
+   "line": 17,
+   "start": 45.74,
+   "end": 45.86
+  },
+  {
+   "w": "recursos",
+   "line": 17,
+   "start": 45.86,
+   "end": 46.28
+  },
+  {
+   "w": "para",
+   "line": 17,
+   "start": 46.28,
+   "end": 46.6
+  },
+  {
+   "w": "aprenderlo.",
+   "line": 17,
+   "start": 46.6,
+   "end": 47.12
+  },
+  {
+   "w": "Vas",
+   "line": 18,
+   "start": 47.26,
+   "end": 47.4
+  },
+  {
+   "w": "marcando",
+   "line": 18,
+   "start": 47.4,
+   "end": 47.82
+  },
+  {
+   "w": "lo",
+   "line": 18,
+   "start": 47.82,
+   "end": 47.98
+  },
+  {
+   "w": "que",
+   "line": 18,
+   "start": 47.98,
+   "end": 48.08
+  },
+  {
+   "w": "ya",
+   "line": 18,
+   "start": 48.08,
+   "end": 48.28
+  },
+  {
+   "w": "sabes",
+   "line": 18,
+   "start": 48.28,
+   "end": 48.48
+  },
+  {
+   "w": "y",
+   "line": 18,
+   "start": 48.48,
+   "end": 48.74
+  },
+  {
+   "w": "ves",
+   "line": 18,
+   "start": 48.74,
+   "end": 48.92
+  },
+  {
+   "w": "tu",
+   "line": 18,
+   "start": 48.92,
+   "end": 49.14
+  },
+  {
+   "w": "progreso.",
+   "line": 18,
+   "start": 49.14,
+   "end": 49.46
+  },
+  {
+   "w": "Y",
+   "line": 19,
+   "start": 49.66,
+   "end": 49.78
+  },
+  {
+   "w": "los",
+   "line": 19,
+   "start": 49.78,
+   "end": 50.0
+  },
+  {
+   "w": "mapas",
+   "line": 19,
+   "start": 50.0,
+   "end": 50.26
+  },
+  {
+   "w": "son",
+   "line": 19,
+   "start": 50.26,
+   "end": 50.46
+  },
+  {
+   "w": "gratis.",
+   "line": 19,
+   "start": 50.46,
+   "end": 50.94
+  },
+  {
+   "w": "¿Cuál",
+   "line": 20,
+   "start": 51.1,
+   "end": 51.28
+  },
+  {
+   "w": "es",
+   "line": 20,
+   "start": 51.28,
+   "end": 51.46
+  },
+  {
+   "w": "tu",
+   "line": 20,
+   "start": 51.46,
+   "end": 51.56
+  },
+  {
+   "w": "nicho?",
+   "line": 20,
+   "start": 51.56,
+   "end": 51.94
+  },
+  {
+   "w": "Déjamelo",
+   "line": 21,
+   "start": 52.22,
+   "end": 52.42
+  },
+  {
+   "w": "en",
+   "line": 21,
+   "start": 52.42,
+   "end": 52.66
+  },
+  {
+   "w": "comentarios.",
+   "line": 21,
+   "start": 52.66,
+   "end": 53.04
+  },
+  {
+   "w": "Y",
+   "line": 22,
+   "start": 53.36,
+   "end": 53.52
+  },
+  {
+   "w": "sígueme",
+   "line": 22,
+   "start": 53.52,
+   "end": 53.8
+  },
+  {
+   "w": "en",
+   "line": 22,
+   "start": 53.8,
+   "end": 53.98
+  },
+  {
+   "w": "noticias",
+   "line": 22,
+   "start": 53.98,
+   "end": 54.24
+  },
+  {
+   "w": "de",
+   "line": 22,
+   "start": 54.24,
+   "end": 54.42
+  },
+  {
+   "w": "punto",
+   "line": 22,
+   "start": 54.42,
+   "end": 54.86
+  },
+  {
+   "w": "IA.",
+   "line": 22,
+   "start": 54.86,
+   "end": 55.28
+  }
+ ]
+}

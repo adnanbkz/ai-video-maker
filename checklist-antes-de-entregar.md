@@ -1,7 +1,9 @@
 # Checklist antes de entregar un reel
 
 ## Guion
-- [ ] Hecho con `guion-viral` + pase humanize; suena hablado y natural
+- [ ] Escrito por el subagente Haiku 5.5 con `guion-viral` + pase humanize; suena hablado y natural
+- [ ] Sin "y es gratis", sin "aquí viene lo bestia" / "lo más curioso"; 10+ ganchos y conectores probados
+- [ ] Si hubo reel de referencia: guion 100 % original (solo se usó como fuente)
 - [ ] 5 bloques; la respuesta no aparece antes del bloque 5
 - [ ] Gancho ≤ 12 palabras y < 3 s, sin saludo ni contexto
 - [ ] Cero relleno; frases cortas; re-gancho cada ~7 s
@@ -19,7 +21,8 @@
 - [ ] Fotograma 0 = gancho (no la mascota)
 - [ ] Material real: capturas/grabaciones/fotos/vídeos reales; logos PNG transparentes
 - [ ] Ciberseguridad → estilo Gotham hacker
-- [ ] Cambio visual cada 1,5–2 s; nada quieto más de 2 s; fondos que cambian por bloque; nunca negro plano
+- [ ] **Ritmo tranquilo**: todo lo que aparece se puede leer con calma (como el Flipper One); fondos que cambian por bloque; nunca negro plano
+- [ ] Códigos, tokens y correos pixelados en las capturas
 - [ ] Mascota explicando, con capa, sin pixelar ni deformar, cambiando de lado
 - [ ] Subtítulos 1–3 palabras, sin emojis, sincronizados con la transcripción
 - [ ] Recuadros sobre la palabra exacta; zooms centrados
@@ -32,8 +35,8 @@
 - [ ] Miniatura 1080×1920 estilo pegatina morado/ámbar con mascota grande
 - [ ] `_descripcion.md` con descripción IG + hashtags + `## Tags de YouTube` aparte (+ enlace al artículo si lo hay)
 - [ ] Nombres `AAAA-MM-DD_<tema>_<qué-es>.<ext>`
-- [ ] En el Mac `~/Documents/noticiasde.ia.videos/AAAA-MM-DD_slug/` (o avisado claramente de que NO está)
-- [ ] En Drive `VIDEOS/AAAA-MM-DD_slug/` en calidad máxima
+- [ ] En Drive `VIDEOS/AAAA-MM-DD_slug/`: vídeo a máxima calidad (sin previews ni comprimidos), miniatura, descripción (o avisado claramente de que NO está)
+- [ ] Nada copiado al Mac
 - [ ] Descripción y tags pegados en el chat; origen de las imágenes dicho en el mensaje
 
 ## Publicación

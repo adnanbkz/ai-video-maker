@@ -1,0 +1,539 @@
+{
+ "duration": 28.165805,
+ "words": [
+  {
+   "w": "¿Cuál",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.36
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 0.36,
+   "end": 0.46
+  },
+  {
+   "w": "mejor",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.76
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 0.76,
+   "end": 1.12
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 1.12,
+   "end": 1.34
+  },
+  {
+   "w": "programar?",
+   "line": 0,
+   "start": 1.34,
+   "end": 1.84
+  },
+  {
+   "w": "Ahora",
+   "line": 1,
+   "start": 2.0,
+   "end": 2.22
+  },
+  {
+   "w": "GitHub",
+   "line": 1,
+   "start": 2.22,
+   "end": 2.62
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 2.62,
+   "end": 2.98
+  },
+  {
+   "w": "decide",
+   "line": 1,
+   "start": 2.98,
+   "end": 3.2
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 3.2,
+   "end": 3.46
+  },
+  {
+   "w": "ti.",
+   "line": 1,
+   "start": 3.46,
+   "end": 3.62
+  },
+  {
+   "w": "¿GPT?",
+   "line": 2,
+   "start": 3.9,
+   "end": 4.38
+  },
+  {
+   "w": "¿Claude?",
+   "line": 3,
+   "start": 4.54,
+   "end": 4.88
+  },
+  {
+   "w": "¿Gemini?",
+   "line": 4,
+   "start": 5.1,
+   "end": 5.48
+  },
+  {
+   "w": "cada",
+   "line": 5,
+   "start": 5.66,
+   "end": 5.76
+  },
+  {
+   "w": "semana",
+   "line": 5,
+   "start": 5.76,
+   "end": 6.04
+  },
+  {
+   "w": "sale",
+   "line": 5,
+   "start": 6.04,
+   "end": 6.32
+  },
+  {
+   "w": "uno",
+   "line": 5,
+   "start": 6.32,
+   "end": 6.5
+  },
+  {
+   "w": "nuevo",
+   "line": 5,
+   "start": 6.5,
+   "end": 6.72
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 6.72,
+   "end": 7.12
+  },
+  {
+   "w": "vas",
+   "line": 5,
+   "start": 7.12,
+   "end": 7.24
+  },
+  {
+   "w": "cambiando",
+   "line": 5,
+   "start": 7.24,
+   "end": 7.68
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 7.68,
+   "end": 7.78
+  },
+  {
+   "w": "ciegas.",
+   "line": 5,
+   "start": 7.78,
+   "end": 8.12
+  },
+  {
+   "w": "Pero",
+   "line": 6,
+   "start": 8.32,
+   "end": 8.46
+  },
+  {
+   "w": "GitHub",
+   "line": 6,
+   "start": 8.46,
+   "end": 8.86
+  },
+  {
+   "w": "acaba",
+   "line": 6,
+   "start": 8.86,
+   "end": 9.28
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 9.28,
+   "end": 9.5
+  },
+  {
+   "w": "lanzar",
+   "line": 6,
+   "start": 9.5,
+   "end": 9.9
+  },
+  {
+   "w": "Copilot",
+   "line": 6,
+   "start": 9.9,
+   "end": 10.42
+  },
+  {
+   "w": "Fusion",
+   "line": 6,
+   "start": 10.42,
+   "end": 10.88
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 10.88,
+   "end": 11.26
+  },
+  {
+   "w": "según",
+   "line": 6,
+   "start": 11.26,
+   "end": 11.5
+  },
+  {
+   "w": "GitHub",
+   "line": 6,
+   "start": 11.5,
+   "end": 11.94
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 11.94,
+   "end": 12.28
+  },
+  {
+   "w": "queda",
+   "line": 6,
+   "start": 12.28,
+   "end": 12.46
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 12.46,
+   "end": 12.58
+  },
+  {
+   "w": "dos",
+   "line": 6,
+   "start": 12.58,
+   "end": 12.72
+  },
+  {
+   "w": "puntos",
+   "line": 6,
+   "start": 12.72,
+   "end": 13.0
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 13.0,
+   "end": 13.2
+  },
+  {
+   "w": "los",
+   "line": 6,
+   "start": 13.2,
+   "end": 13.28
+  },
+  {
+   "w": "mejores",
+   "line": 6,
+   "start": 13.28,
+   "end": 13.64
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 13.64,
+   "end": 14.06
+  },
+  {
+   "w": "mitad",
+   "line": 6,
+   "start": 14.06,
+   "end": 14.24
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 14.24,
+   "end": 14.44
+  },
+  {
+   "w": "coste.",
+   "line": 6,
+   "start": 14.44,
+   "end": 14.84
+  },
+  {
+   "w": "¿Cómo",
+   "line": 7,
+   "start": 14.96,
+   "end": 15.06
+  },
+  {
+   "w": "lo",
+   "line": 7,
+   "start": 15.06,
+   "end": 15.2
+  },
+  {
+   "w": "hace?",
+   "line": 7,
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "w": "Tú",
+   "line": 8,
+   "start": 15.56,
+   "end": 15.64
+  },
+  {
+   "w": "solo",
+   "line": 8,
+   "start": 15.64,
+   "end": 15.86
+  },
+  {
+   "w": "eliges",
+   "line": 8,
+   "start": 15.86,
+   "end": 16.16
+  },
+  {
+   "w": "Fusion",
+   "line": 8,
+   "start": 16.16,
+   "end": 16.5
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 16.5,
+   "end": 16.9
+  },
+  {
+   "w": "cuánto",
+   "line": 8,
+   "start": 16.9,
+   "end": 17.22
+  },
+  {
+   "w": "esfuerzo",
+   "line": 8,
+   "start": 17.22,
+   "end": 17.58
+  },
+  {
+   "w": "quieres.",
+   "line": 8,
+   "start": 17.58,
+   "end": 17.86
+  },
+  {
+   "w": "Él",
+   "line": 9,
+   "start": 18.18,
+   "end": 18.4
+  },
+  {
+   "w": "elige",
+   "line": 9,
+   "start": 18.4,
+   "end": 18.88
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 18.88,
+   "end": 19.02
+  },
+  {
+   "w": "modelo",
+   "line": 9,
+   "start": 19.02,
+   "end": 19.3
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 19.3,
+   "end": 19.5
+  },
+  {
+   "w": "cada",
+   "line": 9,
+   "start": 19.5,
+   "end": 19.7
+  },
+  {
+   "w": "tarea,",
+   "line": 9,
+   "start": 19.7,
+   "end": 20.02
+  },
+  {
+   "w": "uno",
+   "line": 9,
+   "start": 20.24,
+   "end": 20.4
+  },
+  {
+   "w": "rápido",
+   "line": 9,
+   "start": 20.4,
+   "end": 20.72
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 20.72,
+   "end": 21.0
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 21.0,
+   "end": 21.12
+  },
+  {
+   "w": "fácil,",
+   "line": 9,
+   "start": 21.12,
+   "end": 21.36
+  },
+  {
+   "w": "varios",
+   "line": 9,
+   "start": 21.7,
+   "end": 21.96
+  },
+  {
+   "w": "revisándose",
+   "line": 9,
+   "start": 21.96,
+   "end": 22.76
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 22.76,
+   "end": 22.92
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 22.92,
+   "end": 23.04
+  },
+  {
+   "w": "difícil.",
+   "line": 9,
+   "start": 23.04,
+   "end": 23.28
+  },
+  {
+   "w": "La",
+   "line": 10,
+   "start": 23.64,
+   "end": 23.72
+  },
+  {
+   "w": "mejor",
+   "line": 10,
+   "start": 23.72,
+   "end": 23.96
+  },
+  {
+   "w": "IA",
+   "line": 10,
+   "start": 23.96,
+   "end": 24.46
+  },
+  {
+   "w": "ya",
+   "line": 10,
+   "start": 24.46,
+   "end": 24.78
+  },
+  {
+   "w": "no",
+   "line": 10,
+   "start": 24.78,
+   "end": 24.9
+  },
+  {
+   "w": "es",
+   "line": 10,
+   "start": 24.9,
+   "end": 25.0
+  },
+  {
+   "w": "una",
+   "line": 10,
+   "start": 25.0,
+   "end": 25.14
+  },
+  {
+   "w": "sola.",
+   "line": 10,
+   "start": 25.14,
+   "end": 25.38
+  },
+  {
+   "w": "¿Te",
+   "line": 11,
+   "start": 25.58,
+   "end": 25.68
+  },
+  {
+   "w": "fías?",
+   "line": 11,
+   "start": 25.68,
+   "end": 25.9
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 25.9,
+   "end": 26.56
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 26.56,
+   "end": 26.66
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 12,
+   "start": 26.66,
+   "end": 27.88
+  }
+ ]
+}

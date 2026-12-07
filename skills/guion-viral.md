@@ -4,6 +4,10 @@ description: Escribe o revisa guiones virales de Reels en español para noticias
 ---
 
 # Guiones virales para noticiasde.ia
+
+> **Desde 2026-12-04 los guiones los escribe Claude Haiku 5.5** (subagente con model `haiku`) siguiendo esta skill y
+> el pase humanize. Prohibido "y es gratis" (2026-12-05) y "aquí viene lo bestia" / "lo más curioso" (2026-12-03).
+> Reel de referencia = solo fuente: guion 100 % original.
 Se usa en TODOS los guiones del canal. Leer antes CLAUDE.md.
 
 ## Estructura obligatoria de engagement (Adnan, 2026-10-30)
@@ -33,7 +37,7 @@ Abrir una pregunta en el segundo 0 y NO responderla hasta el final. Cinco bloque
 ## CAÑERO SIEMPRE (Adnan, 2026-11-22: "no enganchan NADA, tiene que ser todo mucho más cañero")
 - Gancho ≤ 10 palabras y < 2,5 s, lo más bestia primero. Prohibido abrir con "¿sabías que…?", saludo o contexto.
 - Frases de 3–10 palabras, presente, segunda persona, verbos fuertes. Ritmo corta-corta-media.
-- Re-gancho cada ~7 s ("pero ojo", "y aquí viene lo bestia", cifra nueva).
+- Re-gancho cada ~7 s (cifra nueva, mito roto, "Pues no."; nunca "aquí viene lo bestia").
 - Cero relleno: fuera "básicamente", "realmente", "la verdad es que", "como veis", "es decir", "de hecho", "pues",
   "bueno", "en este vídeo", "hoy os traigo". Si una frase se puede quitar sin perder nada, fuera.
 - Mejor 30–40 s que 60. Sin "…" ni pausas dramáticas; ¡exclamaciones! y 1–2 MAYÚSCULAS de énfasis por bloque.

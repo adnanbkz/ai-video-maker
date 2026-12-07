@@ -1,0 +1,379 @@
+// ---------- ESCENA 1: gancho. Noticia real de Xataka llena de jerga + las 6 palabras ----------
+const WORDS6 = ["PARÁMETROS", "TOKENS", "CONTEXTO", "FINE-TUNING", "MODELO LOCAL", "???"];
+const Hook: React.FC = () => {
+  const { t } = useT();
+  const sp = useSp();
+  const to = CUTS.s2;
+  if (t > to + 0.1) return null;
+  const out = ease(t, to - 0.12, 0.12);
+  const dim = ease(t, T.seis - 0.15, 0.3);
+  return (
+    <AbsoluteFill style={{ opacity: 1 - out }}>
+      <div style={{ filter: `blur(${dim * 6}px)`, opacity: 1 - dim * 0.45 }}>
+        <Browser src="xataka.png" url="xataka.com/tag/inteligencia-artificial" from={-1} to={to} imgW={600} enterFrom="zoom"
+          focus={[{ at: 0, x: 300, y: 470, z: 1.35 }, { at: T.noticias, x: 230, y: 470, z: 1.9 }]}
+          hl={[{ at: 0.35, x: 260, y: 448, w: 113, h: 20, color: YEL }, { at: 0.8, x: 64, y: 474, w: 39, h: 20, color: TEAL }]} />
+      </div>
+      {WORDS6.map((w, i) => {
+        const at = T.seis + i * 0.12;
+        const p = sp(at, 260, 13);
+        if (t < at) return null;
+        const last = i === 5;
+        const shake = last && t > T.enganar ? Math.sin(t * 60) * 10 * (1 - ease(t, T.enganar + 0.3, 0.3)) : 0;
+        const col = last ? RED : [YEL, TEAL, "#8B7CFF", NV, "#FF9F43"][i];
+        const x = i % 2 === 0 ? 300 : 780;
+        const y = 420 + Math.floor(i / 2) * 210;
+        return (
+          <Abs key={i} style={{ left: x + shake, top: y, transform: `translate(-50%, -50%) scale(${p}) rotate(${(i % 2 ? 3 : -3) + (last && t > T.enganar ? 6 : 0)}deg)` }}>
+            <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: last ? 74 : 50, color: INK, background: col, padding: "16px 28px", borderRadius: 18, whiteSpace: "nowrap", boxShadow: `0 20px 60px rgba(0,0,0,0.55), 0 0 40px ${col}88`, border: "5px solid #fff" }}>
+              <span style={{ opacity: 0.55, marginRight: 14 }}>{i + 1}</span>{w}
+            </div>
+          </Abs>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+// número de término (arriba): 1/6, 2/6...
+const TermTag: React.FC<{ n: number; label: string; from: number; to: number; color: string }> = ({ n, label, from, to, color }) => {
+  const { t } = useT();
+  const sp = useSp();
+  if (t < from - 0.02 || t > to + 0.1) return null;
+  const p = sp(from, 240, 14);
+  const o = 1 - ease(t, to - 0.12, 0.12);
+  return (
+    <Abs style={{ left: 540, top: 330, transform: `translate(-50%, -50%) scale(${p})`, opacity: o }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 18, fontFamily: SANS, fontWeight: 900, fontSize: 58, color: "#fff", background: "rgba(0,0,0,0.6)", border: `4px solid ${color}`, borderRadius: 24, padding: "12px 30px", boxShadow: `0 0 50px ${color}66`, whiteSpace: "nowrap" }}>
+        <span style={{ background: color, color: INK, borderRadius: 14, padding: "0 16px" }}>{n}/6</span>{label}
+      </div>
+    </Abs>
+  );
+};
+
+// ---------- ESCENA 2: parámetros = numeritos que se ajustan mientras aprende ----------
+const Params: React.FC = () => {
+  const { t } = useT();
+  const { on, pin, pout } = useWin(CUTS.s2, CUTS.s3);
+  if (!on) return null;
+  const learning = t > T.ajusta - 0.1;
+  const rows = 6, cols = 4;
+  const loss = 1 - ease(t, T.aprende - 0.3, 1.0);
+  return (
+    <Abs style={{ left: 90, top: 450, opacity: clamp01(pin * 2) * (1 - pout), transform: `translateY(${(1 - pin) * 600}px)` }}>
+      <Card w={900}>
+        <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 28, color: "#9aa0a6", marginBottom: 18 }}>modelo.safetensors · pesos</div>
+        <div style={{ display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 14 }}>
+          {Array.from({ length: rows * cols }).map((_, i) => {
+            const seed = Math.sin(i * 12.9898) * 43758.5453;
+            const r = seed - Math.floor(seed);
+            const v = learning ? Math.sin(t * (3 + r * 4) + i) * 0.99 : r * 2 - 1;
+            const hot = learning && Math.abs(Math.sin(t * 5 + i * 1.7)) > 0.85;
+            const at = CUTS.s2 + 0.25 + (i % 8) * 0.05;
+            const p = ease(t, at - 0.2, 0.2);
+            return (
+              <div key={i} style={{ fontFamily: MONO, fontWeight: 700, fontSize: 36, textAlign: "center", padding: "12px 0", borderRadius: 12, background: hot ? `${YEL}33` : "rgba(255,255,255,0.05)", border: `2px solid ${hot ? YEL : "rgba(255,255,255,0.08)"}`, color: v >= 0 ? TEAL : "#ff8a95", opacity: p, transform: `scale(${0.7 + 0.3 * p})` }}>
+                {v >= 0 ? " " : ""}{v.toFixed(3)}
+              </div>
+            );
+          })}
+        </div>
+        <div style={{ marginTop: 24, display: "flex", alignItems: "center", gap: 18, fontFamily: UI, fontWeight: 700, fontSize: 30, color: "#e8eaed" }}>
+          <span>error</span>
+          <div style={{ flex: 1, height: 22, borderRadius: 11, background: "rgba(255,255,255,0.1)", overflow: "hidden" }}>
+            <div style={{ width: `${20 + 80 * loss}%`, height: "100%", background: loss > 0.5 ? RED : NV }} />
+          </div>
+          <span style={{ fontFamily: MONO, color: loss > 0.5 ? RED : NV }}>{(loss * 2.31 + 0.12).toFixed(2)}</span>
+        </div>
+      </Card>
+    </Abs>
+  );
+};
+
+// ---------- ESCENA 4: más parámetros = más listo, pero más caro ----------
+const Bars: React.FC = () => {
+  const { t } = useT();
+  const { on, pin, pout } = useWin(CUTS.s4, CUTS.s5);
+  if (!on) return null;
+  const items = [
+    { at: T.listo - 0.25, label: "Listo", c: NV, icon: "🧠" },
+    { at: T.caro - 0.2, label: "Caro", c: RED, icon: "$" },
+  ];
+  const sizes = ["8B", "70B", "405B"];
+  const grow = ease(t, T.parametros1, 1.2);
+  return (
+    <Abs style={{ left: 90, top: 430, opacity: clamp01(pin * 2) * (1 - pout), transform: `scale(${0.85 + 0.15 * pin})` }}>
+      <Card w={900}>
+        <div style={{ display: "flex", justifyContent: "space-between", fontFamily: SANS, fontWeight: 900, fontSize: 44, color: "#fff", marginBottom: 20 }}>
+          {sizes.map((s, i) => <span key={s} style={{ color: grow > i / 3 ? YEL : "rgba(255,255,255,0.3)" }}>Llama {s}</span>)}
+        </div>
+        {items.map((it, i) => {
+          const p = ease(t, it.at, 0.7, Easing.out(Easing.cubic));
+          return (
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 20, margin: "26px 0" }}>
+              <div style={{ width: 90, height: 90, borderRadius: 20, background: it.c, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: SANS, fontWeight: 900, fontSize: 52, color: INK }}>{i === 0 ? <BrainIcon /> : "$"}</div>
+              <div style={{ width: 150, fontFamily: SANS, fontWeight: 900, fontSize: 44, color: "#fff" }}>{it.label}</div>
+              <div style={{ flex: 1, height: 50, borderRadius: 25, background: "rgba(255,255,255,0.08)", overflow: "hidden" }}>
+                <div style={{ width: `${8 + 92 * p}%`, height: "100%", borderRadius: 25, background: `linear-gradient(90deg, ${it.c}88, ${it.c})`, boxShadow: `0 0 30px ${it.c}` }} />
+              </div>
+            </div>
+          );
+        })}
+      </Card>
+    </Abs>
+  );
+};
+const BrainIcon: React.FC = () => (
+  <svg width="60" height="60" viewBox="0 0 24 24"><path d="M9 3a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3 3 3 0 0 0 3-1V4a3 3 0 0 0-3-1zm6 0a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3 3 3 0 0 1-3-1V4a3 3 0 0 1 3-1z" fill={INK} /></svg>
+);
+
+// ---------- ESCENA 5: la IA no lee palabras, lee trocitos ----------
+const PIECES = [
+  { s: "In", c: "#7FB3FF" }, { s: "cre", c: "#FFD84A" }, { s: "íbl", c: "#8BE28B" }, { s: "emente", c: "#FF9FC2" },
+];
+const Split: React.FC = () => {
+  const { t } = useT();
+  const sp = useSp();
+  const { on, pin, pout } = useWin(CUTS.s5, CUTS.s6);
+  if (!on) return null;
+  const crossed = ease(t, T.lee0, 0.25);
+  const split = sp(T.trocitos - 0.05, 200, 11);
+  return (
+    <Abs style={{ left: 0, right: 0, top: 470, opacity: clamp01(pin * 2) * (1 - pout) }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 60 }}>
+        <div style={{ position: "relative", fontFamily: SANS, fontWeight: 900, fontSize: 70, color: "#fff", background: "rgba(0,0,0,0.55)", borderRadius: 22, padding: "14px 40px" }}>
+          palabras
+          <div style={{ position: "absolute", left: 30, top: "52%", height: 10, width: `${crossed * 88}%`, background: RED, borderRadius: 5, boxShadow: `0 0 20px ${RED}` }} />
+        </div>
+        <div style={{ display: "flex", gap: 14 * split }}>
+          {PIECES.map((p, i) => (
+            <div key={i} style={{ fontFamily: MONO, fontWeight: 700, fontSize: 92, color: INK, background: p.c, padding: "18px 10px", borderRadius: 16, transform: `translateY(${Math.sin(i * 2 + 1) * 40 * split}px) rotate(${(i - 1.5) * 4 * split}deg)`, boxShadow: `0 20px 40px rgba(0,0,0,0.5)` }}>{p.s}</div>
+          ))}
+        </div>
+      </div>
+    </Abs>
+  );
+};
+
+// ---------- ESCENA 8-9: contexto = memoria del chat; cuando se llena, olvida lo primero ----------
+const MSGS = [
+  { me: true, s: "Me llamo Adri y soy de Málaga" },
+  { me: false, s: "¡Encantado, Adri! ¿En qué te ayudo?" },
+  { me: true, s: "Hazme un plan para estudiar redes" },
+  { me: false, s: "Lunes: subnetting. Martes: VLANs…" },
+  { me: true, s: "Y ahora pásalo a tabla" },
+  { me: false, s: "Hecho. ¿Algo más?" },
+  { me: true, s: "¿Cómo me llamo?" },
+  { me: false, s: "Lo siento, no lo sé." },
+];
+const Context: React.FC = () => {
+  const { t } = useT();
+  const sp = useSp();
+  const { on, pin, pout } = useWin(CUTS.s8, CUTS.s9);
+  if (!on) return null;
+  // mensajes que van llegando
+  const times = [CUTS.s8 + 0.15, T.memoria - 0.1, T.memoria + 0.35, T.todo, T.cabe, T.chat, T.olvida - 0.35, T.olvida + 0.15];
+  const fill = ease(t, CUTS.s8 + 0.2, T.llena - CUTS.s8 + 0.1, Easing.inOut(Easing.quad));
+  const forget = ease(t, T.olvida - 0.15, 0.4);
+  const full = fill > 0.97;
+  return (
+    <Abs style={{ left: 90, top: 400, opacity: clamp01(pin * 2) * (1 - pout), transform: `translateY(${(1 - pin) * 500}px)` }}>
+      <div style={{ display: "flex", gap: 24 }}>
+        <Card w={760} style={{ padding: 24, height: 800, overflow: "hidden" }}>
+          <div style={{ fontFamily: UI, fontWeight: 700, fontSize: 26, color: "#9aa0a6", marginBottom: 14 }}>Chat</div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+            {MSGS.map((m, i) => {
+              if (t < times[i]) return null;
+              const p = sp(times[i], 260, 16);
+              const lost = i < 2 ? forget : 0;
+              return (
+                <div key={i} style={{ alignSelf: m.me ? "flex-end" : "flex-start", maxWidth: 560, fontFamily: UI, fontWeight: 500, fontSize: 30, color: "#fff", background: m.me ? "#2f6feb" : "#2a2d35", padding: "14px 22px", borderRadius: 22, transform: `scale(${p})`, transformOrigin: m.me ? "right" : "left", opacity: 1 - lost * 0.85, filter: `blur(${lost * 5}px)`, outline: lost > 0.3 ? `3px dashed ${RED}` : "none", position: "relative" }}>
+                  {m.s}
+                </div>
+              );
+            })}
+          </div>
+        </Card>
+        {/* barra de contexto */}
+        <div style={{ width: 110, height: 800, borderRadius: 26, background: "rgba(0,0,0,0.6)", border: "2px solid rgba(255,255,255,0.15)", position: "relative", overflow: "hidden" }}>
+          <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: `${fill * 100}%`, background: full ? `linear-gradient(0deg, ${RED}, #ff8a95)` : `linear-gradient(0deg, ${TEAL}, #7FB3FF)`, boxShadow: `0 0 40px ${full ? RED : TEAL}` }} />
+          <div style={{ position: "absolute", top: 20, left: 0, right: 0, textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 26, color: "#fff" }}>{Math.round(fill * 100)}%</div>
+        </div>
+      </div>
+      {full ? <Pop at={T.llena + 0.1} until={CUTS.s9 - 0.1} x={330} y={40}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 46, color: "#fff", background: RED, padding: "10px 26px", borderRadius: 16, whiteSpace: "nowrap" }}>Contexto lleno</div></Pop> : null}
+    </Abs>
+  );
+};
+
+// ---------- ESCENA 9: re-gancho ----------
+const Rehook: React.FC = () => {
+  const { t } = useT();
+  const sp = useSp();
+  if (t < CUTS.s9 - 0.02 || t > CUTS.s10 + 0.1) return null;
+  const p = sp(CUTS.s9, 220, 10);
+  const o = 1 - ease(t, CUTS.s10 - 0.12, 0.12);
+  return (
+    <Abs style={{ left: 540, top: 720, transform: `translate(-50%, -50%) scale(${p})`, opacity: o }}>
+      <svg width="420" height="420" viewBox="0 0 24 24" style={{ filter: `drop-shadow(0 0 40px ${RED})` }}>
+        <path d="M12 2 L23 21 H1 Z" fill={RED} stroke="#fff" strokeWidth="1" strokeLinejoin="round" />
+        <rect x="11" y="8" width="2" height="7" rx="1" fill="#fff" />
+        <circle cx="12" cy="18" r="1.3" fill="#fff" />
+      </svg>
+    </Abs>
+  );
+};
+
+// ---------- ESCENA 11: reentrenas con TUS ejemplos ----------
+const EX = [
+  `{"pregunta": "¿Horario?", "respuesta": "De 9 a 18h 😊"}`,
+  `{"pregunta": "¿Envíos?", "respuesta": "Gratis desde 30 €"}`,
+  `{"pregunta": "¿Devoluciones?", "respuesta": "30 días, sin líos"}`,
+];
+const Retrain: React.FC = () => {
+  const { t } = useT();
+  const sp = useSp();
+  const { on, pin, pout } = useWin(CUTS.s11, CUTS.s12);
+  if (!on) return null;
+  const done = ease(t, T.empresa - 0.2, 0.3);
+  return (
+    <Abs style={{ left: 70, top: 400, opacity: clamp01(pin * 2) * (1 - pout) }}>
+      <div style={{ display: "flex", flexDirection: "column", gap: 16, width: 940 }}>
+        <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 28, color: "#9aa0a6" }}>tus_ejemplos.jsonl</div>
+        {EX.map((e, i) => {
+          const at = T.ejemplos - 0.3 + i * 0.18;
+          const p = sp(at, 240, 15);
+          const fly = ease(t, T.hable - 0.4 + i * 0.1, 0.5, Easing.in(Easing.cubic));
+          if (t < at) return null;
+          return (
+            <div key={i} style={{ fontFamily: MONO, fontWeight: 500, fontSize: 25, color: "#e8eaed", background: "rgba(16,18,24,0.92)", border: `2px solid ${NV}66`, borderRadius: 14, padding: "14px 18px", whiteSpace: "nowrap", overflow: "hidden", transform: `translateX(${(1 - p) * -900}px) translateY(${fly * (420 - i * 80)}px) scale(${1 - fly * 0.6})`, opacity: 1 - fly }}>{e}</div>
+          );
+        })}
+        {/* el modelo */}
+        <div style={{ alignSelf: "center", marginTop: 40, width: 430, height: 230, borderRadius: 34, background: `linear-gradient(135deg, #1b2a10, #0b1a05)`, border: `5px solid ${done > 0.5 ? NV : "rgba(255,255,255,0.25)"}`, boxShadow: `0 0 ${40 + 60 * done}px ${NV}${done > 0.5 ? "aa" : "33"}`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", transform: `scale(${1 + 0.06 * Math.sin(done * Math.PI)})` }}>
+          <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 46, color: "#fff" }}>Modelo</div>
+          <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 40, color: done > 0.5 ? NV : "#9aa0a6" }}>{done > 0.5 ? "+ tu empresa" : "general"}</div>
+        </div>
+      </div>
+    </Abs>
+  );
+};
+
+// ---------- ESCENA 13: sin internet, tus datos no salen ----------
+const Offline: React.FC = () => {
+  const { t } = useT();
+  const sp = useSp();
+  const { on, pin, pout } = useWin(CUTS.s13, CUTS.s14);
+  if (!on) return null;
+  const off = ease(t, T.internet - 0.1, 0.3);
+  const cloudX = ease(t, T.datos - 0.1, 0.3);
+  return (
+    <Abs style={{ left: 0, right: 0, top: 430, opacity: clamp01(pin * 2) * (1 - pout) }}>
+      <div style={{ display: "flex", justifyContent: "center", gap: 70, alignItems: "center" }}>
+        <div style={{ transform: `scale(${sp(CUTS.s13, 240, 13)})` }}><WifiOff s={1.4} off={off} /></div>
+        <div style={{ transform: `scale(${sp(T.datos - 0.25, 240, 13)})`, position: "relative", width: 340, height: 340, borderRadius: "50%", background: "rgba(0,0,0,0.75)", border: `5px solid ${cloudX > 0.5 ? RED : TEAL}`, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: `0 0 60px ${cloudX > 0.5 ? RED : TEAL}88` }}>
+          <svg width="210" height="210" viewBox="0 0 24 24">
+            <path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.1 9.2 4.5 4.5 0 0 0 7 18z" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinejoin="round" />
+            <path d={`M3 3 L${3 + 18 * cloudX} ${3 + 18 * cloudX}`} stroke={RED} strokeWidth="2.6" strokeLinecap="round" />
+          </svg>
+        </div>
+      </div>
+      <div style={{ marginTop: 60, display: "flex", justifyContent: "center" }}>
+        <div style={{ transform: `scale(${sp(T.nadie - 0.1, 240, 13)})`, fontFamily: SANS, fontWeight: 900, fontSize: 56, color: INK, background: TEAL, padding: "14px 34px", borderRadius: 20 }}>100% en tu PC</div>
+      </div>
+    </Abs>
+  );
+};
+const WifiOff: React.FC<{ s: number; off: number }> = ({ s, off }) => (
+  <div style={{ width: 240 * s, height: 240 * s, borderRadius: "50%", background: "rgba(0,0,0,0.75)", border: `5px solid ${off > 0.5 ? RED : TEAL}`, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: `0 0 60px ${off > 0.5 ? RED : TEAL}88` }}>
+    <svg width={150 * s} height={150 * s} viewBox="0 0 24 24">
+      <path d="M2 8.5a15 15 0 0 1 20 0M5 12a10.5 10.5 0 0 1 14 0M8.5 15.5a5.5 5.5 0 0 1 7 0" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" />
+      <circle cx="12" cy="19" r="1.6" fill="#fff" />
+      <path d={`M3 3 L${3 + 18 * off} ${3 + 18 * off}`} stroke={RED} strokeWidth="2.8" strokeLinecap="round" />
+    </svg>
+  </div>
+);
+
+// ---------- ESCENA 14: terminal con Ollama ----------
+const Terminal: React.FC = () => {
+  const { t } = useT();
+  const { on, pin, pout } = useWin(CUTS.s14, CUTS.s15);
+  if (!on) return null;
+  const cmd = typed("ollama run llama3.2", t, T.ollama - 0.05, 26);
+  const ans = typed("¡Hola! Estoy funcionando en tu ordenador, sin internet.", t, T.minutos - 0.1, 40);
+  return (
+    <Abs style={{ left: 70, top: 470, opacity: clamp01(pin * 2) * (1 - pout), transform: `scale(${0.5 + 0.5 * pin})` }}>
+      <div style={{ width: 940, borderRadius: 22, overflow: "hidden", background: "#0d1117", boxShadow: "0 50px 120px rgba(0,0,0,0.65), 0 0 0 2px rgba(255,255,255,0.12)" }}>
+        <div style={{ height: 60, background: "#21262d", display: "flex", alignItems: "center", gap: 10, padding: "0 22px" }}>
+          {["#ff5f57", "#febc2e", "#28c840"].map((c) => <div key={c} style={{ width: 16, height: 16, borderRadius: 8, background: c }} />)}
+          <div style={{ marginLeft: 20, fontFamily: UI, fontWeight: 500, fontSize: 24, color: "#9aa0a6" }}>Terminal</div>
+          <Img src={S("logo_ollama.svg")} style={{ height: 34, marginLeft: "auto", filter: "invert(1)" }} />
+        </div>
+        <div style={{ padding: 30, fontFamily: MONO, fontWeight: 500, fontSize: 34, color: "#e6edf3", minHeight: 300, lineHeight: 1.5 }}>
+          <div><span style={{ color: NV }}>$</span> {cmd}<span style={{ opacity: Math.floor(t * 3) % 2 ? 1 : 0 }}>▌</span></div>
+          {t > T.minutos - 0.25 ? <div style={{ color: "#9aa0a6", fontSize: 28 }}>pulling manifest… success</div> : null}
+          {ans ? <div style={{ color: TEAL, marginTop: 10 }}>&gt;&gt;&gt; {ans}</div> : null}
+        </div>
+      </div>
+    </Abs>
+  );
+};
+
+// ---------- ESCENA 18: compruébalo dos veces ----------
+const Check2: React.FC = () => {
+  const { t } = useT();
+  const sp = useSp();
+  const { on, pin, pout } = useWin(CUTS.s18, CUTS.s19);
+  if (!on) return null;
+  const wobble = t > T.seguro && t < T.seguro + 0.5 ? Math.sin((t - T.seguro) * 50) * 6 : 0;
+  return (
+    <Abs style={{ left: 90, top: 440, opacity: clamp01(pin * 2) * (1 - pout), transform: `translateY(${(1 - pin) * 500}px)` }}>
+      <Card w={900}>
+        <div style={{ display: "flex", gap: 18, alignItems: "flex-start", transform: `translateX(${wobble}px)` }}>
+          <div style={{ width: 70, height: 70, borderRadius: 35, background: "#10a37f", flexShrink: 0 }} />
+          <div style={{ fontFamily: UI, fontWeight: 500, fontSize: 34, color: "#e8eaed", lineHeight: 1.4 }}>
+            Por supuesto. El caso <b>Varghese contra China Southern Airlines</b> (2019) lo confirma al 100%.
+          </div>
+        </div>
+        <div style={{ display: "flex", justifyContent: "center", gap: 60, marginTop: 40 }}>
+          {[T.compruebalo, T.dos].map((at, i) => {
+            const p = sp(at, 260, 12);
+            return t >= at ? (
+              <div key={i} style={{ transform: `scale(${p})`, display: "flex", alignItems: "center", gap: 14, fontFamily: SANS, fontWeight: 900, fontSize: 44, color: "#fff" }}>
+                <div style={{ width: 90, height: 90, borderRadius: 45, background: i ? NV : YEL, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                  <svg width="56" height="56" viewBox="0 0 24 24"><path d="M4 12.5 L9.5 18 L20 6.5" fill="none" stroke={INK} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                </div>
+                {i ? "Fuente 2" : "Fuente 1"}
+              </div>
+            ) : null;
+          })}
+        </div>
+      </Card>
+    </Abs>
+  );
+};
+
+// ---------- ESCENA 19: ¿qué término te falta? (comentarios) ----------
+const Comments: React.FC = () => {
+  const { t } = useT();
+  const sp = useSp();
+  const { on, pin, pout } = useWin(CUTS.s19, CUTS.s20);
+  if (!on) return null;
+  const rows = [
+    { u: "laura.dev", s: "Falta RAG 👀", at: T.termino + 0.2 },
+    { u: "pablo_ai", s: "¿Y qué es un agente?", at: T.leo },
+    { u: "tú", s: typed("Falta…", t, T.comentarios, 14), at: T.comentarios - 0.1 },
+  ];
+  return (
+    <Abs style={{ left: 90, top: 450, opacity: clamp01(pin * 2) * (1 - pout), transform: `translateY(${(1 - pin) * 500}px)` }}>
+      <Card w={900}>
+        <div style={{ fontFamily: UI, fontWeight: 700, fontSize: 32, color: "#fff", marginBottom: 20, textAlign: "center" }}>Comentarios</div>
+        {rows.map((r, i) => t >= r.at ? (
+          <div key={i} style={{ display: "flex", gap: 18, alignItems: "center", margin: "18px 0", transform: `scale(${sp(r.at, 260, 15)})`, transformOrigin: "left" }}>
+            <div style={{ width: 64, height: 64, borderRadius: 32, background: ["#FF9F43", "#8B7CFF", TEAL][i] }} />
+            <div style={{ fontFamily: UI, fontSize: 32, color: "#e8eaed" }}><b>{r.u}</b>&nbsp;&nbsp;{r.s}{i === 2 ? <span style={{ opacity: Math.floor(t * 3) % 2 ? 1 : 0 }}>▌</span> : null}</div>
+          </div>
+        ) : null)}
+      </Card>
+    </Abs>
+  );
+};

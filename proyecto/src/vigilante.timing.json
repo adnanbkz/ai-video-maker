@@ -1,0 +1,191 @@
+{
+ "duration": 16.886349,
+ "words": [
+  {
+   "w": "Esta",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "w": "ciudad",
+   "line": 0,
+   "start": 0.5,
+   "end": 1.06
+  },
+  {
+   "w": "tiene",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.56
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.9
+  },
+  {
+   "w": "problema.",
+   "line": 0,
+   "start": 1.9,
+   "end": 2.28
+  },
+  {
+   "w": "La",
+   "line": 1,
+   "start": 2.68,
+   "end": 2.98
+  },
+  {
+   "w": "IA",
+   "line": 1,
+   "start": 2.98,
+   "end": 3.64
+  },
+  {
+   "w": "te",
+   "line": 1,
+   "start": 3.64,
+   "end": 3.98
+  },
+  {
+   "w": "miente",
+   "line": 1,
+   "start": 3.98,
+   "end": 4.38
+  },
+  {
+   "w": "sin",
+   "line": 1,
+   "start": 4.38,
+   "end": 4.64
+  },
+  {
+   "w": "pestañear",
+   "line": 1,
+   "start": 4.64,
+   "end": 5.5
+  },
+  {
+   "w": "porque",
+   "line": 1,
+   "start": 5.5,
+   "end": 6.04
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 6.04,
+   "end": 6.5
+  },
+  {
+   "w": "sabe",
+   "line": 1,
+   "start": 6.5,
+   "end": 6.78
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 6.78,
+   "end": 7.12
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 7.12,
+   "end": 7.4
+  },
+  {
+   "w": "verdad.",
+   "line": 1,
+   "start": 7.4,
+   "end": 7.88
+  },
+  {
+   "w": "Solo",
+   "line": 2,
+   "start": 8.18,
+   "end": 8.52
+  },
+  {
+   "w": "adivina",
+   "line": 2,
+   "start": 8.52,
+   "end": 9.02
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 9.02,
+   "end": 9.3
+  },
+  {
+   "w": "siguiente",
+   "line": 2,
+   "start": 9.3,
+   "end": 9.9
+  },
+  {
+   "w": "palabra.",
+   "line": 2,
+   "start": 9.9,
+   "end": 10.44
+  },
+  {
+   "w": "Comprueba",
+   "line": 3,
+   "start": 10.92,
+   "end": 11.44
+  },
+  {
+   "w": "sus",
+   "line": 3,
+   "start": 11.44,
+   "end": 11.68
+  },
+  {
+   "w": "fuentes.",
+   "line": 3,
+   "start": 11.68,
+   "end": 12.56
+  },
+  {
+   "w": "Sígueme",
+   "line": 4,
+   "start": 12.98,
+   "end": 13.46
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 13.46,
+   "end": 13.86
+  },
+  {
+   "w": "Noticias",
+   "line": 4,
+   "start": 13.86,
+   "end": 14.52
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 14.52,
+   "end": 15.02
+  },
+  {
+   "w": "Punto",
+   "line": 4,
+   "start": 15.02,
+   "end": 15.7
+  },
+  {
+   "w": "IA.",
+   "line": 4,
+   "start": 15.7,
+   "end": 16.58
+  }
+ ]
+}

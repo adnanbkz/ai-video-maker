@@ -5,10 +5,15 @@ El detalle de comandos vive en el `CLAUDE.md` del proyecto. Lo esencial:
 ## Proyecto
 
 - Remotion **4.0.538**, React 18, TypeScript. Fuentes `@fontsource/montserrat`, `inter`, `jetbrains-mono`.
-- Copia persistente sin `node_modules`: `/mnt/project-files/noticiasde-ia/`. En un contenedor nuevo: copiar a
-  `~/noticiasde-ia`, `npm install`, y al terminar volver a copiar lo cambiado (código, guiones, tools, mezclas).
+- Copia persistente sin `node_modules`: `/mnt/project-files/noticiasde-ia/` (proyecto de Claude de Adnan). En un
+  contenedor nuevo: copiar a `~/noticiasde-ia`, `npm install`, y al terminar volver a copiar lo cambiado.
+- **Desde cualquier otro Claude:** la carpeta [proyecto/](proyecto/) de este repo es una copia del código lista para
+  `npm ci` (instrucciones y prueba de humo en [proyecto/README.md](proyecto/README.md)).
+- **Plantilla para un reel nuevo:** `src/ramb/RamReel.tsx` (2026-12-07) sobre el motor `src/flipper2/engine.tsx`.
 - Cada vídeo = composición en `src/<tema>/` + `<Tema>Thumb`.
-- `remotion.config.ts` apunta al Chromium preinstalado del contenedor.
+- `remotion.config.ts` usa el Chromium preinstalado del contenedor si existe (si no, Remotion descarga el suyo).
+- **Ritmo tranquilo** (2026-12-07): cada `Sequence` con texto dura al menos lo que se tarda en leerlo; ver
+  [05-estilo-visual.md](05-estilo-visual.md).
 
 ## Vídeo
 

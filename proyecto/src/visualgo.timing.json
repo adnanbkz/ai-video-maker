@@ -1,0 +1,503 @@
+{
+ "duration": 27.77932,
+ "words": [
+  {
+   "w": "Hay",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "dos",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "w": "webs",
+   "line": 0,
+   "start": 0.32,
+   "end": 0.58
+  },
+  {
+   "w": "gratis",
+   "line": 0,
+   "start": 0.58,
+   "end": 1.02
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.12
+  },
+  {
+   "w": "convierten",
+   "line": 0,
+   "start": 1.12,
+   "end": 1.6
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 1.6,
+   "end": 1.76
+  },
+  {
+   "w": "algoritmos",
+   "line": 0,
+   "start": 1.76,
+   "end": 2.3
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.3,
+   "end": 2.46
+  },
+  {
+   "w": "animaciones,",
+   "line": 0,
+   "start": 2.46,
+   "end": 2.96
+  },
+  {
+   "w": "porque",
+   "line": 0,
+   "start": 3.3,
+   "end": 3.46
+  },
+  {
+   "w": "entender",
+   "line": 0,
+   "start": 3.46,
+   "end": 3.86
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 3.86,
+   "end": 4.06
+  },
+  {
+   "w": "árbol",
+   "line": 0,
+   "start": 4.06,
+   "end": 4.24
+  },
+  {
+   "w": "binario",
+   "line": 0,
+   "start": 4.24,
+   "end": 4.66
+  },
+  {
+   "w": "leyendo",
+   "line": 0,
+   "start": 4.66,
+   "end": 5.18
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 5.18,
+   "end": 5.36
+  },
+  {
+   "w": "PDF",
+   "line": 0,
+   "start": 5.36,
+   "end": 5.68
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 5.68,
+   "end": 6.36
+  },
+  {
+   "w": "imposible,",
+   "line": 0,
+   "start": 6.36,
+   "end": 6.96
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 7.16,
+   "end": 7.22
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 7.22,
+   "end": 7.3
+  },
+  {
+   "w": "mejor,",
+   "line": 0,
+   "start": 7.3,
+   "end": 7.58
+  },
+  {
+   "w": "las",
+   "line": 0,
+   "start": 7.86,
+   "end": 7.94
+  },
+  {
+   "w": "crearon",
+   "line": 0,
+   "start": 7.94,
+   "end": 8.38
+  },
+  {
+   "w": "dos",
+   "line": 0,
+   "start": 8.38,
+   "end": 8.62
+  },
+  {
+   "w": "universidades",
+   "line": 0,
+   "start": 8.62,
+   "end": 9.24
+  },
+  {
+   "w": "top",
+   "line": 0,
+   "start": 9.24,
+   "end": 9.54
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 9.54,
+   "end": 9.9
+  },
+  {
+   "w": "sus",
+   "line": 0,
+   "start": 9.9,
+   "end": 10.08
+  },
+  {
+   "w": "propios",
+   "line": 0,
+   "start": 10.08,
+   "end": 10.44
+  },
+  {
+   "w": "alumnos.",
+   "line": 0,
+   "start": 10.44,
+   "end": 10.88
+  },
+  {
+   "w": "¿Cómo",
+   "line": 1,
+   "start": 11.14,
+   "end": 11.28
+  },
+  {
+   "w": "funcionan?",
+   "line": 1,
+   "start": 11.28,
+   "end": 11.86
+  },
+  {
+   "w": "Metes",
+   "line": 2,
+   "start": 12.04,
+   "end": 12.38
+  },
+  {
+   "w": "tus",
+   "line": 2,
+   "start": 12.38,
+   "end": 12.48
+  },
+  {
+   "w": "números,",
+   "line": 2,
+   "start": 12.48,
+   "end": 12.76
+  },
+  {
+   "w": "le",
+   "line": 2,
+   "start": 13.14,
+   "end": 13.2
+  },
+  {
+   "w": "das",
+   "line": 2,
+   "start": 13.2,
+   "end": 13.32
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 13.32,
+   "end": 13.44
+  },
+  {
+   "w": "Play",
+   "line": 2,
+   "start": 13.44,
+   "end": 13.64
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 13.64,
+   "end": 14.0
+  },
+  {
+   "w": "ves",
+   "line": 2,
+   "start": 14.0,
+   "end": 14.16
+  },
+  {
+   "w": "cada",
+   "line": 2,
+   "start": 14.16,
+   "end": 14.38
+  },
+  {
+   "w": "comparación",
+   "line": 2,
+   "start": 14.38,
+   "end": 15.04
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 15.04,
+   "end": 15.26
+  },
+  {
+   "w": "cada",
+   "line": 2,
+   "start": 15.26,
+   "end": 15.42
+  },
+  {
+   "w": "intercambio,",
+   "line": 2,
+   "start": 15.42,
+   "end": 16.06
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 16.2,
+   "end": 16.32
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 16.32,
+   "end": 16.46
+  },
+  {
+   "w": "código",
+   "line": 2,
+   "start": 16.46,
+   "end": 16.7
+  },
+  {
+   "w": "iluminado",
+   "line": 2,
+   "start": 16.7,
+   "end": 17.34
+  },
+  {
+   "w": "al",
+   "line": 2,
+   "start": 17.34,
+   "end": 17.44
+  },
+  {
+   "w": "lado.",
+   "line": 2,
+   "start": 17.44,
+   "end": 17.66
+  },
+  {
+   "w": "La",
+   "line": 3,
+   "start": 17.94,
+   "end": 18.0
+  },
+  {
+   "w": "primera",
+   "line": 3,
+   "start": 18.0,
+   "end": 18.24
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 18.24,
+   "end": 18.54
+  },
+  {
+   "w": "VisuAlgo,",
+   "line": 3,
+   "start": 18.54,
+   "end": 19.18
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 19.42,
+   "end": 19.5
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 19.5,
+   "end": 19.58
+  },
+  {
+   "w": "Universidad",
+   "line": 3,
+   "start": 19.58,
+   "end": 20.06
+  },
+  {
+   "w": "Nacional",
+   "line": 3,
+   "start": 20.06,
+   "end": 20.34
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 20.34,
+   "end": 20.56
+  },
+  {
+   "w": "Singapur.",
+   "line": 3,
+   "start": 20.56,
+   "end": 21.0
+  },
+  {
+   "w": "La",
+   "line": 4,
+   "start": 21.2,
+   "end": 21.28
+  },
+  {
+   "w": "segunda,",
+   "line": 4,
+   "start": 21.28,
+   "end": 21.6
+  },
+  {
+   "w": "CS",
+   "line": 4,
+   "start": 21.92,
+   "end": 22.1
+  },
+  {
+   "w": "Vis",
+   "line": 4,
+   "start": 22.1,
+   "end": 22.46
+  },
+  {
+   "w": "Tool,",
+   "line": 4,
+   "start": 22.46,
+   "end": 22.8
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 23.08,
+   "end": 23.18
+  },
+  {
+   "w": "Georgia",
+   "line": 4,
+   "start": 23.18,
+   "end": 23.48
+  },
+  {
+   "w": "Tech.",
+   "line": 4,
+   "start": 23.48,
+   "end": 23.88
+  },
+  {
+   "w": "Guárdalo",
+   "line": 5,
+   "start": 24.14,
+   "end": 24.46
+  },
+  {
+   "w": "para",
+   "line": 5,
+   "start": 24.46,
+   "end": 24.66
+  },
+  {
+   "w": "tu",
+   "line": 5,
+   "start": 24.66,
+   "end": 24.8
+  },
+  {
+   "w": "examen",
+   "line": 5,
+   "start": 24.8,
+   "end": 25.34
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 25.34,
+   "end": 25.5
+  },
+  {
+   "w": "sígueme",
+   "line": 5,
+   "start": 25.5,
+   "end": 25.88
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 25.88,
+   "end": 26.0
+  },
+  {
+   "w": "noticias",
+   "line": 5,
+   "start": 26.0,
+   "end": 26.345
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 26.345,
+   "end": 26.69
+  },
+  {
+   "w": "punto",
+   "line": 5,
+   "start": 26.69,
+   "end": 27.035
+  },
+  {
+   "w": "IA.",
+   "line": 5,
+   "start": 27.035,
+   "end": 27.38
+  }
+ ]
+}
