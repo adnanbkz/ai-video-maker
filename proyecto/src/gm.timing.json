@@ -1,0 +1,935 @@
+{
+ "duration": 54.56,
+ "words": [
+  {
+   "w": "GTA",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "w": "6",
+   "line": 0,
+   "start": 0.46,
+   "end": 1.08
+  },
+  {
+   "w": "tiene",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.32
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "w": "99",
+   "line": 0,
+   "start": 1.52,
+   "end": 2.0
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.24
+  },
+  {
+   "w": "Metacritic,",
+   "line": 0,
+   "start": 2.24,
+   "end": 2.92
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.06,
+   "end": 3.14
+  },
+  {
+   "w": "eso",
+   "line": 0,
+   "start": 3.14,
+   "end": 3.34
+  },
+  {
+   "w": "solo",
+   "line": 0,
+   "start": 3.34,
+   "end": 3.56
+  },
+  {
+   "w": "había",
+   "line": 0,
+   "start": 3.56,
+   "end": 3.76
+  },
+  {
+   "w": "pasado",
+   "line": 0,
+   "start": 3.76,
+   "end": 4.14
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 4.14,
+   "end": 4.42
+  },
+  {
+   "w": "vez",
+   "line": 0,
+   "start": 4.42,
+   "end": 4.58
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 4.58,
+   "end": 4.7
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 4.7,
+   "end": 4.92
+  },
+  {
+   "w": "historia.",
+   "line": 0,
+   "start": 4.92,
+   "end": 5.2
+  },
+  {
+   "w": "Más",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.64
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 5.64,
+   "end": 5.82
+  },
+  {
+   "w": "150",
+   "line": 1,
+   "start": 5.82,
+   "end": 6.58
+  },
+  {
+   "w": "críticos.",
+   "line": 1,
+   "start": 6.58,
+   "end": 7.16
+  },
+  {
+   "w": "En",
+   "line": 2,
+   "start": 7.34,
+   "end": 7.44
+  },
+  {
+   "w": "PlayStation",
+   "line": 2,
+   "start": 7.44,
+   "end": 7.82
+  },
+  {
+   "w": "5,",
+   "line": 2,
+   "start": 7.82,
+   "end": 8.44
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 8.64,
+   "end": 8.82
+  },
+  {
+   "w": "99.",
+   "line": 2,
+   "start": 8.82,
+   "end": 9.38
+  },
+  {
+   "w": "En",
+   "line": 3,
+   "start": 9.56,
+   "end": 9.76
+  },
+  {
+   "w": "Xbox,",
+   "line": 3,
+   "start": 9.76,
+   "end": 10.26
+  },
+  {
+   "w": "otro",
+   "line": 3,
+   "start": 10.66,
+   "end": 10.82
+  },
+  {
+   "w": "99.",
+   "line": 3,
+   "start": 10.82,
+   "end": 11.42
+  },
+  {
+   "w": "Ni",
+   "line": 4,
+   "start": 11.68,
+   "end": 11.88
+  },
+  {
+   "w": "una",
+   "line": 4,
+   "start": 11.88,
+   "end": 12.12
+  },
+  {
+   "w": "sola",
+   "line": 4,
+   "start": 12.12,
+   "end": 12.24
+  },
+  {
+   "w": "nota",
+   "line": 4,
+   "start": 12.24,
+   "end": 12.48
+  },
+  {
+   "w": "mixta.",
+   "line": 4,
+   "start": 12.48,
+   "end": 13.02
+  },
+  {
+   "w": "Pero",
+   "line": 5,
+   "start": 13.06,
+   "end": 13.22
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 13.22,
+   "end": 13.4
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 13.4,
+   "end": 13.46
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 13.46,
+   "end": 13.62
+  },
+  {
+   "w": "verdad",
+   "line": 5,
+   "start": 13.62,
+   "end": 13.78
+  },
+  {
+   "w": "le",
+   "line": 5,
+   "start": 13.78,
+   "end": 14.02
+  },
+  {
+   "w": "importa",
+   "line": 5,
+   "start": 14.02,
+   "end": 14.24
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 14.24,
+   "end": 14.4
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 14.4,
+   "end": 14.54
+  },
+  {
+   "w": "industria",
+   "line": 5,
+   "start": 14.54,
+   "end": 14.98
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 14.98,
+   "end": 15.24
+  },
+  {
+   "w": "es",
+   "line": 5,
+   "start": 15.24,
+   "end": 15.4
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 15.4,
+   "end": 15.56
+  },
+  {
+   "w": "juego,",
+   "line": 5,
+   "start": 15.56,
+   "end": 15.74
+  },
+  {
+   "w": "es",
+   "line": 5,
+   "start": 15.94,
+   "end": 16.16
+  },
+  {
+   "w": "ese",
+   "line": 5,
+   "start": 16.16,
+   "end": 16.32
+  },
+  {
+   "w": "número.",
+   "line": 5,
+   "start": 16.32,
+   "end": 16.6
+  },
+  {
+   "w": "El",
+   "line": 6,
+   "start": 16.76,
+   "end": 16.96
+  },
+  {
+   "w": "único",
+   "line": 6,
+   "start": 16.96,
+   "end": 17.18
+  },
+  {
+   "w": "otro",
+   "line": 6,
+   "start": 17.18,
+   "end": 17.46
+  },
+  {
+   "w": "99",
+   "line": 6,
+   "start": 17.46,
+   "end": 18.0
+  },
+  {
+   "w": "es",
+   "line": 6,
+   "start": 18.0,
+   "end": 18.3
+  },
+  {
+   "w": "Zelda.",
+   "line": 6,
+   "start": 18.3,
+   "end": 18.62
+  },
+  {
+   "w": "Ocarina",
+   "line": 7,
+   "start": 18.86,
+   "end": 19.2
+  },
+  {
+   "w": "of",
+   "line": 7,
+   "start": 19.2,
+   "end": 19.4
+  },
+  {
+   "w": "Time,",
+   "line": 7,
+   "start": 19.4,
+   "end": 19.66
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 19.96,
+   "end": 20.08
+  },
+  {
+   "w": "1998.",
+   "line": 7,
+   "start": 20.08,
+   "end": 21.28
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 21.64,
+   "end": 21.76
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 21.76,
+   "end": 22.06
+  },
+  {
+   "w": "consiguió",
+   "line": 8,
+   "start": 22.06,
+   "end": 22.4
+  },
+  {
+   "w": "con",
+   "line": 8,
+   "start": 22.4,
+   "end": 22.66
+  },
+  {
+   "w": "22",
+   "line": 8,
+   "start": 22.66,
+   "end": 23.16
+  },
+  {
+   "w": "críticas.",
+   "line": 8,
+   "start": 23.16,
+   "end": 23.72
+  },
+  {
+   "w": "GTA",
+   "line": 9,
+   "start": 24.3,
+   "end": 24.78
+  },
+  {
+   "w": "6",
+   "line": 9,
+   "start": 24.78,
+   "end": 25.8
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 25.8,
+   "end": 26.04
+  },
+  {
+   "w": "iguala",
+   "line": 9,
+   "start": 26.04,
+   "end": 26.38
+  },
+  {
+   "w": "con",
+   "line": 9,
+   "start": 26.38,
+   "end": 26.58
+  },
+  {
+   "w": "siete",
+   "line": 9,
+   "start": 26.58,
+   "end": 26.82
+  },
+  {
+   "w": "veces",
+   "line": 9,
+   "start": 26.82,
+   "end": 27.14
+  },
+  {
+   "w": "más.",
+   "line": 9,
+   "start": 27.14,
+   "end": 27.38
+  },
+  {
+   "w": "¿Y",
+   "line": 10,
+   "start": 27.54,
+   "end": 27.72
+  },
+  {
+   "w": "por",
+   "line": 10,
+   "start": 27.72,
+   "end": 27.8
+  },
+  {
+   "w": "qué",
+   "line": 10,
+   "start": 27.8,
+   "end": 27.9
+  },
+  {
+   "w": "importa",
+   "line": 10,
+   "start": 27.9,
+   "end": 28.28
+  },
+  {
+   "w": "tanto",
+   "line": 10,
+   "start": 28.28,
+   "end": 28.58
+  },
+  {
+   "w": "una",
+   "line": 10,
+   "start": 28.58,
+   "end": 28.8
+  },
+  {
+   "w": "nota?",
+   "line": 10,
+   "start": 28.8,
+   "end": 28.98
+  },
+  {
+   "w": "Porque",
+   "line": 11,
+   "start": 29.16,
+   "end": 29.46
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 29.46,
+   "end": 29.66
+  },
+  {
+   "w": "solo",
+   "line": 11,
+   "start": 29.66,
+   "end": 29.88
+  },
+  {
+   "w": "punto",
+   "line": 11,
+   "start": 29.88,
+   "end": 30.18
+  },
+  {
+   "w": "puede",
+   "line": 11,
+   "start": 30.18,
+   "end": 30.42
+  },
+  {
+   "w": "costar",
+   "line": 11,
+   "start": 30.42,
+   "end": 30.92
+  },
+  {
+   "w": "millones.",
+   "line": 11,
+   "start": 30.92,
+   "end": 31.24
+  },
+  {
+   "w": "Fallout",
+   "line": 12,
+   "start": 31.7,
+   "end": 31.94
+  },
+  {
+   "w": "New",
+   "line": 12,
+   "start": 31.94,
+   "end": 32.2
+  },
+  {
+   "w": "Vegas",
+   "line": 12,
+   "start": 32.2,
+   "end": 32.6
+  },
+  {
+   "w": "sacó",
+   "line": 12,
+   "start": 32.6,
+   "end": 33.1
+  },
+  {
+   "w": "un",
+   "line": 12,
+   "start": 33.1,
+   "end": 33.26
+  },
+  {
+   "w": "84.",
+   "line": 12,
+   "start": 33.26,
+   "end": 33.74
+  },
+  {
+   "w": "Su",
+   "line": 13,
+   "start": 34.12,
+   "end": 34.28
+  },
+  {
+   "w": "estudio",
+   "line": 13,
+   "start": 34.28,
+   "end": 34.58
+  },
+  {
+   "w": "cobraba",
+   "line": 13,
+   "start": 34.58,
+   "end": 35.02
+  },
+  {
+   "w": "un",
+   "line": 13,
+   "start": 35.02,
+   "end": 35.18
+  },
+  {
+   "w": "bonus",
+   "line": 13,
+   "start": 35.18,
+   "end": 35.46
+  },
+  {
+   "w": "si",
+   "line": 13,
+   "start": 35.46,
+   "end": 35.78
+  },
+  {
+   "w": "llegaba",
+   "line": 13,
+   "start": 35.78,
+   "end": 36.08
+  },
+  {
+   "w": "al",
+   "line": 13,
+   "start": 36.08,
+   "end": 36.24
+  },
+  {
+   "w": "85.",
+   "line": 13,
+   "start": 36.24,
+   "end": 36.78
+  },
+  {
+   "w": "Por",
+   "line": 14,
+   "start": 37.04,
+   "end": 37.22
+  },
+  {
+   "w": "un",
+   "line": 14,
+   "start": 37.22,
+   "end": 37.4
+  },
+  {
+   "w": "punto",
+   "line": 14,
+   "start": 37.4,
+   "end": 37.66
+  },
+  {
+   "w": "se",
+   "line": 14,
+   "start": 37.66,
+   "end": 37.82
+  },
+  {
+   "w": "quedaron",
+   "line": 14,
+   "start": 37.82,
+   "end": 38.18
+  },
+  {
+   "w": "sin",
+   "line": 14,
+   "start": 38.18,
+   "end": 38.4
+  },
+  {
+   "w": "él.",
+   "line": 14,
+   "start": 38.4,
+   "end": 38.6
+  },
+  {
+   "w": "Metacritic",
+   "line": 15,
+   "start": 39.04,
+   "end": 39.52
+  },
+  {
+   "w": "mueve",
+   "line": 15,
+   "start": 39.52,
+   "end": 39.78
+  },
+  {
+   "w": "ventas,",
+   "line": 15,
+   "start": 39.78,
+   "end": 40.4
+  },
+  {
+   "w": "bonus",
+   "line": 15,
+   "start": 40.76,
+   "end": 40.96
+  },
+  {
+   "w": "y",
+   "line": 15,
+   "start": 40.96,
+   "end": 41.34
+  },
+  {
+   "w": "hasta",
+   "line": 15,
+   "start": 41.34,
+   "end": 41.5
+  },
+  {
+   "w": "la",
+   "line": 15,
+   "start": 41.5,
+   "end": 41.66
+  },
+  {
+   "w": "bolsa.",
+   "line": 15,
+   "start": 41.66,
+   "end": 41.94
+  },
+  {
+   "w": "En",
+   "line": 16,
+   "start": 42.08,
+   "end": 42.32
+  },
+  {
+   "w": "2011,",
+   "line": 16,
+   "start": 42.32,
+   "end": 43.04
+  },
+  {
+   "w": "Homefront",
+   "line": 16,
+   "start": 43.54,
+   "end": 44.02
+  },
+  {
+   "w": "recibió",
+   "line": 16,
+   "start": 44.02,
+   "end": 44.78
+  },
+  {
+   "w": "malas",
+   "line": 16,
+   "start": 44.78,
+   "end": 45.2
+  },
+  {
+   "w": "notas",
+   "line": 16,
+   "start": 45.2,
+   "end": 45.42
+  },
+  {
+   "w": "y",
+   "line": 16,
+   "start": 45.42,
+   "end": 45.58
+  },
+  {
+   "w": "las",
+   "line": 16,
+   "start": 45.58,
+   "end": 45.76
+  },
+  {
+   "w": "acciones",
+   "line": 16,
+   "start": 45.76,
+   "end": 46.04
+  },
+  {
+   "w": "de",
+   "line": 16,
+   "start": 46.04,
+   "end": 46.18
+  },
+  {
+   "w": "su",
+   "line": 16,
+   "start": 46.18,
+   "end": 46.34
+  },
+  {
+   "w": "editora",
+   "line": 16,
+   "start": 46.34,
+   "end": 46.74
+  },
+  {
+   "w": "cayeron",
+   "line": 16,
+   "start": 46.74,
+   "end": 47.1
+  },
+  {
+   "w": "un",
+   "line": 16,
+   "start": 47.1,
+   "end": 47.24
+  },
+  {
+   "w": "25%",
+   "line": 16,
+   "start": 47.24,
+   "end": 48.24
+  },
+  {
+   "w": "en",
+   "line": 16,
+   "start": 48.24,
+   "end": 48.44
+  },
+  {
+   "w": "un",
+   "line": 16,
+   "start": 48.44,
+   "end": 48.58
+  },
+  {
+   "w": "día.",
+   "line": 16,
+   "start": 48.58,
+   "end": 48.76
+  },
+  {
+   "w": "Por",
+   "line": 17,
+   "start": 48.92,
+   "end": 49.12
+  },
+  {
+   "w": "eso",
+   "line": 17,
+   "start": 49.12,
+   "end": 49.32
+  },
+  {
+   "w": "este",
+   "line": 17,
+   "start": 49.32,
+   "end": 49.56
+  },
+  {
+   "w": "99",
+   "line": 17,
+   "start": 49.56,
+   "end": 50.1
+  },
+  {
+   "w": "vale",
+   "line": 17,
+   "start": 50.1,
+   "end": 50.36
+  },
+  {
+   "w": "oro",
+   "line": 17,
+   "start": 50.36,
+   "end": 50.58
+  },
+  {
+   "w": "para",
+   "line": 17,
+   "start": 50.58,
+   "end": 50.88
+  },
+  {
+   "w": "Take-Two.",
+   "line": 17,
+   "start": 50.88,
+   "end": 51.34
+  },
+  {
+   "w": "¿Tú",
+   "line": 18,
+   "start": 51.46,
+   "end": 51.58
+  },
+  {
+   "w": "le",
+   "line": 18,
+   "start": 51.58,
+   "end": 51.76
+  },
+  {
+   "w": "darías",
+   "line": 18,
+   "start": 51.76,
+   "end": 52.08
+  },
+  {
+   "w": "un",
+   "line": 18,
+   "start": 52.08,
+   "end": 52.32
+  },
+  {
+   "w": "100?",
+   "line": 18,
+   "start": 52.32,
+   "end": 52.34
+  },
+  {
+   "w": "¡Sígueme",
+   "line": 19,
+   "start": 52.8,
+   "end": 53.16
+  },
+  {
+   "w": "en",
+   "line": 19,
+   "start": 53.16,
+   "end": 53.34
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 19,
+   "start": 53.34,
+   "end": 54.54
+  }
+ ]
+}

@@ -1,0 +1,1145 @@
+{
+ "duration": 52.945624,
+ "words": [
+  {
+   "w": "¿Te",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "imaginas",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.54
+  },
+  {
+   "w": "inyectarle",
+   "line": 0,
+   "start": 0.54,
+   "end": 0.96
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.0
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.0,
+   "end": 1.1
+  },
+  {
+   "w": "ser",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.18
+  },
+  {
+   "w": "humano",
+   "line": 0,
+   "start": 1.18,
+   "end": 1.42
+  },
+  {
+   "w": "algo",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.64
+  },
+  {
+   "w": "diseñado",
+   "line": 0,
+   "start": 1.64,
+   "end": 2.06
+  },
+  {
+   "w": "por",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 2.26,
+   "end": 2.42
+  },
+  {
+   "w": "IA?",
+   "line": 0,
+   "start": 2.42,
+   "end": 2.6
+  },
+  {
+   "w": "Pues",
+   "line": 1,
+   "start": 2.84,
+   "end": 2.94
+  },
+  {
+   "w": "deja",
+   "line": 1,
+   "start": 2.94,
+   "end": 3.12
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.12,
+   "end": 3.24
+  },
+  {
+   "w": "imaginarlo",
+   "line": 1,
+   "start": 3.24,
+   "end": 3.74
+  },
+  {
+   "w": "porque",
+   "line": 1,
+   "start": 3.74,
+   "end": 3.92
+  },
+  {
+   "w": "ya",
+   "line": 1,
+   "start": 3.92,
+   "end": 4.14
+  },
+  {
+   "w": "ha",
+   "line": 1,
+   "start": 4.14,
+   "end": 4.2
+  },
+  {
+   "w": "pasado.",
+   "line": 1,
+   "start": 4.2,
+   "end": 4.46
+  },
+  {
+   "w": "Lo",
+   "line": 2,
+   "start": 4.86,
+   "end": 5.04
+  },
+  {
+   "w": "anunció",
+   "line": 2,
+   "start": 5.04,
+   "end": 5.32
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 5.32,
+   "end": 5.4
+  },
+  {
+   "w": "semana",
+   "line": 2,
+   "start": 5.4,
+   "end": 5.6
+  },
+  {
+   "w": "pasada",
+   "line": 2,
+   "start": 5.6,
+   "end": 6.08
+  },
+  {
+   "w": "Radical",
+   "line": 2,
+   "start": 6.08,
+   "end": 6.52
+  },
+  {
+   "w": "Numerics,",
+   "line": 2,
+   "start": 6.52,
+   "end": 7.02
+  },
+  {
+   "w": "una",
+   "line": 2,
+   "start": 7.2,
+   "end": 7.34
+  },
+  {
+   "w": "startup",
+   "line": 2,
+   "start": 7.34,
+   "end": 7.64
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 7.64,
+   "end": 7.86
+  },
+  {
+   "w": "San",
+   "line": 2,
+   "start": 7.86,
+   "end": 7.98
+  },
+  {
+   "w": "Francisco.",
+   "line": 2,
+   "start": 7.98,
+   "end": 8.44
+  },
+  {
+   "w": "Dice",
+   "line": 3,
+   "start": 8.98,
+   "end": 9.14
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 9.14,
+   "end": 9.28
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 9.28,
+   "end": 9.36
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "w": "primera",
+   "line": 3,
+   "start": 9.44,
+   "end": 9.7
+  },
+  {
+   "w": "vez",
+   "line": 3,
+   "start": 9.7,
+   "end": 9.94
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 9.94,
+   "end": 10.06
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 10.06,
+   "end": 10.12
+  },
+  {
+   "w": "historia.",
+   "line": 3,
+   "start": 10.12,
+   "end": 10.4
+  },
+  {
+   "w": "Pero",
+   "line": 4,
+   "start": 10.88,
+   "end": 11.04
+  },
+  {
+   "w": "tranquilo,",
+   "line": 4,
+   "start": 11.04,
+   "end": 11.56
+  },
+  {
+   "w": "no",
+   "line": 4,
+   "start": 11.9,
+   "end": 12.06
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 12.06,
+   "end": 12.2
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 12.2,
+   "end": 12.34
+  },
+  {
+   "w": "virus",
+   "line": 4,
+   "start": 12.34,
+   "end": 12.52
+  },
+  {
+   "w": "para",
+   "line": 4,
+   "start": 12.52,
+   "end": 12.78
+  },
+  {
+   "w": "humanos,",
+   "line": 4,
+   "start": 12.78,
+   "end": 13.04
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 13.36,
+   "end": 13.5
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 13.5,
+   "end": 13.64
+  },
+  {
+   "w": "fago.",
+   "line": 4,
+   "start": 13.64,
+   "end": 13.9
+  },
+  {
+   "w": "Un",
+   "line": 5,
+   "start": 14.16,
+   "end": 14.3
+  },
+  {
+   "w": "virus",
+   "line": 5,
+   "start": 14.3,
+   "end": 14.52
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 14.52,
+   "end": 14.88
+  },
+  {
+   "w": "solo",
+   "line": 5,
+   "start": 14.88,
+   "end": 15.34
+  },
+  {
+   "w": "ataca",
+   "line": 5,
+   "start": 15.34,
+   "end": 15.6
+  },
+  {
+   "w": "bacterias.",
+   "line": 5,
+   "start": 15.6,
+   "end": 16.12
+  },
+  {
+   "w": "Se",
+   "line": 6,
+   "start": 16.4,
+   "end": 16.54
+  },
+  {
+   "w": "pega",
+   "line": 6,
+   "start": 16.54,
+   "end": 16.7
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 16.7,
+   "end": 16.94
+  },
+  {
+   "w": "ellas,",
+   "line": 6,
+   "start": 16.94,
+   "end": 17.02
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 17.2,
+   "end": 17.28
+  },
+  {
+   "w": "mete",
+   "line": 6,
+   "start": 17.28,
+   "end": 17.44
+  },
+  {
+   "w": "dentro,",
+   "line": 6,
+   "start": 17.44,
+   "end": 17.74
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 17.9,
+   "end": 17.96
+  },
+  {
+   "w": "multiplica",
+   "line": 6,
+   "start": 17.96,
+   "end": 18.48
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 18.48,
+   "end": 18.84
+  },
+  {
+   "w": "las",
+   "line": 6,
+   "start": 18.84,
+   "end": 19.0
+  },
+  {
+   "w": "revienta.",
+   "line": 6,
+   "start": 19.0,
+   "end": 19.5
+  },
+  {
+   "w": "El",
+   "line": 7,
+   "start": 19.94,
+   "end": 20.08
+  },
+  {
+   "w": "paciente",
+   "line": 7,
+   "start": 20.08,
+   "end": 20.38
+  },
+  {
+   "w": "tenía",
+   "line": 7,
+   "start": 20.38,
+   "end": 20.62
+  },
+  {
+   "w": "una",
+   "line": 7,
+   "start": 20.62,
+   "end": 20.72
+  },
+  {
+   "w": "infección",
+   "line": 7,
+   "start": 20.72,
+   "end": 21.06
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 21.06,
+   "end": 21.18
+  },
+  {
+   "w": "ya",
+   "line": 7,
+   "start": 21.18,
+   "end": 21.3
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 21.3,
+   "end": 21.36
+  },
+  {
+   "w": "respondió",
+   "line": 7,
+   "start": 21.36,
+   "end": 21.76
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 21.76,
+   "end": 21.86
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 21.86,
+   "end": 21.88
+  },
+  {
+   "w": "antibióticos",
+   "line": 7,
+   "start": 21.88,
+   "end": 22.44
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 22.44,
+   "end": 22.74
+  },
+  {
+   "w": "las",
+   "line": 7,
+   "start": 22.74,
+   "end": 22.86
+  },
+  {
+   "w": "superbacterias",
+   "line": 7,
+   "start": 22.86,
+   "end": 23.6
+  },
+  {
+   "w": "ya",
+   "line": 7,
+   "start": 23.6,
+   "end": 23.74
+  },
+  {
+   "w": "matan",
+   "line": 7,
+   "start": 23.74,
+   "end": 24.02
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 24.02,
+   "end": 24.08
+  },
+  {
+   "w": "más",
+   "line": 7,
+   "start": 24.08,
+   "end": 24.22
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 24.22,
+   "end": 24.3
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 24.3,
+   "end": 24.4
+  },
+  {
+   "w": "millón",
+   "line": 7,
+   "start": 24.4,
+   "end": 24.56
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 24.56,
+   "end": 24.66
+  },
+  {
+   "w": "personas",
+   "line": 7,
+   "start": 24.66,
+   "end": 24.88
+  },
+  {
+   "w": "al",
+   "line": 7,
+   "start": 24.88,
+   "end": 25.1
+  },
+  {
+   "w": "año.",
+   "line": 7,
+   "start": 25.1,
+   "end": 25.3
+  },
+  {
+   "w": "El",
+   "line": 8,
+   "start": 25.58,
+   "end": 25.72
+  },
+  {
+   "w": "problema",
+   "line": 8,
+   "start": 25.72,
+   "end": 26.0
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 26.0,
+   "end": 26.18
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 26.18,
+   "end": 26.24
+  },
+  {
+   "w": "encontrar",
+   "line": 8,
+   "start": 26.24,
+   "end": 26.54
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 26.54,
+   "end": 26.7
+  },
+  {
+   "w": "fago",
+   "line": 8,
+   "start": 26.7,
+   "end": 26.88
+  },
+  {
+   "w": "justo",
+   "line": 8,
+   "start": 26.88,
+   "end": 27.2
+  },
+  {
+   "w": "para",
+   "line": 8,
+   "start": 27.2,
+   "end": 27.5
+  },
+  {
+   "w": "cada",
+   "line": 8,
+   "start": 27.5,
+   "end": 27.72
+  },
+  {
+   "w": "bacteria",
+   "line": 8,
+   "start": 27.72,
+   "end": 28.1
+  },
+  {
+   "w": "puede",
+   "line": 8,
+   "start": 28.1,
+   "end": 28.36
+  },
+  {
+   "w": "llevar",
+   "line": 8,
+   "start": 28.36,
+   "end": 28.58
+  },
+  {
+   "w": "meses,",
+   "line": 8,
+   "start": 28.58,
+   "end": 28.92
+  },
+  {
+   "w": "así",
+   "line": 8,
+   "start": 28.92,
+   "end": 29.24
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 29.24,
+   "end": 29.4
+  },
+  {
+   "w": "su",
+   "line": 8,
+   "start": 29.4,
+   "end": 29.52
+  },
+  {
+   "w": "IA,",
+   "line": 8,
+   "start": 29.52,
+   "end": 29.98
+  },
+  {
+   "w": "Omnii-1,",
+   "line": 8,
+   "start": 30.16,
+   "end": 30.6
+  },
+  {
+   "w": "entrenada",
+   "line": 8,
+   "start": 30.98,
+   "end": 31.42
+  },
+  {
+   "w": "con",
+   "line": 8,
+   "start": 31.42,
+   "end": 31.62
+  },
+  {
+   "w": "genomas",
+   "line": 8,
+   "start": 31.62,
+   "end": 31.94
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 31.94,
+   "end": 32.1
+  },
+  {
+   "w": "fagos,",
+   "line": 8,
+   "start": 32.1,
+   "end": 32.48
+  },
+  {
+   "w": "reescribió",
+   "line": 8,
+   "start": 32.6,
+   "end": 32.98
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 32.98,
+   "end": 33.06
+  },
+  {
+   "w": "parte",
+   "line": 8,
+   "start": 33.06,
+   "end": 33.26
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 33.26,
+   "end": 33.38
+  },
+  {
+   "w": "virus",
+   "line": 8,
+   "start": 33.38,
+   "end": 33.56
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 33.56,
+   "end": 33.72
+  },
+  {
+   "w": "reconoce",
+   "line": 8,
+   "start": 33.72,
+   "end": 34.08
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 34.08,
+   "end": 34.16
+  },
+  {
+   "w": "bacteria.",
+   "line": 8,
+   "start": 34.16,
+   "end": 34.38
+  },
+  {
+   "w": "En",
+   "line": 9,
+   "start": 34.96,
+   "end": 35.08
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 35.08,
+   "end": 35.16
+  },
+  {
+   "w": "laboratorio,",
+   "line": 9,
+   "start": 35.16,
+   "end": 35.66
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 35.96,
+   "end": 36.12
+  },
+  {
+   "w": "mezcla",
+   "line": 9,
+   "start": 36.12,
+   "end": 36.48
+  },
+  {
+   "w": "acabó",
+   "line": 9,
+   "start": 36.48,
+   "end": 36.84
+  },
+  {
+   "w": "con",
+   "line": 9,
+   "start": 36.84,
+   "end": 36.92
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 36.92,
+   "end": 36.98
+  },
+  {
+   "w": "bacteria",
+   "line": 9,
+   "start": 36.98,
+   "end": 37.24
+  },
+  {
+   "w": "del",
+   "line": 9,
+   "start": 37.24,
+   "end": 37.42
+  },
+  {
+   "w": "paciente.",
+   "line": 9,
+   "start": 37.42,
+   "end": 37.8
+  },
+  {
+   "w": "¿Y",
+   "line": 10,
+   "start": 38.32,
+   "end": 38.34
+  },
+  {
+   "w": "funcionó",
+   "line": 10,
+   "start": 38.34,
+   "end": 38.88
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 38.88,
+   "end": 38.9
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 38.9,
+   "end": 38.98
+  },
+  {
+   "w": "persona?",
+   "line": 10,
+   "start": 38.98,
+   "end": 39.3
+  },
+  {
+   "w": "Pues",
+   "line": 11,
+   "start": 39.74,
+   "end": 39.74
+  },
+  {
+   "w": "aún",
+   "line": 11,
+   "start": 39.74,
+   "end": 39.9
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 39.9,
+   "end": 40.02
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 40.02,
+   "end": 40.08
+  },
+  {
+   "w": "sabemos,",
+   "line": 11,
+   "start": 40.08,
+   "end": 40.38
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 40.7,
+   "end": 40.82
+  },
+  {
+   "w": "han",
+   "line": 11,
+   "start": 40.82,
+   "end": 40.88
+  },
+  {
+   "w": "publicado",
+   "line": 11,
+   "start": 40.88,
+   "end": 41.2
+  },
+  {
+   "w": "resultados",
+   "line": 11,
+   "start": 41.2,
+   "end": 41.56
+  },
+  {
+   "w": "ni",
+   "line": 11,
+   "start": 41.56,
+   "end": 41.94
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 41.94,
+   "end": 42.06
+  },
+  {
+   "w": "estudio",
+   "line": 11,
+   "start": 42.06,
+   "end": 42.34
+  },
+  {
+   "w": "revisado.",
+   "line": 11,
+   "start": 42.34,
+   "end": 42.84
+  },
+  {
+   "w": "Y",
+   "line": 12,
+   "start": 43.18,
+   "end": 43.4
+  },
+  {
+   "w": "por",
+   "line": 12,
+   "start": 43.4,
+   "end": 43.9
+  },
+  {
+   "w": "último,",
+   "line": 12,
+   "start": 43.9,
+   "end": 44.16
+  },
+  {
+   "w": "ojo,",
+   "line": 12,
+   "start": 44.48,
+   "end": 44.68
+  },
+  {
+   "w": "si",
+   "line": 12,
+   "start": 44.86,
+   "end": 44.92
+  },
+  {
+   "w": "una",
+   "line": 12,
+   "start": 44.92,
+   "end": 45.08
+  },
+  {
+   "w": "IA",
+   "line": 12,
+   "start": 45.08,
+   "end": 45.24
+  },
+  {
+   "w": "puede",
+   "line": 12,
+   "start": 45.24,
+   "end": 45.44
+  },
+  {
+   "w": "diseñar",
+   "line": 12,
+   "start": 45.44,
+   "end": 45.82
+  },
+  {
+   "w": "un",
+   "line": 12,
+   "start": 45.82,
+   "end": 45.92
+  },
+  {
+   "w": "virus",
+   "line": 12,
+   "start": 45.92,
+   "end": 46.1
+  },
+  {
+   "w": "que",
+   "line": 12,
+   "start": 46.1,
+   "end": 46.28
+  },
+  {
+   "w": "cura,",
+   "line": 12,
+   "start": 46.28,
+   "end": 46.66
+  },
+  {
+   "w": "también",
+   "line": 12,
+   "start": 46.84,
+   "end": 47.0
+  },
+  {
+   "w": "preocupa",
+   "line": 12,
+   "start": 47.0,
+   "end": 47.46
+  },
+  {
+   "w": "qué",
+   "line": 12,
+   "start": 47.46,
+   "end": 47.66
+  },
+  {
+   "w": "más",
+   "line": 12,
+   "start": 47.66,
+   "end": 47.88
+  },
+  {
+   "w": "podría",
+   "line": 12,
+   "start": 47.88,
+   "end": 48.16
+  },
+  {
+   "w": "diseñar,",
+   "line": 12,
+   "start": 48.16,
+   "end": 48.66
+  },
+  {
+   "w": "¿no?",
+   "line": 12,
+   "start": 48.7,
+   "end": 48.76
+  },
+  {
+   "w": "¿Tú",
+   "line": 13,
+   "start": 49.28,
+   "end": 49.42
+  },
+  {
+   "w": "te",
+   "line": 13,
+   "start": 49.42,
+   "end": 49.48
+  },
+  {
+   "w": "dejarías",
+   "line": 13,
+   "start": 49.48,
+   "end": 49.82
+  },
+  {
+   "w": "tratar",
+   "line": 13,
+   "start": 49.82,
+   "end": 50.04
+  },
+  {
+   "w": "con",
+   "line": 13,
+   "start": 50.04,
+   "end": 50.32
+  },
+  {
+   "w": "un",
+   "line": 13,
+   "start": 50.32,
+   "end": 50.42
+  },
+  {
+   "w": "virus",
+   "line": 13,
+   "start": 50.42,
+   "end": 50.6
+  },
+  {
+   "w": "hecho",
+   "line": 13,
+   "start": 50.6,
+   "end": 50.76
+  },
+  {
+   "w": "por",
+   "line": 13,
+   "start": 50.76,
+   "end": 50.98
+  },
+  {
+   "w": "IA?",
+   "line": 13,
+   "start": 50.98,
+   "end": 51.16
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 51.42,
+   "end": 51.72
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 14,
+   "start": 51.72,
+   "end": 52.68
+  }
+ ]
+}

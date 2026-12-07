@@ -1,0 +1,1025 @@
+{
+ "duration": 43.962902,
+ "words": [
+  {
+   "w": "Si",
+   "line": 0,
+   "start": 0.073,
+   "end": 0.436
+  },
+  {
+   "w": "usas",
+   "line": 0,
+   "start": 0.436,
+   "end": 0.582
+  },
+  {
+   "w": "Claude",
+   "line": 0,
+   "start": 0.582,
+   "end": 0.818
+  },
+  {
+   "w": "Code,",
+   "line": 0,
+   "start": 0.818,
+   "end": 1.0
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 1.127,
+   "end": 1.218
+  },
+  {
+   "w": "pueden",
+   "line": 0,
+   "start": 1.218,
+   "end": 1.4
+  },
+  {
+   "w": "hackear",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.8
+  },
+  {
+   "w": "solamente",
+   "line": 0,
+   "start": 1.8,
+   "end": 2.255
+  },
+  {
+   "w": "descargándote",
+   "line": 0,
+   "start": 2.255,
+   "end": 3.109
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 3.109,
+   "end": 3.236
+  },
+  {
+   "w": "skill,",
+   "line": 0,
+   "start": 3.236,
+   "end": 3.436
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.6,
+   "end": 3.691
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 3.691,
+   "end": 3.782
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 3.782,
+   "end": 3.855
+  },
+  {
+   "w": "si",
+   "line": 0,
+   "start": 3.855,
+   "end": 4.036
+  },
+  {
+   "w": "vas",
+   "line": 0,
+   "start": 4.036,
+   "end": 4.182
+  },
+  {
+   "w": "instalando",
+   "line": 0,
+   "start": 4.182,
+   "end": 4.6
+  },
+  {
+   "w": "skills,",
+   "line": 0,
+   "start": 4.6,
+   "end": 4.818
+  },
+  {
+   "w": "MCPs",
+   "line": 0,
+   "start": 4.964,
+   "end": 5.4
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 5.4,
+   "end": 5.527
+  },
+  {
+   "w": "repos",
+   "line": 0,
+   "start": 5.527,
+   "end": 5.691
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 5.691,
+   "end": 5.764
+  },
+  {
+   "w": "GitHub",
+   "line": 0,
+   "start": 5.764,
+   "end": 6.036
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 6.036,
+   "end": 6.2
+  },
+  {
+   "w": "ves",
+   "line": 0,
+   "start": 6.2,
+   "end": 6.327
+  },
+  {
+   "w": "por",
+   "line": 0,
+   "start": 6.327,
+   "end": 6.491
+  },
+  {
+   "w": "Instagram,",
+   "line": 0,
+   "start": 6.491,
+   "end": 6.836
+  },
+  {
+   "w": "va",
+   "line": 0,
+   "start": 7.0,
+   "end": 7.109
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 7.109,
+   "end": 7.2
+  },
+  {
+   "w": "acabar",
+   "line": 0,
+   "start": 7.2,
+   "end": 7.273
+  },
+  {
+   "w": "pasando",
+   "line": 0,
+   "start": 7.273,
+   "end": 7.618
+  },
+  {
+   "w": "algo",
+   "line": 0,
+   "start": 7.618,
+   "end": 7.927
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 7.927,
+   "end": 8.309
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 8.309,
+   "end": 8.455
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 8.455,
+   "end": 8.545
+  },
+  {
+   "w": "va",
+   "line": 0,
+   "start": 8.545,
+   "end": 8.618
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 8.618,
+   "end": 8.655
+  },
+  {
+   "w": "gustar.",
+   "line": 0,
+   "start": 8.655,
+   "end": 8.945
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 9.109,
+   "end": 9.127
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 9.127,
+   "end": 9.236
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 9.236,
+   "end": 9.309
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 9.309,
+   "end": 9.418
+  },
+  {
+   "w": "estudio",
+   "line": 1,
+   "start": 9.418,
+   "end": 9.582
+  },
+  {
+   "w": "revisó",
+   "line": 1,
+   "start": 9.582,
+   "end": 9.964
+  },
+  {
+   "w": "más",
+   "line": 1,
+   "start": 9.964,
+   "end": 10.073
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 10.073,
+   "end": 10.164
+  },
+  {
+   "w": "31.000",
+   "line": 1,
+   "start": 10.164,
+   "end": 10.768
+  },
+  {
+   "w": "skills,",
+   "line": 1,
+   "start": 10.618,
+   "end": 10.909
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 11.055,
+   "end": 11.145
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 11.145,
+   "end": 11.255
+  },
+  {
+   "w": "cada",
+   "line": 1,
+   "start": 11.255,
+   "end": 11.4
+  },
+  {
+   "w": "cuatro",
+   "line": 1,
+   "start": 11.4,
+   "end": 11.782
+  },
+  {
+   "w": "tenía",
+   "line": 1,
+   "start": 11.782,
+   "end": 12.018
+  },
+  {
+   "w": "alguna",
+   "line": 1,
+   "start": 12.018,
+   "end": 12.309
+  },
+  {
+   "w": "vulnerabilidad",
+   "line": 1,
+   "start": 12.309,
+   "end": 13.018
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 13.182,
+   "end": 13.364
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 13.364,
+   "end": 13.455
+  },
+  {
+   "w": "5",
+   "line": 1,
+   "start": 13.455,
+   "end": 13.636
+  },
+  {
+   "w": "%",
+   "line": 1,
+   "start": 13.636,
+   "end": 14.055
+  },
+  {
+   "w": "parecía",
+   "line": 1,
+   "start": 14.055,
+   "end": 14.527
+  },
+  {
+   "w": "directamente",
+   "line": 1,
+   "start": 14.527,
+   "end": 14.909
+  },
+  {
+   "w": "maliciosa.",
+   "line": 1,
+   "start": 14.909,
+   "end": 15.509
+  },
+  {
+   "w": "Y",
+   "line": 2,
+   "start": 15.673,
+   "end": 15.709
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 15.709,
+   "end": 15.818
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 15.818,
+   "end": 16.0
+  },
+  {
+   "w": "NVIDIA",
+   "line": 2,
+   "start": 16.0,
+   "end": 16.982
+  },
+  {
+   "w": "mismo",
+   "line": 2,
+   "start": 16.982,
+   "end": 17.164
+  },
+  {
+   "w": "ha",
+   "line": 2,
+   "start": 17.164,
+   "end": 17.418
+  },
+  {
+   "w": "sacado",
+   "line": 2,
+   "start": 17.418,
+   "end": 17.709
+  },
+  {
+   "w": "una",
+   "line": 2,
+   "start": 17.709,
+   "end": 17.873
+  },
+  {
+   "w": "skill",
+   "line": 2,
+   "start": 17.873,
+   "end": 18.164
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 18.164,
+   "end": 18.455
+  },
+  {
+   "w": "se",
+   "line": 2,
+   "start": 18.455,
+   "end": 18.545
+  },
+  {
+   "w": "llama",
+   "line": 2,
+   "start": 18.545,
+   "end": 18.655
+  },
+  {
+   "w": "SkillSpector,",
+   "line": 2,
+   "start": 18.655,
+   "end": 19.2
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 19.364,
+   "end": 19.764
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 19.764,
+   "end": 19.855
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 19.855,
+   "end": 19.964
+  },
+  {
+   "w": "va",
+   "line": 2,
+   "start": 19.964,
+   "end": 20.073
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 20.073,
+   "end": 20.145
+  },
+  {
+   "w": "hacer",
+   "line": 2,
+   "start": 20.145,
+   "end": 20.255
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 20.255,
+   "end": 20.691
+  },
+  {
+   "w": "revisar",
+   "line": 2,
+   "start": 20.691,
+   "end": 21.4
+  },
+  {
+   "w": "si",
+   "line": 2,
+   "start": 21.4,
+   "end": 21.545
+  },
+  {
+   "w": "las",
+   "line": 2,
+   "start": 21.545,
+   "end": 21.873
+  },
+  {
+   "w": "skills",
+   "line": 2,
+   "start": 21.873,
+   "end": 22.109
+  },
+  {
+   "w": "tienen",
+   "line": 2,
+   "start": 22.109,
+   "end": 22.327
+  },
+  {
+   "w": "vulnerabilidades",
+   "line": 2,
+   "start": 22.327,
+   "end": 23.073
+  },
+  {
+   "w": "o",
+   "line": 2,
+   "start": 23.073,
+   "end": 23.345
+  },
+  {
+   "w": "son",
+   "line": 2,
+   "start": 23.345,
+   "end": 23.455
+  },
+  {
+   "w": "seguras.",
+   "line": 2,
+   "start": 23.455,
+   "end": 23.782
+  },
+  {
+   "w": "Yo",
+   "line": 3,
+   "start": 23.945,
+   "end": 24.382
+  },
+  {
+   "w": "le",
+   "line": 3,
+   "start": 24.382,
+   "end": 24.473
+  },
+  {
+   "w": "he",
+   "line": 3,
+   "start": 24.473,
+   "end": 24.545
+  },
+  {
+   "w": "convertido",
+   "line": 3,
+   "start": 24.545,
+   "end": 24.836
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 24.836,
+   "end": 24.927
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 24.927,
+   "end": 25.0
+  },
+  {
+   "w": "GUARDIAN,",
+   "line": 3,
+   "start": 25.0,
+   "end": 25.182
+  },
+  {
+   "w": "cada",
+   "line": 3,
+   "start": 25.345,
+   "end": 25.491
+  },
+  {
+   "w": "vez",
+   "line": 3,
+   "start": 25.491,
+   "end": 25.673
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 25.673,
+   "end": 25.836
+  },
+  {
+   "w": "Claude",
+   "line": 3,
+   "start": 25.836,
+   "end": 26.164
+  },
+  {
+   "w": "va",
+   "line": 3,
+   "start": 26.164,
+   "end": 26.545
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 26.545,
+   "end": 26.927
+  },
+  {
+   "w": "instalar",
+   "line": 3,
+   "start": 26.927,
+   "end": 27.145
+  },
+  {
+   "w": "alguna",
+   "line": 3,
+   "start": 27.145,
+   "end": 27.491
+  },
+  {
+   "w": "skill,",
+   "line": 3,
+   "start": 27.491,
+   "end": 27.727
+  },
+  {
+   "w": "usa",
+   "line": 3,
+   "start": 27.891,
+   "end": 28.036
+  },
+  {
+   "w": "esta",
+   "line": 3,
+   "start": 28.036,
+   "end": 28.218
+  },
+  {
+   "w": "skill",
+   "line": 3,
+   "start": 28.218,
+   "end": 28.436
+  },
+  {
+   "w": "para",
+   "line": 3,
+   "start": 28.436,
+   "end": 28.655
+  },
+  {
+   "w": "revisar",
+   "line": 3,
+   "start": 28.655,
+   "end": 29.109
+  },
+  {
+   "w": "si",
+   "line": 3,
+   "start": 29.109,
+   "end": 29.255
+  },
+  {
+   "w": "encuentra",
+   "line": 3,
+   "start": 29.255,
+   "end": 30.473
+  },
+  {
+   "w": "algo",
+   "line": 3,
+   "start": 30.473,
+   "end": 30.964
+  },
+  {
+   "w": "raro,",
+   "line": 3,
+   "start": 30.964,
+   "end": 31.364
+  },
+  {
+   "w": "grave",
+   "line": 3,
+   "start": 31.509,
+   "end": 31.745
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 31.745,
+   "end": 32.127
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 32.127,
+   "end": 32.218
+  },
+  {
+   "w": "frena,",
+   "line": 3,
+   "start": 32.218,
+   "end": 32.509
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 32.673,
+   "end": 32.818
+  },
+  {
+   "w": "me",
+   "line": 3,
+   "start": 32.818,
+   "end": 32.891
+  },
+  {
+   "w": "pregunta",
+   "line": 3,
+   "start": 32.891,
+   "end": 33.145
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 33.145,
+   "end": 33.291
+  },
+  {
+   "w": "mí",
+   "line": 3,
+   "start": 33.291,
+   "end": 33.382
+  },
+  {
+   "w": "si",
+   "line": 3,
+   "start": 33.382,
+   "end": 33.618
+  },
+  {
+   "w": "realmente",
+   "line": 3,
+   "start": 33.618,
+   "end": 34.055
+  },
+  {
+   "w": "quiero",
+   "line": 3,
+   "start": 34.055,
+   "end": 34.345
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 34.345,
+   "end": 34.455
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 34.455,
+   "end": 34.545
+  },
+  {
+   "w": "instale.",
+   "line": 3,
+   "start": 34.545,
+   "end": 34.836
+  },
+  {
+   "w": "Y",
+   "line": 4,
+   "start": 35.0,
+   "end": 35.436
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 35.436,
+   "end": 35.509
+  },
+  {
+   "w": "mejor",
+   "line": 4,
+   "start": 35.509,
+   "end": 35.709
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 35.709,
+   "end": 35.836
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 35.836,
+   "end": 35.927
+  },
+  {
+   "w": "tú",
+   "line": 4,
+   "start": 35.927,
+   "end": 36.036
+  },
+  {
+   "w": "no",
+   "line": 4,
+   "start": 36.036,
+   "end": 36.091
+  },
+  {
+   "w": "tienes",
+   "line": 4,
+   "start": 36.091,
+   "end": 36.236
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 36.236,
+   "end": 36.327
+  },
+  {
+   "w": "instalar",
+   "line": 4,
+   "start": 36.327,
+   "end": 36.545
+  },
+  {
+   "w": "nada,",
+   "line": 4,
+   "start": 36.545,
+   "end": 36.8
+  },
+  {
+   "w": "yo",
+   "line": 4,
+   "start": 36.964,
+   "end": 37.073
+  },
+  {
+   "w": "te",
+   "line": 4,
+   "start": 37.073,
+   "end": 37.236
+  },
+  {
+   "w": "mando",
+   "line": 4,
+   "start": 37.236,
+   "end": 37.945
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 37.945,
+   "end": 38.255
+  },
+  {
+   "w": "prompt",
+   "line": 4,
+   "start": 38.255,
+   "end": 38.473
+  },
+  {
+   "w": "exacto",
+   "line": 4,
+   "start": 38.473,
+   "end": 39.273
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 39.273,
+   "end": 39.491
+  },
+  {
+   "w": "tú",
+   "line": 4,
+   "start": 39.491,
+   "end": 39.655
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 39.655,
+   "end": 40.0
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 40.0,
+   "end": 40.073
+  },
+  {
+   "w": "pegas",
+   "line": 4,
+   "start": 40.073,
+   "end": 40.291
+  },
+  {
+   "w": "al",
+   "line": 4,
+   "start": 40.291,
+   "end": 40.418
+  },
+  {
+   "w": "Claude",
+   "line": 4,
+   "start": 40.418,
+   "end": 40.691
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 40.691,
+   "end": 41.091
+  },
+  {
+   "w": "él",
+   "line": 4,
+   "start": 41.091,
+   "end": 41.182
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 41.182,
+   "end": 41.255
+  },
+  {
+   "w": "va",
+   "line": 4,
+   "start": 41.255,
+   "end": 41.345
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 41.345,
+   "end": 41.418
+  },
+  {
+   "w": "hacer",
+   "line": 4,
+   "start": 41.418,
+   "end": 41.455
+  },
+  {
+   "w": "todo,",
+   "line": 4,
+   "start": 41.455,
+   "end": 41.655
+  },
+  {
+   "w": "coméntame",
+   "line": 4,
+   "start": 41.818,
+   "end": 42.145
+  },
+  {
+   "w": "GUARDIAN",
+   "line": 4,
+   "start": 42.145,
+   "end": 42.527
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 42.691,
+   "end": 43.055
+  },
+  {
+   "w": "te",
+   "line": 4,
+   "start": 43.055,
+   "end": 43.145
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 43.145,
+   "end": 43.182
+  },
+  {
+   "w": "envío",
+   "line": 4,
+   "start": 43.182,
+   "end": 43.364
+  },
+  {
+   "w": "por",
+   "line": 4,
+   "start": 43.364,
+   "end": 43.491
+  },
+  {
+   "w": "DM.",
+   "line": 4,
+   "start": 43.491,
+   "end": 43.727
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+const LOGOS6: ImgKey[] = ["l_apple", "l_google", "l_microsoft", "l_amazon", "l_openai", "l_anthropic"];
+const LOGOS8: ImgKey[] = ["l_amazon", "l_anthropic", "l_apple", "l_cloudflare", "l_google", "l_microsoft", "l_openai", "l_oracle"];
+const draw = (ctx: Ctx, t: number, frame: number) => {
+  const T = {
+    apple: A("apple"), google: A("google"), ms: A("microsoft"), amazon: A("amazon"), openai: A("openai"), anth: A("anthropic"),
+    firmar: A("firmar"), nunca: A("nunca"), que: A("que", 1) > 7.5 ? A("que", 1) : A("puede") - 0.1, pele: A("peleandose"),
+    fijate: A("fijate"), primero: A("primero"), nsa: A("nsa"), desc: A("descubrimientos"), cifr1: A("cifrado", 1), el2: A("protege") - 0.12,
+    contr: A("contrasenas"), chats: A("chats"), banco: A("banco"), vale: A("vale"), roto: A("roto"), nadie: A("nadie"),
+    pero: A("hace") - 0.1, version: A("version"), salido: A("salido"), atacar: A("atacar"), futuro: A("futuro"), cifr2: A("cifrado", 2),
+    teoria: A("teoria"), encontro2: A("encontro", 2), ia3: A("ia", 2), justo: A("justo"), gigantes: A("gigantes"), cambiar: A("cambiar"),
+    ojo: A("ojo"), peligro: A("peligro"), hasta: A("hasta"), musk: A("musk"), bitcoin: A("bitcoin"), ahora: A("ahora"),
+    clave: A("clave"), miedo: A("miedo"), cuanticos: A("cuanticos"), es2: A("ia", 3), cuento: A("cuento"), parte: A("parte"), cta: A("sigueme"),
+  };
+  const B = { b2: T.que, b3: T.vale, b4: T.pero, b5: T.clave, cta: T.cta };
+  const sc = t < B.b2 ? "gancho" : t < B.b3 ? "github" : t < B.b4 ? "gancho" : t < B.b5 ? "giro" : "final";
+  const cuts = [T.apple, T.firmar, B.b2, T.fijate, T.primero, T.desc, T.el2, B.b3, T.nadie, B.b4, T.version, T.futuro, T.teoria, T.justo, T.ojo, T.hasta, B.b5, T.miedo, T.cuento, B.cta];
+  const lastCut = Math.max(-9, ...cuts.filter((c) => c <= t));
+  ctx.save();
+  cam(ctx, t, [0.05, T.nunca, T.nsa, T.roto, T.salido, T.ia3, T.gigantes, T.ahora, T.es2]);
+  sceneDecor(ctx, t, sc);
+
+  // ===== 1. GANCHO: ALERTA ROJA + 6 GIGANTES =====
+  if (t < B.b2 + 0.3) {
+    const a = out(t, B.b2);
+    alarm(ctx, t, a * (t < T.firmar ? 1 : 0.5));
+    if (t < T.apple) {
+      const o = out(t, T.apple - 0.05);
+      photoCard(ctx, "f_nsa", 540, 900, 900, pop(t, -0.2, 0.2) * o, -0.02);
+      stamp(ctx, "ALERTA ROJA", 540, 1180, t, 0.0, RED, -0.1, 84);
+    }
+    if (t > T.apple - 0.1 && t < T.firmar) {
+      const o = out(t, T.firmar - 0.05) * a;
+      const ks = [T.apple, T.google, T.ms, T.amazon, T.openai, T.anth];
+      LOGOS6.forEach((k, i) => logoTile(ctx, k, 250 + (i % 3) * 290, 640 + Math.floor(i / 3) * 330, 250, pop(t, ks[i] - 0.05, 0.3) * o, (i % 2 ? 0.04 : -0.04)));
+    }
+    if (t > T.firmar - 0.15) {
+      const o = a;
+      LOGOS6.forEach((k, i) => logoTile(ctx, k, 140 + i * 160, 500, 140, pop(t, T.firmar - 0.15 + i * 0.04, 0.3) * o, (i % 2 ? 0.05 : -0.05)));
+      clip(ctx, "p_alj_rare", 540, 800, 940, pop(t, T.firmar) * o, 0.015, clamp((t - T.firmar - 0.3) / 0.8));
+      if (t > T.nunca) stamp(ctx, "NUNCA PASA", 540, 1060, t, T.nunca, YEL, -0.1, 64);
+    }
+    if (t < T.apple) pixelTitle(ctx, "ALERTA ROJA", "EN BIG TECH", 200, pop(t, -0.25, 0.25) * a, "#ffffff", RED);
+    else if (t < T.firmar - 0.1) pixelTitle(ctx, "LOS MAGNATES", "DE LA TECNOLOGIA", 200, pop(t, T.apple) * a, "#ffffff", YEL);
+    else pixelTitle(ctx, "MISMO", "COMUNICADO", 200, pop(t, T.firmar - 0.1) * a, "#ffffff", RED);
+  }
+
+  // ===== 2. RETRASO 1: ¿QUE LES ASUSTA? NSA + DESCUBRIMIENTOS =====
+  if (t > B.b2 - 0.1 && t < B.b3 + 0.3) {
+    const a = out(t, B.b3);
+    if (t < T.fijate) {
+      const o = out(t, T.fijate - 0.05) * a;
+      logoTile(ctx, "l_google", 270, 760, 230, pop(t, B.b2) * o, -0.08);
+      logoTile(ctx, "l_microsoft", 810, 760, 230, pop(t, B.b2 + 0.1) * o, 0.08);
+      logoTile(ctx, "l_openai", 270, 1100, 230, pop(t, B.b2 + 0.2) * o, 0.06);
+      logoTile(ctx, "l_anthropic", 810, 1100, 230, pop(t, B.b2 + 0.3) * o, -0.06);
+      if (t > T.pele - 0.3) { vsLine(ctx, t, 400, 680, 760, o); vsLine(ctx, t, 400, 680, 1100, o); chip(ctx, "VS", 540, 930, pop(t, T.pele - 0.3) * o, RED, "#fff", 70); }
+    }
+    if (t > T.fijate - 0.1 && t < T.desc) {
+      const o = out(t, T.desc - 0.05) * a;
+      tlStep(ctx, "1", "NSA", 260, 620, pop(t, T.fijate) * o, RED);
+      tlStep(ctx, "2", "IA", 540, 620, pop(t, T.fijate + 0.15) * o, YEL);
+      tlStep(ctx, "3", "BIG TECH", 820, 620, pop(t, T.fijate + 0.3) * o, CYAN);
+      if (t > T.primero) photoCard(ctx, "f_nsa", 540, 1100, 760, pop(t, T.primero) * o, 0.02);
+    }
+    if (t > T.desc - 0.1 && t < T.el2) {
+      const o = out(t, T.el2 - 0.05) * a;
+      clip(ctx, "p_record_disc", 540, 700, 940, pop(t, T.desc - 0.1) * o, -0.015, clamp((t - T.desc) / 1.4));
+      if (t > T.cifr1) lock(ctx, 540, 1040, pop(t, T.cifr1) * o * 1.1, YEL);
+    }
+    if (t > T.el2 - 0.1) {
+      const o = a;
+      passField(ctx, 540, 640, pop(t, T.el2 - 0.1) * o * 0.95, 0);
+      chip(ctx, "CONTRASEÑAS", 300, 1000, pop(t, T.contr) * o, YEL, OUT, 46);
+      chip(ctx, "CHATS", 780, 1000, pop(t, T.chats) * o, CYAN, OUT, 46);
+      chip(ctx, "TU BANCO", 540, 1150, pop(t, T.banco) * o, GRN, OUT, 52);
+    }
+    if (t < T.fijate - 0.1) pixelTitle(ctx, "¿QUE LES", "ASUSTA TANTO?", 200, pop(t, B.b2) * a, "#ffffff", RED);
+    else if (t < T.desc - 0.1) pixelTitle(ctx, "FIJATE EN", "EL ORDEN", 200, pop(t, T.fijate - 0.1) * a, "#ffffff", YEL);
+    else if (t < T.el2 - 0.1) pixelTitle(ctx, "EL CIFRADO", "DE HOY", 200, pop(t, T.desc - 0.1) * a, "#ffffff", RED);
+    else pixelTitle(ctx, "LO QUE", "TE PROTEGE", 200, pop(t, T.el2 - 0.1) * a, "#ffffff", CYAN);
+  }
+
+  // ===== 3. RE-GANCHO: ¿QUIEN LO HA ROTO? =====
+  if (t > B.b3 - 0.1 && t < B.b4 + 0.3) {
+    const a = out(t, B.b4);
+    hacker(ctx, 540, 1180, pop(t, B.b3) * a * 1.8, t, RED);
+    lock(ctx, 540, 640, pop(t, B.b3 + 0.1) * a * 1.4, YEL);
+    cracks(ctx, 540, 660, pop(t, B.b3 + 0.1) * a * 1.0, clamp((t - T.roto) / 0.4));
+    if (t > T.nadie) crossMark(ctx, 800, 520, pop(t, T.nadie) * a * 1.5);
+    if (t < T.nadie - 0.1) pixelTitle(ctx, "¿QUIEN LO", "HA ROTO?", 200, pop(t, B.b3) * a, "#ffffff", RED);
+    else pixelTitle(ctx, "DE MOMENTO", "NADIE", 200, pop(t, T.nadie - 0.1) * a, "#ffffff", GRN);
+  }
+
+  // ===== 4. RETRASO 2: ANTHROPIC + 8 GIGANTES + MUSK =====
+  if (t > B.b4 - 0.1 && t < B.b5 + 0.3) {
+    const a = out(t, B.b5);
+    if (t < T.atacar) {
+      const o = out(t, T.atacar - 0.05) * a;
+      logoTile(ctx, "l_anthropic", 540, 450, 170, pop(t, B.b4) * o, -0.03);
+      clip(ctx, "p_fort_unrel", 540, 800, 900, pop(t, T.version - 0.1) * o, 0.015, clamp((t - T.version) / 1.2));
+      if (t > T.salido) stamp(ctx, "SIN LANZAR", 540, 1140, t, T.salido, YEL, -0.08, 60);
+    }
+    if (t > T.atacar - 0.1 && t < T.teoria) {
+      const o = out(t, T.teoria - 0.05) * a;
+      const sh = pop(t, T.atacar - 0.1) * o * 2.6;
+      shield(ctx, 540, 860, sh, CYAN);
+      cracks(ctx, 540, 860, sh * 0.8, clamp((t - T.atacar - 0.2) / 0.6));
+      if (t > T.futuro - 0.2) chip(ctx, "POST-CUANTICO", 540, 1230, pop(t, T.futuro - 0.2) * o, YEL, OUT, 54);
+    }
+    if (t > T.teoria - 0.1 && t < T.justo) {
+      const o = out(t, T.justo - 0.05) * a;
+      fileDoc(ctx, 360, 860, pop(t, T.teoria - 0.1) * o * 1.5, "PAPER", YEL);
+      stamp(ctx, "TEORIA", 360, 1130, t, T.teoria, CYAN, -0.1, 58);
+      if (t > T.encontro2) robot(ctx, 760, 1080, 20 * pop(t, T.encontro2) * o, t, 1);
+      if (t > T.ia3) chip(ctx, "UNA IA", 760, 1220, pop(t, T.ia3) * o, RED, "#fff", 56);
+    }
+    if (t > T.justo - 0.1 && t < T.ojo) {
+      const o = out(t, T.ojo - 0.05) * a;
+      LOGOS8.forEach((k, i) => logoTile(ctx, k, 180 + (i % 4) * 240, 475 + Math.floor(i / 4) * 195, 165, pop(t, T.gigantes - 0.2 + i * 0.06, 0.3) * o, (i % 2 ? 0.05 : -0.05)));
+      clip(ctx, "p_record_eight", 540, 960, 940, pop(t, T.cambiar - 0.2) * o, -0.015, clamp((t - T.cambiar) / 1.2));
+    }
+    if (t > T.ojo - 0.1 && t < T.hasta) {
+      const o = out(t, T.hasta - 0.05) * a;
+      clip(ctx, "p_record_noimm", 540, 700, 940, pop(t, T.ojo - 0.1) * o, 0.015, clamp((t - T.peligro) / 0.8));
+      checkMark(ctx, 540, 980, pop(t, T.peligro) * o * 1.6, GRN);
+    }
+    if (t > T.hasta - 0.1) {
+      const o = a;
+      photoCard(ctx, "f_musk", 540, 700, 820, pop(t, T.hasta - 0.1) * o, -0.02);
+      if (t > T.bitcoin - 0.1) logoTile(ctx, "l_bitcoin", 850, 1060, 170, pop(t, T.bitcoin - 0.1) * o, 0.06);
+      if (t > T.ahora - 0.15) stamp(ctx, "POR AHORA", 430, 1060, t, T.ahora - 0.15, YEL, -0.1, 62);
+    }
+    if (t < T.atacar - 0.1) pixelTitle(ctx, "CLAUDE", "SIN LANZAR", 200, pop(t, B.b4) * a, "#ffffff", YEL);
+    else if (t < T.teoria - 0.1) pixelTitle(ctx, "ATACA EL CIFRADO", "DEL FUTURO", 200, pop(t, T.atacar - 0.1) * a, "#ffffff", RED);
+    else if (t < T.justo - 0.1) pixelTitle(ctx, "EN TEORIA", "PERO LO HIZO UNA IA", 200, pop(t, T.teoria - 0.1) * a, "#ffffff", CYAN);
+    else if (t < T.ojo - 0.1) pixelTitle(ctx, "8 GIGANTES:", "¡CAMBIAD YA!", 200, pop(t, T.justo - 0.1) * a, "#ffffff", RED);
+    else if (t < T.hasta - 0.1) pixelTitle(ctx, "SIN PELIGRO", "INMEDIATO", 200, pop(t, T.ojo - 0.1) * a, "#ffffff", GRN);
+    else pixelTitle(ctx, "BITCOIN", "A SALVO...", 200, pop(t, T.hasta - 0.1) * a, "#ffffff", YEL);
+  }
+
+  // ===== 5. RESPUESTA: EL MIEDO ES LA IA =====
+  if (t > B.b5 - 0.1 && t < B.cta + 0.3) {
+    const a = out(t, B.cta);
+    if (t < T.cuento) {
+      const o = out(t, T.cuento - 0.05) * a;
+      photoCard(ctx, "f_fortune", 540, 700, 900, pop(t, B.b5) * o, 0.015);
+      if (t > T.cuanticos - 0.3) { chip(ctx, "CUANTICOS", 320, 1100, pop(t, T.cuanticos - 0.3) * o, "#2b3358", "#fff", 50); }
+      if (t > T.es2 - 0.2) { crossMark(ctx, 320, 1100, pop(t, T.es2 - 0.2) * o * 1.0); chip(ctx, "LA IA", 770, 1100, pop(t, T.es2) * o, RED, "#fff", 64); }
+    }
+    if (t > T.cuento - 0.1) {
+      const o = a;
+      stamp(ctx, "PARTE 2", 540, 860, t, T.cuento, YEL, -0.08, 110);
+      chip(ctx, "MI OPINION", 540, 1100, pop(t, T.parte) * o, CYAN, OUT, 56);
+    }
+    if (t < T.miedo - 0.1) pixelTitle(ctx, "ESA ES", "LA CLAVE", 200, pop(t, B.b5) * a, "#ffffff", GRN);
+    else if (t < T.cuento - 0.1) pixelTitle(ctx, "EL MIEDO", "YA ES LA IA", 200, pop(t, T.miedo - 0.1) * a, "#ffffff", RED);
+    else pixelTitle(ctx, "LO QUE PIENSO", "EN LA PARTE 2", 200, pop(t, T.cuento - 0.1) * a, "#ffffff", YEL);
+  }
+
+  // ===== CTA =====
+  if (t > B.cta - 0.1) {
+    const kf = pop(t, B.cta, 0.45);
+    pixelTitle(ctx, "SIGUEME EN", "NOTICIASDE.IA", 200, kf, "#ffffff", CYAN);
+    const pt = words[words.length - 1].s + 0.35;
+    followPhone(ctx, 540, 920, pop(t, B.cta, 0.55) * 0.9, t, t > pt);
+    if (t > pt - 0.6) { const q = easeInOut(clamp((t - pt + 0.6) / 0.5)); cursorArrow(ctx, lerp(860, 560, q), lerp(1250, 850, q), kf, t > pt && t < pt + 0.15); }
+  }
+
+  mascotRun(ctx, t, T.apple + 0.6, B.cta, [B.b2, T.fijate, T.el2, B.b3, B.b4, T.teoria, T.ojo, B.b5, T.cuento], [T.nsa, T.roto, T.salido, T.gigantes, T.es2], [[T.que, T.pele + 0.6], [T.hasta, T.clave]]);
+  finish(ctx, t, frame, lastCut, B.cta);
+};

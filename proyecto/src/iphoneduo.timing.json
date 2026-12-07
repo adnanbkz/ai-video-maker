@@ -1,0 +1,1169 @@
+{
+ "duration": 45.440476,
+ "words": [
+  {
+   "w": "El",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "w": "nuevo",
+   "line": 0,
+   "start": 0.1,
+   "end": 0.24
+  },
+  {
+   "w": "iPhone",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.42
+  },
+  {
+   "w": "plegable",
+   "line": 0,
+   "start": 0.42,
+   "end": 0.76
+  },
+  {
+   "w": "podría",
+   "line": 0,
+   "start": 0.76,
+   "end": 1.08
+  },
+  {
+   "w": "romper",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.36
+  },
+  {
+   "w": "su",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "w": "propia",
+   "line": 0,
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "w": "pantalla,",
+   "line": 0,
+   "start": 1.68,
+   "end": 2.1
+  },
+  {
+   "w": "solo",
+   "line": 0,
+   "start": 2.38,
+   "end": 2.58
+  },
+  {
+   "w": "con",
+   "line": 0,
+   "start": 2.58,
+   "end": 2.73
+  },
+  {
+   "w": "cerrarlo,",
+   "line": 0,
+   "start": 2.73,
+   "end": 3.24
+  },
+  {
+   "w": "así",
+   "line": 0,
+   "start": 3.36,
+   "end": 3.5
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 3.5,
+   "end": 3.64
+  },
+  {
+   "w": "Apple",
+   "line": 0,
+   "start": 3.64,
+   "end": 3.88
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 3.88,
+   "end": 4.2
+  },
+  {
+   "w": "hecho",
+   "line": 0,
+   "start": 4.2,
+   "end": 4.36
+  },
+  {
+   "w": "algo",
+   "line": 0,
+   "start": 4.36,
+   "end": 4.54
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 4.54,
+   "end": 4.64
+  },
+  {
+   "w": "suena",
+   "line": 0,
+   "start": 4.64,
+   "end": 4.84
+  },
+  {
+   "w": "fatal,",
+   "line": 0,
+   "start": 4.84,
+   "end": 5.08
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 5.34,
+   "end": 5.44
+  },
+  {
+   "w": "pegamento",
+   "line": 0,
+   "start": 5.44,
+   "end": 5.74
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 5.74,
+   "end": 5.9
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 5.9,
+   "end": 6.0
+  },
+  {
+   "w": "mueve.",
+   "line": 0,
+   "start": 6.0,
+   "end": 6.32
+  },
+  {
+   "w": "Sí,",
+   "line": 1,
+   "start": 6.5,
+   "end": 6.64
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 6.76,
+   "end": 6.8
+  },
+  {
+   "w": "pegamento",
+   "line": 1,
+   "start": 6.8,
+   "end": 7.06
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 7.06,
+   "end": 7.2
+  },
+  {
+   "w": "se",
+   "line": 1,
+   "start": 7.2,
+   "end": 7.3
+  },
+  {
+   "w": "mueve.",
+   "line": 1,
+   "start": 7.3,
+   "end": 7.56
+  },
+  {
+   "w": "Dentro",
+   "line": 2,
+   "start": 7.74,
+   "end": 7.9
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 7.9,
+   "end": 7.96
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 7.96,
+   "end": 8.04
+  },
+  {
+   "w": "pantalla",
+   "line": 2,
+   "start": 8.04,
+   "end": 8.22
+  },
+  {
+   "w": "hay",
+   "line": 2,
+   "start": 8.22,
+   "end": 8.46
+  },
+  {
+   "w": "más",
+   "line": 2,
+   "start": 8.46,
+   "end": 8.58
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 8.58,
+   "end": 8.68
+  },
+  {
+   "w": "10",
+   "line": 2,
+   "start": 8.68,
+   "end": 8.82
+  },
+  {
+   "w": "capas",
+   "line": 2,
+   "start": 8.82,
+   "end": 9.08
+  },
+  {
+   "w": "finísimas,",
+   "line": 2,
+   "start": 9.08,
+   "end": 9.5
+  },
+  {
+   "w": "cristal",
+   "line": 2,
+   "start": 9.74,
+   "end": 10.02
+  },
+  {
+   "w": "incluido,",
+   "line": 2,
+   "start": 10.02,
+   "end": 10.42
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 10.6,
+   "end": 10.66
+  },
+  {
+   "w": "cada",
+   "line": 2,
+   "start": 10.66,
+   "end": 10.84
+  },
+  {
+   "w": "vez",
+   "line": 2,
+   "start": 10.84,
+   "end": 11.02
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 11.02,
+   "end": 11.14
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 11.14,
+   "end": 11.22
+  },
+  {
+   "w": "móvil",
+   "line": 2,
+   "start": 11.22,
+   "end": 11.42
+  },
+  {
+   "w": "se",
+   "line": 2,
+   "start": 11.42,
+   "end": 11.58
+  },
+  {
+   "w": "dobla,",
+   "line": 2,
+   "start": 11.58,
+   "end": 11.84
+  },
+  {
+   "w": "esas",
+   "line": 2,
+   "start": 12.02,
+   "end": 12.12
+  },
+  {
+   "w": "capas",
+   "line": 2,
+   "start": 12.12,
+   "end": 12.4
+  },
+  {
+   "w": "tienen",
+   "line": 2,
+   "start": 12.4,
+   "end": 12.56
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 12.56,
+   "end": 12.72
+  },
+  {
+   "w": "problema.",
+   "line": 2,
+   "start": 12.72,
+   "end": 12.98
+  },
+  {
+   "w": "Las",
+   "line": 3,
+   "start": 13.3,
+   "end": 13.42
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 13.42,
+   "end": 13.52
+  },
+  {
+   "w": "fuera",
+   "line": 3,
+   "start": 13.52,
+   "end": 13.68
+  },
+  {
+   "w": "tienen",
+   "line": 3,
+   "start": 13.68,
+   "end": 13.96
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 13.96,
+   "end": 14.1
+  },
+  {
+   "w": "recorrer",
+   "line": 3,
+   "start": 14.1,
+   "end": 14.44
+  },
+  {
+   "w": "más",
+   "line": 3,
+   "start": 14.44,
+   "end": 14.6
+  },
+  {
+   "w": "camino",
+   "line": 3,
+   "start": 14.6,
+   "end": 14.82
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 14.82,
+   "end": 14.96
+  },
+  {
+   "w": "las",
+   "line": 3,
+   "start": 14.96,
+   "end": 15.08
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 15.08,
+   "end": 15.18
+  },
+  {
+   "w": "dentro,",
+   "line": 3,
+   "start": 15.18,
+   "end": 15.4
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 15.6,
+   "end": 15.72
+  },
+  {
+   "w": "lado",
+   "line": 3,
+   "start": 15.72,
+   "end": 15.84
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 15.84,
+   "end": 15.98
+  },
+  {
+   "w": "estira",
+   "line": 3,
+   "start": 15.98,
+   "end": 16.2
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 16.2,
+   "end": 16.34
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 16.34,
+   "end": 16.44
+  },
+  {
+   "w": "otro",
+   "line": 3,
+   "start": 16.44,
+   "end": 16.52
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 16.52,
+   "end": 16.66
+  },
+  {
+   "w": "aplasta.",
+   "line": 3,
+   "start": 16.66,
+   "end": 16.94
+  },
+  {
+   "w": "Si",
+   "line": 4,
+   "start": 17.36,
+   "end": 17.5
+  },
+  {
+   "w": "las",
+   "line": 4,
+   "start": 17.5,
+   "end": 17.64
+  },
+  {
+   "w": "pegas",
+   "line": 4,
+   "start": 17.64,
+   "end": 17.86
+  },
+  {
+   "w": "del",
+   "line": 4,
+   "start": 17.86,
+   "end": 18.0
+  },
+  {
+   "w": "todo",
+   "line": 4,
+   "start": 18.0,
+   "end": 18.16
+  },
+  {
+   "w": "empiezan",
+   "line": 4,
+   "start": 18.16,
+   "end": 18.54
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 18.54,
+   "end": 18.64
+  },
+  {
+   "w": "tirar",
+   "line": 4,
+   "start": 18.64,
+   "end": 18.78
+  },
+  {
+   "w": "unas",
+   "line": 4,
+   "start": 18.78,
+   "end": 19.0
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 19.0,
+   "end": 19.16
+  },
+  {
+   "w": "otras,",
+   "line": 4,
+   "start": 19.16,
+   "end": 19.36
+  },
+  {
+   "w": "toda",
+   "line": 4,
+   "start": 19.62,
+   "end": 19.72
+  },
+  {
+   "w": "esa",
+   "line": 4,
+   "start": 19.72,
+   "end": 19.86
+  },
+  {
+   "w": "tensión",
+   "line": 4,
+   "start": 19.86,
+   "end": 20.2
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 20.2,
+   "end": 20.36
+  },
+  {
+   "w": "acumula",
+   "line": 4,
+   "start": 20.36,
+   "end": 20.64
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 20.64,
+   "end": 20.76
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 20.76,
+   "end": 20.86
+  },
+  {
+   "w": "pliegue,",
+   "line": 4,
+   "start": 20.86,
+   "end": 21.16
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 21.36,
+   "end": 21.42
+  },
+  {
+   "w": "al",
+   "line": 4,
+   "start": 21.42,
+   "end": 21.5
+  },
+  {
+   "w": "final",
+   "line": 4,
+   "start": 21.5,
+   "end": 21.66
+  },
+  {
+   "w": "salen",
+   "line": 4,
+   "start": 21.66,
+   "end": 22.0
+  },
+  {
+   "w": "grietas",
+   "line": 4,
+   "start": 22.0,
+   "end": 22.4
+  },
+  {
+   "w": "o",
+   "line": 4,
+   "start": 22.4,
+   "end": 22.6
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 22.6,
+   "end": 22.68
+  },
+  {
+   "w": "pantalla",
+   "line": 4,
+   "start": 22.68,
+   "end": 22.92
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 22.92,
+   "end": 23.14
+  },
+  {
+   "w": "despega.",
+   "line": 4,
+   "start": 23.14,
+   "end": 23.52
+  },
+  {
+   "w": "Ahora,",
+   "line": 5,
+   "start": 23.76,
+   "end": 23.96
+  },
+  {
+   "w": "imagina",
+   "line": 5,
+   "start": 24.24,
+   "end": 24.52
+  },
+  {
+   "w": "doblar",
+   "line": 5,
+   "start": 24.52,
+   "end": 24.78
+  },
+  {
+   "w": "ese",
+   "line": 5,
+   "start": 24.78,
+   "end": 24.94
+  },
+  {
+   "w": "pliegue",
+   "line": 5,
+   "start": 24.94,
+   "end": 25.26
+  },
+  {
+   "w": "10.000",
+   "line": 5,
+   "start": 25.26,
+   "end": 25.86
+  },
+  {
+   "w": "veces.",
+   "line": 5,
+   "start": 25.86,
+   "end": 26.12
+  },
+  {
+   "w": "Por",
+   "line": 6,
+   "start": 26.46,
+   "end": 26.58
+  },
+  {
+   "w": "eso",
+   "line": 6,
+   "start": 26.58,
+   "end": 26.72
+  },
+  {
+   "w": "Apple",
+   "line": 6,
+   "start": 26.72,
+   "end": 26.96
+  },
+  {
+   "w": "ha",
+   "line": 6,
+   "start": 26.96,
+   "end": 27.12
+  },
+  {
+   "w": "creado",
+   "line": 6,
+   "start": 27.12,
+   "end": 27.34
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 27.34,
+   "end": 27.46
+  },
+  {
+   "w": "adhesivo",
+   "line": 6,
+   "start": 27.46,
+   "end": 27.76
+  },
+  {
+   "w": "especial",
+   "line": 6,
+   "start": 27.76,
+   "end": 28.06
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 28.06,
+   "end": 28.24
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 28.24,
+   "end": 28.32
+  },
+  {
+   "w": "mantiene",
+   "line": 6,
+   "start": 28.32,
+   "end": 28.62
+  },
+  {
+   "w": "todo",
+   "line": 6,
+   "start": 28.62,
+   "end": 28.78
+  },
+  {
+   "w": "unido,",
+   "line": 6,
+   "start": 28.78,
+   "end": 29.1
+  },
+  {
+   "w": "pero",
+   "line": 6,
+   "start": 29.26,
+   "end": 29.36
+  },
+  {
+   "w": "deja",
+   "line": 6,
+   "start": 29.36,
+   "end": 29.54
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 29.54,
+   "end": 29.66
+  },
+  {
+   "w": "las",
+   "line": 6,
+   "start": 29.66,
+   "end": 29.78
+  },
+  {
+   "w": "capas",
+   "line": 6,
+   "start": 29.78,
+   "end": 30.04
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 30.04,
+   "end": 30.14
+  },
+  {
+   "w": "deslicen",
+   "line": 6,
+   "start": 30.14,
+   "end": 30.52
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 30.52,
+   "end": 30.66
+  },
+  {
+   "w": "pelín",
+   "line": 6,
+   "start": 30.66,
+   "end": 30.88
+  },
+  {
+   "w": "entre",
+   "line": 6,
+   "start": 30.88,
+   "end": 31.04
+  },
+  {
+   "w": "ellas.",
+   "line": 6,
+   "start": 31.04,
+   "end": 31.3
+  },
+  {
+   "w": "Al",
+   "line": 7,
+   "start": 31.44,
+   "end": 31.54
+  },
+  {
+   "w": "cerrar",
+   "line": 7,
+   "start": 31.54,
+   "end": 31.82
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 31.82,
+   "end": 31.92
+  },
+  {
+   "w": "móvil,",
+   "line": 7,
+   "start": 31.92,
+   "end": 32.22
+  },
+  {
+   "w": "cada",
+   "line": 7,
+   "start": 32.38,
+   "end": 32.48
+  },
+  {
+   "w": "capa",
+   "line": 7,
+   "start": 32.48,
+   "end": 32.78
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 32.78,
+   "end": 32.88
+  },
+  {
+   "w": "mueve",
+   "line": 7,
+   "start": 32.88,
+   "end": 33.08
+  },
+  {
+   "w": "justo",
+   "line": 7,
+   "start": 33.08,
+   "end": 33.24
+  },
+  {
+   "w": "lo",
+   "line": 7,
+   "start": 33.24,
+   "end": 33.48
+  },
+  {
+   "w": "necesario",
+   "line": 7,
+   "start": 33.48,
+   "end": 33.8
+  },
+  {
+   "w": "para",
+   "line": 7,
+   "start": 33.8,
+   "end": 33.94
+  },
+  {
+   "w": "soltar",
+   "line": 7,
+   "start": 33.94,
+   "end": 34.2
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 34.2,
+   "end": 34.3
+  },
+  {
+   "w": "tensión.",
+   "line": 7,
+   "start": 34.3,
+   "end": 34.62
+  },
+  {
+   "w": "Es",
+   "line": 8,
+   "start": 34.78,
+   "end": 34.88
+  },
+  {
+   "w": "como",
+   "line": 8,
+   "start": 34.88,
+   "end": 35.04
+  },
+  {
+   "w": "doblar",
+   "line": 8,
+   "start": 35.04,
+   "end": 35.36
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 35.36,
+   "end": 35.5
+  },
+  {
+   "w": "taco",
+   "line": 8,
+   "start": 35.5,
+   "end": 35.76
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 35.76,
+   "end": 35.94
+  },
+  {
+   "w": "folios,",
+   "line": 8,
+   "start": 35.94,
+   "end": 36.34
+  },
+  {
+   "w": "pero",
+   "line": 8,
+   "start": 36.48,
+   "end": 36.6
+  },
+  {
+   "w": "sin",
+   "line": 8,
+   "start": 36.6,
+   "end": 36.76
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 36.76,
+   "end": 36.96
+  },
+  {
+   "w": "ninguna",
+   "line": 8,
+   "start": 36.96,
+   "end": 37.26
+  },
+  {
+   "w": "hoja",
+   "line": 8,
+   "start": 37.26,
+   "end": 37.58
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 37.58,
+   "end": 37.7
+  },
+  {
+   "w": "despegue.",
+   "line": 8,
+   "start": 37.7,
+   "end": 38.1
+  },
+  {
+   "w": "La",
+   "line": 9,
+   "start": 38.28,
+   "end": 38.38
+  },
+  {
+   "w": "pantalla",
+   "line": 9,
+   "start": 38.38,
+   "end": 38.66
+  },
+  {
+   "w": "sobrevive",
+   "line": 9,
+   "start": 38.66,
+   "end": 39.26
+  },
+  {
+   "w": "deslizándose",
+   "line": 9,
+   "start": 39.26,
+   "end": 39.9
+  },
+  {
+   "w": "por",
+   "line": 9,
+   "start": 39.9,
+   "end": 40.04
+  },
+  {
+   "w": "dentro.",
+   "line": 9,
+   "start": 40.04,
+   "end": 40.26
+  },
+  {
+   "w": "¿Tú",
+   "line": 10,
+   "start": 40.6,
+   "end": 40.7
+  },
+  {
+   "w": "te",
+   "line": 10,
+   "start": 40.7,
+   "end": 40.82
+  },
+  {
+   "w": "fiarías",
+   "line": 10,
+   "start": 40.82,
+   "end": 41.2
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 41.2,
+   "end": 41.32
+  },
+  {
+   "w": "una",
+   "line": 10,
+   "start": 41.32,
+   "end": 41.4
+  },
+  {
+   "w": "pantalla",
+   "line": 10,
+   "start": 41.4,
+   "end": 41.68
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 41.68,
+   "end": 41.82
+  },
+  {
+   "w": "se",
+   "line": 10,
+   "start": 41.82,
+   "end": 41.92
+  },
+  {
+   "w": "mueve",
+   "line": 10,
+   "start": 41.92,
+   "end": 42.18
+  },
+  {
+   "w": "cada",
+   "line": 10,
+   "start": 42.18,
+   "end": 42.3
+  },
+  {
+   "w": "vez",
+   "line": 10,
+   "start": 42.3,
+   "end": 42.46
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 42.46,
+   "end": 42.56
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 42.56,
+   "end": 42.66
+  },
+  {
+   "w": "cierras?",
+   "line": 10,
+   "start": 42.66,
+   "end": 42.98
+  },
+  {
+   "w": "Te",
+   "line": 11,
+   "start": 43.16,
+   "end": 43.24
+  },
+  {
+   "w": "leo",
+   "line": 11,
+   "start": 43.24,
+   "end": 43.36
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 43.36,
+   "end": 43.4
+  },
+  {
+   "w": "comentarios.",
+   "line": 11,
+   "start": 43.4,
+   "end": 43.74
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 44.12,
+   "end": 44.44
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 44.44,
+   "end": 44.56
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 12,
+   "start": 44.56,
+   "end": 45.12
+  }
+ ]
+}

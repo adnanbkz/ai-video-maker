@@ -4,16 +4,18 @@
 
 "A la gente le ha ENCANTADO" (2026-11-28). Herramienta, modelo o app **gratis** de una marca conocida que puedes usar
 hoy. 30–40 s, ~3,5 palabras/s, gancho objeto físico + marca + regalo (≤ 3 s), re-gancho con giro, cifras con imagen,
-respuesta = tutorial de 3 pasos. Capturas reales con zoom + resaltado en cada dato, corte cada ~2 s, fondo de color
-por bloque. Código base `src/nemotron/`.
+respuesta = tutorial de 3 pasos. Capturas reales con zoom + resaltado en cada dato, fondo de color por bloque, **al
+ritmo tranquilo** (2026-12-07: cada captura se queda hasta poder leerla). Sin "y es gratis" ni "aquí viene lo bestia"
+(la receta original los usaba; ya están prohibidos). Código base `src/nemotron/`.
 Receta completa con métricas y checklist: [formatos/formato-nemotron.md](formatos/formato-nemotron.md).
 Reels hechos así: Nemotron pendrive, RTX Spark mini PC, Gemma en el móvil en modo avión, Claude Platform OAuth.
 
-## Esqueleto FLIPPER (noticias de producto)
+## Esqueleto FLIPPER (noticias de producto) ⭐ referencia de ritmo
 
 El mejor vídeo hasta 2026-11-07 (120.000 views en IG). Producto conocido + lo que le falta → mito roto → comparación
 de cifras con un multiplicador → "¿y para qué?" → contraste en una línea → fecha/precio → pregunta binaria.
-Detalle en [03-guion.md](03-guion.md).
+Detalle en [03-guion.md](03-guion.md). Su montaje (`proyecto/src/flipper/`) es además la **referencia de ritmo
+tranquilo** desde el 2026-12-07: "buen ritmo", todo se puede leer.
 
 ## GOTHAM HACKER (ciberseguridad)
 

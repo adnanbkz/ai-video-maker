@@ -4,8 +4,8 @@
 
 | Qué | Dónde |
 |---|---|
-| Proyecto Remotion + guiones + herramientas | `/mnt/project-files/noticiasde-ia/` |
-| Manual técnico de comandos | `/mnt/project-files/noticiasde-ia/CLAUDE.md` |
+| Proyecto Remotion + guiones + herramientas | `/mnt/project-files/noticiasde-ia/` (original) · copia del código en [proyecto/](proyecto/) |
+| Manual técnico de comandos | `/mnt/project-files/noticiasde-ia/CLAUDE.md` · copia en [proyecto/MANUAL-TECNICO.md](proyecto/MANUAL-TECNICO.md) |
 | Guiones | `guiones/<tema>.md`, `<tema>_texto-para-grabar.txt`, `<tema>_descripcion.md` |
 | Recetas de formatos | `formatos/` (copiadas también en este repo) |
 | Banco de SFX | `sfx/lib/` + `tools/sfx_banco.py` + `tools/mix_plantilla.py` |
@@ -20,7 +20,7 @@
 
 | Qué | Dónde |
 |---|---|
-| Vídeos terminados | `~/Documents/noticiasde.ia.videos/AAAA-MM-DD_slug/` |
+| Vídeos terminados | **Ya no** (desde 2026-12-03 los vídeos van solo a Drive; los del Mac se movieron a la papelera) |
 | Assets reutilizables | `~/Documents/noticiasde.ia.videos/noticIAs Misc/` (`banners/`, `fotos/`, `munecos/`, y las que hagan falta: `logos/`, `personajes-comic/`…) |
 | Banner | `~/Documents/noticiasde.ia.videos/2026-11-27_banner-noticiasde-ia/` |
 
@@ -33,7 +33,7 @@
 | Assets reutilizables | `My Drive/noticIAs Misc/` (misma estructura que en el Mac) |
 
 **Regla (2026-11-27):** fotos, banners, diseños de la mascota y personajes, y cualquier cosa que se pueda volver a
-usar se guarda en "noticIAs Misc", en Drive **y** en el Mac.
+usar se guarda en "noticIAs Misc" (Drive). Los vídeos, nunca en el Mac.
 
 ## Web
 

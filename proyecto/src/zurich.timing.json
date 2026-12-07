@@ -1,0 +1,1211 @@
+{
+ "duration": 70.667506,
+ "words": [
+  {
+   "w": "¿Sabías",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.62
+  },
+  {
+   "w": "OpenAI,",
+   "line": 0,
+   "start": 0.62,
+   "end": 1.08
+  },
+  {
+   "w": "Anthropic,",
+   "line": 0,
+   "start": 1.48,
+   "end": 1.9
+  },
+  {
+   "w": "Google,",
+   "line": 0,
+   "start": 2.3,
+   "end": 2.46
+  },
+  {
+   "w": "Apple,",
+   "line": 0,
+   "start": 2.82,
+   "end": 3.02
+  },
+  {
+   "w": "Microsoft",
+   "line": 0,
+   "start": 3.4,
+   "end": 3.7
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.7,
+   "end": 4.0
+  },
+  {
+   "w": "Meta,",
+   "line": 0,
+   "start": 4.0,
+   "end": 4.3
+  },
+  {
+   "w": "tienen",
+   "line": 0,
+   "start": 4.42,
+   "end": 4.66
+  },
+  {
+   "w": "laboratorios",
+   "line": 0,
+   "start": 4.66,
+   "end": 5.28
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 5.44,
+   "end": 5.66
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 5.66,
+   "end": 5.9
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 5.9,
+   "end": 6.02
+  },
+  {
+   "w": "misma",
+   "line": 0,
+   "start": 6.02,
+   "end": 6.26
+  },
+  {
+   "w": "ciudad?",
+   "line": 0,
+   "start": 6.26,
+   "end": 6.58
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 6.9,
+   "end": 7.0
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 7.0,
+   "end": 7.2
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 7.2,
+   "end": 7.38
+  },
+  {
+   "w": "San",
+   "line": 1,
+   "start": 7.38,
+   "end": 7.5
+  },
+  {
+   "w": "Francisco,",
+   "line": 1,
+   "start": 7.5,
+   "end": 7.92
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 8.18,
+   "end": 8.46
+  },
+  {
+   "w": "Zúrich,",
+   "line": 1,
+   "start": 8.46,
+   "end": 9.1
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 9.32,
+   "end": 9.5
+  },
+  {
+   "w": "ciudad",
+   "line": 1,
+   "start": 9.5,
+   "end": 9.74
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 9.74,
+   "end": 9.98
+  },
+  {
+   "w": "solo",
+   "line": 1,
+   "start": 9.98,
+   "end": 10.16
+  },
+  {
+   "w": "450.000",
+   "line": 1,
+   "start": 10.16,
+   "end": 11.74
+  },
+  {
+   "w": "habitantes.",
+   "line": 1,
+   "start": 11.74,
+   "end": 12.26
+  },
+  {
+   "w": "¿Por",
+   "line": 2,
+   "start": 12.56,
+   "end": 12.7
+  },
+  {
+   "w": "qué",
+   "line": 2,
+   "start": 12.7,
+   "end": 12.84
+  },
+  {
+   "w": "todas",
+   "line": 2,
+   "start": 12.84,
+   "end": 13.08
+  },
+  {
+   "w": "van",
+   "line": 2,
+   "start": 13.08,
+   "end": 13.38
+  },
+  {
+   "w": "ahí?",
+   "line": 2,
+   "start": 13.38,
+   "end": 13.62
+  },
+  {
+   "w": "Porque",
+   "line": 3,
+   "start": 13.88,
+   "end": 14.04
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 14.04,
+   "end": 14.28
+  },
+  {
+   "w": "van",
+   "line": 3,
+   "start": 14.28,
+   "end": 14.44
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 14.44,
+   "end": 14.54
+  },
+  {
+   "w": "por",
+   "line": 3,
+   "start": 14.54,
+   "end": 14.7
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 14.7,
+   "end": 14.84
+  },
+  {
+   "w": "ciudad,",
+   "line": 3,
+   "start": 14.84,
+   "end": 15.1
+  },
+  {
+   "w": "van",
+   "line": 3,
+   "start": 15.4,
+   "end": 15.58
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 15.58,
+   "end": 15.64
+  },
+  {
+   "w": "por",
+   "line": 3,
+   "start": 15.64,
+   "end": 15.78
+  },
+  {
+   "w": "dos",
+   "line": 3,
+   "start": 15.78,
+   "end": 15.9
+  },
+  {
+   "w": "universidades,",
+   "line": 3,
+   "start": 15.9,
+   "end": 16.58
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 16.98,
+   "end": 17.12
+  },
+  {
+   "w": "ETH",
+   "line": 3,
+   "start": 17.12,
+   "end": 17.44
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 17.44,
+   "end": 17.74
+  },
+  {
+   "w": "Zúrich,",
+   "line": 3,
+   "start": 17.74,
+   "end": 18.12
+  },
+  {
+   "w": "top",
+   "line": 3,
+   "start": 18.44,
+   "end": 18.6
+  },
+  {
+   "w": "10",
+   "line": 3,
+   "start": 18.6,
+   "end": 18.82
+  },
+  {
+   "w": "del",
+   "line": 3,
+   "start": 18.82,
+   "end": 19.06
+  },
+  {
+   "w": "mundo,",
+   "line": 3,
+   "start": 19.06,
+   "end": 19.28
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 19.62,
+   "end": 19.76
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 19.76,
+   "end": 19.86
+  },
+  {
+   "w": "EPFL",
+   "line": 3,
+   "start": 19.86,
+   "end": 20.4
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 20.4,
+   "end": 20.7
+  },
+  {
+   "w": "Lausana,",
+   "line": 3,
+   "start": 20.7,
+   "end": 21.18
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 21.38,
+   "end": 21.54
+  },
+  {
+   "w": "dos",
+   "line": 3,
+   "start": 21.54,
+   "end": 21.68
+  },
+  {
+   "w": "horas",
+   "line": 3,
+   "start": 21.68,
+   "end": 21.88
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 21.88,
+   "end": 22.12
+  },
+  {
+   "w": "tren.",
+   "line": 3,
+   "start": 22.12,
+   "end": 22.26
+  },
+  {
+   "w": "Según",
+   "line": 4,
+   "start": 22.8,
+   "end": 23.12
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 23.12,
+   "end": 23.22
+  },
+  {
+   "w": "informe",
+   "line": 4,
+   "start": 23.22,
+   "end": 23.6
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 23.6,
+   "end": 23.7
+  },
+  {
+   "w": "Stanford",
+   "line": 4,
+   "start": 23.7,
+   "end": 23.98
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 23.98,
+   "end": 24.28
+  },
+  {
+   "w": "2026,",
+   "line": 4,
+   "start": 24.28,
+   "end": 25.02
+  },
+  {
+   "w": "Suiza",
+   "line": 4,
+   "start": 25.44,
+   "end": 25.64
+  },
+  {
+   "w": "tiene",
+   "line": 4,
+   "start": 25.64,
+   "end": 25.9
+  },
+  {
+   "w": "más",
+   "line": 4,
+   "start": 25.9,
+   "end": 26.14
+  },
+  {
+   "w": "investigadores",
+   "line": 4,
+   "start": 26.14,
+   "end": 26.78
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 26.78,
+   "end": 26.98
+  },
+  {
+   "w": "IA",
+   "line": 4,
+   "start": 26.98,
+   "end": 27.26
+  },
+  {
+   "w": "por",
+   "line": 4,
+   "start": 27.26,
+   "end": 27.56
+  },
+  {
+   "w": "habitante",
+   "line": 4,
+   "start": 27.56,
+   "end": 28.08
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 28.08,
+   "end": 28.42
+  },
+  {
+   "w": "ningún",
+   "line": 4,
+   "start": 28.42,
+   "end": 28.74
+  },
+  {
+   "w": "otro",
+   "line": 4,
+   "start": 28.74,
+   "end": 28.98
+  },
+  {
+   "w": "país.",
+   "line": 4,
+   "start": 28.98,
+   "end": 29.28
+  },
+  {
+   "w": "Google",
+   "line": 5,
+   "start": 29.28,
+   "end": 29.84
+  },
+  {
+   "w": "llegó",
+   "line": 5,
+   "start": 29.84,
+   "end": 30.06
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 30.06,
+   "end": 30.24
+  },
+  {
+   "w": "2004,",
+   "line": 5,
+   "start": 30.24,
+   "end": 30.76
+  },
+  {
+   "w": "con",
+   "line": 5,
+   "start": 31.06,
+   "end": 31.24
+  },
+  {
+   "w": "solo",
+   "line": 5,
+   "start": 31.24,
+   "end": 31.42
+  },
+  {
+   "w": "dos",
+   "line": 5,
+   "start": 31.42,
+   "end": 31.74
+  },
+  {
+   "w": "ingenieros,",
+   "line": 5,
+   "start": 31.74,
+   "end": 32.4
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 32.6,
+   "end": 32.74
+  },
+  {
+   "w": "hoy",
+   "line": 5,
+   "start": 32.74,
+   "end": 32.92
+  },
+  {
+   "w": "es",
+   "line": 5,
+   "start": 32.92,
+   "end": 33.06
+  },
+  {
+   "w": "su",
+   "line": 5,
+   "start": 33.06,
+   "end": 33.18
+  },
+  {
+   "w": "mayor",
+   "line": 5,
+   "start": 33.18,
+   "end": 33.4
+  },
+  {
+   "w": "centro,",
+   "line": 5,
+   "start": 33.4,
+   "end": 33.78
+  },
+  {
+   "w": "fuera",
+   "line": 5,
+   "start": 34.04,
+   "end": 34.22
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 34.22,
+   "end": 34.4
+  },
+  {
+   "w": "Estados",
+   "line": 5,
+   "start": 34.4,
+   "end": 34.64
+  },
+  {
+   "w": "Unidos.",
+   "line": 5,
+   "start": 34.64,
+   "end": 35.1
+  },
+  {
+   "w": "A",
+   "line": 6,
+   "start": 35.44,
+   "end": 35.54
+  },
+  {
+   "w": "finales",
+   "line": 6,
+   "start": 35.54,
+   "end": 35.9
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 35.9,
+   "end": 36.0
+  },
+  {
+   "w": "2024,",
+   "line": 6,
+   "start": 36.0,
+   "end": 36.66
+  },
+  {
+   "w": "OpenAI",
+   "line": 6,
+   "start": 37.2,
+   "end": 37.6
+  },
+  {
+   "w": "abrió",
+   "line": 6,
+   "start": 37.6,
+   "end": 38.16
+  },
+  {
+   "w": "oficina",
+   "line": 6,
+   "start": 38.16,
+   "end": 38.68
+  },
+  {
+   "w": "fichando",
+   "line": 6,
+   "start": 38.68,
+   "end": 39.14
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 39.14,
+   "end": 39.3
+  },
+  {
+   "w": "tres",
+   "line": 6,
+   "start": 39.3,
+   "end": 39.46
+  },
+  {
+   "w": "investigadores",
+   "line": 6,
+   "start": 39.46,
+   "end": 40.14
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 40.14,
+   "end": 40.36
+  },
+  {
+   "w": "Google",
+   "line": 6,
+   "start": 40.36,
+   "end": 40.62
+  },
+  {
+   "w": "DeepMind,",
+   "line": 6,
+   "start": 40.62,
+   "end": 41.3
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 41.48,
+   "end": 41.62
+  },
+  {
+   "w": "Anthropic",
+   "line": 6,
+   "start": 41.62,
+   "end": 42.04
+  },
+  {
+   "w": "puso",
+   "line": 6,
+   "start": 42.04,
+   "end": 42.34
+  },
+  {
+   "w": "al",
+   "line": 6,
+   "start": 42.34,
+   "end": 42.5
+  },
+  {
+   "w": "frente",
+   "line": 6,
+   "start": 42.5,
+   "end": 42.72
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 42.72,
+   "end": 42.94
+  },
+  {
+   "w": "otro",
+   "line": 6,
+   "start": 42.94,
+   "end": 43.1
+  },
+  {
+   "w": "ex",
+   "line": 6,
+   "start": 43.1,
+   "end": 43.38
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 43.38,
+   "end": 43.52
+  },
+  {
+   "w": "DeepMind.",
+   "line": 6,
+   "start": 43.52,
+   "end": 44.1
+  },
+  {
+   "w": "Además,",
+   "line": 7,
+   "start": 44.28,
+   "end": 44.6
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 45.02,
+   "end": 45.14
+  },
+  {
+   "w": "ETH",
+   "line": 7,
+   "start": 45.14,
+   "end": 45.48
+  },
+  {
+   "w": "lanzó",
+   "line": 7,
+   "start": 45.48,
+   "end": 45.92
+  },
+  {
+   "w": "46",
+   "line": 7,
+   "start": 45.92,
+   "end": 46.5
+  },
+  {
+   "w": "empresas",
+   "line": 7,
+   "start": 46.5,
+   "end": 46.96
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 46.96,
+   "end": 47.26
+  },
+  {
+   "w": "2025,",
+   "line": 7,
+   "start": 47.26,
+   "end": 47.86
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 48.4,
+   "end": 48.58
+  },
+  {
+   "w": "récord.",
+   "line": 7,
+   "start": 48.58,
+   "end": 48.92
+  },
+  {
+   "w": "Una",
+   "line": 8,
+   "start": 48.92,
+   "end": 49.4
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 49.4,
+   "end": 49.58
+  },
+  {
+   "w": "ellas,",
+   "line": 8,
+   "start": 49.58,
+   "end": 49.82
+  },
+  {
+   "w": "Rivr,",
+   "line": 8,
+   "start": 50.04,
+   "end": 50.28
+  },
+  {
+   "w": "hace",
+   "line": 8,
+   "start": 50.56,
+   "end": 50.76
+  },
+  {
+   "w": "robots",
+   "line": 8,
+   "start": 50.76,
+   "end": 51.1
+  },
+  {
+   "w": "con",
+   "line": 8,
+   "start": 51.1,
+   "end": 51.36
+  },
+  {
+   "w": "patas",
+   "line": 8,
+   "start": 51.36,
+   "end": 51.76
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 51.76,
+   "end": 51.84
+  },
+  {
+   "w": "ruedas,",
+   "line": 8,
+   "start": 51.84,
+   "end": 52.26
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 52.46,
+   "end": 52.56
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 52.56,
+   "end": 52.68
+  },
+  {
+   "w": "acaba",
+   "line": 8,
+   "start": 52.68,
+   "end": 52.94
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 52.94,
+   "end": 53.1
+  },
+  {
+   "w": "comprar",
+   "line": 8,
+   "start": 53.1,
+   "end": 53.38
+  },
+  {
+   "w": "Amazon.",
+   "line": 8,
+   "start": 53.38,
+   "end": 53.76
+  },
+  {
+   "w": "Es",
+   "line": 9,
+   "start": 54.06,
+   "end": 54.18
+  },
+  {
+   "w": "un",
+   "line": 9,
+   "start": 54.18,
+   "end": 54.32
+  },
+  {
+   "w": "círculo,",
+   "line": 9,
+   "start": 54.32,
+   "end": 54.72
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 54.92,
+   "end": 55.08
+  },
+  {
+   "w": "estudiantes",
+   "line": 9,
+   "start": 55.08,
+   "end": 55.56
+  },
+  {
+   "w": "entran",
+   "line": 9,
+   "start": 55.56,
+   "end": 55.94
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 55.94,
+   "end": 56.08
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 56.08,
+   "end": 56.18
+  },
+  {
+   "w": "laboratorios,",
+   "line": 9,
+   "start": 56.18,
+   "end": 56.84
+  },
+  {
+   "w": "luego",
+   "line": 9,
+   "start": 57.02,
+   "end": 57.2
+  },
+  {
+   "w": "se",
+   "line": 9,
+   "start": 57.2,
+   "end": 57.44
+  },
+  {
+   "w": "van",
+   "line": 9,
+   "start": 57.44,
+   "end": 57.62
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 57.62,
+   "end": 57.74
+  },
+  {
+   "w": "montan",
+   "line": 9,
+   "start": 57.74,
+   "end": 58.08
+  },
+  {
+   "w": "empresas,",
+   "line": 9,
+   "start": 58.08,
+   "end": 58.4
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 58.8,
+   "end": 58.9
+  },
+  {
+   "w": "eso",
+   "line": 9,
+   "start": 58.9,
+   "end": 59.1
+  },
+  {
+   "w": "atrae",
+   "line": 9,
+   "start": 59.1,
+   "end": 59.54
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 59.54,
+   "end": 59.58
+  },
+  {
+   "w": "más",
+   "line": 9,
+   "start": 59.58,
+   "end": 59.76
+  },
+  {
+   "w": "talento.",
+   "line": 9,
+   "start": 59.76,
+   "end": 60.32
+  },
+  {
+   "w": "Suiza,",
+   "line": 10,
+   "start": 60.44,
+   "end": 60.88
+  },
+  {
+   "w": "incluso,",
+   "line": 10,
+   "start": 61.02,
+   "end": 61.32
+  },
+  {
+   "w": "entrenó",
+   "line": 10,
+   "start": 61.56,
+   "end": 61.88
+  },
+  {
+   "w": "su",
+   "line": 10,
+   "start": 61.88,
+   "end": 62.0
+  },
+  {
+   "w": "propia",
+   "line": 10,
+   "start": 62.0,
+   "end": 62.36
+  },
+  {
+   "w": "IA",
+   "line": 10,
+   "start": 62.36,
+   "end": 62.74
+  },
+  {
+   "w": "abierta,",
+   "line": 10,
+   "start": 62.74,
+   "end": 63.24
+  },
+  {
+   "w": "Apertus,",
+   "line": 10,
+   "start": 63.44,
+   "end": 64.0
+  },
+  {
+   "w": "con",
+   "line": 10,
+   "start": 64.18,
+   "end": 64.3
+  },
+  {
+   "w": "más",
+   "line": 10,
+   "start": 64.3,
+   "end": 64.48
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 64.48,
+   "end": 64.62
+  },
+  {
+   "w": "10.000",
+   "line": 10,
+   "start": 64.62,
+   "end": 65.08
+  },
+  {
+   "w": "chips",
+   "line": 10,
+   "start": 65.08,
+   "end": 65.28
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 65.28,
+   "end": 65.48
+  },
+  {
+   "w": "Nvidia.",
+   "line": 10,
+   "start": 65.48,
+   "end": 65.74
+  },
+  {
+   "w": "¿Crees",
+   "line": 11,
+   "start": 66.12,
+   "end": 66.32
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 66.32,
+   "end": 66.48
+  },
+  {
+   "w": "Europa",
+   "line": 11,
+   "start": 66.48,
+   "end": 66.76
+  },
+  {
+   "w": "puede",
+   "line": 11,
+   "start": 66.76,
+   "end": 67.06
+  },
+  {
+   "w": "ganar",
+   "line": 11,
+   "start": 67.06,
+   "end": 67.48
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 67.48,
+   "end": 67.56
+  },
+  {
+   "w": "carrera",
+   "line": 11,
+   "start": 67.56,
+   "end": 67.92
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 67.92,
+   "end": 68.0
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 68.0,
+   "end": 68.1
+  },
+  {
+   "w": "IA?",
+   "line": 11,
+   "start": 68.1,
+   "end": 68.38
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 68.56,
+   "end": 68.96
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 68.96,
+   "end": 69.08
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 12,
+   "start": 69.08,
+   "end": 70.3
+  }
+ ]
+}

@@ -1,0 +1,703 @@
+{
+ "duration": 50.11,
+ "words": [
+  {
+   "w": "Tu",
+   "start": 0.0,
+   "end": 0.14,
+   "who": "narrador"
+  },
+  {
+   "w": "jefe",
+   "start": 0.14,
+   "end": 0.46,
+   "who": "narrador"
+  },
+  {
+   "w": "arregla",
+   "start": 0.46,
+   "end": 0.8,
+   "who": "narrador"
+  },
+  {
+   "w": "un",
+   "start": 0.8,
+   "end": 0.88,
+   "who": "narrador"
+  },
+  {
+   "w": "error",
+   "start": 0.88,
+   "end": 1.04,
+   "who": "narrador"
+  },
+  {
+   "w": "de",
+   "start": 1.04,
+   "end": 1.22,
+   "who": "narrador"
+  },
+  {
+   "w": "permisos",
+   "start": 1.22,
+   "end": 1.68,
+   "who": "narrador"
+  },
+  {
+   "w": "con",
+   "start": 1.68,
+   "end": 1.82,
+   "who": "narrador"
+  },
+  {
+   "w": "un",
+   "start": 1.82,
+   "end": 1.96,
+   "who": "narrador"
+  },
+  {
+   "w": "solo",
+   "start": 1.96,
+   "end": 2.14,
+   "who": "narrador"
+  },
+  {
+   "w": "comando.",
+   "start": 2.14,
+   "end": 2.56,
+   "who": "narrador"
+  },
+  {
+   "w": "¡Permiso",
+   "start": 3.04,
+   "end": 3.58,
+   "who": "marc"
+  },
+  {
+   "w": "denegado",
+   "start": 3.58,
+   "end": 4.2,
+   "who": "marc"
+  },
+  {
+   "w": "otra",
+   "start": 4.2,
+   "end": 4.52,
+   "who": "marc"
+  },
+  {
+   "w": "vez!",
+   "start": 4.52,
+   "end": 4.94,
+   "who": "marc"
+  },
+  {
+   "w": "¡Ya",
+   "start": 5.56,
+   "end": 5.78,
+   "who": "marc"
+  },
+  {
+   "w": "está!",
+   "start": 5.78,
+   "end": 5.98,
+   "who": "marc"
+  },
+  {
+   "w": "¡Permisos",
+   "start": 6.52,
+   "end": 7.04,
+   "who": "marc"
+  },
+  {
+   "w": "para",
+   "start": 7.04,
+   "end": 7.24,
+   "who": "marc"
+  },
+  {
+   "w": "todo!",
+   "start": 7.24,
+   "end": 7.46,
+   "who": "marc"
+  },
+  {
+   "w": "¡Marc!",
+   "start": 7.72,
+   "end": 8.26,
+   "who": "sofia"
+  },
+  {
+   "w": "¡A",
+   "start": 8.5,
+   "end": 8.64,
+   "who": "sofia"
+  },
+  {
+   "w": "todo",
+   "start": 8.64,
+   "end": 8.78,
+   "who": "sofia"
+  },
+  {
+   "w": "el",
+   "start": 8.78,
+   "end": 8.94,
+   "who": "sofia"
+  },
+  {
+   "w": "disco!",
+   "start": 8.94,
+   "end": 9.18,
+   "who": "sofia"
+  },
+  {
+   "w": "Así",
+   "start": 9.71,
+   "end": 10.01,
+   "who": "marc"
+  },
+  {
+   "w": "nadie",
+   "start": 10.01,
+   "end": 10.27,
+   "who": "marc"
+  },
+  {
+   "w": "vuelve",
+   "start": 10.27,
+   "end": 10.71,
+   "who": "marc"
+  },
+  {
+   "w": "a",
+   "start": 10.71,
+   "end": 10.77,
+   "who": "marc"
+  },
+  {
+   "w": "tener",
+   "start": 10.77,
+   "end": 10.97,
+   "who": "marc"
+  },
+  {
+   "w": "problemas",
+   "start": 10.97,
+   "end": 11.43,
+   "who": "marc"
+  },
+  {
+   "w": "de",
+   "start": 11.43,
+   "end": 11.65,
+   "who": "marc"
+  },
+  {
+   "w": "permisos.",
+   "start": 11.65,
+   "end": 12.13,
+   "who": "marc"
+  },
+  {
+   "w": "¿Qué",
+   "start": 12.54,
+   "end": 12.74,
+   "who": "narrador"
+  },
+  {
+   "w": "pasa",
+   "start": 12.74,
+   "end": 12.98,
+   "who": "narrador"
+  },
+  {
+   "w": "después?",
+   "start": 12.98,
+   "end": 13.3,
+   "who": "narrador"
+  },
+  {
+   "w": "La",
+   "start": 18.8,
+   "end": 18.98,
+   "who": "narrador"
+  },
+  {
+   "w": "B,",
+   "start": 18.98,
+   "end": 19.14,
+   "who": "narrador"
+  },
+  {
+   "w": "todo",
+   "start": 19.4,
+   "end": 19.56,
+   "who": "narrador"
+  },
+  {
+   "w": "es",
+   "start": 19.56,
+   "end": 19.7,
+   "who": "narrador"
+  },
+  {
+   "w": "de",
+   "start": 19.7,
+   "end": 19.8,
+   "who": "narrador"
+  },
+  {
+   "w": "todos",
+   "start": 19.8,
+   "end": 20.0,
+   "who": "narrador"
+  },
+  {
+   "w": "y",
+   "start": 20.0,
+   "end": 20.32,
+   "who": "narrador"
+  },
+  {
+   "w": "sudo",
+   "start": 20.32,
+   "end": 20.54,
+   "who": "narrador"
+  },
+  {
+   "w": "se",
+   "start": 20.54,
+   "end": 20.66,
+   "who": "narrador"
+  },
+  {
+   "w": "rompe.",
+   "start": 20.66,
+   "end": 21.0,
+   "who": "narrador"
+  },
+  {
+   "w": "7,",
+   "start": 21.42,
+   "end": 21.84,
+   "who": "narrador"
+  },
+  {
+   "w": "7,",
+   "start": 22.04,
+   "end": 22.58,
+   "who": "narrador"
+  },
+  {
+   "w": "7,",
+   "start": 22.96,
+   "end": 23.34,
+   "who": "narrador"
+  },
+  {
+   "w": "leer,",
+   "start": 24.0,
+   "end": 24.38,
+   "who": "narrador"
+  },
+  {
+   "w": "escribir",
+   "start": 24.86,
+   "end": 25.5,
+   "who": "narrador"
+  },
+  {
+   "w": "y",
+   "start": 25.5,
+   "end": 25.7,
+   "who": "narrador"
+  },
+  {
+   "w": "ejecutar",
+   "start": 25.7,
+   "end": 26.2,
+   "who": "narrador"
+  },
+  {
+   "w": "para",
+   "start": 26.2,
+   "end": 26.4,
+   "who": "narrador"
+  },
+  {
+   "w": "cualquiera.",
+   "start": 26.4,
+   "end": 27.0,
+   "who": "narrador"
+  },
+  {
+   "w": "Menos",
+   "start": 27.7,
+   "end": 28.18,
+   "who": "narrador"
+  },
+  {
+   "w": "R",
+   "start": 28.18,
+   "end": 28.4,
+   "who": "narrador"
+  },
+  {
+   "w": "en",
+   "start": 28.4,
+   "end": 28.84,
+   "who": "narrador"
+  },
+  {
+   "w": "todas",
+   "start": 28.84,
+   "end": 29.06,
+   "who": "narrador"
+  },
+  {
+   "w": "las",
+   "start": 29.06,
+   "end": 29.28,
+   "who": "narrador"
+  },
+  {
+   "w": "carpetas",
+   "start": 29.28,
+   "end": 29.92,
+   "who": "narrador"
+  },
+  {
+   "w": "y",
+   "start": 29.92,
+   "end": 30.44,
+   "who": "narrador"
+  },
+  {
+   "w": "la",
+   "start": 30.44,
+   "end": 30.56,
+   "who": "narrador"
+  },
+  {
+   "w": "barra",
+   "start": 30.56,
+   "end": 30.88,
+   "who": "narrador"
+  },
+  {
+   "w": "el",
+   "start": 30.88,
+   "end": 31.16,
+   "who": "narrador"
+  },
+  {
+   "w": "disco",
+   "start": 31.16,
+   "end": 31.44,
+   "who": "narrador"
+  },
+  {
+   "w": "entero.",
+   "start": 31.44,
+   "end": 31.82,
+   "who": "narrador"
+  },
+  {
+   "w": "Y",
+   "start": 32.26,
+   "end": 32.4,
+   "who": "narrador"
+  },
+  {
+   "w": "lo",
+   "start": 32.4,
+   "end": 32.48,
+   "who": "narrador"
+  },
+  {
+   "w": "peor,",
+   "start": 32.48,
+   "end": 32.76,
+   "who": "narrador"
+  },
+  {
+   "w": "sudo",
+   "start": 33.2,
+   "end": 33.6,
+   "who": "narrador"
+  },
+  {
+   "w": "necesita",
+   "start": 33.6,
+   "end": 33.9,
+   "who": "narrador"
+  },
+  {
+   "w": "un",
+   "start": 33.9,
+   "end": 34.18,
+   "who": "narrador"
+  },
+  {
+   "w": "permiso",
+   "start": 34.18,
+   "end": 34.54,
+   "who": "narrador"
+  },
+  {
+   "w": "especial",
+   "start": 34.54,
+   "end": 34.88,
+   "who": "narrador"
+  },
+  {
+   "w": "para",
+   "start": 34.88,
+   "end": 35.08,
+   "who": "narrador"
+  },
+  {
+   "w": "funcionar,",
+   "start": 35.08,
+   "end": 35.92,
+   "who": "narrador"
+  },
+  {
+   "w": "y",
+   "start": 35.92,
+   "end": 36.08,
+   "who": "narrador"
+  },
+  {
+   "w": "ese",
+   "start": 36.08,
+   "end": 36.22,
+   "who": "narrador"
+  },
+  {
+   "w": "chmod",
+   "start": 36.22,
+   "end": 36.68,
+   "who": "narrador"
+  },
+  {
+   "w": "se",
+   "start": 36.68,
+   "end": 36.96,
+   "who": "narrador"
+  },
+  {
+   "w": "lo",
+   "start": 36.96,
+   "end": 37.08,
+   "who": "narrador"
+  },
+  {
+   "w": "quita.",
+   "start": 37.08,
+   "end": 37.4,
+   "who": "narrador"
+  },
+  {
+   "w": "Ya",
+   "start": 37.92,
+   "end": 38.08,
+   "who": "narrador"
+  },
+  {
+   "w": "no",
+   "start": 38.08,
+   "end": 38.2,
+   "who": "narrador"
+  },
+  {
+   "w": "puede",
+   "start": 38.2,
+   "end": 38.42,
+   "who": "narrador"
+  },
+  {
+   "w": "ni",
+   "start": 38.42,
+   "end": 38.58,
+   "who": "narrador"
+  },
+  {
+   "w": "deshacerlo.",
+   "start": 38.58,
+   "end": 39.12,
+   "who": "narrador"
+  },
+  {
+   "w": "¡Ay!",
+   "start": 39.54,
+   "end": 39.72,
+   "who": "sofia"
+  },
+  {
+   "w": "¡Toca",
+   "start": 40.08,
+   "end": 40.32,
+   "who": "sofia"
+  },
+  {
+   "w": "reinstalar!",
+   "start": 40.32,
+   "end": 40.8,
+   "who": "sofia"
+  },
+  {
+   "w": "¡Gracias,",
+   "start": 40.94,
+   "end": 41.26,
+   "who": "sofia"
+  },
+  {
+   "w": "Marc!",
+   "start": 41.34,
+   "end": 41.44,
+   "who": "sofia"
+  },
+  {
+   "w": "¿Y",
+   "start": 42.04,
+   "end": 42.36,
+   "who": "marc"
+  },
+  {
+   "w": "si",
+   "start": 42.36,
+   "end": 42.52,
+   "who": "marc"
+  },
+  {
+   "w": "pruebo",
+   "start": 42.52,
+   "end": 42.98,
+   "who": "marc"
+  },
+  {
+   "w": "con",
+   "start": 42.98,
+   "end": 43.36,
+   "who": "marc"
+  },
+  {
+   "w": "888?",
+   "start": 43.36,
+   "end": 44.7,
+   "who": "marc"
+  },
+  {
+   "w": "¿Tú",
+   "start": 45.45,
+   "end": 45.65,
+   "who": "narrador"
+  },
+  {
+   "w": "lo",
+   "start": 45.65,
+   "end": 45.73,
+   "who": "narrador"
+  },
+  {
+   "w": "habías",
+   "start": 45.73,
+   "end": 45.99,
+   "who": "narrador"
+  },
+  {
+   "w": "acertado?",
+   "start": 45.99,
+   "end": 46.49,
+   "who": "narrador"
+  },
+  {
+   "w": "Sígueme",
+   "start": 46.93,
+   "end": 47.35,
+   "who": "narrador"
+  },
+  {
+   "w": "en",
+   "start": 47.35,
+   "end": 47.43,
+   "who": "narrador"
+  },
+  {
+   "w": "noticiasdepuntovia.",
+   "start": 47.43,
+   "end": 48.45,
+   "who": "narrador"
+  }
+ ],
+ "segs": [
+  {
+   "who": "narrador",
+   "take": "n1a",
+   "from": 0.0,
+   "to": 2.74
+  },
+  {
+   "who": "marc",
+   "take": "m1a",
+   "from": 3.04,
+   "to": 7.6
+  },
+  {
+   "who": "sofia",
+   "take": "s1b",
+   "from": 7.72,
+   "to": 9.46
+  },
+  {
+   "who": "marc",
+   "take": "m2a",
+   "from": 9.71,
+   "to": 12.19
+  },
+  {
+   "who": "narrador",
+   "take": "n2a",
+   "from": 12.54,
+   "to": 13.6
+  },
+  {
+   "who": "narrador",
+   "take": "n3a",
+   "from": 18.8,
+   "to": 21.12
+  },
+  {
+   "who": "narrador",
+   "take": "n4b",
+   "from": 21.42,
+   "to": 31.96
+  },
+  {
+   "who": "narrador",
+   "take": "n5a",
+   "from": 32.26,
+   "to": 39.24
+  },
+  {
+   "who": "sofia",
+   "take": "s2b",
+   "from": 39.54,
+   "to": 41.74
+  },
+  {
+   "who": "marc",
+   "take": "m3a",
+   "from": 42.04,
+   "to": 45.0
+  },
+  {
+   "who": "narrador",
+   "take": "n6a",
+   "from": 45.45,
+   "to": 48.71
+  }
+ ]
+}

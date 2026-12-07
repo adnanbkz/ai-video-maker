@@ -1,0 +1,989 @@
+{
+ "duration": 54.147234,
+ "words": [
+  {
+   "w": "Solo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "uno",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.42,
+   "end": 0.52
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 0.52,
+   "end": 0.62
+  },
+  {
+   "w": "cinco",
+   "line": 0,
+   "start": 0.62,
+   "end": 0.92
+  },
+  {
+   "w": "DB-Engines",
+   "line": 0,
+   "start": 0.92,
+   "end": 1.82
+  },
+  {
+   "w": "más",
+   "line": 0,
+   "start": 1.82,
+   "end": 2.0
+  },
+  {
+   "w": "usados",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.32
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 2.32,
+   "end": 2.64
+  },
+  {
+   "w": "diferente.",
+   "line": 0,
+   "start": 2.64,
+   "end": 2.92
+  },
+  {
+   "w": "Quédate",
+   "line": 1,
+   "start": 3.34,
+   "end": 3.56
+  },
+  {
+   "w": "hasta",
+   "line": 1,
+   "start": 3.56,
+   "end": 3.78
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 3.78,
+   "end": 3.9
+  },
+  {
+   "w": "final",
+   "line": 1,
+   "start": 3.9,
+   "end": 4.1
+  },
+  {
+   "w": "para",
+   "line": 1,
+   "start": 4.1,
+   "end": 4.3
+  },
+  {
+   "w": "saber",
+   "line": 1,
+   "start": 4.3,
+   "end": 4.52
+  },
+  {
+   "w": "cuál",
+   "line": 1,
+   "start": 4.52,
+   "end": 4.8
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.04,
+   "end": 5.24
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 5.24,
+   "end": 5.44
+  },
+  {
+   "w": "qué.",
+   "line": 1,
+   "start": 5.44,
+   "end": 5.58
+  },
+  {
+   "w": "Cada",
+   "line": 2,
+   "start": 5.76,
+   "end": 5.92
+  },
+  {
+   "w": "mes,",
+   "line": 2,
+   "start": 5.92,
+   "end": 6.14
+  },
+  {
+   "w": "DB-Engines",
+   "line": 2,
+   "start": 6.42,
+   "end": 7.12
+  },
+  {
+   "w": "ordena",
+   "line": 2,
+   "start": 7.12,
+   "end": 7.62
+  },
+  {
+   "w": "442",
+   "line": 2,
+   "start": 7.62,
+   "end": 9.16
+  },
+  {
+   "w": "bases",
+   "line": 2,
+   "start": 9.16,
+   "end": 9.44
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 9.44,
+   "end": 9.62
+  },
+  {
+   "w": "datos,",
+   "line": 2,
+   "start": 9.62,
+   "end": 9.86
+  },
+  {
+   "w": "según",
+   "line": 2,
+   "start": 10.2,
+   "end": 10.44
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 10.44,
+   "end": 10.64
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 10.64,
+   "end": 10.72
+  },
+  {
+   "w": "se",
+   "line": 2,
+   "start": 10.72,
+   "end": 10.84
+  },
+  {
+   "w": "habla",
+   "line": 2,
+   "start": 10.84,
+   "end": 11.0
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 11.0,
+   "end": 11.16
+  },
+  {
+   "w": "ellas.",
+   "line": 2,
+   "start": 11.16,
+   "end": 11.42
+  },
+  {
+   "w": "Búsquedas",
+   "line": 3,
+   "start": 11.76,
+   "end": 12.16
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 12.16,
+   "end": 12.36
+  },
+  {
+   "w": "Google,",
+   "line": 3,
+   "start": 12.36,
+   "end": 12.58
+  },
+  {
+   "w": "ofertas",
+   "line": 3,
+   "start": 12.9,
+   "end": 13.22
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 13.22,
+   "end": 13.42
+  },
+  {
+   "w": "trabajo",
+   "line": 3,
+   "start": 13.42,
+   "end": 13.72
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 13.72,
+   "end": 14.1
+  },
+  {
+   "w": "preguntas",
+   "line": 3,
+   "start": 14.1,
+   "end": 14.46
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 14.46,
+   "end": 14.84
+  },
+  {
+   "w": "Stack",
+   "line": 3,
+   "start": 14.84,
+   "end": 15.14
+  },
+  {
+   "w": "Overflow.",
+   "line": 3,
+   "start": 15.14,
+   "end": 15.82
+  },
+  {
+   "w": "Y",
+   "line": 4,
+   "start": 16.04,
+   "end": 16.12
+  },
+  {
+   "w": "arriba",
+   "line": 4,
+   "start": 16.12,
+   "end": 16.34
+  },
+  {
+   "w": "del",
+   "line": 4,
+   "start": 16.34,
+   "end": 16.52
+  },
+  {
+   "w": "todo,",
+   "line": 4,
+   "start": 16.52,
+   "end": 16.7
+  },
+  {
+   "w": "Oracle,",
+   "line": 4,
+   "start": 17.0,
+   "end": 17.24
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 17.62,
+   "end": 17.7
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 17.7,
+   "end": 17.8
+  },
+  {
+   "w": "los",
+   "line": 4,
+   "start": 17.8,
+   "end": 17.92
+  },
+  {
+   "w": "bancos,",
+   "line": 4,
+   "start": 17.92,
+   "end": 18.38
+  },
+  {
+   "w": "las",
+   "line": 4,
+   "start": 18.7,
+   "end": 18.8
+  },
+  {
+   "w": "aerolíneas",
+   "line": 4,
+   "start": 18.8,
+   "end": 19.46
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 19.46,
+   "end": 19.64
+  },
+  {
+   "w": "los",
+   "line": 4,
+   "start": 19.64,
+   "end": 19.74
+  },
+  {
+   "w": "hospitales.",
+   "line": 4,
+   "start": 19.74,
+   "end": 20.34
+  },
+  {
+   "w": "Segunda,",
+   "line": 5,
+   "start": 20.46,
+   "end": 20.9
+  },
+  {
+   "w": "MySQL,",
+   "line": 5,
+   "start": 21.24,
+   "end": 21.64
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 21.9,
+   "end": 21.96
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 21.96,
+   "end": 22.1
+  },
+  {
+   "w": "mueve",
+   "line": 5,
+   "start": 22.1,
+   "end": 22.38
+  },
+  {
+   "w": "WordPress",
+   "line": 5,
+   "start": 22.38,
+   "end": 22.8
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 22.8,
+   "end": 23.1
+  },
+  {
+   "w": "medio",
+   "line": 5,
+   "start": 23.1,
+   "end": 23.26
+  },
+  {
+   "w": "Internet.",
+   "line": 5,
+   "start": 23.26,
+   "end": 23.66
+  },
+  {
+   "w": "Tercera,",
+   "line": 6,
+   "start": 23.9,
+   "end": 24.26
+  },
+  {
+   "w": "SQL",
+   "line": 6,
+   "start": 24.58,
+   "end": 25.0
+  },
+  {
+   "w": "Server,",
+   "line": 6,
+   "start": 25.0,
+   "end": 25.56
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 25.84,
+   "end": 25.94
+  },
+  {
+   "w": "Microsoft.",
+   "line": 6,
+   "start": 25.94,
+   "end": 26.3
+  },
+  {
+   "w": "Y",
+   "line": 7,
+   "start": 26.68,
+   "end": 26.78
+  },
+  {
+   "w": "ojo",
+   "line": 7,
+   "start": 26.78,
+   "end": 26.98
+  },
+  {
+   "w": "con",
+   "line": 7,
+   "start": 26.98,
+   "end": 27.16
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 27.16,
+   "end": 27.26
+  },
+  {
+   "w": "cuarta,",
+   "line": 7,
+   "start": 27.26,
+   "end": 27.54
+  },
+  {
+   "w": "PostgreSQL.",
+   "line": 7,
+   "start": 27.78,
+   "end": 28.9
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 28.9,
+   "end": 29.24
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 29.24,
+   "end": 29.42
+  },
+  {
+   "w": "única",
+   "line": 8,
+   "start": 29.42,
+   "end": 29.64
+  },
+  {
+   "w": "del",
+   "line": 8,
+   "start": 29.64,
+   "end": 29.82
+  },
+  {
+   "w": "top",
+   "line": 8,
+   "start": 29.82,
+   "end": 30.0
+  },
+  {
+   "w": "cinco",
+   "line": 8,
+   "start": 30.0,
+   "end": 30.3
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 30.3,
+   "end": 30.46
+  },
+  {
+   "w": "sube",
+   "line": 8,
+   "start": 30.46,
+   "end": 30.7
+  },
+  {
+   "w": "este",
+   "line": 8,
+   "start": 30.7,
+   "end": 30.86
+  },
+  {
+   "w": "año.",
+   "line": 8,
+   "start": 30.86,
+   "end": 31.12
+  },
+  {
+   "w": "Estas",
+   "line": 9,
+   "start": 31.24,
+   "end": 31.54
+  },
+  {
+   "w": "cuatro",
+   "line": 9,
+   "start": 31.54,
+   "end": 31.74
+  },
+  {
+   "w": "guardan",
+   "line": 9,
+   "start": 31.74,
+   "end": 32.18
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 32.18,
+   "end": 32.3
+  },
+  {
+   "w": "datos",
+   "line": 9,
+   "start": 32.3,
+   "end": 32.5
+  },
+  {
+   "w": "igual,",
+   "line": 9,
+   "start": 32.5,
+   "end": 32.8
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 33.1,
+   "end": 33.2
+  },
+  {
+   "w": "tablas,",
+   "line": 9,
+   "start": 33.2,
+   "end": 33.64
+  },
+  {
+   "w": "filas",
+   "line": 9,
+   "start": 33.84,
+   "end": 34.22
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 34.22,
+   "end": 34.34
+  },
+  {
+   "w": "columnas,",
+   "line": 9,
+   "start": 34.34,
+   "end": 34.82
+  },
+  {
+   "w": "como",
+   "line": 9,
+   "start": 34.92,
+   "end": 35.06
+  },
+  {
+   "w": "un",
+   "line": 9,
+   "start": 35.06,
+   "end": 35.22
+  },
+  {
+   "w": "Excel.",
+   "line": 9,
+   "start": 35.22,
+   "end": 35.46
+  },
+  {
+   "w": "Los",
+   "line": 10,
+   "start": 35.78,
+   "end": 35.84
+  },
+  {
+   "w": "clientes",
+   "line": 10,
+   "start": 35.84,
+   "end": 36.32
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 36.32,
+   "end": 36.44
+  },
+  {
+   "w": "una",
+   "line": 10,
+   "start": 36.44,
+   "end": 36.58
+  },
+  {
+   "w": "tabla,",
+   "line": 10,
+   "start": 36.58,
+   "end": 36.9
+  },
+  {
+   "w": "los",
+   "line": 10,
+   "start": 37.1,
+   "end": 37.18
+  },
+  {
+   "w": "pedidos",
+   "line": 10,
+   "start": 37.18,
+   "end": 37.54
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 37.54,
+   "end": 37.7
+  },
+  {
+   "w": "otra",
+   "line": 10,
+   "start": 37.7,
+   "end": 37.88
+  },
+  {
+   "w": "y",
+   "line": 10,
+   "start": 37.88,
+   "end": 38.22
+  },
+  {
+   "w": "un",
+   "line": 10,
+   "start": 38.22,
+   "end": 38.36
+  },
+  {
+   "w": "número",
+   "line": 10,
+   "start": 38.36,
+   "end": 38.6
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 38.6,
+   "end": 38.76
+  },
+  {
+   "w": "las",
+   "line": 10,
+   "start": 38.76,
+   "end": 38.9
+  },
+  {
+   "w": "une.",
+   "line": 10,
+   "start": 38.9,
+   "end": 39.08
+  },
+  {
+   "w": "Y",
+   "line": 11,
+   "start": 39.32,
+   "end": 39.4
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 39.4,
+   "end": 39.5
+  },
+  {
+   "w": "quinta?",
+   "line": 11,
+   "start": 39.5,
+   "end": 39.8
+  },
+  {
+   "w": "MongoDB.",
+   "line": 11,
+   "start": 40.04,
+   "end": 40.64
+  },
+  {
+   "w": "Aquí",
+   "line": 12,
+   "start": 40.88,
+   "end": 41.04
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 41.04,
+   "end": 41.2
+  },
+  {
+   "w": "hay",
+   "line": 12,
+   "start": 41.2,
+   "end": 41.3
+  },
+  {
+   "w": "tablas.",
+   "line": 12,
+   "start": 41.3,
+   "end": 41.64
+  },
+  {
+   "w": "Cada",
+   "line": 13,
+   "start": 41.92,
+   "end": 42.06
+  },
+  {
+   "w": "cliente",
+   "line": 13,
+   "start": 42.06,
+   "end": 42.58
+  },
+  {
+   "w": "es",
+   "line": 13,
+   "start": 42.58,
+   "end": 42.72
+  },
+  {
+   "w": "un",
+   "line": 13,
+   "start": 42.72,
+   "end": 42.84
+  },
+  {
+   "w": "documento,",
+   "line": 13,
+   "start": 42.84,
+   "end": 43.46
+  },
+  {
+   "w": "con",
+   "line": 13,
+   "start": 43.48,
+   "end": 43.64
+  },
+  {
+   "w": "sus",
+   "line": 13,
+   "start": 43.64,
+   "end": 43.8
+  },
+  {
+   "w": "pedidos",
+   "line": 13,
+   "start": 43.8,
+   "end": 44.12
+  },
+  {
+   "w": "dentro",
+   "line": 13,
+   "start": 44.12,
+   "end": 44.34
+  },
+  {
+   "w": "como",
+   "line": 13,
+   "start": 44.34,
+   "end": 44.7
+  },
+  {
+   "w": "una",
+   "line": 13,
+   "start": 44.7,
+   "end": 44.86
+  },
+  {
+   "w": "ficha.",
+   "line": 13,
+   "start": 44.86,
+   "end": 45.18
+  },
+  {
+   "w": "Relacional,",
+   "line": 14,
+   "start": 45.52,
+   "end": 45.92
+  },
+  {
+   "w": "estructura",
+   "line": 14,
+   "start": 46.16,
+   "end": 46.66
+  },
+  {
+   "w": "fija",
+   "line": 14,
+   "start": 46.66,
+   "end": 46.98
+  },
+  {
+   "w": "y",
+   "line": 14,
+   "start": 46.98,
+   "end": 47.34
+  },
+  {
+   "w": "todo",
+   "line": 14,
+   "start": 47.34,
+   "end": 47.56
+  },
+  {
+   "w": "encaja.",
+   "line": 14,
+   "start": 47.56,
+   "end": 48.08
+  },
+  {
+   "w": "Documental,",
+   "line": 15,
+   "start": 48.42,
+   "end": 48.82
+  },
+  {
+   "w": "flexible,",
+   "line": 15,
+   "start": 49.0,
+   "end": 49.32
+  },
+  {
+   "w": "cada",
+   "line": 15,
+   "start": 49.7,
+   "end": 49.86
+  },
+  {
+   "w": "ficha",
+   "line": 15,
+   "start": 49.86,
+   "end": 50.2
+  },
+  {
+   "w": "puede",
+   "line": 15,
+   "start": 50.2,
+   "end": 50.42
+  },
+  {
+   "w": "ser",
+   "line": 15,
+   "start": 50.42,
+   "end": 50.62
+  },
+  {
+   "w": "distinta.",
+   "line": 15,
+   "start": 50.62,
+   "end": 51.04
+  },
+  {
+   "w": "Tú",
+   "line": 16,
+   "start": 51.24,
+   "end": 51.34
+  },
+  {
+   "w": "con",
+   "line": 16,
+   "start": 51.34,
+   "end": 51.52
+  },
+  {
+   "w": "cuál",
+   "line": 16,
+   "start": 51.52,
+   "end": 51.66
+  },
+  {
+   "w": "te",
+   "line": 16,
+   "start": 51.66,
+   "end": 51.8
+  },
+  {
+   "w": "quedas?",
+   "line": 16,
+   "start": 51.8,
+   "end": 52.2
+  },
+  {
+   "w": "Sígueme",
+   "line": 17,
+   "start": 52.36,
+   "end": 52.72
+  },
+  {
+   "w": "en",
+   "line": 17,
+   "start": 52.72,
+   "end": 52.8
+  },
+  {
+   "w": "noticias",
+   "line": 17,
+   "start": 52.8,
+   "end": 53.14
+  },
+  {
+   "w": "de",
+   "line": 17,
+   "start": 53.14,
+   "end": 53.28
+  },
+  {
+   "w": "punto",
+   "line": 17,
+   "start": 53.28,
+   "end": 53.46
+  },
+  {
+   "w": "IA.",
+   "line": 17,
+   "start": 53.46,
+   "end": 53.88
+  }
+ ]
+}

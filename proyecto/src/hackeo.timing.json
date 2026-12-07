@@ -1,0 +1,821 @@
+{
+ "duration": 42.339932,
+ "words": [
+  {
+   "w": "Unos",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "hackers",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.5
+  },
+  {
+   "w": "dicen",
+   "line": 0,
+   "start": 0.5,
+   "end": 0.9
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.08
+  },
+  {
+   "w": "tienen",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.26
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 1.26,
+   "end": 1.42
+  },
+  {
+   "w": "datos",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.62
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.62,
+   "end": 1.8
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "w": "clientes",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.38
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.38,
+   "end": 2.48
+  },
+  {
+   "w": "JP",
+   "line": 0,
+   "start": 2.48,
+   "end": 2.7
+  },
+  {
+   "w": "Morgan",
+   "line": 0,
+   "start": 2.7,
+   "end": 3.1
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.1,
+   "end": 3.36
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 3.36,
+   "end": 3.46
+  },
+  {
+   "w": "Visa.",
+   "line": 0,
+   "start": 3.46,
+   "end": 3.64
+  },
+  {
+   "w": "Se",
+   "line": 1,
+   "start": 4.24,
+   "end": 4.38
+  },
+  {
+   "w": "hacen",
+   "line": 1,
+   "start": 4.38,
+   "end": 4.58
+  },
+  {
+   "w": "llamar",
+   "line": 1,
+   "start": 4.58,
+   "end": 5.04
+  },
+  {
+   "w": "n0n,",
+   "line": 1,
+   "start": 5.04,
+   "end": 5.92
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.92,
+   "end": 6.38
+  },
+  {
+   "w": "les",
+   "line": 1,
+   "start": 6.38,
+   "end": 6.5
+  },
+  {
+   "w": "han",
+   "line": 1,
+   "start": 6.5,
+   "end": 6.66
+  },
+  {
+   "w": "dado",
+   "line": 1,
+   "start": 6.66,
+   "end": 6.84
+  },
+  {
+   "w": "48",
+   "line": 1,
+   "start": 6.84,
+   "end": 7.26
+  },
+  {
+   "w": "horas",
+   "line": 1,
+   "start": 7.26,
+   "end": 7.72
+  },
+  {
+   "w": "para",
+   "line": 1,
+   "start": 7.72,
+   "end": 7.98
+  },
+  {
+   "w": "pagar.",
+   "line": 1,
+   "start": 7.98,
+   "end": 8.26
+  },
+  {
+   "w": "Si",
+   "line": 2,
+   "start": 8.66,
+   "end": 8.76
+  },
+  {
+   "w": "no,",
+   "line": 2,
+   "start": 8.76,
+   "end": 8.86
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 8.86,
+   "end": 9.52
+  },
+  {
+   "w": "publican",
+   "line": 2,
+   "start": 9.52,
+   "end": 10.0
+  },
+  {
+   "w": "todo",
+   "line": 2,
+   "start": 10.0,
+   "end": 10.18
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 10.18,
+   "end": 10.38
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 10.38,
+   "end": 10.5
+  },
+  {
+   "w": "dark",
+   "line": 2,
+   "start": 10.5,
+   "end": 10.66
+  },
+  {
+   "w": "web",
+   "line": 2,
+   "start": 10.66,
+   "end": 10.94
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 10.94,
+   "end": 11.46
+  },
+  {
+   "w": "justo",
+   "line": 2,
+   "start": 11.46,
+   "end": 11.68
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 11.68,
+   "end": 11.88
+  },
+  {
+   "w": "lunes",
+   "line": 2,
+   "start": 11.88,
+   "end": 12.2
+  },
+  {
+   "w": "miles",
+   "line": 2,
+   "start": 12.2,
+   "end": 12.7
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 12.7,
+   "end": 12.92
+  },
+  {
+   "w": "clientes",
+   "line": 2,
+   "start": 12.92,
+   "end": 13.38
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 13.38,
+   "end": 13.46
+  },
+  {
+   "w": "Chase",
+   "line": 2,
+   "start": 13.46,
+   "end": 13.76
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 13.76,
+   "end": 14.24
+  },
+  {
+   "w": "podían",
+   "line": 2,
+   "start": 14.24,
+   "end": 14.56
+  },
+  {
+   "w": "entrar",
+   "line": 2,
+   "start": 14.56,
+   "end": 14.8
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 14.8,
+   "end": 14.9
+  },
+  {
+   "w": "su",
+   "line": 2,
+   "start": 14.9,
+   "end": 15.04
+  },
+  {
+   "w": "banco.",
+   "line": 2,
+   "start": 15.04,
+   "end": 15.26
+  },
+  {
+   "w": "Pero",
+   "line": 3,
+   "start": 15.91,
+   "end": 16.09
+  },
+  {
+   "w": "aquí",
+   "line": 3,
+   "start": 16.09,
+   "end": 16.29
+  },
+  {
+   "w": "viene",
+   "line": 3,
+   "start": 16.29,
+   "end": 16.55
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 16.55,
+   "end": 16.67
+  },
+  {
+   "w": "raro,",
+   "line": 3,
+   "start": 16.67,
+   "end": 16.95
+  },
+  {
+   "w": "los",
+   "line": 3,
+   "start": 17.35,
+   "end": 17.47
+  },
+  {
+   "w": "hackers",
+   "line": 3,
+   "start": 17.47,
+   "end": 17.75
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 17.75,
+   "end": 18.25
+  },
+  {
+   "w": "han",
+   "line": 3,
+   "start": 18.25,
+   "end": 18.35
+  },
+  {
+   "w": "enseñado",
+   "line": 3,
+   "start": 18.35,
+   "end": 18.87
+  },
+  {
+   "w": "ni",
+   "line": 3,
+   "start": 18.87,
+   "end": 19.03
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 19.03,
+   "end": 19.17
+  },
+  {
+   "w": "solo",
+   "line": 3,
+   "start": 19.17,
+   "end": 19.35
+  },
+  {
+   "w": "archivo.",
+   "line": 3,
+   "start": 19.35,
+   "end": 19.77
+  },
+  {
+   "w": "¿Entonces",
+   "line": 4,
+   "start": 20.42,
+   "end": 20.9
+  },
+  {
+   "w": "te",
+   "line": 4,
+   "start": 20.9,
+   "end": 21.04
+  },
+  {
+   "w": "han",
+   "line": 4,
+   "start": 21.04,
+   "end": 21.14
+  },
+  {
+   "w": "robado",
+   "line": 4,
+   "start": 21.14,
+   "end": 21.46
+  },
+  {
+   "w": "o",
+   "line": 4,
+   "start": 21.46,
+   "end": 21.6
+  },
+  {
+   "w": "no?",
+   "line": 4,
+   "start": 21.6,
+   "end": 21.72
+  },
+  {
+   "w": "Según",
+   "line": 5,
+   "start": 22.16,
+   "end": 22.5
+  },
+  {
+   "w": "Visa,",
+   "line": 5,
+   "start": 22.5,
+   "end": 22.74
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 23.04,
+   "end": 23.12
+  },
+  {
+   "w": "ataque",
+   "line": 5,
+   "start": 23.12,
+   "end": 23.32
+  },
+  {
+   "w": "fue",
+   "line": 5,
+   "start": 23.32,
+   "end": 23.6
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 23.6,
+   "end": 23.72
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 23.72,
+   "end": 23.86
+  },
+  {
+   "w": "proveedor",
+   "line": 5,
+   "start": 23.86,
+   "end": 24.22
+  },
+  {
+   "w": "externo,",
+   "line": 5,
+   "start": 24.22,
+   "end": 24.68
+  },
+  {
+   "w": "sus",
+   "line": 5,
+   "start": 24.88,
+   "end": 25.0
+  },
+  {
+   "w": "sistemas",
+   "line": 5,
+   "start": 25.0,
+   "end": 25.36
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 25.36,
+   "end": 25.62
+  },
+  {
+   "w": "se",
+   "line": 5,
+   "start": 25.62,
+   "end": 25.74
+  },
+  {
+   "w": "tocaron",
+   "line": 5,
+   "start": 25.74,
+   "end": 26.22
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 26.22,
+   "end": 26.6
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 26.6,
+   "end": 26.72
+  },
+  {
+   "w": "hay",
+   "line": 5,
+   "start": 26.72,
+   "end": 26.82
+  },
+  {
+   "w": "ni",
+   "line": 5,
+   "start": 26.82,
+   "end": 26.96
+  },
+  {
+   "w": "rastro",
+   "line": 5,
+   "start": 26.96,
+   "end": 27.38
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 27.38,
+   "end": 27.46
+  },
+  {
+   "w": "números",
+   "line": 5,
+   "start": 27.46,
+   "end": 27.7
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 27.7,
+   "end": 27.88
+  },
+  {
+   "w": "tarjeta.",
+   "line": 5,
+   "start": 27.88,
+   "end": 28.32
+  },
+  {
+   "w": "Y",
+   "line": 6,
+   "start": 28.97,
+   "end": 29.11
+  },
+  {
+   "w": "según",
+   "line": 6,
+   "start": 29.11,
+   "end": 29.37
+  },
+  {
+   "w": "JP",
+   "line": 6,
+   "start": 29.37,
+   "end": 29.75
+  },
+  {
+   "w": "Morgan,",
+   "line": 6,
+   "start": 29.75,
+   "end": 30.17
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 30.79,
+   "end": 30.89
+  },
+  {
+   "w": "del",
+   "line": 6,
+   "start": 30.89,
+   "end": 31.03
+  },
+  {
+   "w": "lunes",
+   "line": 6,
+   "start": 31.03,
+   "end": 31.29
+  },
+  {
+   "w": "fue",
+   "line": 6,
+   "start": 31.29,
+   "end": 31.51
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 31.51,
+   "end": 31.65
+  },
+  {
+   "w": "fallo",
+   "line": 6,
+   "start": 31.65,
+   "end": 31.91
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 31.91,
+   "end": 31.99
+  },
+  {
+   "w": "software,",
+   "line": 6,
+   "start": 31.99,
+   "end": 32.31
+  },
+  {
+   "w": "no",
+   "line": 6,
+   "start": 32.61,
+   "end": 32.73
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 32.73,
+   "end": 32.89
+  },
+  {
+   "w": "ataque,",
+   "line": 6,
+   "start": 32.89,
+   "end": 33.13
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 33.47,
+   "end": 33.53
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 33.53,
+   "end": 33.63
+  },
+  {
+   "w": "dinero",
+   "line": 6,
+   "start": 33.63,
+   "end": 33.83
+  },
+  {
+   "w": "sigue",
+   "line": 6,
+   "start": 33.83,
+   "end": 34.13
+  },
+  {
+   "w": "ahí.",
+   "line": 6,
+   "start": 34.13,
+   "end": 34.37
+  },
+  {
+   "w": "Así",
+   "line": 7,
+   "start": 34.72,
+   "end": 34.96
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 34.96,
+   "end": 35.18
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 35.18,
+   "end": 35.3
+  },
+  {
+   "w": "momento,",
+   "line": 7,
+   "start": 35.3,
+   "end": 35.62
+  },
+  {
+   "w": "solo",
+   "line": 7,
+   "start": 36.16,
+   "end": 36.38
+  },
+  {
+   "w": "hay",
+   "line": 7,
+   "start": 36.38,
+   "end": 36.56
+  },
+  {
+   "w": "hackers",
+   "line": 7,
+   "start": 36.56,
+   "end": 36.84
+  },
+  {
+   "w": "diciendo",
+   "line": 7,
+   "start": 36.84,
+   "end": 37.2
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 37.2,
+   "end": 37.44
+  },
+  {
+   "w": "tienen",
+   "line": 7,
+   "start": 37.44,
+   "end": 37.68
+  },
+  {
+   "w": "algo.",
+   "line": 7,
+   "start": 37.68,
+   "end": 37.92
+  },
+  {
+   "w": "¿Tú",
+   "line": 8,
+   "start": 38.27,
+   "end": 38.75
+  },
+  {
+   "w": "te",
+   "line": 8,
+   "start": 38.75,
+   "end": 38.85
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 38.85,
+   "end": 38.95
+  },
+  {
+   "w": "crees?",
+   "line": 8,
+   "start": 38.95,
+   "end": 39.27
+  },
+  {
+   "w": "Sígueme",
+   "line": 9,
+   "start": 39.71,
+   "end": 40.09
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 39.99,
+   "end": 40.09
+  },
+  {
+   "w": "noticias",
+   "line": 9,
+   "start": 40.09,
+   "end": 40.59
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 40.59,
+   "end": 40.75
+  },
+  {
+   "w": "punto",
+   "line": 9,
+   "start": 40.75,
+   "end": 40.97
+  },
+  {
+   "w": "IA",
+   "line": 9,
+   "start": 40.97,
+   "end": 41.39
+  }
+ ]
+}

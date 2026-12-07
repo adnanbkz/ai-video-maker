@@ -1,0 +1,1013 @@
+{
+ "duration": 55.58161,
+ "words": [
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "inteligencia",
+   "line": 0,
+   "start": 0.18,
+   "end": 0.84
+  },
+  {
+   "w": "artificial",
+   "line": 0,
+   "start": 0.84,
+   "end": 1.42
+  },
+  {
+   "w": "ya",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.78
+  },
+  {
+   "w": "describe",
+   "line": 0,
+   "start": 1.78,
+   "end": 2.24
+  },
+  {
+   "w": "olores",
+   "line": 0,
+   "start": 2.24,
+   "end": 2.64
+  },
+  {
+   "w": "mejor",
+   "line": 0,
+   "start": 2.64,
+   "end": 3.04
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 3.04,
+   "end": 3.22
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 3.22,
+   "end": 3.34
+  },
+  {
+   "w": "expertos",
+   "line": 0,
+   "start": 3.34,
+   "end": 4.06
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 4.06,
+   "end": 4.234
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 4.234,
+   "end": 4.454
+  },
+  {
+   "w": "tiene",
+   "line": 0,
+   "start": 4.454,
+   "end": 4.934
+  },
+  {
+   "w": "nariz.",
+   "line": 0,
+   "start": 4.934,
+   "end": 5.434
+  },
+  {
+   "w": "Investigadores",
+   "line": 1,
+   "start": 5.515,
+   "end": 6.134
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 6.134,
+   "end": 6.314
+  },
+  {
+   "w": "Google",
+   "line": 1,
+   "start": 6.314,
+   "end": 6.534
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 6.534,
+   "end": 6.851
+  },
+  {
+   "w": "pusieron",
+   "line": 1,
+   "start": 6.851,
+   "end": 7.191
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 7.191,
+   "end": 7.271
+  },
+  {
+   "w": "prueba",
+   "line": 1,
+   "start": 7.271,
+   "end": 7.531
+  },
+  {
+   "w": "contra",
+   "line": 1,
+   "start": 7.531,
+   "end": 7.951
+  },
+  {
+   "w": "catadores",
+   "line": 1,
+   "start": 7.951,
+   "end": 8.451
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 8.451,
+   "end": 8.631
+  },
+  {
+   "w": "olores",
+   "line": 1,
+   "start": 8.631,
+   "end": 8.891
+  },
+  {
+   "w": "profesionales,",
+   "line": 1,
+   "start": 8.891,
+   "end": 9.774
+  },
+  {
+   "w": "400",
+   "line": 1,
+   "start": 9.774,
+   "end": 10.069
+  },
+  {
+   "w": "moléculas",
+   "line": 1,
+   "start": 10.069,
+   "end": 11.069
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 11.069,
+   "end": 11.249
+  },
+  {
+   "w": "nunca",
+   "line": 1,
+   "start": 11.249,
+   "end": 11.629
+  },
+  {
+   "w": "había",
+   "line": 1,
+   "start": 11.629,
+   "end": 12.249
+  },
+  {
+   "w": "olido.",
+   "line": 1,
+   "start": 12.249,
+   "end": 12.709
+  },
+  {
+   "w": "Y",
+   "line": 2,
+   "start": 12.842,
+   "end": 12.986
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 12.986,
+   "end": 13.106
+  },
+  {
+   "w": "más",
+   "line": 2,
+   "start": 13.106,
+   "end": 13.286
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 13.286,
+   "end": 13.386
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 13.386,
+   "end": 13.486
+  },
+  {
+   "w": "mitad,",
+   "line": 2,
+   "start": 13.486,
+   "end": 13.726
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 13.861,
+   "end": 14.075
+  },
+  {
+   "w": "IA",
+   "line": 2,
+   "start": 14.075,
+   "end": 14.395
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 14.395,
+   "end": 14.668
+  },
+  {
+   "w": "describió",
+   "line": 2,
+   "start": 14.668,
+   "end": 15.208
+  },
+  {
+   "w": "mejor",
+   "line": 2,
+   "start": 15.208,
+   "end": 15.488
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 15.488,
+   "end": 15.648
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 15.648,
+   "end": 15.788
+  },
+  {
+   "w": "experto",
+   "line": 2,
+   "start": 15.788,
+   "end": 16.268
+  },
+  {
+   "w": "típico.",
+   "line": 2,
+   "start": 16.268,
+   "end": 16.708
+  },
+  {
+   "w": "¿Pero",
+   "line": 3,
+   "start": 16.783,
+   "end": 16.94
+  },
+  {
+   "w": "cómo",
+   "line": 3,
+   "start": 16.94,
+   "end": 17.18
+  },
+  {
+   "w": "huele",
+   "line": 3,
+   "start": 17.18,
+   "end": 17.5
+  },
+  {
+   "w": "algo",
+   "line": 3,
+   "start": 17.5,
+   "end": 17.7
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 17.7,
+   "end": 17.88
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 17.88,
+   "end": 17.98
+  },
+  {
+   "w": "tiene",
+   "line": 3,
+   "start": 17.98,
+   "end": 18.18
+  },
+  {
+   "w": "nariz?",
+   "line": 3,
+   "start": 18.18,
+   "end": 18.62
+  },
+  {
+   "w": "Pues",
+   "line": 4,
+   "start": 18.698,
+   "end": 18.866
+  },
+  {
+   "w": "como",
+   "line": 4,
+   "start": 18.866,
+   "end": 19.066
+  },
+  {
+   "w": "tú,",
+   "line": 4,
+   "start": 19.066,
+   "end": 19.306
+  },
+  {
+   "w": "porque",
+   "line": 4,
+   "start": 19.306,
+   "end": 19.594
+  },
+  {
+   "w": "tú",
+   "line": 4,
+   "start": 19.594,
+   "end": 19.874
+  },
+  {
+   "w": "no",
+   "line": 4,
+   "start": 19.874,
+   "end": 19.974
+  },
+  {
+   "w": "hueles",
+   "line": 4,
+   "start": 19.974,
+   "end": 20.174
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 20.174,
+   "end": 20.374
+  },
+  {
+   "w": "café,",
+   "line": 4,
+   "start": 20.374,
+   "end": 20.574
+  },
+  {
+   "w": "hueles",
+   "line": 4,
+   "start": 20.754,
+   "end": 21.072
+  },
+  {
+   "w": "formas.",
+   "line": 4,
+   "start": 21.072,
+   "end": 21.452
+  },
+  {
+   "w": "Al",
+   "line": 5,
+   "start": 21.776,
+   "end": 21.911
+  },
+  {
+   "w": "respirar,",
+   "line": 5,
+   "start": 21.911,
+   "end": 22.391
+  },
+  {
+   "w": "moléculas",
+   "line": 5,
+   "start": 22.671,
+   "end": 23.031
+  },
+  {
+   "w": "diminutas",
+   "line": 5,
+   "start": 23.031,
+   "end": 23.551
+  },
+  {
+   "w": "entran",
+   "line": 5,
+   "start": 23.551,
+   "end": 24.011
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 24.011,
+   "end": 24.191
+  },
+  {
+   "w": "tu",
+   "line": 5,
+   "start": 24.191,
+   "end": 24.291
+  },
+  {
+   "w": "nariz,",
+   "line": 5,
+   "start": 24.291,
+   "end": 24.671
+  },
+  {
+   "w": "ahí",
+   "line": 5,
+   "start": 24.757,
+   "end": 24.937
+  },
+  {
+   "w": "tienes",
+   "line": 5,
+   "start": 24.937,
+   "end": 25.237
+  },
+  {
+   "w": "unos",
+   "line": 5,
+   "start": 25.237,
+   "end": 25.437
+  },
+  {
+   "w": "400",
+   "line": 5,
+   "start": 25.437,
+   "end": 25.757
+  },
+  {
+   "w": "tipos",
+   "line": 5,
+   "start": 25.757,
+   "end": 26.377
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 26.377,
+   "end": 26.557
+  },
+  {
+   "w": "sensores.",
+   "line": 5,
+   "start": 26.557,
+   "end": 26.937
+  },
+  {
+   "w": "Cada",
+   "line": 6,
+   "start": 27.165,
+   "end": 27.34
+  },
+  {
+   "w": "molécula",
+   "line": 6,
+   "start": 27.34,
+   "end": 27.92
+  },
+  {
+   "w": "encaja",
+   "line": 6,
+   "start": 27.92,
+   "end": 28.46
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 28.46,
+   "end": 28.68
+  },
+  {
+   "w": "unos",
+   "line": 6,
+   "start": 28.68,
+   "end": 28.88
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 28.88,
+   "end": 29.16
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 29.16,
+   "end": 29.26
+  },
+  {
+   "w": "otros",
+   "line": 6,
+   "start": 29.26,
+   "end": 29.46
+  },
+  {
+   "w": "no,",
+   "line": 6,
+   "start": 29.46,
+   "end": 29.68
+  },
+  {
+   "w": "como",
+   "line": 6,
+   "start": 29.749,
+   "end": 29.928
+  },
+  {
+   "w": "una",
+   "line": 6,
+   "start": 29.928,
+   "end": 30.128
+  },
+  {
+   "w": "llave.",
+   "line": 6,
+   "start": 30.128,
+   "end": 30.388
+  },
+  {
+   "w": "Tu",
+   "line": 7,
+   "start": 30.533,
+   "end": 30.634
+  },
+  {
+   "w": "cerebro",
+   "line": 7,
+   "start": 30.634,
+   "end": 31.014
+  },
+  {
+   "w": "mira",
+   "line": 7,
+   "start": 31.014,
+   "end": 31.234
+  },
+  {
+   "w": "qué",
+   "line": 7,
+   "start": 31.234,
+   "end": 31.474
+  },
+  {
+   "w": "sensores",
+   "line": 7,
+   "start": 31.474,
+   "end": 32.034
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 32.034,
+   "end": 32.274
+  },
+  {
+   "w": "han",
+   "line": 7,
+   "start": 32.274,
+   "end": 32.374
+  },
+  {
+   "w": "encendido.",
+   "line": 7,
+   "start": 32.374,
+   "end": 32.854
+  },
+  {
+   "w": "Ese",
+   "line": 8,
+   "start": 32.966,
+   "end": 33.17
+  },
+  {
+   "w": "dibujo",
+   "line": 8,
+   "start": 33.17,
+   "end": 33.53
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 33.53,
+   "end": 33.63
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 33.63,
+   "end": 33.73
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 33.73,
+   "end": 33.81
+  },
+  {
+   "w": "llamas",
+   "line": 8,
+   "start": 33.81,
+   "end": 34.17
+  },
+  {
+   "w": "café",
+   "line": 8,
+   "start": 34.17,
+   "end": 34.53
+  },
+  {
+   "w": "o",
+   "line": 8,
+   "start": 34.53,
+   "end": 34.97
+  },
+  {
+   "w": "huevo",
+   "line": 8,
+   "start": 34.97,
+   "end": 35.27
+  },
+  {
+   "w": "podrido.",
+   "line": 8,
+   "start": 35.27,
+   "end": 35.71
+  },
+  {
+   "w": "¿Vale?",
+   "line": 9,
+   "start": 35.824,
+   "end": 36.042
+  },
+  {
+   "w": "¿Y",
+   "line": 10,
+   "start": 36.185,
+   "end": 36.245
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 36.245,
+   "end": 36.345
+  },
+  {
+   "w": "máquina?",
+   "line": 10,
+   "start": 36.345,
+   "end": 36.545
+  },
+  {
+   "w": "Le",
+   "line": 11,
+   "start": 36.775,
+   "end": 36.924
+  },
+  {
+   "w": "dieron",
+   "line": 11,
+   "start": 36.924,
+   "end": 37.124
+  },
+  {
+   "w": "5.000",
+   "line": 11,
+   "start": 37.124,
+   "end": 37.684
+  },
+  {
+   "w": "moléculas",
+   "line": 11,
+   "start": 37.684,
+   "end": 38.164
+  },
+  {
+   "w": "descritas",
+   "line": 11,
+   "start": 38.164,
+   "end": 38.704
+  },
+  {
+   "w": "por",
+   "line": 11,
+   "start": 38.704,
+   "end": 38.884
+  },
+  {
+   "w": "perfumistas,",
+   "line": 11,
+   "start": 38.884,
+   "end": 39.464
+  },
+  {
+   "w": "afrutada,",
+   "line": 11,
+   "start": 39.464,
+   "end": 40.31
+  },
+  {
+   "w": "mentolada,",
+   "line": 11,
+   "start": 40.418,
+   "end": 41.058
+  },
+  {
+   "w": "ahumada.",
+   "line": 11,
+   "start": 41.271,
+   "end": 41.731
+  },
+  {
+   "w": "Y",
+   "line": 12,
+   "start": 41.844,
+   "end": 41.987
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 41.987,
+   "end": 42.187
+  },
+  {
+   "w": "IA",
+   "line": 12,
+   "start": 42.187,
+   "end": 42.547
+  },
+  {
+   "w": "aprendió",
+   "line": 12,
+   "start": 42.547,
+   "end": 43.267
+  },
+  {
+   "w": "qué",
+   "line": 12,
+   "start": 43.267,
+   "end": 43.447
+  },
+  {
+   "w": "formas",
+   "line": 12,
+   "start": 43.447,
+   "end": 43.867
+  },
+  {
+   "w": "huelen",
+   "line": 12,
+   "start": 43.867,
+   "end": 44.327
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "start": 44.327,
+   "end": 44.507
+  },
+  {
+   "w": "qué.",
+   "line": 12,
+   "start": 44.507,
+   "end": 44.667
+  },
+  {
+   "w": "No",
+   "line": 13,
+   "start": 44.757,
+   "end": 44.9
+  },
+  {
+   "w": "necesita",
+   "line": 13,
+   "start": 44.9,
+   "end": 45.4
+  },
+  {
+   "w": "nariz,",
+   "line": 13,
+   "start": 45.4,
+   "end": 45.74
+  },
+  {
+   "w": "le",
+   "line": 13,
+   "start": 45.807,
+   "end": 45.962
+  },
+  {
+   "w": "basta",
+   "line": 13,
+   "start": 45.962,
+   "end": 46.222
+  },
+  {
+   "w": "con",
+   "line": 13,
+   "start": 46.222,
+   "end": 46.482
+  },
+  {
+   "w": "ver",
+   "line": 13,
+   "start": 46.482,
+   "end": 46.662
+  },
+  {
+   "w": "la",
+   "line": 13,
+   "start": 46.662,
+   "end": 46.782
+  },
+  {
+   "w": "forma.",
+   "line": 13,
+   "start": 46.782,
+   "end": 47.042
+  },
+  {
+   "w": "Con",
+   "line": 14,
+   "start": 47.175,
+   "end": 47.328
+  },
+  {
+   "w": "un",
+   "line": 14,
+   "start": 47.328,
+   "end": 47.468
+  },
+  {
+   "w": "sensor",
+   "line": 14,
+   "start": 47.468,
+   "end": 47.808
+  },
+  {
+   "w": "de",
+   "line": 14,
+   "start": 47.808,
+   "end": 47.968
+  },
+  {
+   "w": "gases",
+   "line": 14,
+   "start": 47.968,
+   "end": 48.168
+  },
+  {
+   "w": "barato",
+   "line": 14,
+   "start": 48.168,
+   "end": 48.648
+  },
+  {
+   "w": "ya",
+   "line": 14,
+   "start": 48.648,
+   "end": 49.008
+  },
+  {
+   "w": "distingue",
+   "line": 14,
+   "start": 49.008,
+   "end": 49.508
+  },
+  {
+   "w": "tu",
+   "line": 14,
+   "start": 49.508,
+   "end": 49.608
+  },
+  {
+   "w": "café",
+   "line": 14,
+   "start": 49.608,
+   "end": 49.848
+  },
+  {
+   "w": "de",
+   "line": 14,
+   "start": 49.848,
+   "end": 50.008
+  },
+  {
+   "w": "una",
+   "line": 14,
+   "start": 50.008,
+   "end": 50.148
+  },
+  {
+   "w": "vela.",
+   "line": 14,
+   "start": 50.148,
+   "end": 50.468
+  },
+  {
+   "w": "¿Qué",
+   "line": 15,
+   "start": 50.516,
+   "end": 50.646
+  },
+  {
+   "w": "le",
+   "line": 15,
+   "start": 50.646,
+   "end": 50.766
+  },
+  {
+   "w": "darías",
+   "line": 15,
+   "start": 50.766,
+   "end": 51.146
+  },
+  {
+   "w": "a",
+   "line": 15,
+   "start": 51.146,
+   "end": 51.306
+  },
+  {
+   "w": "oler",
+   "line": 15,
+   "start": 51.306,
+   "end": 51.486
+  },
+  {
+   "w": "tú?",
+   "line": 15,
+   "start": 51.486,
+   "end": 51.726
+  },
+  {
+   "w": "Sígueme",
+   "line": 16,
+   "start": 51.807,
+   "end": 52.159
+  },
+  {
+   "w": "en",
+   "line": 16,
+   "start": 52.159,
+   "end": 52.279
+  },
+  {
+   "w": "noticias",
+   "line": 16,
+   "start": 52.279,
+   "end": 52.619
+  },
+  {
+   "w": "de",
+   "line": 16,
+   "start": 52.619,
+   "end": 52.779
+  },
+  {
+   "w": "punto",
+   "line": 16,
+   "start": 52.779,
+   "end": 53.139
+  },
+  {
+   "w": "IA.",
+   "line": 16,
+   "start": 53.139,
+   "end": 53.499
+  }
+ ]
+}

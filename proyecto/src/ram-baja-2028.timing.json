@@ -1,0 +1,1001 @@
+{
+ "duration": 45.665329,
+ "words": [
+  {
+   "w": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "qué",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.24
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.38
+  },
+  {
+   "w": "RAM",
+   "line": 0,
+   "start": 0.38,
+   "end": 0.58
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.72
+  },
+  {
+   "w": "32",
+   "line": 0,
+   "start": 0.72,
+   "end": 1.16
+  },
+  {
+   "w": "GB",
+   "line": 0,
+   "start": 1.16,
+   "end": 1.34
+  },
+  {
+   "w": "ya",
+   "line": 0,
+   "start": 1.34,
+   "end": 1.6
+  },
+  {
+   "w": "cuesta",
+   "line": 0,
+   "start": 1.6,
+   "end": 1.92
+  },
+  {
+   "w": "600",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.11
+  },
+  {
+   "w": "dólares?",
+   "line": 0,
+   "start": 2.11,
+   "end": 2.3
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 2.9,
+   "end": 3.04
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 3.04,
+   "end": 3.14
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 3.14,
+   "end": 3.24
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 3.24,
+   "end": 3.32
+  },
+  {
+   "w": "octubre",
+   "line": 1,
+   "start": 3.32,
+   "end": 3.66
+  },
+  {
+   "w": "del",
+   "line": 1,
+   "start": 3.66,
+   "end": 3.78
+  },
+  {
+   "w": "año",
+   "line": 1,
+   "start": 3.78,
+   "end": 3.92
+  },
+  {
+   "w": "pasado",
+   "line": 1,
+   "start": 3.92,
+   "end": 4.18
+  },
+  {
+   "w": "ese",
+   "line": 1,
+   "start": 4.18,
+   "end": 4.48
+  },
+  {
+   "w": "mismo",
+   "line": 1,
+   "start": 4.48,
+   "end": 4.78
+  },
+  {
+   "w": "kit",
+   "line": 1,
+   "start": 4.78,
+   "end": 5.08
+  },
+  {
+   "w": "costaba",
+   "line": 1,
+   "start": 5.08,
+   "end": 5.52
+  },
+  {
+   "w": "90",
+   "line": 1,
+   "start": 5.52,
+   "end": 5.72
+  },
+  {
+   "w": "dólares.",
+   "line": 1,
+   "start": 5.72,
+   "end": 5.92
+  },
+  {
+   "w": "La",
+   "line": 2,
+   "start": 6.46,
+   "end": 6.64
+  },
+  {
+   "w": "pregunta",
+   "line": 2,
+   "start": 6.64,
+   "end": 6.88
+  },
+  {
+   "w": "es,",
+   "line": 2,
+   "start": 6.88,
+   "end": 7.14
+  },
+  {
+   "w": "¿cuándo",
+   "line": 2,
+   "start": 7.2,
+   "end": 7.38
+  },
+  {
+   "w": "se",
+   "line": 2,
+   "start": 7.38,
+   "end": 7.46
+  },
+  {
+   "w": "acaba",
+   "line": 2,
+   "start": 7.46,
+   "end": 7.64
+  },
+  {
+   "w": "esto?",
+   "line": 2,
+   "start": 7.64,
+   "end": 7.94
+  },
+  {
+   "w": "Micron",
+   "line": 3,
+   "start": 8.22,
+   "end": 8.58
+  },
+  {
+   "w": "dice",
+   "line": 3,
+   "start": 8.58,
+   "end": 8.82
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 8.82,
+   "end": 8.96
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 8.96,
+   "end": 9.06
+  },
+  {
+   "w": "escasez",
+   "line": 3,
+   "start": 9.06,
+   "end": 9.6
+  },
+  {
+   "w": "dura",
+   "line": 3,
+   "start": 9.6,
+   "end": 9.94
+  },
+  {
+   "w": "hasta",
+   "line": 3,
+   "start": 9.94,
+   "end": 10.18
+  },
+  {
+   "w": "2028.",
+   "line": 3,
+   "start": 10.18,
+   "end": 10.84
+  },
+  {
+   "w": "Ahora,",
+   "line": 4,
+   "start": 11.1,
+   "end": 11.38
+  },
+  {
+   "w": "dos",
+   "line": 4,
+   "start": 11.58,
+   "end": 11.7
+  },
+  {
+   "w": "previsiones",
+   "line": 4,
+   "start": 11.7,
+   "end": 12.24
+  },
+  {
+   "w": "nuevas",
+   "line": 4,
+   "start": 12.24,
+   "end": 12.42
+  },
+  {
+   "w": "dicen",
+   "line": 4,
+   "start": 12.42,
+   "end": 12.68
+  },
+  {
+   "w": "otra",
+   "line": 4,
+   "start": 12.68,
+   "end": 12.9
+  },
+  {
+   "w": "cosa.",
+   "line": 4,
+   "start": 12.9,
+   "end": 13.16
+  },
+  {
+   "w": "Según",
+   "line": 5,
+   "start": 13.44,
+   "end": 13.7
+  },
+  {
+   "w": "TrendForce,",
+   "line": 5,
+   "start": 13.7,
+   "end": 14.18
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 14.34,
+   "end": 14.4
+  },
+  {
+   "w": "precio",
+   "line": 5,
+   "start": 14.4,
+   "end": 14.58
+  },
+  {
+   "w": "se",
+   "line": 5,
+   "start": 14.58,
+   "end": 14.78
+  },
+  {
+   "w": "frena",
+   "line": 5,
+   "start": 14.78,
+   "end": 15.02
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 15.02,
+   "end": 15.12
+  },
+  {
+   "w": "finales",
+   "line": 5,
+   "start": 15.12,
+   "end": 15.4
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 15.4,
+   "end": 15.48
+  },
+  {
+   "w": "2027,",
+   "line": 5,
+   "start": 15.48,
+   "end": 16.14
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 16.42,
+   "end": 16.56
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 16.56,
+   "end": 16.64
+  },
+  {
+   "w": "2028",
+   "line": 5,
+   "start": 16.64,
+   "end": 17.22
+  },
+  {
+   "w": "empieza",
+   "line": 5,
+   "start": 17.22,
+   "end": 17.4
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 17.4,
+   "end": 17.58
+  },
+  {
+   "w": "bajar.",
+   "line": 5,
+   "start": 17.58,
+   "end": 17.86
+  },
+  {
+   "w": "Jeff",
+   "line": 6,
+   "start": 18.1,
+   "end": 18.24
+  },
+  {
+   "w": "Pu,",
+   "line": 6,
+   "start": 18.24,
+   "end": 18.54
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 18.86,
+   "end": 18.94
+  },
+  {
+   "w": "GF",
+   "line": 6,
+   "start": 18.94,
+   "end": 19.34
+  },
+  {
+   "w": "Securities,",
+   "line": 6,
+   "start": 19.34,
+   "end": 19.86
+  },
+  {
+   "w": "va",
+   "line": 6,
+   "start": 20.22,
+   "end": 20.32
+  },
+  {
+   "w": "más",
+   "line": 6,
+   "start": 20.32,
+   "end": 20.46
+  },
+  {
+   "w": "allá,",
+   "line": 6,
+   "start": 20.46,
+   "end": 20.68
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 20.96,
+   "end": 21.08
+  },
+  {
+   "w": "giga",
+   "line": 6,
+   "start": 21.08,
+   "end": 21.4
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 21.4,
+   "end": 21.66
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 21.66,
+   "end": 21.72
+  },
+  {
+   "w": "mitad.",
+   "line": 6,
+   "start": 21.72,
+   "end": 21.94
+  },
+  {
+   "w": "¿Y",
+   "line": 7,
+   "start": 22.28,
+   "end": 22.4
+  },
+  {
+   "w": "por",
+   "line": 7,
+   "start": 22.4,
+   "end": 22.56
+  },
+  {
+   "w": "qué",
+   "line": 7,
+   "start": 22.56,
+   "end": 22.64
+  },
+  {
+   "w": "justo",
+   "line": 7,
+   "start": 22.64,
+   "end": 22.84
+  },
+  {
+   "w": "ahora?",
+   "line": 7,
+   "start": 22.84,
+   "end": 23.12
+  },
+  {
+   "w": "La",
+   "line": 8,
+   "start": 23.38,
+   "end": 23.46
+  },
+  {
+   "w": "gente",
+   "line": 8,
+   "start": 23.46,
+   "end": 23.64
+  },
+  {
+   "w": "ha",
+   "line": 8,
+   "start": 23.64,
+   "end": 23.78
+  },
+  {
+   "w": "dejado",
+   "line": 8,
+   "start": 23.78,
+   "end": 24.02
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 24.02,
+   "end": 24.12
+  },
+  {
+   "w": "comprar",
+   "line": 8,
+   "start": 24.12,
+   "end": 24.26
+  },
+  {
+   "w": "PCs",
+   "line": 8,
+   "start": 24.26,
+   "end": 24.58
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 24.58,
+   "end": 24.66
+  },
+  {
+   "w": "móviles,",
+   "line": 8,
+   "start": 24.66,
+   "end": 25.1
+  },
+  {
+   "w": "las",
+   "line": 8,
+   "start": 25.34,
+   "end": 25.46
+  },
+  {
+   "w": "nubes",
+   "line": 8,
+   "start": 25.46,
+   "end": 25.68
+  },
+  {
+   "w": "chinas",
+   "line": 8,
+   "start": 25.68,
+   "end": 25.98
+  },
+  {
+   "w": "piden",
+   "line": 8,
+   "start": 25.98,
+   "end": 26.26
+  },
+  {
+   "w": "menos",
+   "line": 8,
+   "start": 26.26,
+   "end": 26.48
+  },
+  {
+   "w": "memoria,",
+   "line": 8,
+   "start": 26.48,
+   "end": 26.82
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 27.08,
+   "end": 27.14
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 27.14,
+   "end": 27.2
+  },
+  {
+   "w": "2028",
+   "line": 8,
+   "start": 27.2,
+   "end": 27.82
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 27.82,
+   "end": 28.02
+  },
+  {
+   "w": "encienden",
+   "line": 8,
+   "start": 28.02,
+   "end": 28.3
+  },
+  {
+   "w": "las",
+   "line": 8,
+   "start": 28.3,
+   "end": 28.4
+  },
+  {
+   "w": "fábricas",
+   "line": 8,
+   "start": 28.4,
+   "end": 28.76
+  },
+  {
+   "w": "nuevas.",
+   "line": 8,
+   "start": 28.76,
+   "end": 28.98
+  },
+  {
+   "w": "Y",
+   "line": 9,
+   "start": 28.98,
+   "end": 29.38
+  },
+  {
+   "w": "esa",
+   "line": 9,
+   "start": 29.38,
+   "end": 29.56
+  },
+  {
+   "w": "es",
+   "line": 9,
+   "start": 29.56,
+   "end": 29.64
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 29.64,
+   "end": 29.74
+  },
+  {
+   "w": "clave.",
+   "line": 9,
+   "start": 29.74,
+   "end": 30.04
+  },
+  {
+   "w": "La",
+   "line": 10,
+   "start": 30.26,
+   "end": 30.38
+  },
+  {
+   "w": "IA",
+   "line": 10,
+   "start": 30.38,
+   "end": 30.54
+  },
+  {
+   "w": "se",
+   "line": 10,
+   "start": 30.54,
+   "end": 30.76
+  },
+  {
+   "w": "quedó",
+   "line": 10,
+   "start": 30.76,
+   "end": 31.0
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 31.0,
+   "end": 31.08
+  },
+  {
+   "w": "memoria",
+   "line": 10,
+   "start": 31.08,
+   "end": 31.4
+  },
+  {
+   "w": "para",
+   "line": 10,
+   "start": 31.4,
+   "end": 31.6
+  },
+  {
+   "w": "sus",
+   "line": 10,
+   "start": 31.6,
+   "end": 31.76
+  },
+  {
+   "w": "servidores,",
+   "line": 10,
+   "start": 31.76,
+   "end": 32.2
+  },
+  {
+   "w": "y",
+   "line": 10,
+   "start": 32.44,
+   "end": 32.54
+  },
+  {
+   "w": "ahora",
+   "line": 10,
+   "start": 32.54,
+   "end": 32.64
+  },
+  {
+   "w": "ya",
+   "line": 10,
+   "start": 32.64,
+   "end": 32.76
+  },
+  {
+   "w": "no",
+   "line": 10,
+   "start": 32.76,
+   "end": 32.86
+  },
+  {
+   "w": "compra",
+   "line": 10,
+   "start": 32.86,
+   "end": 33.1
+  },
+  {
+   "w": "tan",
+   "line": 10,
+   "start": 33.1,
+   "end": 33.26
+  },
+  {
+   "w": "deprisa.",
+   "line": 10,
+   "start": 33.26,
+   "end": 33.7
+  },
+  {
+   "w": "Pero",
+   "line": 11,
+   "start": 33.96,
+   "end": 34.04
+  },
+  {
+   "w": "ojo,",
+   "line": 11,
+   "start": 34.04,
+   "end": 34.3
+  },
+  {
+   "w": "eso",
+   "line": 11,
+   "start": 34.5,
+   "end": 34.64
+  },
+  {
+   "w": "es",
+   "line": 11,
+   "start": 34.64,
+   "end": 34.68
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 34.68,
+   "end": 34.8
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 34.8,
+   "end": 34.9
+  },
+  {
+   "w": "pagan",
+   "line": 11,
+   "start": 34.9,
+   "end": 35.1
+  },
+  {
+   "w": "las",
+   "line": 11,
+   "start": 35.1,
+   "end": 35.22
+  },
+  {
+   "w": "marcas.",
+   "line": 11,
+   "start": 35.22,
+   "end": 35.58
+  },
+  {
+   "w": "A",
+   "line": 12,
+   "start": 35.8,
+   "end": 35.9
+  },
+  {
+   "w": "tu",
+   "line": 12,
+   "start": 35.9,
+   "end": 36.0
+  },
+  {
+   "w": "tienda,",
+   "line": 12,
+   "start": 36.0,
+   "end": 36.32
+  },
+  {
+   "w": "llega",
+   "line": 12,
+   "start": 36.54,
+   "end": 36.7
+  },
+  {
+   "w": "meses",
+   "line": 12,
+   "start": 36.7,
+   "end": 36.98
+  },
+  {
+   "w": "después,",
+   "line": 12,
+   "start": 36.98,
+   "end": 37.3
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 37.64,
+   "end": 37.74
+  },
+  {
+   "w": "ni",
+   "line": 12,
+   "start": 37.74,
+   "end": 37.8
+  },
+  {
+   "w": "así",
+   "line": 12,
+   "start": 37.8,
+   "end": 38.04
+  },
+  {
+   "w": "vuelve",
+   "line": 12,
+   "start": 38.04,
+   "end": 38.46
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "start": 38.44,
+   "end": 38.46
+  },
+  {
+   "w": "lo",
+   "line": 12,
+   "start": 38.46,
+   "end": 38.54
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 38.54,
+   "end": 38.66
+  },
+  {
+   "w": "antes.",
+   "line": 12,
+   "start": 38.66,
+   "end": 38.86
+  },
+  {
+   "w": "Seguirá",
+   "line": 13,
+   "start": 39.18,
+   "end": 39.54
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 39.54,
+   "end": 39.56
+  },
+  {
+   "w": "torno",
+   "line": 13,
+   "start": 39.56,
+   "end": 39.8
+  },
+  {
+   "w": "al",
+   "line": 13,
+   "start": 39.8,
+   "end": 39.9
+  },
+  {
+   "w": "doble.",
+   "line": 13,
+   "start": 39.9,
+   "end": 40.18
+  },
+  {
+   "w": "¿Compras",
+   "line": 14,
+   "start": 40.66,
+   "end": 41.06
+  },
+  {
+   "w": "ya",
+   "line": 14,
+   "start": 41.06,
+   "end": 41.18
+  },
+  {
+   "w": "o",
+   "line": 14,
+   "start": 41.18,
+   "end": 41.38
+  },
+  {
+   "w": "aguantas",
+   "line": 14,
+   "start": 41.38,
+   "end": 41.7
+  },
+  {
+   "w": "hasta",
+   "line": 14,
+   "start": 41.7,
+   "end": 41.94
+  },
+  {
+   "w": "2028?",
+   "line": 14,
+   "start": 41.94,
+   "end": 42.56
+  },
+  {
+   "w": "Te",
+   "line": 15,
+   "start": 42.82,
+   "end": 42.96
+  },
+  {
+   "w": "leo",
+   "line": 15,
+   "start": 42.96,
+   "end": 43.1
+  },
+  {
+   "w": "en",
+   "line": 15,
+   "start": 43.1,
+   "end": 43.14
+  },
+  {
+   "w": "comentarios.",
+   "line": 15,
+   "start": 43.14,
+   "end": 43.52
+  },
+  {
+   "w": "Sígueme",
+   "line": 16,
+   "start": 43.86,
+   "end": 44.24
+  },
+  {
+   "w": "en",
+   "line": 16,
+   "start": 44.24,
+   "end": 44.4
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 16,
+   "start": 44.4,
+   "end": 45.24
+  }
+ ]
+}

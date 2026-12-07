@@ -1,0 +1,2573 @@
+{
+ "duration": 121.384467,
+ "words": [
+  {
+   "w": "Cada",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "vez",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.34
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.34,
+   "end": 0.48
+  },
+  {
+   "w": "abres",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.62
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.62,
+   "end": 0.8
+  },
+  {
+   "w": "página,",
+   "line": 0,
+   "start": 0.8,
+   "end": 1.06
+  },
+  {
+   "w": "5",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.56
+  },
+  {
+   "w": "desconocidos",
+   "line": 0,
+   "start": 1.56,
+   "end": 2.16
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 2.16,
+   "end": 2.36
+  },
+  {
+   "w": "pasan",
+   "line": 0,
+   "start": 2.36,
+   "end": 2.58
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 2.58,
+   "end": 2.68
+  },
+  {
+   "w": "mensaje.",
+   "line": 0,
+   "start": 2.68,
+   "end": 3.08
+  },
+  {
+   "w": "Imagina",
+   "line": 1,
+   "start": 3.4,
+   "end": 3.82
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 3.82,
+   "end": 3.94
+  },
+  {
+   "w": "abres",
+   "line": 1,
+   "start": 3.94,
+   "end": 4.1
+  },
+  {
+   "w": "Chrome",
+   "line": 1,
+   "start": 4.1,
+   "end": 4.48
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 4.48,
+   "end": 4.66
+  },
+  {
+   "w": "escribes",
+   "line": 1,
+   "start": 4.66,
+   "end": 4.94
+  },
+  {
+   "w": "wikipedia.org,",
+   "line": 1,
+   "start": 4.94,
+   "end": 5.88
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 6.02,
+   "end": 6.1
+  },
+  {
+   "w": "navegador",
+   "line": 1,
+   "start": 6.1,
+   "end": 6.56
+  },
+  {
+   "w": "sabe",
+   "line": 1,
+   "start": 6.56,
+   "end": 6.98
+  },
+  {
+   "w": "qué",
+   "line": 1,
+   "start": 6.98,
+   "end": 7.18
+  },
+  {
+   "w": "web",
+   "line": 1,
+   "start": 7.18,
+   "end": 7.38
+  },
+  {
+   "w": "quieres,",
+   "line": 1,
+   "start": 7.38,
+   "end": 7.66
+  },
+  {
+   "w": "pero",
+   "line": 1,
+   "start": 7.84,
+   "end": 7.96
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 7.96,
+   "end": 8.08
+  },
+  {
+   "w": "tiene",
+   "line": 1,
+   "start": 8.08,
+   "end": 8.24
+  },
+  {
+   "w": "idea",
+   "line": 1,
+   "start": 8.24,
+   "end": 8.54
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 8.54,
+   "end": 8.7
+  },
+  {
+   "w": "dónde",
+   "line": 1,
+   "start": 8.7,
+   "end": 8.8
+  },
+  {
+   "w": "está.",
+   "line": 1,
+   "start": 8.8,
+   "end": 9.08
+  },
+  {
+   "w": "Porque",
+   "line": 2,
+   "start": 9.34,
+   "end": 9.52
+  },
+  {
+   "w": "los",
+   "line": 2,
+   "start": 9.52,
+   "end": 9.66
+  },
+  {
+   "w": "ordenadores",
+   "line": 2,
+   "start": 9.66,
+   "end": 10.1
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 10.1,
+   "end": 10.3
+  },
+  {
+   "w": "hablan",
+   "line": 2,
+   "start": 10.3,
+   "end": 10.44
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 10.44,
+   "end": 10.6
+  },
+  {
+   "w": "nombres,",
+   "line": 2,
+   "start": 10.6,
+   "end": 10.92
+  },
+  {
+   "w": "hablan",
+   "line": 2,
+   "start": 11.3,
+   "end": 11.54
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 11.54,
+   "end": 11.7
+  },
+  {
+   "w": "números,",
+   "line": 2,
+   "start": 11.7,
+   "end": 11.92
+  },
+  {
+   "w": "las",
+   "line": 2,
+   "start": 12.38,
+   "end": 12.48
+  },
+  {
+   "w": "direcciones",
+   "line": 2,
+   "start": 12.48,
+   "end": 12.78
+  },
+  {
+   "w": "IP,",
+   "line": 2,
+   "start": 12.78,
+   "end": 13.06
+  },
+  {
+   "w": "piensa",
+   "line": 2,
+   "start": 13.3,
+   "end": 13.6
+  },
+  {
+   "w": "en ellas",
+   "line": 2,
+   "start": 13.6,
+   "end": 13.82
+  },
+  {
+   "w": "como",
+   "line": 2,
+   "start": 13.82,
+   "end": 14.02
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 14.02,
+   "end": 14.12
+  },
+  {
+   "w": "dirección",
+   "line": 2,
+   "start": 14.12,
+   "end": 14.4
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 14.4,
+   "end": 14.54
+  },
+  {
+   "w": "paquete,",
+   "line": 2,
+   "start": 14.54,
+   "end": 14.84
+  },
+  {
+   "w": "pero",
+   "line": 2,
+   "start": 15.08,
+   "end": 15.22
+  },
+  {
+   "w": "tú",
+   "line": 2,
+   "start": 15.22,
+   "end": 15.36
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 15.36,
+   "end": 15.48
+  },
+  {
+   "w": "te",
+   "line": 2,
+   "start": 15.48,
+   "end": 15.56
+  },
+  {
+   "w": "vas",
+   "line": 2,
+   "start": 15.56,
+   "end": 15.64
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 15.64,
+   "end": 15.76
+  },
+  {
+   "w": "aprender",
+   "line": 2,
+   "start": 15.76,
+   "end": 15.92
+  },
+  {
+   "w": "números",
+   "line": 2,
+   "start": 15.92,
+   "end": 16.36
+  },
+  {
+   "w": "para",
+   "line": 2,
+   "start": 16.36,
+   "end": 16.58
+  },
+  {
+   "w": "entrar",
+   "line": 2,
+   "start": 16.58,
+   "end": 16.82
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 16.82,
+   "end": 17.1
+  },
+  {
+   "w": "una",
+   "line": 2,
+   "start": 17.1,
+   "end": 17.24
+  },
+  {
+   "w": "web.",
+   "line": 2,
+   "start": 17.24,
+   "end": 17.46
+  },
+  {
+   "w": "Por",
+   "line": 3,
+   "start": 17.64,
+   "end": 17.74
+  },
+  {
+   "w": "eso",
+   "line": 3,
+   "start": 17.74,
+   "end": 17.92
+  },
+  {
+   "w": "existe",
+   "line": 3,
+   "start": 17.92,
+   "end": 18.22
+  },
+  {
+   "w": "primero",
+   "line": 3,
+   "start": 18.22,
+   "end": 18.68
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 18.68,
+   "end": 19.0
+  },
+  {
+   "w": "DNS,",
+   "line": 3,
+   "start": 19.0,
+   "end": 19.18
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 19.68,
+   "end": 19.8
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 19.8,
+   "end": 19.9
+  },
+  {
+   "w": "agenda",
+   "line": 3,
+   "start": 19.9,
+   "end": 20.08
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 20.08,
+   "end": 20.22
+  },
+  {
+   "w": "internet,",
+   "line": 3,
+   "start": 20.22,
+   "end": 20.48
+  },
+  {
+   "w": "le",
+   "line": 3,
+   "start": 20.76,
+   "end": 20.84
+  },
+  {
+   "w": "das",
+   "line": 3,
+   "start": 20.84,
+   "end": 20.98
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 20.98,
+   "end": 21.1
+  },
+  {
+   "w": "nombre",
+   "line": 3,
+   "start": 21.1,
+   "end": 21.3
+  },
+  {
+   "w": "wikipedia.org",
+   "line": 3,
+   "start": 21.3,
+   "end": 22.54
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 22.54,
+   "end": 22.74
+  },
+  {
+   "w": "te",
+   "line": 3,
+   "start": 22.74,
+   "end": 22.82
+  },
+  {
+   "w": "devuelve",
+   "line": 3,
+   "start": 22.82,
+   "end": 23.2
+  },
+  {
+   "w": "ese",
+   "line": 3,
+   "start": 23.2,
+   "end": 23.52
+  },
+  {
+   "w": "número",
+   "line": 3,
+   "start": 23.52,
+   "end": 23.76
+  },
+  {
+   "w": "exacto.",
+   "line": 3,
+   "start": 23.76,
+   "end": 24.24
+  },
+  {
+   "w": "Ya",
+   "line": 4,
+   "start": 24.42,
+   "end": 24.52
+  },
+  {
+   "w": "tenemos",
+   "line": 4,
+   "start": 24.52,
+   "end": 24.76
+  },
+  {
+   "w": "destino,",
+   "line": 4,
+   "start": 24.76,
+   "end": 25.14
+  },
+  {
+   "w": "ahora",
+   "line": 4,
+   "start": 25.42,
+   "end": 25.58
+  },
+  {
+   "w": "entra",
+   "line": 4,
+   "start": 25.58,
+   "end": 26.02
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 26.02,
+   "end": 26.3
+  },
+  {
+   "w": "segundo,",
+   "line": 4,
+   "start": 26.3,
+   "end": 26.54
+  },
+  {
+   "w": "IP,",
+   "line": 4,
+   "start": 26.86,
+   "end": 26.98
+  },
+  {
+   "w": "tu",
+   "line": 4,
+   "start": 27.46,
+   "end": 27.6
+  },
+  {
+   "w": "mensaje",
+   "line": 4,
+   "start": 27.6,
+   "end": 27.94
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 27.94,
+   "end": 28.1
+  },
+  {
+   "w": "trocean",
+   "line": 4,
+   "start": 28.1,
+   "end": 28.44
+  },
+  {
+   "w": "paquetitos",
+   "line": 4,
+   "start": 28.44,
+   "end": 28.84
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 28.84,
+   "end": 29.06
+  },
+  {
+   "w": "cada",
+   "line": 4,
+   "start": 29.06,
+   "end": 29.22
+  },
+  {
+   "w": "uno",
+   "line": 4,
+   "start": 29.22,
+   "end": 29.42
+  },
+  {
+   "w": "lleva",
+   "line": 4,
+   "start": 29.42,
+   "end": 29.62
+  },
+  {
+   "w": "una",
+   "line": 4,
+   "start": 29.62,
+   "end": 30.06
+  },
+  {
+   "w": "dirección",
+   "line": 4,
+   "start": 30.06,
+   "end": 30.36
+  },
+  {
+   "w": "escrita,",
+   "line": 4,
+   "start": 30.36,
+   "end": 30.7
+  },
+  {
+   "w": "los",
+   "line": 4,
+   "start": 31.38,
+   "end": 31.42
+  },
+  {
+   "w": "routers",
+   "line": 4,
+   "start": 31.42,
+   "end": 31.76
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 31.76,
+   "end": 31.92
+  },
+  {
+   "w": "leen",
+   "line": 4,
+   "start": 31.92,
+   "end": 32.18
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 32.18,
+   "end": 32.3
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 32.3,
+   "end": 32.38
+  },
+  {
+   "w": "pasan",
+   "line": 4,
+   "start": 32.38,
+   "end": 32.62
+  },
+  {
+   "w": "al",
+   "line": 4,
+   "start": 32.62,
+   "end": 32.72
+  },
+  {
+   "w": "siguiente,",
+   "line": 4,
+   "start": 32.72,
+   "end": 32.9
+  },
+  {
+   "w": "con",
+   "line": 4,
+   "start": 33.26,
+   "end": 33.38
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 33.38,
+   "end": 33.48
+  },
+  {
+   "w": "relevo",
+   "line": 4,
+   "start": 33.48,
+   "end": 33.76
+  },
+  {
+   "w": "por",
+   "line": 4,
+   "start": 33.76,
+   "end": 33.94
+  },
+  {
+   "w": "medio",
+   "line": 4,
+   "start": 33.94,
+   "end": 34.08
+  },
+  {
+   "w": "mundo.",
+   "line": 4,
+   "start": 34.08,
+   "end": 34.36
+  },
+  {
+   "w": "Pero",
+   "line": 5,
+   "start": 34.78,
+   "end": 34.86
+  },
+  {
+   "w": "¿qué",
+   "line": 5,
+   "start": 34.86,
+   "end": 35.0
+  },
+  {
+   "w": "pasa",
+   "line": 5,
+   "start": 35.0,
+   "end": 35.18
+  },
+  {
+   "w": "si",
+   "line": 5,
+   "start": 35.18,
+   "end": 35.34
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 35.34,
+   "end": 35.42
+  },
+  {
+   "w": "paquete",
+   "line": 5,
+   "start": 35.42,
+   "end": 35.62
+  },
+  {
+   "w": "se",
+   "line": 5,
+   "start": 35.62,
+   "end": 35.76
+  },
+  {
+   "w": "pierde?",
+   "line": 5,
+   "start": 35.76,
+   "end": 36.0
+  },
+  {
+   "w": "O",
+   "line": 6,
+   "start": 36.26,
+   "end": 36.4
+  },
+  {
+   "w": "llegan",
+   "line": 6,
+   "start": 36.4,
+   "end": 36.62
+  },
+  {
+   "w": "desordenados,",
+   "line": 6,
+   "start": 36.62,
+   "end": 37.14
+  },
+  {
+   "w": "ahí",
+   "line": 6,
+   "start": 37.52,
+   "end": 37.68
+  },
+  {
+   "w": "entra",
+   "line": 6,
+   "start": 37.68,
+   "end": 37.88
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 37.88,
+   "end": 37.98
+  },
+  {
+   "w": "tercero,",
+   "line": 6,
+   "start": 37.98,
+   "end": 38.5
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 38.68,
+   "end": 38.78
+  },
+  {
+   "w": "TCP,",
+   "line": 6,
+   "start": 38.78,
+   "end": 38.98
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 39.46,
+   "end": 39.58
+  },
+  {
+   "w": "asegura",
+   "line": 6,
+   "start": 39.58,
+   "end": 39.86
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 39.86,
+   "end": 40.0
+  },
+  {
+   "w": "todo",
+   "line": 6,
+   "start": 40.0,
+   "end": 40.14
+  },
+  {
+   "w": "llegue",
+   "line": 6,
+   "start": 40.14,
+   "end": 40.44
+  },
+  {
+   "w": "completo",
+   "line": 6,
+   "start": 40.44,
+   "end": 40.74
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 40.74,
+   "end": 40.9
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 40.9,
+   "end": 40.98
+  },
+  {
+   "w": "orden,",
+   "line": 6,
+   "start": 40.98,
+   "end": 41.14
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 41.7,
+   "end": 41.82
+  },
+  {
+   "w": "antes",
+   "line": 6,
+   "start": 41.82,
+   "end": 42.1
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 42.1,
+   "end": 42.2
+  },
+  {
+   "w": "nada,",
+   "line": 6,
+   "start": 42.2,
+   "end": 42.36
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 42.6,
+   "end": 42.62
+  },
+  {
+   "w": "navegador",
+   "line": 6,
+   "start": 42.62,
+   "end": 43.0
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 43.0,
+   "end": 43.12
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 43.12,
+   "end": 43.18
+  },
+  {
+   "w": "servidor",
+   "line": 6,
+   "start": 43.18,
+   "end": 43.48
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 43.48,
+   "end": 43.66
+  },
+  {
+   "w": "dan",
+   "line": 6,
+   "start": 43.66,
+   "end": 43.76
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 43.76,
+   "end": 43.86
+  },
+  {
+   "w": "mano,",
+   "line": 6,
+   "start": 43.86,
+   "end": 44.06
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 44.3,
+   "end": 44.38
+  },
+  {
+   "w": "navegador",
+   "line": 6,
+   "start": 44.38,
+   "end": 44.8
+  },
+  {
+   "w": "dice",
+   "line": 6,
+   "start": 44.8,
+   "end": 45.06
+  },
+  {
+   "w": "SYN,",
+   "line": 6,
+   "start": 45.06,
+   "end": 45.4
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 45.7,
+   "end": 45.88
+  },
+  {
+   "w": "servidor",
+   "line": 6,
+   "start": 45.88,
+   "end": 46.36
+  },
+  {
+   "w": "responde",
+   "line": 6,
+   "start": 46.36,
+   "end": 46.78
+  },
+  {
+   "w": "SYN-ACK",
+   "line": 6,
+   "start": 46.78,
+   "end": 47.24
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 47.24,
+   "end": 47.82
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 47.82,
+   "end": 47.88
+  },
+  {
+   "w": "navegador",
+   "line": 6,
+   "start": 47.88,
+   "end": 48.22
+  },
+  {
+   "w": "cierra",
+   "line": 6,
+   "start": 48.22,
+   "end": 48.5
+  },
+  {
+   "w": "con",
+   "line": 6,
+   "start": 48.5,
+   "end": 48.68
+  },
+  {
+   "w": "ACK,",
+   "line": 6,
+   "start": 48.68,
+   "end": 49.14
+  },
+  {
+   "w": "es",
+   "line": 6,
+   "start": 49.26,
+   "end": 49.4
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 49.4,
+   "end": 49.5
+  },
+  {
+   "w": "famoso",
+   "line": 6,
+   "start": 49.5,
+   "end": 49.7
+  },
+  {
+   "w": "saludo",
+   "line": 6,
+   "start": 49.7,
+   "end": 50.06
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 50.06,
+   "end": 50.2
+  },
+  {
+   "w": "tres",
+   "line": 6,
+   "start": 50.2,
+   "end": 50.28
+  },
+  {
+   "w": "pasos,",
+   "line": 6,
+   "start": 50.28,
+   "end": 50.64
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 50.84,
+   "end": 50.9
+  },
+  {
+   "w": "partir",
+   "line": 6,
+   "start": 50.9,
+   "end": 51.08
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 51.08,
+   "end": 51.26
+  },
+  {
+   "w": "ahí,",
+   "line": 6,
+   "start": 51.26,
+   "end": 51.44
+  },
+  {
+   "w": "si",
+   "line": 6,
+   "start": 51.62,
+   "end": 51.7
+  },
+  {
+   "w": "falta",
+   "line": 6,
+   "start": 51.7,
+   "end": 51.9
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 51.9,
+   "end": 52.02
+  },
+  {
+   "w": "trozo,",
+   "line": 6,
+   "start": 52.02,
+   "end": 52.26
+  },
+  {
+   "w": "TCP",
+   "line": 6,
+   "start": 52.56,
+   "end": 52.78
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 52.78,
+   "end": 53.1
+  },
+  {
+   "w": "vuelve",
+   "line": 6,
+   "start": 53.1,
+   "end": 53.3
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 53.3,
+   "end": 53.38
+  },
+  {
+   "w": "pedir.",
+   "line": 6,
+   "start": 53.38,
+   "end": 53.54
+  },
+  {
+   "w": "Pero",
+   "line": 7,
+   "start": 53.8,
+   "end": 53.9
+  },
+  {
+   "w": "claro,",
+   "line": 7,
+   "start": 53.9,
+   "end": 54.1
+  },
+  {
+   "w": "aquí",
+   "line": 7,
+   "start": 54.2,
+   "end": 54.28
+  },
+  {
+   "w": "viene",
+   "line": 7,
+   "start": 54.28,
+   "end": 54.42
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 54.42,
+   "end": 54.52
+  },
+  {
+   "w": "problema,",
+   "line": 7,
+   "start": 54.52,
+   "end": 54.76
+  },
+  {
+   "w": "TCP",
+   "line": 7,
+   "start": 55.04,
+   "end": 55.22
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 55.22,
+   "end": 55.4
+  },
+  {
+   "w": "cifra",
+   "line": 7,
+   "start": 55.4,
+   "end": 55.62
+  },
+  {
+   "w": "nada,",
+   "line": 7,
+   "start": 55.62,
+   "end": 55.84
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 56.24,
+   "end": 56.34
+  },
+  {
+   "w": "conexión",
+   "line": 7,
+   "start": 56.34,
+   "end": 56.64
+  },
+  {
+   "w": "es",
+   "line": 7,
+   "start": 56.64,
+   "end": 56.74
+  },
+  {
+   "w": "fiable",
+   "line": 7,
+   "start": 56.74,
+   "end": 56.98
+  },
+  {
+   "w": "pero",
+   "line": 7,
+   "start": 56.98,
+   "end": 57.2
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 57.2,
+   "end": 57.32
+  },
+  {
+   "w": "es",
+   "line": 7,
+   "start": 57.32,
+   "end": 57.42
+  },
+  {
+   "w": "privada,",
+   "line": 7,
+   "start": 57.42,
+   "end": 57.76
+  },
+  {
+   "w": "cualquiera",
+   "line": 7,
+   "start": 58.08,
+   "end": 58.5
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 58.5,
+   "end": 58.6
+  },
+  {
+   "w": "tu",
+   "line": 7,
+   "start": 58.6,
+   "end": 58.68
+  },
+  {
+   "w": "misma",
+   "line": 7,
+   "start": 58.68,
+   "end": 58.92
+  },
+  {
+   "w": "wifi",
+   "line": 7,
+   "start": 58.92,
+   "end": 59.14
+  },
+  {
+   "w": "podría",
+   "line": 7,
+   "start": 59.14,
+   "end": 59.76
+  },
+  {
+   "w": "leerla,",
+   "line": 7,
+   "start": 59.76,
+   "end": 60.18
+  },
+  {
+   "w": "así",
+   "line": 7,
+   "start": 60.44,
+   "end": 60.62
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 60.62,
+   "end": 60.76
+  },
+  {
+   "w": "entra",
+   "line": 7,
+   "start": 60.76,
+   "end": 60.9
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 60.9,
+   "end": 61.02
+  },
+  {
+   "w": "cuarto,",
+   "line": 7,
+   "start": 61.02,
+   "end": 61.24
+  },
+  {
+   "w": "TLS,",
+   "line": 7,
+   "start": 61.58,
+   "end": 61.94
+  },
+  {
+   "w": "tu",
+   "line": 7,
+   "start": 62.26,
+   "end": 62.36
+  },
+  {
+   "w": "navegador",
+   "line": 7,
+   "start": 62.36,
+   "end": 62.72
+  },
+  {
+   "w": "revisa",
+   "line": 7,
+   "start": 62.72,
+   "end": 63.06
+  },
+  {
+   "w": "certificado",
+   "line": 7,
+   "start": 63.06,
+   "end": 63.58
+  },
+  {
+   "w": "del",
+   "line": 7,
+   "start": 63.58,
+   "end": 63.7
+  },
+  {
+   "w": "servidor,",
+   "line": 7,
+   "start": 63.7,
+   "end": 64.02
+  },
+  {
+   "w": "para",
+   "line": 7,
+   "start": 64.28,
+   "end": 64.38
+  },
+  {
+   "w": "comprobar",
+   "line": 7,
+   "start": 64.38,
+   "end": 64.8
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 64.8,
+   "end": 64.94
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 64.94,
+   "end": 65.04
+  },
+  {
+   "w": "verdad",
+   "line": 7,
+   "start": 65.04,
+   "end": 65.18
+  },
+  {
+   "w": "es",
+   "line": 7,
+   "start": 65.18,
+   "end": 65.36
+  },
+  {
+   "w": "Wikipedia,",
+   "line": 7,
+   "start": 65.36,
+   "end": 65.56
+  },
+  {
+   "w": "luego",
+   "line": 7,
+   "start": 66.06,
+   "end": 66.24
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 66.24,
+   "end": 66.42
+  },
+  {
+   "w": "dos",
+   "line": 7,
+   "start": 66.42,
+   "end": 66.56
+  },
+  {
+   "w": "acuerdan",
+   "line": 7,
+   "start": 66.56,
+   "end": 67.02
+  },
+  {
+   "w": "una",
+   "line": 7,
+   "start": 67.02,
+   "end": 67.24
+  },
+  {
+   "w": "clave",
+   "line": 7,
+   "start": 67.24,
+   "end": 67.44
+  },
+  {
+   "w": "secreta,",
+   "line": 7,
+   "start": 67.44,
+   "end": 67.88
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 68.1,
+   "end": 68.16
+  },
+  {
+   "w": "desde",
+   "line": 7,
+   "start": 68.16,
+   "end": 68.3
+  },
+  {
+   "w": "fuera",
+   "line": 7,
+   "start": 68.3,
+   "end": 68.6
+  },
+  {
+   "w": "solo",
+   "line": 7,
+   "start": 68.6,
+   "end": 69.06
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 69.06,
+   "end": 69.24
+  },
+  {
+   "w": "ve",
+   "line": 7,
+   "start": 69.24,
+   "end": 69.3
+  },
+  {
+   "w": "ruido.",
+   "line": 7,
+   "start": 69.3,
+   "end": 69.58
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 69.78,
+   "end": 69.84
+  },
+  {
+   "w": "por",
+   "line": 8,
+   "start": 69.84,
+   "end": 69.96
+  },
+  {
+   "w": "fin,",
+   "line": 8,
+   "start": 69.96,
+   "end": 70.18
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 70.4,
+   "end": 70.48
+  },
+  {
+   "w": "quinto,",
+   "line": 8,
+   "start": 70.48,
+   "end": 70.74
+  },
+  {
+   "w": "HTTP",
+   "line": 8,
+   "start": 71.0,
+   "end": 71.28
+  },
+  {
+   "w": "define",
+   "line": 8,
+   "start": 71.28,
+   "end": 71.92
+  },
+  {
+   "w": "cómo",
+   "line": 8,
+   "start": 71.92,
+   "end": 72.18
+  },
+  {
+   "w": "pide",
+   "line": 8,
+   "start": 72.18,
+   "end": 72.34
+  },
+  {
+   "w": "las",
+   "line": 8,
+   "start": 72.34,
+   "end": 72.5
+  },
+  {
+   "w": "cosas",
+   "line": 8,
+   "start": 72.5,
+   "end": 72.66
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 72.66,
+   "end": 72.84
+  },
+  {
+   "w": "navegador",
+   "line": 8,
+   "start": 72.84,
+   "end": 73.24
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 73.24,
+   "end": 73.56
+  },
+  {
+   "w": "cómo",
+   "line": 8,
+   "start": 73.56,
+   "end": 73.72
+  },
+  {
+   "w": "responde",
+   "line": 8,
+   "start": 73.72,
+   "end": 74.1
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 74.1,
+   "end": 74.18
+  },
+  {
+   "w": "servidor,",
+   "line": 8,
+   "start": 74.18,
+   "end": 74.46
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 74.68,
+   "end": 74.72
+  },
+  {
+   "w": "navegador",
+   "line": 8,
+   "start": 74.72,
+   "end": 75.18
+  },
+  {
+   "w": "pide",
+   "line": 8,
+   "start": 75.18,
+   "end": 75.56
+  },
+  {
+   "w": "dame",
+   "line": 8,
+   "start": 75.56,
+   "end": 75.92
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 75.92,
+   "end": 76.02
+  },
+  {
+   "w": "portada",
+   "line": 8,
+   "start": 76.02,
+   "end": 76.38
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 76.38,
+   "end": 76.72
+  },
+  {
+   "w": "este",
+   "line": 8,
+   "start": 76.72,
+   "end": 76.86
+  },
+  {
+   "w": "te",
+   "line": 8,
+   "start": 76.86,
+   "end": 76.98
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 76.98,
+   "end": 77.08
+  },
+  {
+   "w": "entrega.",
+   "line": 8,
+   "start": 77.08,
+   "end": 77.44
+  },
+  {
+   "w": "Ahora",
+   "line": 9,
+   "start": 77.78,
+   "end": 77.96
+  },
+  {
+   "w": "mira",
+   "line": 9,
+   "start": 77.96,
+   "end": 78.12
+  },
+  {
+   "w": "cómo",
+   "line": 9,
+   "start": 78.12,
+   "end": 78.3
+  },
+  {
+   "w": "encaja",
+   "line": 9,
+   "start": 78.3,
+   "end": 78.54
+  },
+  {
+   "w": "todo,",
+   "line": 9,
+   "start": 78.54,
+   "end": 78.78
+  },
+  {
+   "w": "HTTP",
+   "line": 9,
+   "start": 79.02,
+   "end": 79.32
+  },
+  {
+   "w": "escribe",
+   "line": 9,
+   "start": 79.32,
+   "end": 79.9
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 79.9,
+   "end": 80.04
+  },
+  {
+   "w": "petición,",
+   "line": 9,
+   "start": 80.04,
+   "end": 80.42
+  },
+  {
+   "w": "TLS",
+   "line": 9,
+   "start": 80.78,
+   "end": 81.16
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 81.16,
+   "end": 81.32
+  },
+  {
+   "w": "cifra,",
+   "line": 9,
+   "start": 81.32,
+   "end": 81.62
+  },
+  {
+   "w": "TCP",
+   "line": 9,
+   "start": 81.84,
+   "end": 82.04
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 82.04,
+   "end": 82.28
+  },
+  {
+   "w": "lleva",
+   "line": 9,
+   "start": 82.28,
+   "end": 82.48
+  },
+  {
+   "w": "entera",
+   "line": 9,
+   "start": 82.48,
+   "end": 82.68
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 82.68,
+   "end": 82.84
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 82.84,
+   "end": 82.92
+  },
+  {
+   "w": "orden,",
+   "line": 9,
+   "start": 82.92,
+   "end": 83.08
+  },
+  {
+   "w": "IP",
+   "line": 9,
+   "start": 83.36,
+   "end": 83.54
+  },
+  {
+   "w": "mueve",
+   "line": 9,
+   "start": 83.54,
+   "end": 84.02
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 84.02,
+   "end": 84.16
+  },
+  {
+   "w": "paquetes",
+   "line": 9,
+   "start": 84.16,
+   "end": 84.58
+  },
+  {
+   "w": "hasta",
+   "line": 9,
+   "start": 84.58,
+   "end": 84.72
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 84.72,
+   "end": 84.82
+  },
+  {
+   "w": "servidor.",
+   "line": 9,
+   "start": 84.82,
+   "end": 85.16
+  },
+  {
+   "w": "Al",
+   "line": 10,
+   "start": 85.16,
+   "end": 85.48
+  },
+  {
+   "w": "otro",
+   "line": 10,
+   "start": 85.48,
+   "end": 85.66
+  },
+  {
+   "w": "lado",
+   "line": 10,
+   "start": 85.66,
+   "end": 85.9
+  },
+  {
+   "w": "todo",
+   "line": 10,
+   "start": 85.9,
+   "end": 86.12
+  },
+  {
+   "w": "pasa",
+   "line": 10,
+   "start": 86.12,
+   "end": 86.3
+  },
+  {
+   "w": "al revés,",
+   "line": 10,
+   "start": 86.3,
+   "end": 86.74
+  },
+  {
+   "w": "TCP",
+   "line": 10,
+   "start": 86.96,
+   "end": 87.2
+  },
+  {
+   "w": "recompone",
+   "line": 10,
+   "start": 87.2,
+   "end": 87.74
+  },
+  {
+   "w": "los",
+   "line": 10,
+   "start": 87.74,
+   "end": 87.88
+  },
+  {
+   "w": "datos,",
+   "line": 10,
+   "start": 87.88,
+   "end": 88.12
+  },
+  {
+   "w": "TLS",
+   "line": 10,
+   "start": 88.44,
+   "end": 88.78
+  },
+  {
+   "w": "se",
+   "line": 10,
+   "start": 88.78,
+   "end": 88.92
+  },
+  {
+   "w": "los",
+   "line": 10,
+   "start": 88.92,
+   "end": 89.0
+  },
+  {
+   "w": "descifra",
+   "line": 10,
+   "start": 89.0,
+   "end": 89.44
+  },
+  {
+   "w": "y",
+   "line": 10,
+   "start": 89.44,
+   "end": 89.62
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 89.62,
+   "end": 89.72
+  },
+  {
+   "w": "servidor",
+   "line": 10,
+   "start": 89.72,
+   "end": 89.98
+  },
+  {
+   "w": "lee",
+   "line": 10,
+   "start": 89.98,
+   "end": 90.16
+  },
+  {
+   "w": "tu",
+   "line": 10,
+   "start": 90.16,
+   "end": 90.28
+  },
+  {
+   "w": "petición,",
+   "line": 10,
+   "start": 90.28,
+   "end": 90.7
+  },
+  {
+   "w": "te",
+   "line": 10,
+   "start": 90.96,
+   "end": 91.08
+  },
+  {
+   "w": "vuelve",
+   "line": 10,
+   "start": 91.08,
+   "end": 91.3
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 91.3,
+   "end": 91.42
+  },
+  {
+   "w": "página",
+   "line": 10,
+   "start": 91.42,
+   "end": 91.7
+  },
+  {
+   "w": "y",
+   "line": 10,
+   "start": 91.7,
+   "end": 92.36
+  },
+  {
+   "w": "tu",
+   "line": 10,
+   "start": 92.36,
+   "end": 92.66
+  },
+  {
+   "w": "navegador",
+   "line": 10,
+   "start": 92.66,
+   "end": 93.0
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 93.0,
+   "end": 93.14
+  },
+  {
+   "w": "dibuja,",
+   "line": 10,
+   "start": 93.14,
+   "end": 93.5
+  },
+  {
+   "w": "todo",
+   "line": 10,
+   "start": 93.88,
+   "end": 94.0
+  },
+  {
+   "w": "eso",
+   "line": 10,
+   "start": 94.0,
+   "end": 94.24
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 94.24,
+   "end": 94.38
+  },
+  {
+   "w": "milisegundos.",
+   "line": 10,
+   "start": 94.38,
+   "end": 94.84
+  },
+  {
+   "w": "Y",
+   "line": 11,
+   "start": 95.28,
+   "end": 95.52
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 95.52,
+   "end": 95.66
+  },
+  {
+   "w": "último",
+   "line": 11,
+   "start": 95.66,
+   "end": 95.86
+  },
+  {
+   "w": "detalle,",
+   "line": 11,
+   "start": 95.86,
+   "end": 96.22
+  },
+  {
+   "w": "los",
+   "line": 11,
+   "start": 96.58,
+   "end": 96.68
+  },
+  {
+   "w": "navegadores",
+   "line": 11,
+   "start": 96.68,
+   "end": 97.04
+  },
+  {
+   "w": "modernos",
+   "line": 11,
+   "start": 97.04,
+   "end": 97.66
+  },
+  {
+   "w": "ya",
+   "line": 11,
+   "start": 97.66,
+   "end": 97.9
+  },
+  {
+   "w": "usan",
+   "line": 11,
+   "start": 97.9,
+   "end": 98.2
+  },
+  {
+   "w": "HTTP 3,",
+   "line": 11,
+   "start": 98.2,
+   "end": 99.12
+  },
+  {
+   "w": "ahí",
+   "line": 11,
+   "start": 99.32,
+   "end": 99.5
+  },
+  {
+   "w": "TCP",
+   "line": 11,
+   "start": 99.5,
+   "end": 99.96
+  },
+  {
+   "w": "se",
+   "line": 11,
+   "start": 99.96,
+   "end": 100.3
+  },
+  {
+   "w": "cambia",
+   "line": 11,
+   "start": 100.3,
+   "end": 100.54
+  },
+  {
+   "w": "por",
+   "line": 11,
+   "start": 100.54,
+   "end": 100.7
+  },
+  {
+   "w": "QUIC,",
+   "line": 11,
+   "start": 100.7,
+   "end": 100.96
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 101.22,
+   "end": 101.26
+  },
+  {
+   "w": "va",
+   "line": 11,
+   "start": 101.26,
+   "end": 101.4
+  },
+  {
+   "w": "sobre",
+   "line": 11,
+   "start": 101.4,
+   "end": 101.68
+  },
+  {
+   "w": "UDP,",
+   "line": 11,
+   "start": 101.68,
+   "end": 102.1
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 102.42,
+   "end": 102.52
+  },
+  {
+   "w": "trae",
+   "line": 11,
+   "start": 102.52,
+   "end": 102.7
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 102.7,
+   "end": 102.8
+  },
+  {
+   "w": "cifrado",
+   "line": 11,
+   "start": 102.8,
+   "end": 103.04
+  },
+  {
+   "w": "ya",
+   "line": 11,
+   "start": 103.04,
+   "end": 103.26
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 103.26,
+   "end": 103.38
+  },
+  {
+   "w": "serie,",
+   "line": 11,
+   "start": 103.38,
+   "end": 103.56
+  },
+  {
+   "w": "cambia",
+   "line": 11,
+   "start": 103.94,
+   "end": 104.18
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 104.18,
+   "end": 104.28
+  },
+  {
+   "w": "camino",
+   "line": 11,
+   "start": 104.28,
+   "end": 104.44
+  },
+  {
+   "w": "pero",
+   "line": 11,
+   "start": 104.44,
+   "end": 104.74
+  },
+  {
+   "w": "los",
+   "line": 11,
+   "start": 104.74,
+   "end": 104.86
+  },
+  {
+   "w": "trabajos",
+   "line": 11,
+   "start": 104.86,
+   "end": 105.18
+  },
+  {
+   "w": "son",
+   "line": 11,
+   "start": 105.18,
+   "end": 105.3
+  },
+  {
+   "w": "los",
+   "line": 11,
+   "start": 105.3,
+   "end": 105.4
+  },
+  {
+   "w": "mismos.",
+   "line": 11,
+   "start": 105.4,
+   "end": 105.64
+  },
+  {
+   "w": "DNS",
+   "line": 12,
+   "start": 106.2,
+   "end": 106.58
+  },
+  {
+   "w": "se",
+   "line": 12,
+   "start": 106.58,
+   "end": 106.8
+  },
+  {
+   "w": "encuentra",
+   "line": 12,
+   "start": 106.8,
+   "end": 107.0
+  },
+  {
+   "w": "donde",
+   "line": 12,
+   "start": 107.0,
+   "end": 107.32
+  },
+  {
+   "w": "vive",
+   "line": 12,
+   "start": 107.32,
+   "end": 107.52
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 107.52,
+   "end": 107.7
+  },
+  {
+   "w": "web,",
+   "line": 12,
+   "start": 107.7,
+   "end": 107.88
+  },
+  {
+   "w": "IP",
+   "line": 12,
+   "start": 108.16,
+   "end": 108.26
+  },
+  {
+   "w": "lleva",
+   "line": 12,
+   "start": 108.26,
+   "end": 108.64
+  },
+  {
+   "w": "los",
+   "line": 12,
+   "start": 108.64,
+   "end": 108.76
+  },
+  {
+   "w": "paquetes,",
+   "line": 12,
+   "start": 108.76,
+   "end": 109.22
+  },
+  {
+   "w": "TCP",
+   "line": 12,
+   "start": 109.4,
+   "end": 109.58
+  },
+  {
+   "w": "los",
+   "line": 12,
+   "start": 109.58,
+   "end": 109.88
+  },
+  {
+   "w": "mantiene",
+   "line": 12,
+   "start": 109.88,
+   "end": 110.16
+  },
+  {
+   "w": "completos",
+   "line": 12,
+   "start": 110.16,
+   "end": 110.66
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 110.66,
+   "end": 110.74
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 110.74,
+   "end": 110.8
+  },
+  {
+   "w": "orden,",
+   "line": 12,
+   "start": 110.8,
+   "end": 110.96
+  },
+  {
+   "w": "TLS",
+   "line": 12,
+   "start": 111.28,
+   "end": 111.56
+  },
+  {
+   "w": "se",
+   "line": 12,
+   "start": 111.56,
+   "end": 111.72
+  },
+  {
+   "w": "los",
+   "line": 12,
+   "start": 111.72,
+   "end": 111.78
+  },
+  {
+   "w": "hace",
+   "line": 12,
+   "start": 111.78,
+   "end": 111.94
+  },
+  {
+   "w": "privados",
+   "line": 12,
+   "start": 111.94,
+   "end": 112.46
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 112.46,
+   "end": 112.74
+  },
+  {
+   "w": "HTTP",
+   "line": 12,
+   "start": 112.74,
+   "end": 113.18
+  },
+  {
+   "w": "decide",
+   "line": 12,
+   "start": 113.18,
+   "end": 113.72
+  },
+  {
+   "w": "qué",
+   "line": 12,
+   "start": 113.72,
+   "end": 113.96
+  },
+  {
+   "w": "se",
+   "line": 12,
+   "start": 113.96,
+   "end": 114.08
+  },
+  {
+   "w": "pide",
+   "line": 12,
+   "start": 114.08,
+   "end": 114.38
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 114.38,
+   "end": 114.58
+  },
+  {
+   "w": "qué",
+   "line": 12,
+   "start": 114.58,
+   "end": 114.7
+  },
+  {
+   "w": "se",
+   "line": 12,
+   "start": 114.7,
+   "end": 114.8
+  },
+  {
+   "w": "devuelve.",
+   "line": 12,
+   "start": 114.8,
+   "end": 115.2
+  },
+  {
+   "w": "Cinco",
+   "line": 13,
+   "start": 115.66,
+   "end": 115.94
+  },
+  {
+   "w": "protocolos,",
+   "line": 13,
+   "start": 115.94,
+   "end": 116.58
+  },
+  {
+   "w": "cada",
+   "line": 13,
+   "start": 116.76,
+   "end": 116.92
+  },
+  {
+   "w": "uno",
+   "line": 13,
+   "start": 116.92,
+   "end": 117.16
+  },
+  {
+   "w": "resuelve",
+   "line": 13,
+   "start": 117.16,
+   "end": 117.54
+  },
+  {
+   "w": "un",
+   "line": 13,
+   "start": 117.54,
+   "end": 117.58
+  },
+  {
+   "w": "problema,",
+   "line": 13,
+   "start": 117.58,
+   "end": 117.84
+  },
+  {
+   "w": "¿cuál",
+   "line": 13,
+   "start": 118.16,
+   "end": 118.26
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 118.26,
+   "end": 118.36
+  },
+  {
+   "w": "los",
+   "line": 13,
+   "start": 118.36,
+   "end": 118.46
+  },
+  {
+   "w": "cinco",
+   "line": 13,
+   "start": 118.46,
+   "end": 118.66
+  },
+  {
+   "w": "no",
+   "line": 13,
+   "start": 118.66,
+   "end": 118.82
+  },
+  {
+   "w": "conocías?",
+   "line": 13,
+   "start": 118.82,
+   "end": 119.24
+  },
+  {
+   "w": "te",
+   "line": 13,
+   "start": 119.48,
+   "end": 119.58
+  },
+  {
+   "w": "leo,",
+   "line": 13,
+   "start": 119.58,
+   "end": 119.84
+  },
+  {
+   "w": "sígueme",
+   "line": 13,
+   "start": 120.0,
+   "end": 120.36
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 120.36,
+   "end": 120.44
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 13,
+   "start": 120.44,
+   "end": 121.0
+  }
+ ]
+}

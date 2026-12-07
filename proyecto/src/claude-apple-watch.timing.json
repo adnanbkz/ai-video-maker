@@ -1,0 +1,935 @@
+{
+ "duration": 42.686599,
+ "words": [
+  {
+   "w": "Claude",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 0.26,
+   "end": 0.4
+  },
+  {
+   "w": "está",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "w": "metiendo",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.84
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 0.84,
+   "end": 0.98
+  },
+  {
+   "w": "todos",
+   "line": 0,
+   "start": 0.98,
+   "end": 1.08
+  },
+  {
+   "w": "lados",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.4
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.76
+  },
+  {
+   "w": "ahora",
+   "line": 0,
+   "start": 1.76,
+   "end": 1.92
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.06
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.1
+  },
+  {
+   "w": "metido",
+   "line": 0,
+   "start": 2.1,
+   "end": 2.34
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.34,
+   "end": 2.42
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 2.42,
+   "end": 2.52
+  },
+  {
+   "w": "muñeca",
+   "line": 0,
+   "start": 2.52,
+   "end": 2.9
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 2.9,
+   "end": 3.2
+  },
+  {
+   "w": "encima",
+   "line": 0,
+   "start": 3.2,
+   "end": 3.4
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "w": "gratis.",
+   "line": 0,
+   "start": 3.52,
+   "end": 3.94
+  },
+  {
+   "w": "Anthropic",
+   "line": 1,
+   "start": 4.04,
+   "end": 4.36
+  },
+  {
+   "w": "acaba",
+   "line": 1,
+   "start": 4.36,
+   "end": 4.74
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.74,
+   "end": 4.9
+  },
+  {
+   "w": "sacar",
+   "line": 1,
+   "start": 4.9,
+   "end": 5.06
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 5.06,
+   "end": 5.28
+  },
+  {
+   "w": "app",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.5
+  },
+  {
+   "w": "para",
+   "line": 1,
+   "start": 5.5,
+   "end": 5.76
+  },
+  {
+   "w": "Apple",
+   "line": 1,
+   "start": 5.76,
+   "end": 5.94
+  },
+  {
+   "w": "Watch,",
+   "line": 1,
+   "start": 5.94,
+   "end": 6.26
+  },
+  {
+   "w": "funcionan",
+   "line": 1,
+   "start": 6.38,
+   "end": 6.76
+  },
+  {
+   "w": "todos",
+   "line": 1,
+   "start": 6.76,
+   "end": 6.9
+  },
+  {
+   "w": "los",
+   "line": 1,
+   "start": 6.9,
+   "end": 7.08
+  },
+  {
+   "w": "planes",
+   "line": 1,
+   "start": 7.08,
+   "end": 7.26
+  },
+  {
+   "w": "también",
+   "line": 1,
+   "start": 7.26,
+   "end": 7.7
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 7.7,
+   "end": 8.0
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 8.0,
+   "end": 8.08
+  },
+  {
+   "w": "gratuito.",
+   "line": 1,
+   "start": 8.08,
+   "end": 8.5
+  },
+  {
+   "w": "No",
+   "line": 2,
+   "start": 8.78,
+   "end": 8.84
+  },
+  {
+   "w": "escribes",
+   "line": 2,
+   "start": 8.84,
+   "end": 9.1
+  },
+  {
+   "w": "nada,",
+   "line": 2,
+   "start": 9.1,
+   "end": 9.36
+  },
+  {
+   "w": "le",
+   "line": 2,
+   "start": 9.66,
+   "end": 9.7
+  },
+  {
+   "w": "hablas",
+   "line": 2,
+   "start": 9.7,
+   "end": 9.96
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 9.96,
+   "end": 10.18
+  },
+  {
+   "w": "te",
+   "line": 2,
+   "start": 10.18,
+   "end": 10.28
+  },
+  {
+   "w": "contesta",
+   "line": 2,
+   "start": 10.28,
+   "end": 10.58
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 10.58,
+   "end": 10.72
+  },
+  {
+   "w": "voz",
+   "line": 2,
+   "start": 10.72,
+   "end": 10.78
+  },
+  {
+   "w": "alta.",
+   "line": 2,
+   "start": 10.78,
+   "end": 11.02
+  },
+  {
+   "w": "Y",
+   "line": 3,
+   "start": 11.34,
+   "end": 11.38
+  },
+  {
+   "w": "fíjate",
+   "line": 3,
+   "start": 11.38,
+   "end": 11.66
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 11.66,
+   "end": 11.78
+  },
+  {
+   "w": "esto,",
+   "line": 3,
+   "start": 11.78,
+   "end": 11.98
+  },
+  {
+   "w": "OpenAI",
+   "line": 3,
+   "start": 12.22,
+   "end": 12.66
+  },
+  {
+   "w": "todavía",
+   "line": 3,
+   "start": 12.66,
+   "end": 13.14
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 13.14,
+   "end": 13.36
+  },
+  {
+   "w": "tiene",
+   "line": 3,
+   "start": 13.36,
+   "end": 13.5
+  },
+  {
+   "w": "app",
+   "line": 3,
+   "start": 13.5,
+   "end": 13.72
+  },
+  {
+   "w": "oficial",
+   "line": 3,
+   "start": 13.72,
+   "end": 14.02
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 14.02,
+   "end": 14.22
+  },
+  {
+   "w": "ChatGPT",
+   "line": 3,
+   "start": 14.22,
+   "end": 14.7
+  },
+  {
+   "w": "para",
+   "line": 3,
+   "start": 14.7,
+   "end": 14.92
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 14.92,
+   "end": 15.06
+  },
+  {
+   "w": "reloj.",
+   "line": 3,
+   "start": 15.06,
+   "end": 15.34
+  },
+  {
+   "w": "Claude",
+   "line": 4,
+   "start": 15.46,
+   "end": 15.72
+  },
+  {
+   "w": "ya",
+   "line": 4,
+   "start": 15.72,
+   "end": 15.9
+  },
+  {
+   "w": "ha",
+   "line": 4,
+   "start": 15.9,
+   "end": 15.92
+  },
+  {
+   "w": "llegado",
+   "line": 4,
+   "start": 15.92,
+   "end": 16.16
+  },
+  {
+   "w": "antes.",
+   "line": 4,
+   "start": 16.16,
+   "end": 16.42
+  },
+  {
+   "w": "Vale,",
+   "line": 5,
+   "start": 16.76,
+   "end": 16.94
+  },
+  {
+   "w": "pero",
+   "line": 5,
+   "start": 17.18,
+   "end": 17.36
+  },
+  {
+   "w": "¿necesitas",
+   "line": 5,
+   "start": 17.36,
+   "end": 18.08
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 18.08,
+   "end": 18.26
+  },
+  {
+   "w": "móvil",
+   "line": 5,
+   "start": 18.26,
+   "end": 18.46
+  },
+  {
+   "w": "al",
+   "line": 5,
+   "start": 18.46,
+   "end": 18.6
+  },
+  {
+   "w": "lado?",
+   "line": 5,
+   "start": 18.6,
+   "end": 18.78
+  },
+  {
+   "w": "Pues",
+   "line": 6,
+   "start": 19.12,
+   "end": 19.26
+  },
+  {
+   "w": "no,",
+   "line": 6,
+   "start": 19.26,
+   "end": 19.42
+  },
+  {
+   "w": "si",
+   "line": 6,
+   "start": 19.66,
+   "end": 19.78
+  },
+  {
+   "w": "el reloj",
+   "line": 6,
+   "start": 19.78,
+   "end": 20.1
+  },
+  {
+   "w": "tiene",
+   "line": 6,
+   "start": 20.1,
+   "end": 20.26
+  },
+  {
+   "w": "wifi",
+   "line": 6,
+   "start": 20.26,
+   "end": 20.48
+  },
+  {
+   "w": "o",
+   "line": 6,
+   "start": 20.48,
+   "end": 20.68
+  },
+  {
+   "w": "datos,",
+   "line": 6,
+   "start": 20.68,
+   "end": 20.88
+  },
+  {
+   "w": "funciona",
+   "line": 6,
+   "start": 21.08,
+   "end": 21.3
+  },
+  {
+   "w": "solo.",
+   "line": 6,
+   "start": 21.3,
+   "end": 21.58
+  },
+  {
+   "w": "Solo",
+   "line": 7,
+   "start": 21.88,
+   "end": 22.04
+  },
+  {
+   "w": "cada",
+   "line": 7,
+   "start": 22.04,
+   "end": 22.28
+  },
+  {
+   "w": "14",
+   "line": 7,
+   "start": 22.28,
+   "end": 22.86
+  },
+  {
+   "w": "días",
+   "line": 7,
+   "start": 22.86,
+   "end": 23.26
+  },
+  {
+   "w": "tiene",
+   "line": 7,
+   "start": 23.26,
+   "end": 23.62
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 23.62,
+   "end": 23.74
+  },
+  {
+   "w": "ver",
+   "line": 7,
+   "start": 23.74,
+   "end": 23.86
+  },
+  {
+   "w": "tu",
+   "line": 7,
+   "start": 23.86,
+   "end": 24.0
+  },
+  {
+   "w": "iPhone",
+   "line": 7,
+   "start": 24.0,
+   "end": 24.26
+  },
+  {
+   "w": "para",
+   "line": 7,
+   "start": 24.26,
+   "end": 24.46
+  },
+  {
+   "w": "volver",
+   "line": 7,
+   "start": 24.46,
+   "end": 24.7
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 24.7,
+   "end": 24.82
+  },
+  {
+   "w": "entrar.",
+   "line": 7,
+   "start": 24.82,
+   "end": 25.02
+  },
+  {
+   "w": "Puede",
+   "line": 8,
+   "start": 25.28,
+   "end": 25.44
+  },
+  {
+   "w": "leer",
+   "line": 8,
+   "start": 25.44,
+   "end": 25.6
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 25.6,
+   "end": 25.76
+  },
+  {
+   "w": "calendario,",
+   "line": 8,
+   "start": 25.76,
+   "end": 26.22
+  },
+  {
+   "w": "tus",
+   "line": 8,
+   "start": 26.34,
+   "end": 26.4
+  },
+  {
+   "w": "recordatorios",
+   "line": 8,
+   "start": 26.4,
+   "end": 27.08
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 27.08,
+   "end": 27.26
+  },
+  {
+   "w": "donde",
+   "line": 8,
+   "start": 27.26,
+   "end": 27.36
+  },
+  {
+   "w": "estás.",
+   "line": 8,
+   "start": 27.36,
+   "end": 27.66
+  },
+  {
+   "w": "Eso",
+   "line": 9,
+   "start": 27.9,
+   "end": 28.06
+  },
+  {
+   "w": "sí,",
+   "line": 9,
+   "start": 28.06,
+   "end": 28.26
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 28.46,
+   "end": 28.6
+  },
+  {
+   "w": "puede",
+   "line": 9,
+   "start": 28.6,
+   "end": 28.82
+  },
+  {
+   "w": "crear",
+   "line": 9,
+   "start": 28.82,
+   "end": 29.04
+  },
+  {
+   "w": "eventos.",
+   "line": 9,
+   "start": 29.04,
+   "end": 29.5
+  },
+  {
+   "w": "Y",
+   "line": 10,
+   "start": 29.5,
+   "end": 29.74
+  },
+  {
+   "w": "desde",
+   "line": 10,
+   "start": 29.74,
+   "end": 29.92
+  },
+  {
+   "w": "el reloj",
+   "line": 10,
+   "start": 29.92,
+   "end": 30.36
+  },
+  {
+   "w": "cambias",
+   "line": 10,
+   "start": 30.36,
+   "end": 30.64
+  },
+  {
+   "w": "hasta",
+   "line": 10,
+   "start": 30.64,
+   "end": 30.8
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 30.8,
+   "end": 30.9
+  },
+  {
+   "w": "modelo.",
+   "line": 10,
+   "start": 30.9,
+   "end": 31.16
+  },
+  {
+   "w": "¿Cómo",
+   "line": 11,
+   "start": 31.4,
+   "end": 31.5
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 31.5,
+   "end": 31.62
+  },
+  {
+   "w": "pruebas?",
+   "line": 11,
+   "start": 31.62,
+   "end": 31.98
+  },
+  {
+   "w": "actualizas",
+   "line": 12,
+   "start": 32.16,
+   "end": 32.62
+  },
+  {
+   "w": "Claude",
+   "line": 12,
+   "start": 32.62,
+   "end": 32.98
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 32.98,
+   "end": 33.12
+  },
+  {
+   "w": "el",
+   "line": 12,
+   "start": 33.12,
+   "end": 33.24
+  },
+  {
+   "w": "iPhone,",
+   "line": 12,
+   "start": 33.24,
+   "end": 33.46
+  },
+  {
+   "w": "abres",
+   "line": 12,
+   "start": 33.74,
+   "end": 33.96
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 33.96,
+   "end": 34.1
+  },
+  {
+   "w": "app",
+   "line": 12,
+   "start": 34.1,
+   "end": 34.24
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 34.24,
+   "end": 34.32
+  },
+  {
+   "w": "el",
+   "line": 12,
+   "start": 34.32,
+   "end": 34.44
+  },
+  {
+   "w": "reloj",
+   "line": 12,
+   "start": 34.44,
+   "end": 34.84
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 34.84,
+   "end": 35.02
+  },
+  {
+   "w": "le",
+   "line": 12,
+   "start": 35.02,
+   "end": 35.1
+  },
+  {
+   "w": "hablas.",
+   "line": 12,
+   "start": 35.1,
+   "end": 35.4
+  },
+  {
+   "w": "Solo",
+   "line": 13,
+   "start": 35.6,
+   "end": 35.76
+  },
+  {
+   "w": "necesitas",
+   "line": 13,
+   "start": 35.76,
+   "end": 36.28
+  },
+  {
+   "w": "watchOS",
+   "line": 13,
+   "start": 36.28,
+   "end": 36.84
+  },
+  {
+   "w": "26,",
+   "line": 13,
+   "start": 36.84,
+   "end": 37.46
+  },
+  {
+   "w": "¿lo",
+   "line": 13,
+   "start": 37.8,
+   "end": 37.94
+  },
+  {
+   "w": "usarías",
+   "line": 13,
+   "start": 37.94,
+   "end": 38.44
+  },
+  {
+   "w": "o",
+   "line": 13,
+   "start": 38.44,
+   "end": 38.54
+  },
+  {
+   "w": "te",
+   "line": 13,
+   "start": 38.54,
+   "end": 38.64
+  },
+  {
+   "w": "parece",
+   "line": 13,
+   "start": 38.64,
+   "end": 38.82
+  },
+  {
+   "w": "una",
+   "line": 13,
+   "start": 38.82,
+   "end": 38.98
+  },
+  {
+   "w": "tontería?",
+   "line": 13,
+   "start": 38.98,
+   "end": 39.46
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 39.64,
+   "end": 39.98
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 14,
+   "start": 39.98,
+   "end": 40.6
+  },
+  {
+   "w": "para",
+   "line": 14,
+   "start": 40.6,
+   "end": 40.78
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 40.78,
+   "end": 40.9
+  },
+  {
+   "w": "perderte",
+   "line": 14,
+   "start": 40.9,
+   "end": 41.34
+  },
+  {
+   "w": "más",
+   "line": 14,
+   "start": 41.34,
+   "end": 41.7
+  },
+  {
+   "w": "noticias",
+   "line": 14,
+   "start": 41.7,
+   "end": 42.12
+  },
+  {
+   "w": "así.",
+   "line": 14,
+   "start": 42.12,
+   "end": 42.36
+  }
+ ]
+}

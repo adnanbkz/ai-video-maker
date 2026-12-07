@@ -1,0 +1,1061 @@
+{
+ "duration": 51.65771,
+ "words": [
+  {
+   "w": "Todo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 0.18,
+   "end": 0.32
+  },
+  {
+   "w": "mundo",
+   "line": 0,
+   "start": 0.32,
+   "end": 0.5
+  },
+  {
+   "w": "quiere",
+   "line": 0,
+   "start": 0.5,
+   "end": 0.7
+  },
+  {
+   "w": "ser",
+   "line": 0,
+   "start": 0.7,
+   "end": 0.96
+  },
+  {
+   "w": "ingeniero",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.38
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.38,
+   "end": 1.58
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 1.58,
+   "end": 1.84
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.06
+  },
+  {
+   "w": "casi",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.22
+  },
+  {
+   "w": "todos",
+   "line": 0,
+   "start": 2.22,
+   "end": 2.44
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 2.44,
+   "end": 2.64
+  },
+  {
+   "w": "saltan",
+   "line": 0,
+   "start": 2.64,
+   "end": 2.9
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 2.9,
+   "end": 3.06
+  },
+  {
+   "w": "mismo",
+   "line": 0,
+   "start": 3.06,
+   "end": 3.26
+  },
+  {
+   "w": "piso.",
+   "line": 0,
+   "start": 3.26,
+   "end": 3.56
+  },
+  {
+   "w": "Van",
+   "line": 1,
+   "start": 3.8,
+   "end": 3.88
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.88,
+   "end": 4.0
+  },
+  {
+   "w": "herramienta",
+   "line": 1,
+   "start": 4.0,
+   "end": 4.54
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 4.54,
+   "end": 4.64
+  },
+  {
+   "w": "herramienta,",
+   "line": 1,
+   "start": 4.64,
+   "end": 5.2
+  },
+  {
+   "w": "sin",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "w": "saber",
+   "line": 1,
+   "start": 5.44,
+   "end": 5.72
+  },
+  {
+   "w": "qué",
+   "line": 1,
+   "start": 5.72,
+   "end": 5.94
+  },
+  {
+   "w": "aprender.",
+   "line": 1,
+   "start": 5.94,
+   "end": 6.28
+  },
+  {
+   "w": "Así",
+   "line": 2,
+   "start": 6.54,
+   "end": 6.68
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 6.68,
+   "end": 6.82
+  },
+  {
+   "w": "vamos",
+   "line": 2,
+   "start": 6.82,
+   "end": 6.98
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 6.98,
+   "end": 7.14
+  },
+  {
+   "w": "construir",
+   "line": 2,
+   "start": 7.14,
+   "end": 7.44
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 7.44,
+   "end": 7.64
+  },
+  {
+   "w": "torre,",
+   "line": 2,
+   "start": 7.64,
+   "end": 7.9
+  },
+  {
+   "w": "piso",
+   "line": 2,
+   "start": 8.02,
+   "end": 8.28
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 8.28,
+   "end": 8.4
+  },
+  {
+   "w": "piso.",
+   "line": 2,
+   "start": 8.4,
+   "end": 8.62
+  },
+  {
+   "w": "Primero,",
+   "line": 3,
+   "start": 8.78,
+   "end": 9.06
+  },
+  {
+   "w": "Python.",
+   "line": 3,
+   "start": 9.18,
+   "end": 9.42
+  },
+  {
+   "w": "Tienes",
+   "line": 4,
+   "start": 9.74,
+   "end": 9.94
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 9.94,
+   "end": 10.04
+  },
+  {
+   "w": "programar",
+   "line": 4,
+   "start": 10.04,
+   "end": 10.46
+  },
+  {
+   "w": "sin",
+   "line": 4,
+   "start": 10.46,
+   "end": 10.58
+  },
+  {
+   "w": "pedirle",
+   "line": 4,
+   "start": 10.58,
+   "end": 10.98
+  },
+  {
+   "w": "cada",
+   "line": 4,
+   "start": 10.98,
+   "end": 11.16
+  },
+  {
+   "w": "línea",
+   "line": 4,
+   "start": 11.16,
+   "end": 11.4
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 11.4,
+   "end": 11.64
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 11.64,
+   "end": 11.72
+  },
+  {
+   "w": "IA.",
+   "line": 4,
+   "start": 11.72,
+   "end": 11.98
+  },
+  {
+   "w": "Segundo,",
+   "line": 5,
+   "start": 12.08,
+   "end": 12.46
+  },
+  {
+   "w": "ingeniería",
+   "line": 5,
+   "start": 12.76,
+   "end": 13.2
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 13.2,
+   "end": 13.3
+  },
+  {
+   "w": "software.",
+   "line": 5,
+   "start": 13.3,
+   "end": 13.6
+  },
+  {
+   "w": "Git,",
+   "line": 6,
+   "start": 13.88,
+   "end": 14.04
+  },
+  {
+   "w": "bases",
+   "line": 6,
+   "start": 14.26,
+   "end": 14.44
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 14.44,
+   "end": 14.62
+  },
+  {
+   "w": "datos",
+   "line": 6,
+   "start": 14.62,
+   "end": 14.82
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 14.82,
+   "end": 15.22
+  },
+  {
+   "w": "APIs,",
+   "line": 6,
+   "start": 15.22,
+   "end": 15.56
+  },
+  {
+   "w": "porque",
+   "line": 6,
+   "start": 15.9,
+   "end": 16.08
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 16.08,
+   "end": 16.28
+  },
+  {
+   "w": "IA",
+   "line": 6,
+   "start": 16.28,
+   "end": 16.5
+  },
+  {
+   "w": "sigue",
+   "line": 6,
+   "start": 16.5,
+   "end": 16.7
+  },
+  {
+   "w": "siendo",
+   "line": 6,
+   "start": 16.7,
+   "end": 16.98
+  },
+  {
+   "w": "software.",
+   "line": 6,
+   "start": 16.98,
+   "end": 17.36
+  },
+  {
+   "w": "Pero",
+   "line": 7,
+   "start": 17.5,
+   "end": 17.64
+  },
+  {
+   "w": "ojo,",
+   "line": 7,
+   "start": 17.64,
+   "end": 17.92
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 18.08,
+   "end": 18.2
+  },
+  {
+   "w": "piso",
+   "line": 7,
+   "start": 18.2,
+   "end": 18.44
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 18.44,
+   "end": 18.56
+  },
+  {
+   "w": "todos",
+   "line": 7,
+   "start": 18.56,
+   "end": 18.72
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 18.72,
+   "end": 18.9
+  },
+  {
+   "w": "saltan",
+   "line": 7,
+   "start": 18.9,
+   "end": 19.26
+  },
+  {
+   "w": "aún",
+   "line": 7,
+   "start": 19.26,
+   "end": 19.58
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 19.58,
+   "end": 19.8
+  },
+  {
+   "w": "ha",
+   "line": 7,
+   "start": 19.8,
+   "end": 19.9
+  },
+  {
+   "w": "salido.",
+   "line": 7,
+   "start": 19.9,
+   "end": 20.22
+  },
+  {
+   "w": "Tercero,",
+   "line": 8,
+   "start": 20.36,
+   "end": 20.74
+  },
+  {
+   "w": "Machine",
+   "line": 8,
+   "start": 20.84,
+   "end": 21.02
+  },
+  {
+   "w": "Learning.",
+   "line": 8,
+   "start": 21.02,
+   "end": 21.4
+  },
+  {
+   "w": "Datos,",
+   "line": 9,
+   "start": 21.72,
+   "end": 22.1
+  },
+  {
+   "w": "entrenar",
+   "line": 9,
+   "start": 22.32,
+   "end": 22.7
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 22.7,
+   "end": 22.8
+  },
+  {
+   "w": "predecir",
+   "line": 9,
+   "start": 22.8,
+   "end": 23.18
+  },
+  {
+   "w": "con",
+   "line": 9,
+   "start": 23.18,
+   "end": 23.46
+  },
+  {
+   "w": "NumPy,",
+   "line": 9,
+   "start": 23.46,
+   "end": 23.92
+  },
+  {
+   "w": "Pandas",
+   "line": 9,
+   "start": 24.08,
+   "end": 24.5
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 24.5,
+   "end": 24.7
+  },
+  {
+   "w": "scikit",
+   "line": 9,
+   "start": 24.7,
+   "end": 25.1
+  },
+  {
+   "w": "Learn.",
+   "line": 9,
+   "start": 25.1,
+   "end": 25.34
+  },
+  {
+   "w": "Cuarto,",
+   "line": 10,
+   "start": 25.58,
+   "end": 25.8
+  },
+  {
+   "w": "Deep",
+   "line": 10,
+   "start": 26.16,
+   "end": 26.28
+  },
+  {
+   "w": "Learning.",
+   "line": 10,
+   "start": 26.28,
+   "end": 26.6
+  },
+  {
+   "w": "Redes",
+   "line": 11,
+   "start": 26.98,
+   "end": 27.18
+  },
+  {
+   "w": "neuronales",
+   "line": 11,
+   "start": 27.18,
+   "end": 27.62
+  },
+  {
+   "w": "con",
+   "line": 11,
+   "start": 27.62,
+   "end": 27.88
+  },
+  {
+   "w": "PyTorch.",
+   "line": 11,
+   "start": 27.88,
+   "end": 28.46
+  },
+  {
+   "w": "Quinto,",
+   "line": 12,
+   "start": 28.46,
+   "end": 28.88
+  },
+  {
+   "w": "modelos",
+   "line": 12,
+   "start": 29.06,
+   "end": 29.42
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 29.42,
+   "end": 29.46
+  },
+  {
+   "w": "lenguaje.",
+   "line": 12,
+   "start": 29.46,
+   "end": 29.88
+  },
+  {
+   "w": "Tokens,",
+   "line": 13,
+   "start": 30.04,
+   "end": 30.44
+  },
+  {
+   "w": "embeddings",
+   "line": 13,
+   "start": 30.66,
+   "end": 31.18
+  },
+  {
+   "w": "y",
+   "line": 13,
+   "start": 31.18,
+   "end": 31.44
+  },
+  {
+   "w": "llamadas",
+   "line": 13,
+   "start": 31.44,
+   "end": 31.8
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 31.8,
+   "end": 31.92
+  },
+  {
+   "w": "herramientas.",
+   "line": 13,
+   "start": 31.92,
+   "end": 32.6
+  },
+  {
+   "w": "Luego,",
+   "line": 14,
+   "start": 32.68,
+   "end": 32.92
+  },
+  {
+   "w": "RAG",
+   "line": 14,
+   "start": 33.1,
+   "end": 33.34
+  },
+  {
+   "w": "para",
+   "line": 14,
+   "start": 33.34,
+   "end": 33.58
+  },
+  {
+   "w": "que",
+   "line": 14,
+   "start": 33.58,
+   "end": 33.72
+  },
+  {
+   "w": "lea",
+   "line": 14,
+   "start": 33.72,
+   "end": 33.92
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 33.92,
+   "end": 33.94
+  },
+  {
+   "w": "tus",
+   "line": 14,
+   "start": 33.94,
+   "end": 34.02
+  },
+  {
+   "w": "documentos",
+   "line": 14,
+   "start": 34.02,
+   "end": 34.66
+  },
+  {
+   "w": "y",
+   "line": 14,
+   "start": 34.66,
+   "end": 34.84
+  },
+  {
+   "w": "agentes",
+   "line": 14,
+   "start": 34.84,
+   "end": 35.3
+  },
+  {
+   "w": "que",
+   "line": 14,
+   "start": 35.3,
+   "end": 35.56
+  },
+  {
+   "w": "deciden",
+   "line": 14,
+   "start": 35.56,
+   "end": 35.9
+  },
+  {
+   "w": "solos",
+   "line": 14,
+   "start": 35.9,
+   "end": 36.26
+  },
+  {
+   "w": "qué",
+   "line": 14,
+   "start": 36.26,
+   "end": 36.4
+  },
+  {
+   "w": "hacer.",
+   "line": 14,
+   "start": 36.4,
+   "end": 36.66
+  },
+  {
+   "w": "Y",
+   "line": 15,
+   "start": 36.78,
+   "end": 36.84
+  },
+  {
+   "w": "aquí",
+   "line": 15,
+   "start": 36.84,
+   "end": 37.02
+  },
+  {
+   "w": "es",
+   "line": 15,
+   "start": 37.02,
+   "end": 37.24
+  },
+  {
+   "w": "donde",
+   "line": 15,
+   "start": 37.24,
+   "end": 37.36
+  },
+  {
+   "w": "casi",
+   "line": 15,
+   "start": 37.36,
+   "end": 37.62
+  },
+  {
+   "w": "todos",
+   "line": 15,
+   "start": 37.62,
+   "end": 37.84
+  },
+  {
+   "w": "se",
+   "line": 15,
+   "start": 37.84,
+   "end": 38.04
+  },
+  {
+   "w": "paran.",
+   "line": 15,
+   "start": 38.04,
+   "end": 38.24
+  },
+  {
+   "w": "¿Qué",
+   "line": 16,
+   "start": 38.42,
+   "end": 38.48
+  },
+  {
+   "w": "falta?",
+   "line": 16,
+   "start": 38.48,
+   "end": 38.66
+  },
+  {
+   "w": "Evaluar",
+   "line": 17,
+   "start": 38.96,
+   "end": 39.36
+  },
+  {
+   "w": "y",
+   "line": 17,
+   "start": 39.36,
+   "end": 39.56
+  },
+  {
+   "w": "llevarlo",
+   "line": 17,
+   "start": 39.56,
+   "end": 39.88
+  },
+  {
+   "w": "a",
+   "line": 17,
+   "start": 39.88,
+   "end": 39.96
+  },
+  {
+   "w": "producción.",
+   "line": 17,
+   "start": 39.96,
+   "end": 40.24
+  },
+  {
+   "w": "Medir",
+   "line": 18,
+   "start": 40.5,
+   "end": 40.82
+  },
+  {
+   "w": "si",
+   "line": 18,
+   "start": 40.82,
+   "end": 40.94
+  },
+  {
+   "w": "responde",
+   "line": 18,
+   "start": 40.94,
+   "end": 41.36
+  },
+  {
+   "w": "bien,",
+   "line": 18,
+   "start": 41.36,
+   "end": 41.48
+  },
+  {
+   "w": "Docker,",
+   "line": 18,
+   "start": 41.76,
+   "end": 42.12
+  },
+  {
+   "w": "la",
+   "line": 18,
+   "start": 42.4,
+   "end": 42.5
+  },
+  {
+   "w": "nube,",
+   "line": 18,
+   "start": 42.5,
+   "end": 42.76
+  },
+  {
+   "w": "logs",
+   "line": 18,
+   "start": 43.06,
+   "end": 43.28
+  },
+  {
+   "w": "y",
+   "line": 18,
+   "start": 43.28,
+   "end": 43.58
+  },
+  {
+   "w": "costes.",
+   "line": 18,
+   "start": 43.58,
+   "end": 44.04
+  },
+  {
+   "w": "Porque",
+   "line": 19,
+   "start": 44.18,
+   "end": 44.34
+  },
+  {
+   "w": "una",
+   "line": 19,
+   "start": 44.34,
+   "end": 44.54
+  },
+  {
+   "w": "demo",
+   "line": 19,
+   "start": 44.54,
+   "end": 44.72
+  },
+  {
+   "w": "que",
+   "line": 19,
+   "start": 44.72,
+   "end": 44.86
+  },
+  {
+   "w": "funciona",
+   "line": 19,
+   "start": 44.86,
+   "end": 45.2
+  },
+  {
+   "w": "no",
+   "line": 19,
+   "start": 45.2,
+   "end": 45.48
+  },
+  {
+   "w": "es",
+   "line": 19,
+   "start": 45.48,
+   "end": 45.6
+  },
+  {
+   "w": "un",
+   "line": 19,
+   "start": 45.6,
+   "end": 45.7
+  },
+  {
+   "w": "producto.",
+   "line": 19,
+   "start": 45.7,
+   "end": 46.02
+  },
+  {
+   "w": "No",
+   "line": 20,
+   "start": 46.24,
+   "end": 46.36
+  },
+  {
+   "w": "lo",
+   "line": 20,
+   "start": 46.36,
+   "end": 46.46
+  },
+  {
+   "w": "aprendas",
+   "line": 20,
+   "start": 46.46,
+   "end": 46.82
+  },
+  {
+   "w": "todo",
+   "line": 20,
+   "start": 46.82,
+   "end": 46.94
+  },
+  {
+   "w": "de",
+   "line": 20,
+   "start": 46.94,
+   "end": 47.1
+  },
+  {
+   "w": "golpe.",
+   "line": 20,
+   "start": 47.1,
+   "end": 47.28
+  },
+  {
+   "w": "Haz",
+   "line": 21,
+   "start": 47.48,
+   "end": 47.64
+  },
+  {
+   "w": "un",
+   "line": 21,
+   "start": 47.64,
+   "end": 47.78
+  },
+  {
+   "w": "proyecto",
+   "line": 21,
+   "start": 47.78,
+   "end": 48.1
+  },
+  {
+   "w": "en",
+   "line": 21,
+   "start": 48.1,
+   "end": 48.32
+  },
+  {
+   "w": "cada",
+   "line": 21,
+   "start": 48.32,
+   "end": 48.46
+  },
+  {
+   "w": "piso.",
+   "line": 21,
+   "start": 48.46,
+   "end": 48.78
+  },
+  {
+   "w": "¿En",
+   "line": 22,
+   "start": 48.9,
+   "end": 49.0
+  },
+  {
+   "w": "qué",
+   "line": 22,
+   "start": 49.0,
+   "end": 49.14
+  },
+  {
+   "w": "piso",
+   "line": 22,
+   "start": 49.14,
+   "end": 49.36
+  },
+  {
+   "w": "estás",
+   "line": 22,
+   "start": 49.36,
+   "end": 49.54
+  },
+  {
+   "w": "tú?",
+   "line": 22,
+   "start": 49.54,
+   "end": 49.74
+  },
+  {
+   "w": "Sígueme",
+   "line": 23,
+   "start": 49.86,
+   "end": 50.26
+  },
+  {
+   "w": "noticias",
+   "line": 23,
+   "start": 50.26,
+   "end": 50.68
+  },
+  {
+   "w": "de",
+   "line": 23,
+   "start": 50.68,
+   "end": 50.82
+  },
+  {
+   "w": "punto",
+   "line": 23,
+   "start": 50.82,
+   "end": 51.0
+  },
+  {
+   "w": "IA.",
+   "line": 23,
+   "start": 51.0,
+   "end": 51.42
+  }
+ ]
+}

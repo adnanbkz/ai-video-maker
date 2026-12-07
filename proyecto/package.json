@@ -1,0 +1,28 @@
+{
+  "name": "noticiasde-ia",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@fontsource/bree-serif": "^5.3.0",
+    "@fontsource/caveat": "^5.3.0",
+    "@fontsource/fraunces": "^5.1.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/silkscreen": "^5.3.0",
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.538",
+    "@remotion/media-utils": "^4.0.538",
+    "@remotion/three": "^4.0.538",
+    "@types/react": "^19.3.0",
+    "@types/three": "^0.169.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.538",
+    "three": "^0.169.0",
+    "typescript": "^7.0.2"
+  }
+}

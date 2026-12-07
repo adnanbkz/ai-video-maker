@@ -1,5 +1,19 @@
 # 05 · Estilo visual
 
+## 0. RITMO TRANQUILO (2026-12-07, manda sobre todo lo demás de este archivo)
+
+> "Nada de vídeos súper rápidos: cada elemento en pantalla tiene que quedarse el tiempo suficiente para leerlo."
+> Ritmo calmado por defecto, como el reel del Flipper One ("buen ritmo"). Rápido solo si Adnan lo pide.
+
+- Cada texto, cifra, rótulo, captura o titular se queda **hasta que se puede leer con calma** (orientativo: 1 s + ~0,3 s
+  por palabra visible, y nunca menos de ~2 s para algo con texto). Una captura con frase marcada se queda mientras la
+  voz habla de ella.
+- Una pantalla principal por idea: cambia cuando cambia la idea, no cada 1,5 s. Dentro de la idea, el movimiento es
+  suave (cámara que respira, zoom lento al dato, mascota gesticulando).
+- Nada de ráfagas de pantallas, sellos seguidos ni zooms encadenados. Sacudidas solo en 2–3 golpes del reel.
+- Referencia de ritmo: `proyecto/src/flipper/FlipperReel.tsx` (Flipper One) y `proyecto/src/ramb/RamReel.tsx`.
+- En la revisión de fotogramas se comprueba también: ¿se puede leer todo lo que aparece? Si no, se alarga o se quita.
+
 ## 1. Material REAL primero (2026-11-27)
 
 > Dejar de generar imágenes e ilustraciones propias. Sacar todo lo posible de internet.
@@ -13,19 +27,20 @@
 - Marcas y productos: logo/imagen real en **PNG transparente de calidad** (nunca JPG con fondo blanco, pixelado o con
   marca de agua).
 - Capturas que manda Adnan van **dentro del vídeo**, no solo de referencia.
+- **Pixelar siempre códigos, tokens, contraseñas y correos** que salgan en capturas (2026-12-06).
 - Si una descarga falla, avisar. Nunca cambiar una foto que pidió por un dibujo sin decírselo.
 - Sin licencias ni créditos de imágenes ni en el vídeo ni en la descripción (el origen se apunta en el guion).
 
 ## 2. Estilo "firewall" por defecto (2026-11-07)
 
-- Varias pantallas (ventanas, mapas, tarjetas, paneles) que se abren, cierran y sustituyen cada 2–3 s, cada una con su
-  entrada (muelle, zoom, barrido) y su SFX.
+- Varias pantallas (ventanas, mapas, tarjetas, paneles) que se abren, cierran y sustituyen **al ritmo de las ideas**
+  (ver sección 0), cada una con su entrada (muelle, zoom, barrido) y su SFX.
 - Fondos que cambian por bloque (color, textura, escenario), con profundidad, grano y capas desenfocadas.
 - Todo se mueve: cámara que respira, sacudidas en los golpes, mascota que cambia de lado en cada bloque.
 - Cada reel con su propio "mundo" visual que encaje con el tema (firewall = Windows 95, Rust = fundición…), sin
   repetir el del anterior.
-- Ritmo: cambio visual cada 1,5–2 s, el primer cambio antes del segundo 1,5, nada quieto más de 2 s. Algo se mueve
-  cada ~0,8 s.
+- ~~Ritmo: cambio visual cada 1,5–2 s, nada quieto más de 2 s~~ → **sustituido el 2026-12-07 por el ritmo tranquilo**
+  (sección 0). Lo que sigue valiendo: nada totalmente congelado (algo respira siempre) y el fotograma 0 ya es el gancho.
 
 ## 3. Ciberseguridad = estilo GOTHAM HACKER (instrucción del proyecto)
 
@@ -46,7 +61,7 @@ Desde el fotograma 0 se ve algo del gancho (imagen, pantalla, dato, escena). La 
   grande solo cuando el dato lo pide.
 - **Sin emojis** ni iconos decorativos.
 - Pop-ups sobrios con aspecto nativo (notificaciones y ventanas reales).
-- Sellos (GRATIS, LO BESTIA…) solo en 3–4 palabras golpe.
+- Sellos (GRATIS, NUEVO…) solo en 2–3 palabras golpe, nunca seguidos.
 
 ## 6. Nada se solapa
 

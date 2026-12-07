@@ -1,0 +1,1013 @@
+{
+ "duration": 53.069728,
+ "words": [
+  {
+   "w": "Hay",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "programadores",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.7
+  },
+  {
+   "w": "compitiendo",
+   "line": 0,
+   "start": 0.7,
+   "end": 1.24
+  },
+  {
+   "w": "por",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "w": "ver",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.6
+  },
+  {
+   "w": "quién",
+   "line": 0,
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "w": "quema",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.1
+  },
+  {
+   "w": "más",
+   "line": 0,
+   "start": 2.1,
+   "end": 2.32
+  },
+  {
+   "w": "inteligencia",
+   "line": 0,
+   "start": 2.32,
+   "end": 2.88
+  },
+  {
+   "w": "artificial,",
+   "line": 0,
+   "start": 2.88,
+   "end": 3.38
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.7,
+   "end": 3.78
+  },
+  {
+   "w": "no,",
+   "line": 0,
+   "start": 3.78,
+   "end": 3.92
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 4.18,
+   "end": 4.28
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 4.28,
+   "end": 4.42
+  },
+  {
+   "w": "broma.",
+   "line": 0,
+   "start": 4.42,
+   "end": 4.64
+  },
+  {
+   "w": "Se",
+   "line": 1,
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "w": "llama",
+   "line": 1,
+   "start": 5.04,
+   "end": 5.26
+  },
+  {
+   "w": "tokenmaxing,",
+   "line": 1,
+   "start": 5.26,
+   "end": 6.28
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 6.5,
+   "end": 6.62
+  },
+  {
+   "w": "token",
+   "line": 1,
+   "start": 6.62,
+   "end": 6.88
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 6.88,
+   "end": 7.22
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 7.22,
+   "end": 7.42
+  },
+  {
+   "w": "trocito",
+   "line": 1,
+   "start": 7.42,
+   "end": 7.74
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 7.74,
+   "end": 7.88
+  },
+  {
+   "w": "palabra.",
+   "line": 1,
+   "start": 7.88,
+   "end": 8.16
+  },
+  {
+   "w": "Cada",
+   "line": 2,
+   "start": 8.48,
+   "end": 8.6
+  },
+  {
+   "w": "vez",
+   "line": 2,
+   "start": 8.6,
+   "end": 8.78
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 8.78,
+   "end": 8.9
+  },
+  {
+   "w": "le",
+   "line": 2,
+   "start": 8.9,
+   "end": 8.98
+  },
+  {
+   "w": "hablas",
+   "line": 2,
+   "start": 8.98,
+   "end": 9.2
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 9.2,
+   "end": 9.34
+  },
+  {
+   "w": "ChatGPT,",
+   "line": 2,
+   "start": 9.34,
+   "end": 10.04
+  },
+  {
+   "w": "gastas",
+   "line": 2,
+   "start": 10.26,
+   "end": 10.72
+  },
+  {
+   "w": "tokens.",
+   "line": 2,
+   "start": 10.72,
+   "end": 11.02
+  },
+  {
+   "w": "Y",
+   "line": 3,
+   "start": 11.4,
+   "end": 11.5
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 11.5,
+   "end": 11.62
+  },
+  {
+   "w": "agente",
+   "line": 3,
+   "start": 11.62,
+   "end": 11.84
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 11.84,
+   "end": 12.0
+  },
+  {
+   "w": "código",
+   "line": 3,
+   "start": 12.0,
+   "end": 12.26
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 12.26,
+   "end": 12.54
+  },
+  {
+   "w": "lee,",
+   "line": 3,
+   "start": 12.54,
+   "end": 12.74
+  },
+  {
+   "w": "escribe",
+   "line": 3,
+   "start": 12.98,
+   "end": 13.26
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 13.26,
+   "end": 13.52
+  },
+  {
+   "w": "prueba",
+   "line": 3,
+   "start": 13.52,
+   "end": 13.76
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 13.76,
+   "end": 13.94
+  },
+  {
+   "w": "bucle,",
+   "line": 3,
+   "start": 13.94,
+   "end": 14.2
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 14.52,
+   "end": 14.72
+  },
+  {
+   "w": "come",
+   "line": 3,
+   "start": 14.72,
+   "end": 14.94
+  },
+  {
+   "w": "millones.",
+   "line": 3,
+   "start": 14.94,
+   "end": 15.28
+  },
+  {
+   "w": "Pero,",
+   "line": 4,
+   "start": 15.64,
+   "end": 15.86
+  },
+  {
+   "w": "¿más",
+   "line": 4,
+   "start": 16.26,
+   "end": 16.38
+  },
+  {
+   "w": "tokens",
+   "line": 4,
+   "start": 16.38,
+   "end": 16.66
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 16.66,
+   "end": 16.9
+  },
+  {
+   "w": "más",
+   "line": 4,
+   "start": 16.9,
+   "end": 17.06
+  },
+  {
+   "w": "trabajo?",
+   "line": 4,
+   "start": 17.06,
+   "end": 17.4
+  },
+  {
+   "w": "Ojo,",
+   "line": 5,
+   "start": 17.72,
+   "end": 17.98
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 18.42,
+   "end": 18.56
+  },
+  {
+   "w": "Meta",
+   "line": 5,
+   "start": 18.56,
+   "end": 18.88
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 18.88,
+   "end": 19.06
+  },
+  {
+   "w": "empleado",
+   "line": 5,
+   "start": 19.06,
+   "end": 19.42
+  },
+  {
+   "w": "montó",
+   "line": 5,
+   "start": 19.42,
+   "end": 19.82
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 19.82,
+   "end": 20.08
+  },
+  {
+   "w": "ranking",
+   "line": 5,
+   "start": 20.08,
+   "end": 20.42
+  },
+  {
+   "w": "interno,",
+   "line": 5,
+   "start": 20.42,
+   "end": 21.0
+  },
+  {
+   "w": "más",
+   "line": 5,
+   "start": 21.22,
+   "end": 21.46
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 21.46,
+   "end": 21.6
+  },
+  {
+   "w": "85.000",
+   "line": 5,
+   "start": 21.6,
+   "end": 22.36
+  },
+  {
+   "w": "personas.",
+   "line": 5,
+   "start": 22.36,
+   "end": 22.76
+  },
+  {
+   "w": "60",
+   "line": 6,
+   "start": 23.08,
+   "end": 23.34
+  },
+  {
+   "w": "billones",
+   "line": 6,
+   "start": 23.34,
+   "end": 23.7
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 23.7,
+   "end": 23.88
+  },
+  {
+   "w": "tokens",
+   "line": 6,
+   "start": 23.88,
+   "end": 24.14
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 24.14,
+   "end": 24.44
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 24.44,
+   "end": 24.56
+  },
+  {
+   "w": "mes.",
+   "line": 6,
+   "start": 24.56,
+   "end": 24.82
+  },
+  {
+   "w": "A",
+   "line": 7,
+   "start": 25.06,
+   "end": 25.16
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 25.16,
+   "end": 25.26
+  },
+  {
+   "w": "primeros",
+   "line": 7,
+   "start": 25.26,
+   "end": 25.66
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 25.66,
+   "end": 25.8
+  },
+  {
+   "w": "llamaban",
+   "line": 7,
+   "start": 25.8,
+   "end": 26.24
+  },
+  {
+   "w": "leyendas",
+   "line": 7,
+   "start": 26.24,
+   "end": 26.78
+  },
+  {
+   "w": "del",
+   "line": 7,
+   "start": 26.78,
+   "end": 27.0
+  },
+  {
+   "w": "token.",
+   "line": 7,
+   "start": 27.0,
+   "end": 27.26
+  },
+  {
+   "w": "Vale.",
+   "line": 8,
+   "start": 27.26,
+   "end": 27.8
+  },
+  {
+   "w": "Y",
+   "line": 9,
+   "start": 28.12,
+   "end": 28.26
+  },
+  {
+   "w": "entonces,",
+   "line": 9,
+   "start": 28.26,
+   "end": 28.52
+  },
+  {
+   "w": "¿quién",
+   "line": 9,
+   "start": 28.72,
+   "end": 28.82
+  },
+  {
+   "w": "trabaja",
+   "line": 9,
+   "start": 28.82,
+   "end": 29.18
+  },
+  {
+   "w": "más?",
+   "line": 9,
+   "start": 29.18,
+   "end": 29.32
+  },
+  {
+   "w": "Imagina",
+   "line": 10,
+   "start": 29.64,
+   "end": 30.08
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 30.08,
+   "end": 30.26
+  },
+  {
+   "w": "Ana",
+   "line": 10,
+   "start": 30.26,
+   "end": 30.44
+  },
+  {
+   "w": "y",
+   "line": 10,
+   "start": 30.44,
+   "end": 30.58
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 30.58,
+   "end": 30.62
+  },
+  {
+   "w": "Bruno.",
+   "line": 10,
+   "start": 30.62,
+   "end": 30.8
+  },
+  {
+   "w": "Ana",
+   "line": 11,
+   "start": 31.22,
+   "end": 31.36
+  },
+  {
+   "w": "gasta",
+   "line": 11,
+   "start": 31.36,
+   "end": 31.64
+  },
+  {
+   "w": "50",
+   "line": 11,
+   "start": 31.64,
+   "end": 31.96
+  },
+  {
+   "w": "millones",
+   "line": 11,
+   "start": 31.96,
+   "end": 32.38
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 32.38,
+   "end": 32.66
+  },
+  {
+   "w": "tokens.",
+   "line": 11,
+   "start": 32.66,
+   "end": 32.86
+  },
+  {
+   "w": "Bruno,",
+   "line": 12,
+   "start": 33.2,
+   "end": 33.52
+  },
+  {
+   "w": "5",
+   "line": 12,
+   "start": 33.86,
+   "end": 34.1
+  },
+  {
+   "w": "millones.",
+   "line": 12,
+   "start": 34.1,
+   "end": 34.4
+  },
+  {
+   "w": "Y",
+   "line": 13,
+   "start": 34.78,
+   "end": 34.88
+  },
+  {
+   "w": "los",
+   "line": 13,
+   "start": 34.88,
+   "end": 35.04
+  },
+  {
+   "w": "dos",
+   "line": 13,
+   "start": 35.04,
+   "end": 35.18
+  },
+  {
+   "w": "entregan",
+   "line": 13,
+   "start": 35.18,
+   "end": 35.62
+  },
+  {
+   "w": "exactamente",
+   "line": 13,
+   "start": 35.62,
+   "end": 35.94
+  },
+  {
+   "w": "lo",
+   "line": 13,
+   "start": 35.94,
+   "end": 36.34
+  },
+  {
+   "w": "mismo.",
+   "line": 13,
+   "start": 36.34,
+   "end": 36.58
+  },
+  {
+   "w": "Pues,",
+   "line": 14,
+   "start": 36.96,
+   "end": 37.12
+  },
+  {
+   "w": "gana",
+   "line": 14,
+   "start": 37.46,
+   "end": 37.62
+  },
+  {
+   "w": "Bruno.",
+   "line": 14,
+   "start": 37.62,
+   "end": 37.86
+  },
+  {
+   "w": "Los",
+   "line": 15,
+   "start": 38.36,
+   "end": 38.44
+  },
+  {
+   "w": "tokens",
+   "line": 15,
+   "start": 38.44,
+   "end": 38.68
+  },
+  {
+   "w": "miden",
+   "line": 15,
+   "start": 38.68,
+   "end": 39.12
+  },
+  {
+   "w": "cuánta",
+   "line": 15,
+   "start": 39.12,
+   "end": 39.54
+  },
+  {
+   "w": "IA",
+   "line": 15,
+   "start": 39.54,
+   "end": 39.68
+  },
+  {
+   "w": "usas,",
+   "line": 15,
+   "start": 39.68,
+   "end": 40.08
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 40.38,
+   "end": 40.46
+  },
+  {
+   "w": "cuánto",
+   "line": 15,
+   "start": 40.46,
+   "end": 40.84
+  },
+  {
+   "w": "trabajo",
+   "line": 15,
+   "start": 40.84,
+   "end": 41.1
+  },
+  {
+   "w": "sacas.",
+   "line": 15,
+   "start": 41.1,
+   "end": 41.54
+  },
+  {
+   "w": "Es",
+   "line": 16,
+   "start": 41.76,
+   "end": 41.88
+  },
+  {
+   "w": "como",
+   "line": 16,
+   "start": 41.88,
+   "end": 42.04
+  },
+  {
+   "w": "medir",
+   "line": 16,
+   "start": 42.04,
+   "end": 42.32
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 42.32,
+   "end": 42.38
+  },
+  {
+   "w": "un",
+   "line": 16,
+   "start": 42.38,
+   "end": 42.5
+  },
+  {
+   "w": "cocinero",
+   "line": 16,
+   "start": 42.5,
+   "end": 42.92
+  },
+  {
+   "w": "por",
+   "line": 16,
+   "start": 42.92,
+   "end": 43.1
+  },
+  {
+   "w": "el",
+   "line": 16,
+   "start": 43.1,
+   "end": 43.2
+  },
+  {
+   "w": "gas",
+   "line": 16,
+   "start": 43.2,
+   "end": 43.34
+  },
+  {
+   "w": "que",
+   "line": 16,
+   "start": 43.34,
+   "end": 43.48
+  },
+  {
+   "w": "gasta.",
+   "line": 16,
+   "start": 43.48,
+   "end": 43.8
+  },
+  {
+   "w": "Dejar",
+   "line": 17,
+   "start": 44.06,
+   "end": 44.3
+  },
+  {
+   "w": "los",
+   "line": 17,
+   "start": 44.3,
+   "end": 44.44
+  },
+  {
+   "w": "fuegos",
+   "line": 17,
+   "start": 44.44,
+   "end": 44.72
+  },
+  {
+   "w": "encendidos",
+   "line": 17,
+   "start": 44.72,
+   "end": 45.2
+  },
+  {
+   "w": "toda",
+   "line": 17,
+   "start": 45.2,
+   "end": 45.44
+  },
+  {
+   "w": "la",
+   "line": 17,
+   "start": 45.44,
+   "end": 45.6
+  },
+  {
+   "w": "noche",
+   "line": 17,
+   "start": 45.6,
+   "end": 45.84
+  },
+  {
+   "w": "no",
+   "line": 17,
+   "start": 45.84,
+   "end": 46.2
+  },
+  {
+   "w": "te",
+   "line": 17,
+   "start": 46.2,
+   "end": 46.34
+  },
+  {
+   "w": "hace",
+   "line": 17,
+   "start": 46.34,
+   "end": 46.46
+  },
+  {
+   "w": "chef.",
+   "line": 17,
+   "start": 46.46,
+   "end": 46.76
+  },
+  {
+   "w": "Por",
+   "line": 18,
+   "start": 47.0,
+   "end": 47.1
+  },
+  {
+   "w": "cierto,",
+   "line": 18,
+   "start": 47.1,
+   "end": 47.36
+  },
+  {
+   "w": "Meta",
+   "line": 18,
+   "start": 47.64,
+   "end": 47.9
+  },
+  {
+   "w": "quitó",
+   "line": 18,
+   "start": 47.9,
+   "end": 48.12
+  },
+  {
+   "w": "el",
+   "line": 18,
+   "start": 48.12,
+   "end": 48.22
+  },
+  {
+   "w": "ranking",
+   "line": 18,
+   "start": 48.22,
+   "end": 48.5
+  },
+  {
+   "w": "a",
+   "line": 18,
+   "start": 48.5,
+   "end": 48.64
+  },
+  {
+   "w": "los",
+   "line": 18,
+   "start": 48.64,
+   "end": 48.76
+  },
+  {
+   "w": "pocos",
+   "line": 18,
+   "start": 48.76,
+   "end": 49.06
+  },
+  {
+   "w": "días.",
+   "line": 18,
+   "start": 49.06,
+   "end": 49.28
+  },
+  {
+   "w": "¿A",
+   "line": 19,
+   "start": 49.6,
+   "end": 49.72
+  },
+  {
+   "w": "ti",
+   "line": 19,
+   "start": 49.72,
+   "end": 49.8
+  },
+  {
+   "w": "te",
+   "line": 19,
+   "start": 49.8,
+   "end": 49.9
+  },
+  {
+   "w": "medirían",
+   "line": 19,
+   "start": 49.9,
+   "end": 50.28
+  },
+  {
+   "w": "por",
+   "line": 19,
+   "start": 50.28,
+   "end": 50.44
+  },
+  {
+   "w": "tokens?",
+   "line": 19,
+   "start": 50.44,
+   "end": 50.7
+  },
+  {
+   "w": "Sígueme",
+   "line": 20,
+   "start": 51.1,
+   "end": 51.46
+  },
+  {
+   "w": "en",
+   "line": 20,
+   "start": 51.46,
+   "end": 51.56
+  },
+  {
+   "w": "noticias",
+   "line": 20,
+   "start": 51.56,
+   "end": 51.96
+  },
+  {
+   "w": "de",
+   "line": 20,
+   "start": 51.96,
+   "end": 52.14
+  },
+  {
+   "w": "punto",
+   "line": 20,
+   "start": 52.14,
+   "end": 52.36
+  },
+  {
+   "w": "IA.",
+   "line": 20,
+   "start": 52.36,
+   "end": 52.78
+  }
+ ]
+}

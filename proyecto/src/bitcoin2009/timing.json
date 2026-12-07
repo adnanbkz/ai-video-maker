@@ -1,0 +1,1241 @@
+{
+ "duration": 65.062358,
+ "words": [
+  {
+   "w": "What",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "if",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.28
+  },
+  {
+   "w": "you'd",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.44
+  },
+  {
+   "w": "bought",
+   "line": 0,
+   "start": 0.44,
+   "end": 0.58
+  },
+  {
+   "w": "Bitcoin",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.92
+  },
+  {
+   "w": "back",
+   "line": 0,
+   "start": 0.92,
+   "end": 1.22
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 1.22,
+   "end": 1.36
+  },
+  {
+   "w": "2009?",
+   "line": 0,
+   "start": 1.36,
+   "end": 2.14
+  },
+  {
+   "w": "Let's",
+   "line": 1,
+   "start": 2.36,
+   "end": 2.54
+  },
+  {
+   "w": "live",
+   "line": 1,
+   "start": 2.54,
+   "end": 2.72
+  },
+  {
+   "w": "it.",
+   "line": 1,
+   "start": 2.72,
+   "end": 2.86
+  },
+  {
+   "w": "October",
+   "line": 2,
+   "start": 3.16,
+   "end": 3.46
+  },
+  {
+   "w": "31st,",
+   "line": 2,
+   "start": 3.46,
+   "end": 4.32
+  },
+  {
+   "w": "2009.",
+   "line": 2,
+   "start": 4.32,
+   "end": 5.0
+  },
+  {
+   "w": "You",
+   "line": 3,
+   "start": 5.6,
+   "end": 5.62
+  },
+  {
+   "w": "wake",
+   "line": 3,
+   "start": 5.62,
+   "end": 5.78
+  },
+  {
+   "w": "up",
+   "line": 3,
+   "start": 5.78,
+   "end": 5.98
+  },
+  {
+   "w": "to",
+   "line": 3,
+   "start": 5.98,
+   "end": 6.14
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 6.14,
+   "end": 6.24
+  },
+  {
+   "w": "sound",
+   "line": 3,
+   "start": 6.24,
+   "end": 6.52
+  },
+  {
+   "w": "of",
+   "line": 3,
+   "start": 6.52,
+   "end": 6.66
+  },
+  {
+   "w": "rain,",
+   "line": 3,
+   "start": 6.66,
+   "end": 6.98
+  },
+  {
+   "w": "8",
+   "line": 3,
+   "start": 7.28,
+   "end": 7.58
+  },
+  {
+   "w": "AM",
+   "line": 3,
+   "start": 7.58,
+   "end": 7.98
+  },
+  {
+   "w": "gray",
+   "line": 3,
+   "start": 7.98,
+   "end": 8.3
+  },
+  {
+   "w": "sky.",
+   "line": 3,
+   "start": 8.3,
+   "end": 8.64
+  },
+  {
+   "w": "You",
+   "line": 4,
+   "start": 9.14,
+   "end": 9.18
+  },
+  {
+   "w": "get",
+   "line": 4,
+   "start": 9.18,
+   "end": 9.36
+  },
+  {
+   "w": "dressed,",
+   "line": 4,
+   "start": 9.36,
+   "end": 9.7
+  },
+  {
+   "w": "grab",
+   "line": 4,
+   "start": 9.86,
+   "end": 10.0
+  },
+  {
+   "w": "your",
+   "line": 4,
+   "start": 10.0,
+   "end": 10.2
+  },
+  {
+   "w": "wallet",
+   "line": 4,
+   "start": 10.2,
+   "end": 10.54
+  },
+  {
+   "w": "and",
+   "line": 4,
+   "start": 10.54,
+   "end": 10.78
+  },
+  {
+   "w": "head",
+   "line": 4,
+   "start": 10.78,
+   "end": 10.98
+  },
+  {
+   "w": "down",
+   "line": 4,
+   "start": 10.98,
+   "end": 11.2
+  },
+  {
+   "w": "for",
+   "line": 4,
+   "start": 11.2,
+   "end": 11.38
+  },
+  {
+   "w": "breakfast.",
+   "line": 4,
+   "start": 11.38,
+   "end": 11.7
+  },
+  {
+   "w": "You",
+   "line": 5,
+   "start": 12.18,
+   "end": 12.26
+  },
+  {
+   "w": "scroll",
+   "line": 5,
+   "start": 12.26,
+   "end": 12.54
+  },
+  {
+   "w": "Facebook",
+   "line": 5,
+   "start": 12.54,
+   "end": 13.0
+  },
+  {
+   "w": "and",
+   "line": 5,
+   "start": 13.0,
+   "end": 13.6
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 13.6,
+   "end": 13.74
+  },
+  {
+   "w": "post",
+   "line": 5,
+   "start": 13.74,
+   "end": 13.9
+  },
+  {
+   "w": "catches",
+   "line": 5,
+   "start": 13.9,
+   "end": 14.24
+  },
+  {
+   "w": "your",
+   "line": 5,
+   "start": 14.24,
+   "end": 14.46
+  },
+  {
+   "w": "eye.",
+   "line": 5,
+   "start": 14.46,
+   "end": 14.66
+  },
+  {
+   "w": "A",
+   "line": 6,
+   "start": 14.96,
+   "end": 15.06
+  },
+  {
+   "w": "strange",
+   "line": 6,
+   "start": 15.06,
+   "end": 15.36
+  },
+  {
+   "w": "new",
+   "line": 6,
+   "start": 15.36,
+   "end": 15.56
+  },
+  {
+   "w": "digital",
+   "line": 6,
+   "start": 15.56,
+   "end": 15.9
+  },
+  {
+   "w": "coin",
+   "line": 6,
+   "start": 15.9,
+   "end": 16.3
+  },
+  {
+   "w": "called",
+   "line": 6,
+   "start": 16.3,
+   "end": 16.54
+  },
+  {
+   "w": "Bitcoin.",
+   "line": 6,
+   "start": 16.54,
+   "end": 16.9
+  },
+  {
+   "w": "You",
+   "line": 7,
+   "start": 17.36,
+   "end": 17.48
+  },
+  {
+   "w": "don't",
+   "line": 7,
+   "start": 17.48,
+   "end": 17.66
+  },
+  {
+   "w": "care,",
+   "line": 7,
+   "start": 17.66,
+   "end": 17.88
+  },
+  {
+   "w": "long",
+   "line": 7,
+   "start": 18.28,
+   "end": 18.48
+  },
+  {
+   "w": "day",
+   "line": 7,
+   "start": 18.48,
+   "end": 18.72
+  },
+  {
+   "w": "ahead.",
+   "line": 7,
+   "start": 18.72,
+   "end": 19.04
+  },
+  {
+   "w": "On",
+   "line": 8,
+   "start": 19.4,
+   "end": 19.52
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 19.52,
+   "end": 19.62
+  },
+  {
+   "w": "way",
+   "line": 8,
+   "start": 19.62,
+   "end": 19.72
+  },
+  {
+   "w": "to",
+   "line": 8,
+   "start": 19.72,
+   "end": 19.84
+  },
+  {
+   "w": "school",
+   "line": 8,
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "w": "your",
+   "line": 8,
+   "start": 20.08,
+   "end": 20.26
+  },
+  {
+   "w": "best",
+   "line": 8,
+   "start": 20.26,
+   "end": 20.48
+  },
+  {
+   "w": "friend",
+   "line": 8,
+   "start": 20.48,
+   "end": 20.74
+  },
+  {
+   "w": "can't",
+   "line": 8,
+   "start": 20.74,
+   "end": 21.04
+  },
+  {
+   "w": "stop",
+   "line": 8,
+   "start": 21.04,
+   "end": 21.18
+  },
+  {
+   "w": "talking",
+   "line": 8,
+   "start": 21.18,
+   "end": 21.54
+  },
+  {
+   "w": "about",
+   "line": 8,
+   "start": 21.54,
+   "end": 21.8
+  },
+  {
+   "w": "it.",
+   "line": 8,
+   "start": 21.8,
+   "end": 21.98
+  },
+  {
+   "w": "One",
+   "line": 9,
+   "start": 22.3,
+   "end": 22.52
+  },
+  {
+   "w": "dollar",
+   "line": 9,
+   "start": 22.52,
+   "end": 22.82
+  },
+  {
+   "w": "gets",
+   "line": 9,
+   "start": 22.82,
+   "end": 23.06
+  },
+  {
+   "w": "you",
+   "line": 9,
+   "start": 23.06,
+   "end": 23.22
+  },
+  {
+   "w": "over",
+   "line": 9,
+   "start": 23.22,
+   "end": 23.4
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 23.4,
+   "end": 23.58
+  },
+  {
+   "w": "thousand",
+   "line": 9,
+   "start": 23.58,
+   "end": 23.84
+  },
+  {
+   "w": "of",
+   "line": 9,
+   "start": 23.84,
+   "end": 24.04
+  },
+  {
+   "w": "them.",
+   "line": 9,
+   "start": 24.04,
+   "end": 24.2
+  },
+  {
+   "w": "You",
+   "line": 10,
+   "start": 24.48,
+   "end": 24.64
+  },
+  {
+   "w": "laugh.",
+   "line": 10,
+   "start": 24.64,
+   "end": 24.9
+  },
+  {
+   "w": "Money",
+   "line": 11,
+   "start": 25.34,
+   "end": 25.62
+  },
+  {
+   "w": "you",
+   "line": 11,
+   "start": 25.62,
+   "end": 25.8
+  },
+  {
+   "w": "can't",
+   "line": 11,
+   "start": 25.8,
+   "end": 26.06
+  },
+  {
+   "w": "even",
+   "line": 11,
+   "start": 26.06,
+   "end": 26.18
+  },
+  {
+   "w": "touch?",
+   "line": 11,
+   "start": 26.18,
+   "end": 26.44
+  },
+  {
+   "w": "No",
+   "line": 12,
+   "start": 26.82,
+   "end": 26.98
+  },
+  {
+   "w": "thanks.",
+   "line": 12,
+   "start": 26.98,
+   "end": 27.22
+  },
+  {
+   "w": "He",
+   "line": 13,
+   "start": 27.64,
+   "end": 27.86
+  },
+  {
+   "w": "just",
+   "line": 13,
+   "start": 27.86,
+   "end": 28.04
+  },
+  {
+   "w": "smiles.",
+   "line": 13,
+   "start": 28.04,
+   "end": 28.38
+  },
+  {
+   "w": "That",
+   "line": 14,
+   "start": 28.38,
+   "end": 29.02
+  },
+  {
+   "w": "night",
+   "line": 14,
+   "start": 29.02,
+   "end": 29.24
+  },
+  {
+   "w": "you",
+   "line": 14,
+   "start": 29.24,
+   "end": 29.46
+  },
+  {
+   "w": "open",
+   "line": 14,
+   "start": 29.46,
+   "end": 29.66
+  },
+  {
+   "w": "your",
+   "line": 14,
+   "start": 29.66,
+   "end": 29.8
+  },
+  {
+   "w": "laptop",
+   "line": 14,
+   "start": 29.8,
+   "end": 30.12
+  },
+  {
+   "w": "and",
+   "line": 14,
+   "start": 30.12,
+   "end": 30.76
+  },
+  {
+   "w": "there",
+   "line": 14,
+   "start": 30.76,
+   "end": 30.94
+  },
+  {
+   "w": "it",
+   "line": 14,
+   "start": 30.94,
+   "end": 31.04
+  },
+  {
+   "w": "is",
+   "line": 14,
+   "start": 31.04,
+   "end": 31.16
+  },
+  {
+   "w": "again.",
+   "line": 14,
+   "start": 31.16,
+   "end": 31.42
+  },
+  {
+   "w": "Same",
+   "line": 15,
+   "start": 31.76,
+   "end": 32.06
+  },
+  {
+   "w": "post.",
+   "line": 15,
+   "start": 32.06,
+   "end": 32.34
+  },
+  {
+   "w": "You",
+   "line": 16,
+   "start": 32.78,
+   "end": 32.88
+  },
+  {
+   "w": "check",
+   "line": 16,
+   "start": 32.88,
+   "end": 33.1
+  },
+  {
+   "w": "your",
+   "line": 16,
+   "start": 33.1,
+   "end": 33.26
+  },
+  {
+   "w": "wallet.",
+   "line": 16,
+   "start": 33.26,
+   "end": 33.56
+  },
+  {
+   "w": "Ten",
+   "line": 17,
+   "start": 33.96,
+   "end": 34.12
+  },
+  {
+   "w": "dollars.",
+   "line": 17,
+   "start": 34.12,
+   "end": 34.48
+  },
+  {
+   "w": "Your",
+   "line": 18,
+   "start": 34.9,
+   "end": 35.02
+  },
+  {
+   "w": "lunch",
+   "line": 18,
+   "start": 35.02,
+   "end": 35.28
+  },
+  {
+   "w": "money",
+   "line": 18,
+   "start": 35.28,
+   "end": 35.5
+  },
+  {
+   "w": "for",
+   "line": 18,
+   "start": 35.5,
+   "end": 35.68
+  },
+  {
+   "w": "the",
+   "line": 18,
+   "start": 35.68,
+   "end": 35.78
+  },
+  {
+   "w": "week",
+   "line": 18,
+   "start": 35.78,
+   "end": 36.0
+  },
+  {
+   "w": "and",
+   "line": 18,
+   "start": 36.0,
+   "end": 36.44
+  },
+  {
+   "w": "you",
+   "line": 18,
+   "start": 36.44,
+   "end": 36.56
+  },
+  {
+   "w": "send",
+   "line": 18,
+   "start": 36.56,
+   "end": 36.82
+  },
+  {
+   "w": "it.",
+   "line": 18,
+   "start": 36.82,
+   "end": 36.98
+  },
+  {
+   "w": "Thirteen",
+   "line": 19,
+   "start": 37.32,
+   "end": 37.64
+  },
+  {
+   "w": "thousand",
+   "line": 19,
+   "start": 37.64,
+   "end": 38.0
+  },
+  {
+   "w": "Bitcoins",
+   "line": 19,
+   "start": 38.0,
+   "end": 38.54
+  },
+  {
+   "w": "for",
+   "line": 19,
+   "start": 38.54,
+   "end": 38.96
+  },
+  {
+   "w": "ten",
+   "line": 19,
+   "start": 38.96,
+   "end": 39.2
+  },
+  {
+   "w": "bucks.",
+   "line": 19,
+   "start": 39.2,
+   "end": 39.48
+  },
+  {
+   "w": "Months",
+   "line": 20,
+   "start": 39.96,
+   "end": 40.22
+  },
+  {
+   "w": "later",
+   "line": 20,
+   "start": 40.22,
+   "end": 40.4
+  },
+  {
+   "w": "a",
+   "line": 20,
+   "start": 40.4,
+   "end": 40.84
+  },
+  {
+   "w": "guy",
+   "line": 20,
+   "start": 40.84,
+   "end": 40.96
+  },
+  {
+   "w": "pays",
+   "line": 20,
+   "start": 40.96,
+   "end": 41.26
+  },
+  {
+   "w": "ten",
+   "line": 20,
+   "start": 41.26,
+   "end": 41.5
+  },
+  {
+   "w": "thousand",
+   "line": 20,
+   "start": 41.5,
+   "end": 41.86
+  },
+  {
+   "w": "Bitcoins",
+   "line": 20,
+   "start": 41.86,
+   "end": 42.4
+  },
+  {
+   "w": "for",
+   "line": 20,
+   "start": 42.4,
+   "end": 42.9
+  },
+  {
+   "w": "two",
+   "line": 20,
+   "start": 42.9,
+   "end": 43.12
+  },
+  {
+   "w": "pizzas.",
+   "line": 20,
+   "start": 43.12,
+   "end": 43.48
+  },
+  {
+   "w": "Your",
+   "line": 21,
+   "start": 43.98,
+   "end": 44.1
+  },
+  {
+   "w": "friend",
+   "line": 21,
+   "start": 44.1,
+   "end": 44.34
+  },
+  {
+   "w": "sells.",
+   "line": 21,
+   "start": 44.34,
+   "end": 44.64
+  },
+  {
+   "w": "You",
+   "line": 22,
+   "start": 45.1,
+   "end": 45.18
+  },
+  {
+   "w": "don't.",
+   "line": 22,
+   "start": 45.18,
+   "end": 45.5
+  },
+  {
+   "w": "Twenty",
+   "line": 23,
+   "start": 45.78,
+   "end": 46.02
+  },
+  {
+   "w": "thirteen.",
+   "line": 23,
+   "start": 46.02,
+   "end": 46.44
+  },
+  {
+   "w": "One",
+   "line": 24,
+   "start": 46.88,
+   "end": 47.04
+  },
+  {
+   "w": "Bitcoin",
+   "line": 24,
+   "start": 47.04,
+   "end": 47.38
+  },
+  {
+   "w": "hits",
+   "line": 24,
+   "start": 47.38,
+   "end": 47.72
+  },
+  {
+   "w": "a",
+   "line": 24,
+   "start": 47.72,
+   "end": 47.88
+  },
+  {
+   "w": "thousand",
+   "line": 24,
+   "start": 47.88,
+   "end": 48.14
+  },
+  {
+   "w": "dollars.",
+   "line": 24,
+   "start": 48.14,
+   "end": 48.56
+  },
+  {
+   "w": "Your",
+   "line": 25,
+   "start": 48.94,
+   "end": 49.04
+  },
+  {
+   "w": "ten",
+   "line": 25,
+   "start": 49.04,
+   "end": 49.24
+  },
+  {
+   "w": "bucks?",
+   "line": 25,
+   "start": 49.24,
+   "end": 49.56
+  },
+  {
+   "w": "Thirteen",
+   "line": 26,
+   "start": 50.02,
+   "end": 50.36
+  },
+  {
+   "w": "million.",
+   "line": 26,
+   "start": 50.36,
+   "end": 50.7
+  },
+  {
+   "w": "But",
+   "line": 27,
+   "start": 51.08,
+   "end": 51.24
+  },
+  {
+   "w": "you",
+   "line": 27,
+   "start": 51.24,
+   "end": 51.36
+  },
+  {
+   "w": "keep",
+   "line": 27,
+   "start": 51.36,
+   "end": 51.54
+  },
+  {
+   "w": "holding",
+   "line": 27,
+   "start": 51.54,
+   "end": 51.86
+  },
+  {
+   "w": "on",
+   "line": 27,
+   "start": 51.86,
+   "end": 52.38
+  },
+  {
+   "w": "that",
+   "line": 27,
+   "start": 52.38,
+   "end": 52.62
+  },
+  {
+   "w": "same",
+   "line": 27,
+   "start": 52.62,
+   "end": 52.88
+  },
+  {
+   "w": "old",
+   "line": 27,
+   "start": 52.88,
+   "end": 53.04
+  },
+  {
+   "w": "laptop.",
+   "line": 27,
+   "start": 53.04,
+   "end": 53.46
+  },
+  {
+   "w": "So",
+   "line": 28,
+   "start": 53.66,
+   "end": 53.78
+  },
+  {
+   "w": "what's",
+   "line": 28,
+   "start": 53.78,
+   "end": 53.98
+  },
+  {
+   "w": "it",
+   "line": 28,
+   "start": 53.98,
+   "end": 54.04
+  },
+  {
+   "w": "worth",
+   "line": 28,
+   "start": 54.04,
+   "end": 54.2
+  },
+  {
+   "w": "today?",
+   "line": 28,
+   "start": 54.2,
+   "end": 54.52
+  },
+  {
+   "w": "Today",
+   "line": 29,
+   "start": 54.96,
+   "end": 55.16
+  },
+  {
+   "w": "one",
+   "line": 29,
+   "start": 55.16,
+   "end": 55.4
+  },
+  {
+   "w": "Bitcoin",
+   "line": 29,
+   "start": 55.4,
+   "end": 55.72
+  },
+  {
+   "w": "is",
+   "line": 29,
+   "start": 55.72,
+   "end": 55.96
+  },
+  {
+   "w": "worth",
+   "line": 29,
+   "start": 55.96,
+   "end": 56.12
+  },
+  {
+   "w": "around",
+   "line": 29,
+   "start": 56.12,
+   "end": 56.42
+  },
+  {
+   "w": "seventy",
+   "line": 29,
+   "start": 56.42,
+   "end": 56.74
+  },
+  {
+   "w": "-five",
+   "line": 29,
+   "start": 56.74,
+   "end": 57.02
+  },
+  {
+   "w": "thousand",
+   "line": 29,
+   "start": 57.02,
+   "end": 57.36
+  },
+  {
+   "w": "dollars.",
+   "line": 29,
+   "start": 57.36,
+   "end": 57.78
+  },
+  {
+   "w": "Your",
+   "line": 30,
+   "start": 57.78,
+   "end": 58.28
+  },
+  {
+   "w": "ten",
+   "line": 30,
+   "start": 58.28,
+   "end": 58.56
+  },
+  {
+   "w": "dollars",
+   "line": 30,
+   "start": 58.56,
+   "end": 58.92
+  },
+  {
+   "w": "would",
+   "line": 30,
+   "start": 58.92,
+   "end": 59.48
+  },
+  {
+   "w": "be",
+   "line": 30,
+   "start": 59.48,
+   "end": 59.64
+  },
+  {
+   "w": "almost",
+   "line": 30,
+   "start": 59.64,
+   "end": 59.94
+  },
+  {
+   "w": "one",
+   "line": 30,
+   "start": 59.94,
+   "end": 60.2
+  },
+  {
+   "w": "billion.",
+   "line": 30,
+   "start": 60.2,
+   "end": 60.54
+  },
+  {
+   "w": "Now",
+   "line": 31,
+   "start": 60.84,
+   "end": 61.08
+  },
+  {
+   "w": "go",
+   "line": 31,
+   "start": 61.08,
+   "end": 61.22
+  },
+  {
+   "w": "check",
+   "line": 31,
+   "start": 61.22,
+   "end": 61.46
+  },
+  {
+   "w": "where",
+   "line": 31,
+   "start": 61.46,
+   "end": 61.66
+  },
+  {
+   "w": "that",
+   "line": 31,
+   "start": 61.66,
+   "end": 61.86
+  },
+  {
+   "w": "old",
+   "line": 31,
+   "start": 61.86,
+   "end": 61.98
+  },
+  {
+   "w": "laptop",
+   "line": 31,
+   "start": 61.98,
+   "end": 62.34
+  },
+  {
+   "w": "is.",
+   "line": 31,
+   "start": 62.34,
+   "end": 62.74
+  },
+  {
+   "w": "Would",
+   "line": 32,
+   "start": 62.9,
+   "end": 63.2
+  },
+  {
+   "w": "you",
+   "line": 32,
+   "start": 63.2,
+   "end": 63.34
+  },
+  {
+   "w": "have",
+   "line": 32,
+   "start": 63.34,
+   "end": 63.48
+  },
+  {
+   "w": "held?",
+   "line": 32,
+   "start": 63.48,
+   "end": 63.7
+  },
+  {
+   "w": "Tell",
+   "line": 33,
+   "start": 63.92,
+   "end": 63.92
+  },
+  {
+   "w": "me",
+   "line": 33,
+   "start": 63.92,
+   "end": 64.08
+  },
+  {
+   "w": "in",
+   "line": 33,
+   "start": 64.08,
+   "end": 64.18
+  },
+  {
+   "w": "the",
+   "line": 33,
+   "start": 64.18,
+   "end": 64.26
+  },
+  {
+   "w": "comments.",
+   "line": 33,
+   "start": 64.26,
+   "end": 64.56
+  }
+ ]
+}

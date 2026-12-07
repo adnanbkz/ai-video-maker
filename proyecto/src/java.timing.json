@@ -1,0 +1,677 @@
+{
+ "duration": 39.926689,
+ "words": [
+  {
+   "w": "Java",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "ya",
+   "line": 0,
+   "start": 0.3,
+   "end": 0.5
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 0.5,
+   "end": 0.62
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 0.62,
+   "end": 0.74
+  },
+  {
+   "w": "obliga",
+   "line": 0,
+   "start": 0.74,
+   "end": 1.08
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.14
+  },
+  {
+   "w": "escribir",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.46
+  },
+  {
+   "w": "esta",
+   "line": 0,
+   "start": 1.46,
+   "end": 1.7
+  },
+  {
+   "w": "línea.",
+   "line": 0,
+   "start": 1.7,
+   "end": 1.92
+  },
+  {
+   "w": "Public",
+   "line": 1,
+   "start": 2.38,
+   "end": 2.66
+  },
+  {
+   "w": "static",
+   "line": 1,
+   "start": 2.66,
+   "end": 3.06
+  },
+  {
+   "w": "void",
+   "line": 1,
+   "start": 3.06,
+   "end": 3.48
+  },
+  {
+   "w": "main,",
+   "line": 1,
+   "start": 3.48,
+   "end": 3.82
+  },
+  {
+   "w": "String",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.52
+  },
+  {
+   "w": "args.",
+   "line": 1,
+   "start": 4.52,
+   "end": 5.26
+  },
+  {
+   "w": "Durante",
+   "line": 2,
+   "start": 5.3,
+   "end": 5.66
+  },
+  {
+   "w": "casi",
+   "line": 2,
+   "start": 5.66,
+   "end": 5.92
+  },
+  {
+   "w": "30",
+   "line": 2,
+   "start": 5.92,
+   "end": 6.26
+  },
+  {
+   "w": "años,",
+   "line": 2,
+   "start": 6.26,
+   "end": 6.66
+  },
+  {
+   "w": "para",
+   "line": 2,
+   "start": 6.92,
+   "end": 6.94
+  },
+  {
+   "w": "imprimir",
+   "line": 2,
+   "start": 6.94,
+   "end": 7.34
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 7.34,
+   "end": 7.46
+  },
+  {
+   "w": "simple",
+   "line": 2,
+   "start": 7.46,
+   "end": 7.78
+  },
+  {
+   "w": "Hola,",
+   "line": 2,
+   "start": 7.78,
+   "end": 8.24
+  },
+  {
+   "w": "necesitabas",
+   "line": 2,
+   "start": 8.68,
+   "end": 9.22
+  },
+  {
+   "w": "una",
+   "line": 2,
+   "start": 9.22,
+   "end": 9.4
+  },
+  {
+   "w": "clase",
+   "line": 2,
+   "start": 9.4,
+   "end": 9.68
+  },
+  {
+   "w": "entera",
+   "line": 2,
+   "start": 9.68,
+   "end": 10.06
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 10.06,
+   "end": 10.6
+  },
+  {
+   "w": "5",
+   "line": 2,
+   "start": 10.6,
+   "end": 10.8
+  },
+  {
+   "w": "palabras",
+   "line": 2,
+   "start": 10.8,
+   "end": 11.14
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 11.14,
+   "end": 11.4
+  },
+  {
+   "w": "ningún",
+   "line": 2,
+   "start": 11.4,
+   "end": 11.7
+  },
+  {
+   "w": "principiante",
+   "line": 2,
+   "start": 11.7,
+   "end": 12.28
+  },
+  {
+   "w": "entendía.",
+   "line": 2,
+   "start": 12.28,
+   "end": 12.82
+  },
+  {
+   "w": "Y",
+   "line": 3,
+   "start": 13.22,
+   "end": 13.42
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 13.42,
+   "end": 13.56
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 13.56,
+   "end": 13.7
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 13.7,
+   "end": 13.84
+  },
+  {
+   "w": "rumor,",
+   "line": 3,
+   "start": 13.84,
+   "end": 14.06
+  },
+  {
+   "w": "ya",
+   "line": 3,
+   "start": 14.44,
+   "end": 14.56
+  },
+  {
+   "w": "está",
+   "line": 3,
+   "start": 14.56,
+   "end": 14.72
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 14.72,
+   "end": 14.84
+  },
+  {
+   "w": "Java",
+   "line": 3,
+   "start": 14.84,
+   "end": 15.02
+  },
+  {
+   "w": "25,",
+   "line": 3,
+   "start": 15.02,
+   "end": 15.52
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 16.04,
+   "end": 16.2
+  },
+  {
+   "w": "versión",
+   "line": 3,
+   "start": 16.2,
+   "end": 16.44
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 16.44,
+   "end": 16.58
+  },
+  {
+   "w": "soporte",
+   "line": 3,
+   "start": 16.58,
+   "end": 16.96
+  },
+  {
+   "w": "largo",
+   "line": 3,
+   "start": 16.96,
+   "end": 17.18
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 17.18,
+   "end": 17.42
+  },
+  {
+   "w": "usan",
+   "line": 3,
+   "start": 17.42,
+   "end": 17.7
+  },
+  {
+   "w": "las",
+   "line": 3,
+   "start": 17.7,
+   "end": 17.82
+  },
+  {
+   "w": "empresas.",
+   "line": 3,
+   "start": 17.82,
+   "end": 18.2
+  },
+  {
+   "w": "Entonces",
+   "line": 4,
+   "start": 18.72,
+   "end": 19.1
+  },
+  {
+   "w": "¿cómo",
+   "line": 4,
+   "start": 19.1,
+   "end": 19.42
+  },
+  {
+   "w": "arranca",
+   "line": 4,
+   "start": 19.42,
+   "end": 19.82
+  },
+  {
+   "w": "ahora",
+   "line": 4,
+   "start": 19.82,
+   "end": 20.04
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 20.04,
+   "end": 20.2
+  },
+  {
+   "w": "programa?",
+   "line": 4,
+   "start": 20.2,
+   "end": 20.5
+  },
+  {
+   "w": "Sin",
+   "line": 5,
+   "start": 20.9,
+   "end": 21.04
+  },
+  {
+   "w": "clase,",
+   "line": 5,
+   "start": 21.04,
+   "end": 21.4
+  },
+  {
+   "w": "sin",
+   "line": 5,
+   "start": 21.72,
+   "end": 21.84
+  },
+  {
+   "w": "public,",
+   "line": 5,
+   "start": 21.84,
+   "end": 22.16
+  },
+  {
+   "w": "sin",
+   "line": 5,
+   "start": 22.52,
+   "end": 22.68
+  },
+  {
+   "w": "static",
+   "line": 5,
+   "start": 22.68,
+   "end": 23.02
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 23.02,
+   "end": 23.36
+  },
+  {
+   "w": "sin",
+   "line": 5,
+   "start": 23.36,
+   "end": 23.52
+  },
+  {
+   "w": "args.",
+   "line": 5,
+   "start": 23.52,
+   "end": 24.16
+  },
+  {
+   "w": "Así,",
+   "line": 6,
+   "start": 24.18,
+   "end": 24.42
+  },
+  {
+   "w": "void",
+   "line": 6,
+   "start": 24.96,
+   "end": 25.14
+  },
+  {
+   "w": "main,",
+   "line": 6,
+   "start": 25.14,
+   "end": 25.52
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 25.74,
+   "end": 25.84
+  },
+  {
+   "w": "dentro,",
+   "line": 6,
+   "start": 25.84,
+   "end": 26.1
+  },
+  {
+   "w": "IO",
+   "line": 6,
+   "start": 26.64,
+   "end": 26.8
+  },
+  {
+   "w": "println,",
+   "line": 6,
+   "start": 26.8,
+   "end": 27.64
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 28.08,
+   "end": 28.34
+  },
+  {
+   "w": "lanzas",
+   "line": 6,
+   "start": 28.34,
+   "end": 28.7
+  },
+  {
+   "w": "con",
+   "line": 6,
+   "start": 28.7,
+   "end": 28.88
+  },
+  {
+   "w": "Java",
+   "line": 6,
+   "start": 28.88,
+   "end": 29.2
+  },
+  {
+   "w": "Hola",
+   "line": 6,
+   "start": 29.2,
+   "end": 29.64
+  },
+  {
+   "w": "punto",
+   "line": 6,
+   "start": 29.64,
+   "end": 29.88
+  },
+  {
+   "w": "Java,",
+   "line": 6,
+   "start": 29.88,
+   "end": 30.22
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 30.52,
+   "end": 30.56
+  },
+  {
+   "w": "funciona.",
+   "line": 6,
+   "start": 30.56,
+   "end": 30.9
+  },
+  {
+   "w": "Tu",
+   "line": 7,
+   "start": 31.68,
+   "end": 31.86
+  },
+  {
+   "w": "código",
+   "line": 7,
+   "start": 31.86,
+   "end": 32.1
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 32.1,
+   "end": 32.34
+  },
+  {
+   "w": "siempre",
+   "line": 7,
+   "start": 32.34,
+   "end": 32.62
+  },
+  {
+   "w": "sigue",
+   "line": 7,
+   "start": 32.62,
+   "end": 32.98
+  },
+  {
+   "w": "valiendo",
+   "line": 7,
+   "start": 32.98,
+   "end": 33.42
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 33.42,
+   "end": 33.6
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 33.6,
+   "end": 33.68
+  },
+  {
+   "w": "las",
+   "line": 7,
+   "start": 33.68,
+   "end": 33.8
+  },
+  {
+   "w": "entrevistas",
+   "line": 7,
+   "start": 33.8,
+   "end": 34.4
+  },
+  {
+   "w": "te",
+   "line": 7,
+   "start": 34.4,
+   "end": 34.66
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 34.66,
+   "end": 34.76
+  },
+  {
+   "w": "van",
+   "line": 7,
+   "start": 34.76,
+   "end": 34.88
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 34.88,
+   "end": 34.98
+  },
+  {
+   "w": "seguir",
+   "line": 7,
+   "start": 34.98,
+   "end": 35.18
+  },
+  {
+   "w": "preguntando.",
+   "line": 7,
+   "start": 35.18,
+   "end": 35.86
+  },
+  {
+   "w": "¿La",
+   "line": 8,
+   "start": 36.28,
+   "end": 36.46
+  },
+  {
+   "w": "vas",
+   "line": 8,
+   "start": 36.46,
+   "end": 36.62
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 36.62,
+   "end": 36.74
+  },
+  {
+   "w": "echar",
+   "line": 8,
+   "start": 36.74,
+   "end": 36.98
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 36.98,
+   "end": 37.14
+  },
+  {
+   "w": "menos?",
+   "line": 8,
+   "start": 37.14,
+   "end": 37.3
+  },
+  {
+   "w": "Sígueme",
+   "line": 9,
+   "start": 38.08,
+   "end": 38.56
+  },
+  {
+   "w": "noticias",
+   "line": 9,
+   "start": 38.56,
+   "end": 39.08
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 39.08,
+   "end": 39.26
+  },
+  {
+   "w": "punto",
+   "line": 9,
+   "start": 39.26,
+   "end": 39.5
+  },
+  {
+   "w": "IA.",
+   "line": 9,
+   "start": 39.5,
+   "end": 39.9
+  }
+ ]
+}

@@ -1,0 +1,893 @@
+{
+ "duration": 48.866961,
+ "words": [
+  {
+   "w": "Fable",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "w": "5.2",
+   "line": 0,
+   "start": 0.34,
+   "end": 1.28
+  },
+  {
+   "w": "ya",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.58
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 1.58,
+   "end": 1.7
+  },
+  {
+   "w": "salido",
+   "line": 0,
+   "start": 1.7,
+   "end": 2.0
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.12
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 2.12,
+   "end": 2.18
+  },
+  {
+   "w": "realidad",
+   "line": 0,
+   "start": 2.18,
+   "end": 2.54
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 2.54,
+   "end": 2.86
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 2.86,
+   "end": 2.96
+  },
+  {
+   "w": "hablo",
+   "line": 0,
+   "start": 2.96,
+   "end": 3.16
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 3.16,
+   "end": 3.28
+  },
+  {
+   "w": "código,",
+   "line": 0,
+   "start": 3.28,
+   "end": 3.46
+  },
+  {
+   "w": "hablo",
+   "line": 0,
+   "start": 3.82,
+   "end": 4.0
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 4.0,
+   "end": 4.08
+  },
+  {
+   "w": "aparatos",
+   "line": 0,
+   "start": 4.08,
+   "end": 4.48
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 4.48,
+   "end": 4.6
+  },
+  {
+   "w": "puedes",
+   "line": 0,
+   "start": 4.6,
+   "end": 4.86
+  },
+  {
+   "w": "tocar.",
+   "line": 0,
+   "start": 4.86,
+   "end": 5.1
+  },
+  {
+   "w": "Anthropic",
+   "line": 1,
+   "start": 5.32,
+   "end": 5.76
+  },
+  {
+   "w": "acaba",
+   "line": 1,
+   "start": 5.76,
+   "end": 6.12
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 6.12,
+   "end": 6.32
+  },
+  {
+   "w": "presentar",
+   "line": 1,
+   "start": 6.32,
+   "end": 6.72
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 6.72,
+   "end": 6.84
+  },
+  {
+   "w": "nuevo",
+   "line": 1,
+   "start": 6.84,
+   "end": 7.04
+  },
+  {
+   "w": "modelo,",
+   "line": 1,
+   "start": 7.04,
+   "end": 7.4
+  },
+  {
+   "w": "programa",
+   "line": 1,
+   "start": 7.54,
+   "end": 7.86
+  },
+  {
+   "w": "mejor,",
+   "line": 1,
+   "start": 7.86,
+   "end": 8.22
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 8.46,
+   "end": 8.62
+  },
+  {
+   "w": "más",
+   "line": 1,
+   "start": 8.62,
+   "end": 8.82
+  },
+  {
+   "w": "rápido",
+   "line": 1,
+   "start": 8.82,
+   "end": 9.08
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 9.08,
+   "end": 9.4
+  },
+  {
+   "w": "hasta",
+   "line": 1,
+   "start": 9.4,
+   "end": 9.58
+  },
+  {
+   "w": "formalizó",
+   "line": 1,
+   "start": 9.58,
+   "end": 10.26
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 10.26,
+   "end": 10.4
+  },
+  {
+   "w": "último",
+   "line": 1,
+   "start": 10.4,
+   "end": 10.68
+  },
+  {
+   "w": "teorema",
+   "line": 1,
+   "start": 10.68,
+   "end": 11.14
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 11.14,
+   "end": 11.26
+  },
+  {
+   "w": "Fermat.",
+   "line": 1,
+   "start": 11.26,
+   "end": 11.62
+  },
+  {
+   "w": "Pero",
+   "line": 2,
+   "start": 11.7,
+   "end": 11.84
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 11.84,
+   "end": 11.96
+  },
+  {
+   "w": "interesante",
+   "line": 2,
+   "start": 11.96,
+   "end": 12.34
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 12.34,
+   "end": 12.8
+  },
+  {
+   "w": "son",
+   "line": 2,
+   "start": 12.8,
+   "end": 13.06
+  },
+  {
+   "w": "los",
+   "line": 2,
+   "start": 13.06,
+   "end": 13.24
+  },
+  {
+   "w": "benchmarks,",
+   "line": 2,
+   "start": 13.24,
+   "end": 13.6
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 14.02,
+   "end": 14.18
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 14.18,
+   "end": 14.34
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 14.34,
+   "end": 14.46
+  },
+  {
+   "w": "le",
+   "line": 2,
+   "start": 14.46,
+   "end": 14.54
+  },
+  {
+   "w": "pidieron",
+   "line": 2,
+   "start": 14.54,
+   "end": 14.88
+  },
+  {
+   "w": "después.",
+   "line": 2,
+   "start": 14.88,
+   "end": 15.18
+  },
+  {
+   "w": "Tres",
+   "line": 3,
+   "start": 15.58,
+   "end": 15.76
+  },
+  {
+   "w": "prompts",
+   "line": 3,
+   "start": 15.76,
+   "end": 16.12
+  },
+  {
+   "w": "sencillos,",
+   "line": 3,
+   "start": 16.12,
+   "end": 16.8
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 16.96,
+   "end": 17.08
+  },
+  {
+   "w": "asistente,",
+   "line": 3,
+   "start": 17.08,
+   "end": 17.54
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 17.78,
+   "end": 17.88
+  },
+  {
+   "w": "altavoz",
+   "line": 3,
+   "start": 17.88,
+   "end": 18.22
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 18.22,
+   "end": 18.38
+  },
+  {
+   "w": "micrófono",
+   "line": 3,
+   "start": 18.38,
+   "end": 18.82
+  },
+  {
+   "w": "para",
+   "line": 3,
+   "start": 18.82,
+   "end": 19.02
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 19.02,
+   "end": 19.14
+  },
+  {
+   "w": "PC",
+   "line": 3,
+   "start": 19.14,
+   "end": 19.34
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 19.34,
+   "end": 19.74
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 19.74,
+   "end": 19.86
+  },
+  {
+   "w": "mascota",
+   "line": 3,
+   "start": 19.86,
+   "end": 20.18
+  },
+  {
+   "w": "virtual",
+   "line": 3,
+   "start": 20.18,
+   "end": 20.56
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 20.56,
+   "end": 20.72
+  },
+  {
+   "w": "bolsillo.",
+   "line": 3,
+   "start": 20.72,
+   "end": 21.08
+  },
+  {
+   "w": "¿Y",
+   "line": 4,
+   "start": 21.3,
+   "end": 21.42
+  },
+  {
+   "w": "qué",
+   "line": 4,
+   "start": 21.42,
+   "end": 21.52
+  },
+  {
+   "w": "hizo?",
+   "line": 4,
+   "start": 21.52,
+   "end": 21.78
+  },
+  {
+   "w": "Escribió",
+   "line": 5,
+   "start": 22.0,
+   "end": 22.4
+  },
+  {
+   "w": "las",
+   "line": 5,
+   "start": 22.4,
+   "end": 22.52
+  },
+  {
+   "w": "especificaciones,",
+   "line": 5,
+   "start": 22.52,
+   "end": 23.22
+  },
+  {
+   "w": "dibujó",
+   "line": 5,
+   "start": 23.58,
+   "end": 23.92
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 23.92,
+   "end": 24.06
+  },
+  {
+   "w": "esquemas,",
+   "line": 5,
+   "start": 24.06,
+   "end": 24.4
+  },
+  {
+   "w": "colocó",
+   "line": 5,
+   "start": 24.7,
+   "end": 24.98
+  },
+  {
+   "w": "cada",
+   "line": 5,
+   "start": 24.98,
+   "end": 25.24
+  },
+  {
+   "w": "componente",
+   "line": 5,
+   "start": 25.24,
+   "end": 25.8
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 25.8,
+   "end": 26.08
+  },
+  {
+   "w": "trazó",
+   "line": 5,
+   "start": 26.08,
+   "end": 26.36
+  },
+  {
+   "w": "las",
+   "line": 5,
+   "start": 26.36,
+   "end": 26.5
+  },
+  {
+   "w": "pistas",
+   "line": 5,
+   "start": 26.5,
+   "end": 26.86
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 26.86,
+   "end": 26.96
+  },
+  {
+   "w": "cobre",
+   "line": 5,
+   "start": 26.96,
+   "end": 27.22
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 27.22,
+   "end": 27.32
+  },
+  {
+   "w": "las",
+   "line": 5,
+   "start": 27.32,
+   "end": 27.44
+  },
+  {
+   "w": "placas,",
+   "line": 5,
+   "start": 27.44,
+   "end": 27.9
+  },
+  {
+   "w": "diseñó",
+   "line": 5,
+   "start": 28.04,
+   "end": 28.42
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 28.42,
+   "end": 28.52
+  },
+  {
+   "w": "carcasa",
+   "line": 5,
+   "start": 28.52,
+   "end": 28.92
+  },
+  {
+   "w": "para",
+   "line": 5,
+   "start": 28.92,
+   "end": 29.1
+  },
+  {
+   "w": "imprimir",
+   "line": 5,
+   "start": 29.1,
+   "end": 29.54
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 29.54,
+   "end": 29.64
+  },
+  {
+   "w": "3D,",
+   "line": 5,
+   "start": 29.64,
+   "end": 30.08
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 30.3,
+   "end": 30.44
+  },
+  {
+   "w": "firmware",
+   "line": 5,
+   "start": 30.44,
+   "end": 30.82
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 30.82,
+   "end": 31.12
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 31.12,
+   "end": 31.2
+  },
+  {
+   "w": "lista",
+   "line": 5,
+   "start": 31.2,
+   "end": 31.4
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 31.4,
+   "end": 31.54
+  },
+  {
+   "w": "piezas.",
+   "line": 5,
+   "start": 31.54,
+   "end": 31.94
+  },
+  {
+   "w": "Lo",
+   "line": 6,
+   "start": 32.24,
+   "end": 32.3
+  },
+  {
+   "w": "fabricó",
+   "line": 6,
+   "start": 32.3,
+   "end": 32.72
+  },
+  {
+   "w": "Diode",
+   "line": 6,
+   "start": 32.72,
+   "end": 33.02
+  },
+  {
+   "w": "sin",
+   "line": 6,
+   "start": 33.02,
+   "end": 33.2
+  },
+  {
+   "w": "tocar",
+   "line": 6,
+   "start": 33.2,
+   "end": 33.44
+  },
+  {
+   "w": "ni",
+   "line": 6,
+   "start": 33.44,
+   "end": 33.64
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 33.64,
+   "end": 33.74
+  },
+  {
+   "w": "parámetro",
+   "line": 6,
+   "start": 33.74,
+   "end": 34.16
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 34.16,
+   "end": 34.46
+  },
+  {
+   "w": "semanas",
+   "line": 6,
+   "start": 34.46,
+   "end": 34.72
+  },
+  {
+   "w": "después",
+   "line": 6,
+   "start": 34.72,
+   "end": 35.06
+  },
+  {
+   "w": "siguen",
+   "line": 6,
+   "start": 35.06,
+   "end": 35.64
+  },
+  {
+   "w": "funcionando.",
+   "line": 6,
+   "start": 35.64,
+   "end": 36.24
+  },
+  {
+   "w": "Los",
+   "line": 7,
+   "start": 36.4,
+   "end": 36.52
+  },
+  {
+   "w": "modelos",
+   "line": 7,
+   "start": 36.52,
+   "end": 36.96
+  },
+  {
+   "w": "anteriores",
+   "line": 7,
+   "start": 36.96,
+   "end": 37.44
+  },
+  {
+   "w": "dejaban",
+   "line": 7,
+   "start": 37.44,
+   "end": 38.06
+  },
+  {
+   "w": "placas",
+   "line": 7,
+   "start": 38.06,
+   "end": 38.48
+  },
+  {
+   "w": "al",
+   "line": 7,
+   "start": 38.48,
+   "end": 38.58
+  },
+  {
+   "w": "95%,",
+   "line": 7,
+   "start": 38.58,
+   "end": 39.64
+  },
+  {
+   "w": "pero",
+   "line": 7,
+   "start": 39.64,
+   "end": 39.98
+  },
+  {
+   "w": "inservibles,",
+   "line": 7,
+   "start": 39.98,
+   "end": 40.6
+  },
+  {
+   "w": "son",
+   "line": 7,
+   "start": 40.96,
+   "end": 41.14
+  },
+  {
+   "w": "prototipos,",
+   "line": 7,
+   "start": 41.14,
+   "end": 41.84
+  },
+  {
+   "w": "sí.",
+   "line": 7,
+   "start": 41.9,
+   "end": 42.06
+  },
+  {
+   "w": "Pero",
+   "line": 8,
+   "start": 42.28,
+   "end": 42.42
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 42.42,
+   "end": 42.62
+  },
+  {
+   "w": "IA",
+   "line": 8,
+   "start": 42.62,
+   "end": 42.92
+  },
+  {
+   "w": "ya",
+   "line": 8,
+   "start": 42.92,
+   "end": 43.32
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "start": 43.32,
+   "end": 43.46
+  },
+  {
+   "w": "solo",
+   "line": 8,
+   "start": 43.46,
+   "end": 43.62
+  },
+  {
+   "w": "escribe",
+   "line": 8,
+   "start": 43.62,
+   "end": 44.0
+  },
+  {
+   "w": "código,",
+   "line": 8,
+   "start": 44.0,
+   "end": 44.26
+  },
+  {
+   "w": "ahora",
+   "line": 8,
+   "start": 44.56,
+   "end": 44.8
+  },
+  {
+   "w": "fabrica",
+   "line": 8,
+   "start": 44.8,
+   "end": 45.26
+  },
+  {
+   "w": "cosas.",
+   "line": 8,
+   "start": 45.26,
+   "end": 45.46
+  },
+  {
+   "w": "¿Tú",
+   "line": 9,
+   "start": 45.46,
+   "end": 45.9
+  },
+  {
+   "w": "qué",
+   "line": 9,
+   "start": 45.9,
+   "end": 46.04
+  },
+  {
+   "w": "le",
+   "line": 9,
+   "start": 46.04,
+   "end": 46.14
+  },
+  {
+   "w": "pedirías?",
+   "line": 9,
+   "start": 46.14,
+   "end": 46.58
+  },
+  {
+   "w": "Sígueme",
+   "line": 10,
+   "start": 46.78,
+   "end": 47.24
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 47.24,
+   "end": 47.36
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 10,
+   "start": 47.36,
+   "end": 48.52
+  }
+ ]
+}

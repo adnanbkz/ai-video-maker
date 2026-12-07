@@ -1,0 +1,911 @@
+{
+ "duration": 38.100998,
+ "words": [
+  {
+   "w": "Google",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.58
+  },
+  {
+   "w": "metido",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.82
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.82,
+   "end": 1.0
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 1.0,
+   "end": 1.1
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.22
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 1.22,
+   "end": 1.3
+  },
+  {
+   "w": "móvil",
+   "line": 0,
+   "start": 1.3,
+   "end": 1.58
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.58,
+   "end": 1.7
+  },
+  {
+   "w": "funciona",
+   "line": 0,
+   "start": 1.7,
+   "end": 2.0
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.18
+  },
+  {
+   "w": "modo",
+   "line": 0,
+   "start": 2.18,
+   "end": 2.22
+  },
+  {
+   "w": "avión,",
+   "line": 0,
+   "start": 2.22,
+   "end": 2.5
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 2.82,
+   "end": 2.94
+  },
+  {
+   "w": "llama",
+   "line": 0,
+   "start": 2.94,
+   "end": 3.12
+  },
+  {
+   "w": "Gemma",
+   "line": 0,
+   "start": 3.12,
+   "end": 3.54
+  },
+  {
+   "w": "4,",
+   "line": 0,
+   "start": 3.54,
+   "end": 3.8
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 4.06,
+   "end": 4.22
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 4.22,
+   "end": 4.3
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 4.3,
+   "end": 4.4
+  },
+  {
+   "w": "web",
+   "line": 0,
+   "start": 4.4,
+   "end": 4.64
+  },
+  {
+   "w": "ni",
+   "line": 0,
+   "start": 4.64,
+   "end": 4.84
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 4.84,
+   "end": 4.92
+  },
+  {
+   "w": "chat",
+   "line": 0,
+   "start": 4.92,
+   "end": 5.08
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 5.08,
+   "end": 5.22
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 5.22,
+   "end": 5.32
+  },
+  {
+   "w": "nube,",
+   "line": 0,
+   "start": 5.32,
+   "end": 5.52
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 5.8,
+   "end": 5.9
+  },
+  {
+   "w": "descarga",
+   "line": 0,
+   "start": 5.9,
+   "end": 6.32
+  },
+  {
+   "w": "entera",
+   "line": 0,
+   "start": 6.32,
+   "end": 6.58
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 6.58,
+   "end": 6.68
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 6.68,
+   "end": 6.78
+  },
+  {
+   "w": "móvil,",
+   "line": 0,
+   "start": 6.78,
+   "end": 7.14
+  },
+  {
+   "w": "pesa",
+   "line": 0,
+   "start": 7.3,
+   "end": 7.54
+  },
+  {
+   "w": "2",
+   "line": 0,
+   "start": 7.54,
+   "end": 7.75
+  },
+  {
+   "w": "gigas",
+   "line": 0,
+   "start": 7.75,
+   "end": 7.96
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 7.96,
+   "end": 8.12
+  },
+  {
+   "w": "medio",
+   "line": 0,
+   "start": 8.12,
+   "end": 8.32
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 8.32,
+   "end": 8.66
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 8.66,
+   "end": 8.78
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 8.78,
+   "end": 8.86
+  },
+  {
+   "w": "le",
+   "line": 0,
+   "start": 8.86,
+   "end": 8.96
+  },
+  {
+   "w": "preguntas",
+   "line": 0,
+   "start": 8.96,
+   "end": 9.32
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 9.32,
+   "end": 9.56
+  },
+  {
+   "w": "sale",
+   "line": 0,
+   "start": 9.56,
+   "end": 9.7
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 9.7,
+   "end": 9.86
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 9.86,
+   "end": 9.98
+  },
+  {
+   "w": "teléfono.",
+   "line": 0,
+   "start": 9.98,
+   "end": 10.36
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 10.62,
+   "end": 10.68
+  },
+  {
+   "w": "como",
+   "line": 1,
+   "start": 10.68,
+   "end": 10.86
+  },
+  {
+   "w": "curiosidad,",
+   "line": 1,
+   "start": 10.86,
+   "end": 11.4
+  },
+  {
+   "w": "este",
+   "line": 1,
+   "start": 11.66,
+   "end": 11.86
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 11.86,
+   "end": 11.96
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 11.96,
+   "end": 12.06
+  },
+  {
+   "w": "mismo",
+   "line": 1,
+   "start": 12.06,
+   "end": 12.26
+  },
+  {
+   "w": "cerebro",
+   "line": 1,
+   "start": 12.26,
+   "end": 12.58
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 12.58,
+   "end": 12.74
+  },
+  {
+   "w": "llevaba",
+   "line": 1,
+   "start": 12.74,
+   "end": 13.04
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 13.04,
+   "end": 13.22
+  },
+  {
+   "w": "dentro",
+   "line": 1,
+   "start": 13.22,
+   "end": 13.46
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 13.46,
+   "end": 13.7
+  },
+  {
+   "w": "IA",
+   "line": 1,
+   "start": 13.7,
+   "end": 13.8
+  },
+  {
+   "w": "del",
+   "line": 1,
+   "start": 13.8,
+   "end": 13.98
+  },
+  {
+   "w": "pendrive",
+   "line": 1,
+   "start": 13.98,
+   "end": 14.3
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 14.3,
+   "end": 14.48
+  },
+  {
+   "w": "NVIDIA",
+   "line": 1,
+   "start": 14.48,
+   "end": 14.68
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 14.68,
+   "end": 15.08
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 15.08,
+   "end": 15.18
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 15.18,
+   "end": 15.26
+  },
+  {
+   "w": "móvil",
+   "line": 1,
+   "start": 15.26,
+   "end": 15.54
+  },
+  {
+   "w": "también",
+   "line": 1,
+   "start": 15.54,
+   "end": 15.84
+  },
+  {
+   "w": "ve",
+   "line": 1,
+   "start": 15.84,
+   "end": 16.16
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 16.16,
+   "end": 16.4
+  },
+  {
+   "w": "oye,",
+   "line": 1,
+   "start": 16.4,
+   "end": 16.68
+  },
+  {
+   "w": "le",
+   "line": 1,
+   "start": 16.92,
+   "end": 16.98
+  },
+  {
+   "w": "haces",
+   "line": 1,
+   "start": 16.98,
+   "end": 17.1
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 17.1,
+   "end": 17.22
+  },
+  {
+   "w": "foto",
+   "line": 1,
+   "start": 17.22,
+   "end": 17.44
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 17.44,
+   "end": 17.58
+  },
+  {
+   "w": "te",
+   "line": 1,
+   "start": 17.58,
+   "end": 17.66
+  },
+  {
+   "w": "dice",
+   "line": 1,
+   "start": 17.66,
+   "end": 17.8
+  },
+  {
+   "w": "qué",
+   "line": 1,
+   "start": 17.8,
+   "end": 17.98
+  },
+  {
+   "w": "es,",
+   "line": 1,
+   "start": 17.98,
+   "end": 18.22
+  },
+  {
+   "w": "le",
+   "line": 1,
+   "start": 18.44,
+   "end": 18.52
+  },
+  {
+   "w": "hablas",
+   "line": 1,
+   "start": 18.52,
+   "end": 18.66
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 18.66,
+   "end": 18.84
+  },
+  {
+   "w": "te",
+   "line": 1,
+   "start": 18.84,
+   "end": 18.92
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 18.92,
+   "end": 19.02
+  },
+  {
+   "w": "transcribe",
+   "line": 1,
+   "start": 19.02,
+   "end": 19.42
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 19.42,
+   "end": 19.64
+  },
+  {
+   "w": "te",
+   "line": 1,
+   "start": 19.64,
+   "end": 19.7
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 19.7,
+   "end": 19.8
+  },
+  {
+   "w": "traduce,",
+   "line": 1,
+   "start": 19.8,
+   "end": 20.18
+  },
+  {
+   "w": "sin",
+   "line": 1,
+   "start": 20.44,
+   "end": 20.56
+  },
+  {
+   "w": "cobertura.",
+   "line": 1,
+   "start": 20.56,
+   "end": 20.98
+  },
+  {
+   "w": "¿Y",
+   "line": 2,
+   "start": 21.28,
+   "end": 21.36
+  },
+  {
+   "w": "qué",
+   "line": 2,
+   "start": 21.36,
+   "end": 21.44
+  },
+  {
+   "w": "móvil",
+   "line": 2,
+   "start": 21.44,
+   "end": 21.66
+  },
+  {
+   "w": "necesitas?",
+   "line": 2,
+   "start": 21.66,
+   "end": 22.14
+  },
+  {
+   "w": "Pues",
+   "line": 3,
+   "start": 22.4,
+   "end": 22.5
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 22.5,
+   "end": 22.68
+  },
+  {
+   "w": "Android",
+   "line": 3,
+   "start": 22.68,
+   "end": 22.92
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 22.92,
+   "end": 23.18
+  },
+  {
+   "w": "mínimo",
+   "line": 3,
+   "start": 23.18,
+   "end": 23.42
+  },
+  {
+   "w": "8",
+   "line": 3,
+   "start": 23.42,
+   "end": 23.72
+  },
+  {
+   "w": "gigas",
+   "line": 3,
+   "start": 23.72,
+   "end": 24.02
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 24.02,
+   "end": 24.14
+  },
+  {
+   "w": "RAM.",
+   "line": 3,
+   "start": 24.14,
+   "end": 24.32
+  },
+  {
+   "w": "¿Cómo",
+   "line": 4,
+   "start": 24.56,
+   "end": 24.7
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 24.7,
+   "end": 24.84
+  },
+  {
+   "w": "puedes",
+   "line": 4,
+   "start": 24.84,
+   "end": 25.0
+  },
+  {
+   "w": "probar?",
+   "line": 4,
+   "start": 25.0,
+   "end": 25.38
+  },
+  {
+   "w": "Descargas",
+   "line": 5,
+   "start": 25.38,
+   "end": 26.02
+  },
+  {
+   "w": "Google",
+   "line": 5,
+   "start": 26.02,
+   "end": 26.26
+  },
+  {
+   "w": "AI",
+   "line": 5,
+   "start": 26.26,
+   "end": 26.76
+  },
+  {
+   "w": "Edge",
+   "line": 5,
+   "start": 26.76,
+   "end": 27.28
+  },
+  {
+   "w": "Gallery",
+   "line": 5,
+   "start": 27.28,
+   "end": 27.62
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 27.62,
+   "end": 27.8
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 27.8,
+   "end": 27.92
+  },
+  {
+   "w": "Play",
+   "line": 5,
+   "start": 27.92,
+   "end": 28.08
+  },
+  {
+   "w": "Store,",
+   "line": 5,
+   "start": 28.08,
+   "end": 28.36
+  },
+  {
+   "w": "eliges",
+   "line": 5,
+   "start": 28.66,
+   "end": 28.9
+  },
+  {
+   "w": "Gemma",
+   "line": 5,
+   "start": 28.9,
+   "end": 29.24
+  },
+  {
+   "w": "4",
+   "line": 5,
+   "start": 29.24,
+   "end": 29.52
+  },
+  {
+   "w": "E2B",
+   "line": 5,
+   "start": 29.52,
+   "end": 30.48
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 30.48,
+   "end": 30.96
+  },
+  {
+   "w": "le",
+   "line": 5,
+   "start": 30.96,
+   "end": 31.06
+  },
+  {
+   "w": "das",
+   "line": 5,
+   "start": 31.06,
+   "end": 31.2
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 31.2,
+   "end": 31.32
+  },
+  {
+   "w": "descargar,",
+   "line": 5,
+   "start": 31.32,
+   "end": 31.8
+  },
+  {
+   "w": "activas",
+   "line": 5,
+   "start": 31.96,
+   "end": 32.3
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 32.3,
+   "end": 32.4
+  },
+  {
+   "w": "modo",
+   "line": 5,
+   "start": 32.4,
+   "end": 32.48
+  },
+  {
+   "w": "avión",
+   "line": 5,
+   "start": 32.48,
+   "end": 32.78
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 32.78,
+   "end": 32.86
+  },
+  {
+   "w": "le",
+   "line": 5,
+   "start": 32.86,
+   "end": 32.92
+  },
+  {
+   "w": "preguntas",
+   "line": 5,
+   "start": 32.92,
+   "end": 33.18
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 33.18,
+   "end": 33.34
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 33.34,
+   "end": 33.42
+  },
+  {
+   "w": "quieras.",
+   "line": 5,
+   "start": 33.42,
+   "end": 33.98
+  },
+  {
+   "w": "Es",
+   "line": 6,
+   "start": 33.98,
+   "end": 34.2
+  },
+  {
+   "w": "gratis,",
+   "line": 6,
+   "start": 34.2,
+   "end": 34.66
+  },
+  {
+   "w": "sígueme",
+   "line": 6,
+   "start": 34.78,
+   "end": 35.12
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 35.12,
+   "end": 35.2
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 6,
+   "start": 35.2,
+   "end": 36.04
+  },
+  {
+   "w": "para",
+   "line": 6,
+   "start": 36.04,
+   "end": 36.22
+  },
+  {
+   "w": "no",
+   "line": 6,
+   "start": 36.22,
+   "end": 36.34
+  },
+  {
+   "w": "perderte",
+   "line": 6,
+   "start": 36.34,
+   "end": 36.78
+  },
+  {
+   "w": "más",
+   "line": 6,
+   "start": 36.78,
+   "end": 37.12
+  },
+  {
+   "w": "noticias",
+   "line": 6,
+   "start": 37.12,
+   "end": 37.54
+  },
+  {
+   "w": "así.",
+   "line": 6,
+   "start": 37.54,
+   "end": 37.76
+  }
+ ]
+}

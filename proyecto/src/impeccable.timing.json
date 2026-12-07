@@ -1,0 +1,455 @@
+{
+ "duration": 27.231338,
+ "words": [
+  {
+   "w": "Hay",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "w": "skill",
+   "line": 0,
+   "start": 0.32,
+   "end": 0.68
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.92
+  },
+  {
+   "w": "hace",
+   "line": 0,
+   "start": 0.92,
+   "end": 1.08
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.22
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 1.22,
+   "end": 1.36
+  },
+  {
+   "w": "web",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.58
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 1.58,
+   "end": 1.8
+  },
+  {
+   "w": "parezca",
+   "line": 0,
+   "start": 1.8,
+   "end": 2.18
+  },
+  {
+   "w": "hecha",
+   "line": 0,
+   "start": 2.18,
+   "end": 2.48
+  },
+  {
+   "w": "con",
+   "line": 0,
+   "start": 2.48,
+   "end": 2.76
+  },
+  {
+   "w": "IA,",
+   "line": 0,
+   "start": 2.76,
+   "end": 3.18
+  },
+  {
+   "w": "porque",
+   "line": 0,
+   "start": 3.34,
+   "end": 3.56
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 3.56,
+   "end": 3.8
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 3.8,
+   "end": 4.12
+  },
+  {
+   "w": "siempre",
+   "line": 0,
+   "start": 4.12,
+   "end": 4.4
+  },
+  {
+   "w": "diseña",
+   "line": 0,
+   "start": 4.4,
+   "end": 4.98
+  },
+  {
+   "w": "igual,",
+   "line": 0,
+   "start": 4.98,
+   "end": 5.22
+  },
+  {
+   "w": "misma",
+   "line": 0,
+   "start": 5.54,
+   "end": 5.74
+  },
+  {
+   "w": "letra,",
+   "line": 0,
+   "start": 5.74,
+   "end": 6.18
+  },
+  {
+   "w": "degradado",
+   "line": 0,
+   "start": 6.46,
+   "end": 6.94
+  },
+  {
+   "w": "morado,",
+   "line": 0,
+   "start": 6.94,
+   "end": 7.32
+  },
+  {
+   "w": "tarjetas",
+   "line": 0,
+   "start": 7.48,
+   "end": 8.06
+  },
+  {
+   "w": "dentro",
+   "line": 0,
+   "start": 8.06,
+   "end": 8.28
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 8.28,
+   "end": 8.54
+  },
+  {
+   "w": "tarjetas.",
+   "line": 0,
+   "start": 8.54,
+   "end": 9.16
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "w": "ojo,",
+   "line": 1,
+   "start": 9.44,
+   "end": 9.74
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 9.92,
+   "end": 10.02
+  },
+  {
+   "w": "creó",
+   "line": 1,
+   "start": 10.02,
+   "end": 10.4
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 10.4,
+   "end": 10.66
+  },
+  {
+   "w": "ex",
+   "line": 1,
+   "start": 10.66,
+   "end": 10.86
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 10.86,
+   "end": 11.02
+  },
+  {
+   "w": "Google",
+   "line": 1,
+   "start": 11.02,
+   "end": 11.26
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 11.26,
+   "end": 11.64
+  },
+  {
+   "w": "ya",
+   "line": 1,
+   "start": 11.64,
+   "end": 11.8
+  },
+  {
+   "w": "tiene",
+   "line": 1,
+   "start": 11.8,
+   "end": 12.06
+  },
+  {
+   "w": "casi",
+   "line": 1,
+   "start": 12.06,
+   "end": 12.26
+  },
+  {
+   "w": "100.000",
+   "line": 1,
+   "start": 12.26,
+   "end": 12.9
+  },
+  {
+   "w": "estrellas.",
+   "line": 1,
+   "start": 12.9,
+   "end": 13.48
+  },
+  {
+   "w": "¿Qué",
+   "line": 2,
+   "start": 13.66,
+   "end": 13.74
+  },
+  {
+   "w": "hace?",
+   "line": 2,
+   "start": 13.74,
+   "end": 14.0
+  },
+  {
+   "w": "Audita",
+   "line": 3,
+   "start": 14.22,
+   "end": 14.64
+  },
+  {
+   "w": "tu",
+   "line": 3,
+   "start": 14.64,
+   "end": 14.78
+  },
+  {
+   "w": "diseño",
+   "line": 3,
+   "start": 14.78,
+   "end": 15.22
+  },
+  {
+   "w": "como",
+   "line": 3,
+   "start": 15.22,
+   "end": 15.42
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 15.42,
+   "end": 15.58
+  },
+  {
+   "w": "experto,",
+   "line": 3,
+   "start": 15.58,
+   "end": 16.14
+  },
+  {
+   "w": "márgenes,",
+   "line": 3,
+   "start": 16.26,
+   "end": 16.68
+  },
+  {
+   "w": "contraste,",
+   "line": 3,
+   "start": 16.98,
+   "end": 17.62
+  },
+  {
+   "w": "accesibilidad,",
+   "line": 3,
+   "start": 17.84,
+   "end": 18.54
+  },
+  {
+   "w": "usabilidad,",
+   "line": 3,
+   "start": 18.82,
+   "end": 19.48
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 19.66,
+   "end": 19.7
+  },
+  {
+   "w": "te",
+   "line": 3,
+   "start": 19.7,
+   "end": 19.8
+  },
+  {
+   "w": "dice",
+   "line": 3,
+   "start": 19.8,
+   "end": 20.04
+  },
+  {
+   "w": "qué",
+   "line": 3,
+   "start": 20.04,
+   "end": 20.26
+  },
+  {
+   "w": "arreglar",
+   "line": 3,
+   "start": 20.26,
+   "end": 20.62
+  },
+  {
+   "w": "primero.",
+   "line": 3,
+   "start": 20.62,
+   "end": 20.94
+  },
+  {
+   "w": "Se",
+   "line": 4,
+   "start": 21.2,
+   "end": 21.3
+  },
+  {
+   "w": "llama",
+   "line": 4,
+   "start": 21.3,
+   "end": 21.58
+  },
+  {
+   "w": "Impecable,",
+   "line": 4,
+   "start": 21.58,
+   "end": 22.34
+  },
+  {
+   "w": "comenta",
+   "line": 4,
+   "start": 22.58,
+   "end": 22.98
+  },
+  {
+   "w": "Impecable",
+   "line": 4,
+   "start": 22.98,
+   "end": 23.78
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 23.78,
+   "end": 24.02
+  },
+  {
+   "w": "te",
+   "line": 4,
+   "start": 24.02,
+   "end": 24.14
+  },
+  {
+   "w": "paso",
+   "line": 4,
+   "start": 24.14,
+   "end": 24.4
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 24.4,
+   "end": 24.56
+  },
+  {
+   "w": "enlace.",
+   "line": 4,
+   "start": 24.56,
+   "end": 24.88
+  },
+  {
+   "w": "Sígueme",
+   "line": 5,
+   "start": 24.88,
+   "end": 25.52
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 25.52,
+   "end": 25.62
+  },
+  {
+   "w": "Noticias",
+   "line": 5,
+   "start": 25.62,
+   "end": 25.98
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 25.98,
+   "end": 26.16
+  },
+  {
+   "w": "punto",
+   "line": 5,
+   "start": 26.16,
+   "end": 26.34
+  },
+  {
+   "w": "IA.",
+   "line": 5,
+   "start": 26.34,
+   "end": 26.94
+  }
+ ]
+}

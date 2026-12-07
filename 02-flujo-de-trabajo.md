@@ -6,21 +6,22 @@
    saber de IA. Herramienta gratis de una marca conocida → formato Nemotron.
 3. **Investigar** con fuentes recientes y fiables. Apuntar fuentes en `guiones/<tema>.md`. Comprobar cada cifra.
    Si algo no está confirmado, decirlo como rumor.
-4. **Guion** con la skill `guion-viral` → pase **humanize** → `guiones/<tema>.md` (notas internas: 5 bloques, 3
+4. **Guion escrito por un subagente Haiku 5.5** (model `haiku`) con la skill `guion-viral` → pase **humanize**
+   (sin "y es gratis", sin "lo bestia"; si hay reel de referencia, guion 100 % original) → `guiones/<tema>.md` (notas internas: 5 bloques, 3
    ganchos alternativos, fuentes, plan visual) + `guiones/<tema>_texto-para-grabar.txt`. A Adnan se le manda **solo el
    texto plano** para leer tal cual. → [03-guion.md](03-guion.md)
 5. **Adnan graba** (.m4a / .mov) y lo sube al chat o a la carpeta del proyecto.
 6. **Limpiar el audio** con el pipeline "gold standard" (quitar respiraciones y huecos, nunca cortar el final,
    comparar transcripción antes/después) → **mandar el .m4a para aprobar** y esperar el OK. → [04-voz-y-audio.md](04-voz-y-audio.md)
 7. **Transcribir** con faster-whisper (palabra a palabra) → tiempos para escenas y subtítulos.
-8. **Conseguir material real**: capturas y grabaciones de las webs de las fuentes (Playwright o el Mac), fotos y
+8. **Conseguir material real** (códigos y correos pixelados): capturas y grabaciones de las webs de las fuentes (Playwright o el Mac), fotos y
    vídeos reales, logos PNG transparentes.
 9. **SFX del banco** + mezcla `tools/mix_<tema>.py` desde `tools/mix_plantilla.py`. Sin música. → [07-sonido.md](07-sonido.md)
-10. **Montaje en Remotion** anclado a las palabras → render de revisión → **mosaicos de fotogramas** y revisión una a
+10. **Montaje en Remotion** ([proyecto/](proyecto/)) anclado a las palabras, **a ritmo tranquilo** (todo legible), → render de revisión → **mosaicos de fotogramas** y revisión una a
     una (solapes, incoherencias, fantasmas, zooms, sincronía) → corregir → render final. → [10-montaje-y-render.md](10-montaje-y-render.md)
 11. **Miniatura** 1080×1920 estilo pegatina morado/ámbar. → [09-miniaturas.md](09-miniaturas.md)
 12. **Descripción de IG** (con hashtags) + **tags de YouTube** en `guiones/<tema>_descripcion.md`.
-13. **Entregar** en el Mac y en Drive + pegar descripción y tags en el chat. → [11-entrega.md](11-entrega.md)
+13. **Entregar SOLO en Drive** (`VIDEOS/AAAA-MM-DD_slug/`, solo máxima calidad) + pegar descripción y tags en el chat. → [11-entrega.md](11-entrega.md)
 14. **Publicar** como IG Trial (graduación automática), confirmando antes exactamente qué se publica. TikTok/YouTube
     solo si el Trial va bien. → [12-publicacion.md](12-publicacion.md)
 15. **Actualizar la memoria/manual** con cualquier regla nueva que haya salido.
@@ -35,6 +36,6 @@
 
 ## Lotes de vídeos
 
-Cuando pide "muchos vídeos": buscar noticias en tendencia él mismo (xataka, infobae…), guiones claros y rápidos de
-menos de 1:30, súper visuales, nada raro, y **revisar fotogramas con cuidado** buscando incoherencias (como el error de
+Cuando pide "muchos vídeos": buscar noticias en tendencia él mismo (xataka, infobae…), guiones claros de
+menos de 1:30 (montaje a ritmo tranquilo, 2026-12-07), súper visuales, nada raro, y **revisar fotogramas con cuidado** buscando incoherencias (como el error de
 la línea de tiempo del reel del primer virus).
