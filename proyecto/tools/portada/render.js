@@ -8,7 +8,9 @@ const fs = require("fs"), path = require("path");
   const base = path.dirname(cfgPath);
   const b = await chromium.launch();
   for (const [fmt, suf, W, H] of [["9x16", "_miniatura.png", 1080, 1920], ["16x9", "_miniatura-youtube.png", 1280, 720]]) {
-    const cfg = { ...all.comun, ...(all[fmt] || {}), formato: fmt };
+    // mezcla por elemento: un ajuste en "16x9"/"9x16" (p. ej. solo x/y) conserva el resto de "comun"
+    const over = all[fmt] || {}, cfg = { ...all.comun, ...over, formato: fmt };
+    for (const k of ["cara", "visual", "texto", "pegatina"]) if (all.comun && all.comun[k] && over[k]) cfg[k] = { ...all.comun[k], ...over[k] };
     // rutas de imágenes relativas al json
     const fix = (s) => (s && !/^(https?:|data:|file:)/.test(s) ? "file://" + path.resolve(base, s) : s);
     if (cfg.cara) cfg.cara = { ...cfg.cara, src: fix(cfg.cara.src) };

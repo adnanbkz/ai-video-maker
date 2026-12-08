@@ -52,6 +52,9 @@ entre y = 240 y 1680 (la cuadrícula de Instagram recorta a 3:4).
 
 `proyecto/tools/portada/` (copia de `/mnt/project-files/noticiasde-ia/tools/portada/`):
 
+Requisitos: `npm ci` en `proyecto/` (incluye Playwright) y, fuera de la nube de Claude, una vez
+`npx playwright install chromium`.
+
 ```bash
 cd tools/portada
 node render.js ejemplos/muse-charm.json /ruta/AAAA-MM-DD_slug
