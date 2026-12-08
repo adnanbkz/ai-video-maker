@@ -1,7 +1,3 @@
-> Copia del manual técnico de comandos (`/mnt/project-files/noticiasde-ia/CLAUDE.md`) a 2026-12-07.
-> Si algo de aquí choca con el README del repo, **manda el README** (es la versión más reciente de las reglas).
-> Rutas como `/mnt/project-files/noticiasde-ia/` = la carpeta `proyecto/` de este repo cuando trabajes desde otro Claude.
-
 # noticiasde.ia: cómo hacemos los vídeos
 
 Canal de Instagram de noticias de IA y tecnología, en español. Objetivo: vídeos virales para crecer la cuenta.
@@ -358,7 +354,15 @@ Si el reel es recreación de otro creador y Adnan lo pide, se le cita en la desc
   `_audio-para-aprobar.m4a`, `_fotogramas.png`.
 - Decir qué imágenes se usaron y de dónde (en el mensaje, no en el vídeo).
 
-## Miniatura: estilo colorido (obligatorio, 2026-10-27)
+## Portadas con la cara de Adnan (OBLIGATORIO desde 2026-12-08)
+
+Receta del reel DgklN2Cy71l ("10/10 Viral Thumbnail Formats", combinarlos): CARA de Adnan grande con contorno blanco
++ 1 visual real (objeto con flecha / split 2027-2035 / gráfica numerada / niveles) + 1–3 palabras con UNA en caja.
+Fondo y marca de abajo se mantienen; la mascota queda pequeña en una esquina. Siempre 1080×1920 + 1280×720.
+Plantilla: `tools/portada/` → `node render.js ejemplos/muse-charm.json <salida>`. Detalle en el manual
+(repo ai-video-maker, 09-miniaturas.md).
+
+## Miniatura: estilo colorido (2026-10-27; fondo/marca siguen valiendo, la mascota grande pasa a ser la cara)
 
 Sea cual sea el estilo del vídeo. Kit `src/kit/thumb.ts`; ejemplo `src/ps5/Thumb.tsx` (`PS5ColorThumb`).
 - Fondo degradado morado → ámbar (`thumbBg` con `PAL.dusk`; `PAL.alerta` rojo para hackeos/peligro, `PAL.ia`

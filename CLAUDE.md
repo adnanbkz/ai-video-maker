@@ -7,3 +7,8 @@ en `proyecto/` (ver `proyecto/README.md`). Si trabajas desde otro Claude u otra 
 `16-usar-desde-otro-claude.md`.
 
 Cuando Adnan dé una regla nueva o cambie una, escríbela aquí en el momento, con fecha. Nunca guardes tokens ni claves.
+
+## Reglas añadidas
+
+- 2026-12-08: todas las portadas llevan la CARA de Adnan y combinan los formatos del reel DgklN2Cy71l
+  ("10/10 Viral Thumbnail Formats"): cara + 1 visual + 1–3 palabras. Ver `09-miniaturas.md` y `proyecto/tools/portada/`.
