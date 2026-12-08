@@ -43,6 +43,8 @@ Toda portada = **CARA** + **1 VISUAL** + **TEXTO**, nada más:
 4. Se mantiene la marca del canal: fondo degradado morado → ámbar (`dusk`; `alerta` rojo para hackeos; `ia` azul-
    turquesa para ciencia) con rayos de cómic y ciudad desenfocada, **mascota pequeña** en una esquina, como mucho
    **una pegatina roja** (precio, dato), marca `noticiasde.ia` abajo.
+   Variante **fondo oscuro** (`"paleta": "oscuro"`, probada 2026-12-08 a petición de Adnan): casi negro, rayos
+   turquesa suaves y halo turquesa detrás de la cara; la foto se funde por abajo (`"fundido": "abajo"`).
 5. **Keep it simple:** si sobra algo, se quita. Nada se solapa con la cara ni con el titular.
 
 Tamaños: **1080×1920** (reel) y **1280×720** (YouTube), las dos de cada vídeo. En la vertical, todo lo importante

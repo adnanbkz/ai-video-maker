@@ -35,6 +35,8 @@ const PAL={
   dusk:{a:"#1d0f33",b:"#5b2a7a",c:"#f08a4b",ray:"255,200,130"},
   alerta:{a:"#2a0710",b:"#7a1730",c:"#ff7a3d",ray:"255,150,110"},
   ia:{a:"#071a2e",b:"#3a2a85",c:"#1fd3c9",ray:"140,255,240"},
+  // oscuro (Adnan 2026-12-08 "probar con fondo oscuro"): casi negro, rayos turquesa suaves, halo detrás de la cara
+  oscuro:{a:"#04050a",b:"#0b0d1c",c:"#1b1036",d:"#05040a",ray:"20,211,214",rayA:.14,halo:"20,211,214",win:"20,211,214"},
 };
 const COL={crema:"#FFF4D6",turquesa:"#14D3D6",rojo:"#ff3b30",amarillo:"#ffd23f",verde:"#39e75f"};
 const BOXBG={amarillo:["#ffd23f","#140a1e"],rojo:["#e0312b","#fff"],turquesa:["#14D3D6","#140a1e"],verde:["#39e75f","#140a1e"]};
@@ -66,16 +68,20 @@ const LAY={
 function el(tag,cls,st,html){const e=document.createElement(tag);if(cls)e.className=cls;Object.assign(e.style,st||{});if(html!=null)e.innerHTML=html;return e}
 
 function fondo(c,L,p){
-  c.appendChild(el("div","abs bg",{background:`linear-gradient(180deg,${p.a} 0%,${p.b} 45%,${p.c} 80%,#1a0d1f 100%)`}));
+  c.appendChild(el("div","abs bg",{background:`linear-gradient(180deg,${p.a} 0%,${p.b} 45%,${p.c} 80%,${p.d||"#1a0d1f"} 100%)`}));
   const cv=el("canvas","abs rays");cv.width=L.W;cv.height=L.H;c.appendChild(cv);
   const x=cv.getContext("2d"),cx=L.W*.5,cy=L.H*.45,n=26,R=Math.max(L.W,L.H)*1.4;
-  const g=x.createRadialGradient(cx,cy,30,cx,cy,R);g.addColorStop(0,`rgba(${p.ray},.30)`);g.addColorStop(1,`rgba(${p.ray},0)`);x.fillStyle=g;
+  const g=x.createRadialGradient(cx,cy,30,cx,cy,R);g.addColorStop(0,`rgba(${p.ray},${p.rayA||.30})`);g.addColorStop(1,`rgba(${p.ray},0)`);x.fillStyle=g;
   for(let i=0;i<n;i++){const a=i/n*Math.PI*2;x.beginPath();x.moveTo(cx,cy);x.arc(cx,cy,R,a,a+Math.PI/n);x.closePath();x.fill()}
   // ciudad desenfocada: ventanas cálidas
   x.filter="blur(6px)";let s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;
-  const hz=L.H*.82;for(let bx=-20;bx<L.W;){const w=60+r()*90,h=L.H*(.12+r()*.22);x.fillStyle="rgba(35,18,48,.85)";x.fillRect(bx,hz-h,w,h+400);
-    x.fillStyle="rgba(255,190,100,.55)";for(let yy=hz-h+12;yy<hz;yy+=26)for(let xx=bx+8;xx<bx+w-10;xx+=20)if(r()>.55)x.fillRect(xx,yy,9,13);bx+=w+6}
+  const hz=L.H*.82;for(let bx=-20;bx<L.W;){const w=60+r()*90,h=L.H*(.12+r()*.22);x.fillStyle=p.halo?"rgba(10,10,22,.95)":"rgba(35,18,48,.85)";x.fillRect(bx,hz-h,w,h+400);
+    x.fillStyle=p.win?`rgba(${p.win},.35)`:"rgba(255,190,100,.55)";for(let yy=hz-h+12;yy<hz;yy+=26)for(let xx=bx+8;xx<bx+w-10;xx+=20)if(r()>.55)x.fillRect(xx,yy,9,13);bx+=w+6}
   x.filter="none";
+}
+function halo(c,L,f,p){ // brillo detrás de la cara para separarla del fondo oscuro
+  if(!p.halo||!f)return;const P=L.cara[f.lado||"izq"],h=f.h??P.h,cx=(f.x??P.x)+h*.3,cy=(f.y??P.y)+h*.35,r=h*.75;
+  c.appendChild(el("div","abs",{left:(cx-r)+"px",top:(cy-r)+"px",width:2*r+"px",height:2*r+"px",borderRadius:"50%",background:`radial-gradient(circle,rgba(${p.halo},.45) 0%,rgba(${p.halo},.12) 45%,rgba(${p.halo},0) 70%)`}));
 }
 
 function texto(c,L,cfg,o){
@@ -101,7 +107,7 @@ function cara(c,L,f){
   const P=L.cara[f.lado||"izq"],h=f.h??P.h;
   const im=el("img","abs cara",{left:(f.x??P.x)+"px",top:(f.y??P.y)+"px",height:h+"px",transform:(f.espejo?"scaleX(-1) ":"")+`rotate(${f.rot??0}deg)`});
   // fundido: lado donde la foto queda cortada por el borde del vídeo original ("der", "izq", "abajo")
-  if(f.fundido){const dir={der:"to right",izq:"to left",abajo:"to bottom"}[f.fundido];const m=`linear-gradient(${dir},#000 70%,transparent 96%)`;im.style.webkitMaskImage=m;im.style.maskImage=m}
+  if(f.fundido){const dir={der:"to right",izq:"to left",abajo:"to bottom"}[f.fundido];const m=f.fundido==="abajo"?"linear-gradient(to bottom,#000 55%,transparent 88%)":`linear-gradient(${dir},#000 70%,transparent 96%)`;im.style.webkitMaskImage=m;im.style.maskImage=m}
   im.src=f.src;c.appendChild(im);
 }
 
@@ -154,6 +160,7 @@ function render(cfg){
   if(V.tipo==="split")split(c,L,V);
   if(V.tipo==="grafica")grafica(c,L,V);
   if(V.tipo==="niveles")niveles(c,L,V);
+  halo(c,L,cfg.cara,PAL[cfg.paleta||"dusk"]);
   if(cfg.cara)cara(c,L,cfg.cara);
   if(V.tipo==="objeto")objeto(c,L,V);
   if(cfg.texto)texto(c,L,cfg.texto,cfg.texto.pos||{});
