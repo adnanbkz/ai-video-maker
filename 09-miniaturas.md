@@ -80,6 +80,8 @@ El JSON tiene `comun` (vale para los dos tamaños) y `16x9` / `9x16` para retoca
 
 - `visual.tipo`: `objeto` (`src`, `flecha`, `flechaPts`), `split` (`paneles: [{src,label,labelBg}]`),
   `grafica` (`puntos`, `etiquetas`), `niveles` (`items: [{src}]`).
+- `logos`: `[{src, bg, x, y, size, rot}]` = logos en círculo con borde blanco flotando junto a la cara (p. ej. Facebook
+  y Claude). Están en `logos/`.
 - Cualquier elemento acepta `x`, `y`, `h`/`size`, `rot` para recolocarlo. El titular se encoge solo si no cabe.
 - Fotos de la cara: carpeta `caras/` de la plantilla y Drive `noticIAs Misc/fotos/`. Recortar el fondo con rembg
   (`birefnet-portrait`), guardar como `cara_<expresion>.png`.

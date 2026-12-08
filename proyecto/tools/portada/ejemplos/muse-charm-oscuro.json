@@ -1,14 +1,121 @@
 {
   "comun": {
     "paleta": "oscuro",
-    "cara": { "src": "../caras/cara_esceptico.png", "lado": "izq", "fundido": "abajo", "x": -70, "y": 800, "h": 1150 },
-    "visual": { "tipo": "objeto", "src": "muse_cut.png", "x": 640, "y": 620, "h": 820, "flechaPts": [[420,620],[625,800],[440,800]] },
-    "texto": { "lineas": [ [ {"t":"¿UN LLAVERO"} ], [ {"t":"CON"}, {"t":"IA?","caja":"turquesa"} ] ] },
-    "pegatina": { "t": "299$", "x": 620, "y": 1500 }
+    "cara": {
+      "src": "../caras/cara_esceptico.png",
+      "lado": "izq",
+      "fundido": "abajo",
+      "x": -70,
+      "y": 800,
+      "h": 1150
+    },
+    "visual": {
+      "tipo": "objeto",
+      "src": "muse_cut.png",
+      "x": 640,
+      "y": 620,
+      "h": 820,
+      "flechaPts": [
+        [
+          420,
+          620
+        ],
+        [
+          625,
+          800
+        ],
+        [
+          440,
+          800
+        ]
+      ]
+    },
+    "texto": {
+      "lineas": [
+        [
+          {
+            "t": "¿UN LLAVERO"
+          }
+        ],
+        [
+          {
+            "t": "CON"
+          },
+          {
+            "t": "IA?",
+            "caja": "turquesa"
+          }
+        ]
+      ]
+    },
+    "logos": [
+      {
+        "src": "../logos/facebook_blanco.svg",
+        "bg": "#0866FF",
+        "x": 20,
+        "y": 700,
+        "size": 170,
+        "rot": -10
+      },
+      {
+        "src": "../logos/claude.svg",
+        "bg": "#fff",
+        "x": 455,
+        "y": 850,
+        "size": 150,
+        "rot": 8
+      }
+    ]
   },
   "16x9": {
-    "cara": { "x": -40, "y": 40, "h": 760 },
-    "visual": { "x": 940, "y": 250, "h": 470, "flechaPts": [[720,290],[915,420],[740,430]] },
-    "pegatina": { "x": 560, "y": 560 }
+    "cara": {
+      "x": 110,
+      "y": 150,
+      "h": 620
+    },
+    "texto": {
+      "pos": {
+        "x": 500,
+        "y": 70,
+        "size": 92
+      }
+    },
+    "visual": {
+      "x": 850,
+      "y": 250,
+      "h": 450,
+      "flechaPts": [
+        [
+          640,
+          290
+        ],
+        [
+          830,
+          420
+        ],
+        [
+          650,
+          430
+        ]
+      ]
+    },
+    "logos": [
+      {
+        "src": "../logos/facebook_blanco.svg",
+        "bg": "#0866FF",
+        "x": 40,
+        "y": 110,
+        "size": 120,
+        "rot": -10
+      },
+      {
+        "src": "../logos/claude.svg",
+        "bg": "#fff",
+        "x": 490,
+        "y": 300,
+        "size": 105,
+        "rot": 8
+      }
+    ]
   }
 }

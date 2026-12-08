@@ -13,6 +13,7 @@ const fs = require("fs"), path = require("path");
     for (const k of ["cara", "visual", "texto", "pegatina"]) if (all.comun && all.comun[k] && over[k]) cfg[k] = { ...all.comun[k], ...over[k] };
     // rutas de imágenes relativas al json
     const fix = (s) => (s && !/^(https?:|data:|file:)/.test(s) ? "file://" + path.resolve(base, s) : s);
+    if (cfg.logos) cfg.logos = cfg.logos.map(g => ({ ...g, src: fix(g.src) }));
     if (cfg.cara) cfg.cara = { ...cfg.cara, src: fix(cfg.cara.src) };
     if (cfg.visual) { const v = JSON.parse(JSON.stringify(cfg.visual)); if (v.src) v.src = fix(v.src); (v.paneles || []).forEach(p => p.src = fix(p.src)); (v.items || []).forEach(p => p.src = fix(p.src)); cfg.visual = v; }
     const p = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
