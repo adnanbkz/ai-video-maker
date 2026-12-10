@@ -1,5 +1,7 @@
 # 09 · Miniaturas
 
+> **2026-12-10: sin la cara de Adnan en ninguna portada.** Lo pidió él ("deja de usar mi cara en las portadas pls").
+
 Obligatorio desde 2026-10-27, sea cual sea el estilo del vídeo ("ASÍ ME ENCANTA"). 1080×1920 PNG.
 
 - **Fondo:** degradado morado → ámbar (`PAL.dusk`); rojo (`PAL.alerta`) para hackeos/peligro; azul-turquesa
