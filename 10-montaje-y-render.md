@@ -12,7 +12,7 @@ El detalle de comandos vive en el `CLAUDE.md` del proyecto. Lo esencial:
 - **Plantilla para un reel nuevo:** `src/ramb/RamReel.tsx` (2026-12-07) sobre el motor `src/flipper2/engine.tsx`.
 - Cada vídeo = composición en `src/<tema>/` + `<Tema>Thumb`.
 - `remotion.config.ts` usa el Chromium preinstalado del contenedor si existe (si no, Remotion descarga el suyo).
-- **Ritmo tranquilo** (2026-12-07): cada `Sequence` con texto dura al menos lo que se tarda en leerlo; ver
+- **Ritmo de speedy** (2026-12-13, antes tranquilo): algo cambia cada 1–2,5 s dentro de la escena y cada `Sequence` con texto dura al menos lo que se tarda en leerlo; ver
   [05-estilo-visual.md](05-estilo-visual.md).
 
 ## Vídeo

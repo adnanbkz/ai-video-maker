@@ -10,10 +10,10 @@ nunca lo sobrescribas con una copia vieja.
 
 ## ✅ REGLAS VIGENTES A 2026-12-13 (mandan sobre CUALQUIER cosa más antigua de este archivo)
 
-1. **RITMO TRANQUILO (Adnan, 2026-12-07).** Nada de vídeos súper rápidos: cada elemento en pantalla se queda el tiempo
-   suficiente para **leerlo**. Ritmo calmado por defecto, como el reel del Flipper One ("buen ritmo"). Rápido solo si
-   él lo pide. Anula el "cambio cada 1,5–2 s / nada quieto más de 2 s" que aparece más abajo: el movimiento suave
-   (cámara que respira, mascota) sigue, pero los cambios de pantalla y de texto van al ritmo de la lectura.
+1. **RITMO DE SPEEDY (Adnan, 2026-12-13; sustituye al "ritmo tranquilo" del 2026-12-07).** Algo cambia en pantalla
+   cada **1–2,5 s**, pero es la MISMA escena evolucionando (cámara que se mueve, pieza que se abre, etiqueta que aparece,
+   cifra que cuenta), no cortes sin parar. Una idea/concepto nuevo cada ~3–4 s. Lo que sigue valiendo del 2026-12-07:
+   todo texto se puede leer (subtítulo palabra a palabra sincronizado con la voz; etiquetas de 1–3 palabras).
 2. **Guiones por Claude Haiku 5.5** (`claude-haiku-5-5`, subagente con model "haiku", 2026-12-04) siguiendo
    `guion-viral` + pase humanize; el resto del trabajo sigue en el hilo. **Nunca "y es gratis"** ni variantes
    (2026-12-05). **Nunca "aquí viene lo bestia" / "lo más curioso"** (2026-12-03). Reel de referencia que pase Adnan =
@@ -22,7 +22,7 @@ nunca lo sobrescribas con una copia vieja.
    el Mac** (2026-12-03), y **solo el render a máxima calidad** (2026-12-04): nada de previews, versiones comprimidas ni
    duplicados. La sección "Entrega" de abajo ya está corregida.
 4. **Su voz siempre** (2026-12-02): todo vídeo nuevo va con su grabación; TTS solo si él lo pide (ver "Voz").
-   Ciberseguridad = estilo Gotham hacker. Publicar = IG Trial con graduación automática, confirmando antes qué se
+   Ciberseguridad = estilo Gotham hacker (con la composición speedy: subtítulos arriba, mascota abajo, etiquetas finas). Publicar = IG Trial con graduación automática, confirmando antes qué se
    publica (Trial vs normal, graduación) y qué se sube exactamente.
 5. En capturas reales, **pixelar siempre códigos, tokens y correos** (2026-12-06). Las capturas se enseñan **enteras y
    legibles** (contain, nunca recortadas, 2026-12-08).
@@ -60,23 +60,35 @@ Manual de criterio completo (reglas, formatos, cómo usarlo desde otro Claude): 
   giro; NUNCA "aquí viene lo bestia" ni "lo más curioso"). Cero relleno: fuera "básicamente", "realmente", "la verdad
   es que", "como veis", "es decir", "de hecho", "pues", "bueno", "en este vídeo", "hoy os traigo". Reels de 30–40 s
   mejor que de 60 (máximo 1:30).
-- Montaje al RITMO TRANQUILO (Reglas vigentes 1); el primer plano ya es el gancho.
+- Montaje al RITMO DE SPEEDY (Reglas vigentes 1); el primer plano ya es el gancho.
 
 ---
 
 ## ⚠️ REGLAS DE ORO (se comprueban antes de entregar cualquier cosa)
 
-0. **ESTILO "FIREWALL": MUCHAS PANTALLAS, FONDOS QUE CAMBIAN, NADA ESTÁTICO (2026-11-07).** Es el estilo por defecto
-   de todos los vídeos (sustituye al "presentador abajo" y al Estilo 2 fijo). Referencia: `src/firewall/FirewallReel.tsx`.
-   - Varias pantallas (ventanas, mapas, tarjetas, paneles, imágenes o clips generados) que se abren, cierran y
-     sustituyen al ritmo de las ideas (Reglas vigentes 1), cada una con su entrada (muelle, zoom, barrido) y su SFX. Una pantalla "fija" que evoluciona + una de detalle que cambia con cada frase.
-   - Los fondos cambian por bloque o escena (color, textura, escenario), siempre con profundidad, grano y capas desenfocadas.
-   - Todo se mueve: cámara que respira, objetos que fluyen, sacudidas en los golpes, mascota que cambia de lado en cada
-     bloque (y la pantalla de detalle se desplaza con ella).
-   - Imágenes reales o generadas (Reglas vigentes 6), integradas y con movimiento.
-   - Cada reel con su propio "mundo" visual que encaje con el tema (firewall = Windows 95 retro, Rust = fundición,
-     Fable = carrusel de Claude…), sin repetir el del reel anterior.
-   Piezas en `src/firewall/`: `Win`, `Pop`, mapa con sobres que circulan, `SideMascot` con cambio de lado, barra de tareas.
+0. **ESTILO BASE "SPEEDY" (Adnan, 2026-12-13; sustituye al estilo "firewall" del 2026-11-07, que queda solo como kit).**
+   Copiado de @speedy_devv (explicadores tech de 5–14 M de vistas). Receta medida y piezas: `formatos/estilo-speedy.md`;
+   código base `src/speedy/SpeedyTest.tsx` y `src/ag2/AG2Reel.tsx`. Se copia el estilo visual, nunca el guion.
+   - Un objeto protagonista grande por escena (3D de producto, 2D vectorial o imagen/clip generado con IA), sobre
+     fondo oscuro, con **cámara que nunca para** (push-in, órbita, macro que entra en el objeto).
+   - **Vista explotada** del aparato o concepto, con **etiquetas técnicas finas** (punto + línea guía + texto mono en
+     mayúsculas) en cada pieza.
+   - Transiciones por **morph / continuidad** (el objeto se convierte en el siguiente); corte duro solo en comparativas.
+   - **Subtítulos ARRIBA** (y≈290) palabra a palabra, ya dichas en gris, palabra clave en **caja de selección tipo
+     Figma** (borde de color + puntos en las esquinas). Sustituye a "subtítulos TikTok 2-3 palabras" de la regla 4.
+   - **Mascota abajo en el centro de cintura para arriba**, cambiando de gesto con cada idea (presentador fijo, ya no
+     cambia de lado).
+   - Cifras grandes que cuentan en vivo; un acento de color por vídeo (verde/rojo/ámbar solo para estados).
+   - Foley en cada movimiento (clic, snap, whoosh, zumbido de LED, tic de contador). Final en bucle con el plano del
+     principio + "Sígueme".
+   - **MEZCLA SEGÚN EL TEMA (Adnan, 2026-12-13):** **3D** para aparatos y hardware (vista explotada, cámara que entra);
+     **esquema 2D vectorial** para conceptos, procesos y datos (dibujos que se transforman, cifras que cuentan);
+     **imagen o clip generado con IA** para el gancho cuando haya créditos (con etiquetas encima). Las tres partes
+     comparten subtítulos, etiquetas, mascota y paleta, así que se pueden mezclar en un mismo reel.
+   - **PRUEBA C = ESTILO POR DEFECTO (Adnan, 2026-12-13: "deja el c como default"):** la referencia es `pruebas/2026-12-13_estilo-speedy/2026-12-13_estilo-speedy_prueba-C.mp4`: gancho con imagen IA del objeto (etiquetas encima) que pasa a 3D, y el resto en 3D sobre fondo azul petróleo (#0A1A24) con viñeta y grano (componente `World` variante C de `src/speedy/SpeedyTest.tsx`). Esquema 2D solo cuando un concepto no se pueda contar en 3D.
+   - Fondo oscuro casi negro con viñeta suave, o tinte del tema (azul petróleo) con grano; nunca un negro plano sin
+     profundidad (la regla 13 se cumple con la viñeta/grano).
+   - Ritmo de speedy (Reglas vigentes 1, elegido el 2026-12-13).
 
 1. **LOS PRIMEROS FOTOGRAMAS SON DEL GANCHO, NUNCA DE LA MASCOTA (2026-11-07).** Desde el fotograma 0 se ve algo del
    hook (imagen, pantalla, dato, escena). La mascota entra después, por un lado, con el gancho ya en pantalla.
@@ -133,7 +145,7 @@ Manual de criterio completo (reglas, formatos, cómo usarlo desde otro Claude): 
     zona. Antes de entregar: stills de cada escena y de cada transición (≥1 cada 0,5 s en los cambios), revisados uno a
     uno. Si dos cosas coinciden, la que entra espera o cambia de zona. Se comprueba en el mosaico y en el render final.
 
-13. **NUNCA FONDO NEGRO PLANO (2026-10-27).** Fondo de color con profundidad, grano, brillos y capas desenfocadas.
+13. **NUNCA FONDO NEGRO PLANO (2026-10-27; matizado 2026-12-13 por el estilo speedy).** Fondo oscuro casi negro vale, pero siempre con viñeta, grano o brillos que den profundidad.
 
 14. **DATOS CORRECTOS.** Fuentes recientes y fiables; nada de cifras inventadas ni exageraciones (las referencias
     suelen exagerar: comprobar).
@@ -264,7 +276,7 @@ hasta el final**, retrasándola dos veces con un re-gancho en el centro.
 ## Montaje y render
 
 - **9:16, 1080×1920, 30 fps**, H.264 + AAC. Zonas libres de la interfaz de Instagram: arriba ~250 px, abajo ~400 px.
-  Marca "noticiasde.ia" visible. Ritmo tranquilo (Reglas vigentes 2026-12-07): cada elemento se queda hasta poder leerlo; transiciones de ~0,3 s.
+  Marca "noticiasde.ia" visible. Ritmo de speedy (Reglas vigentes 1, 2026-12-13): algo cambia cada 1–2,5 s dentro de la escena; transiciones por morph.
 - Tipografía base Inter 800/900 + JetBrains Mono, Montserrat 800/900 en 2D/miniaturas; acento turquesa `#14D3D6`.
   Iconos SVG propios: el Chrome headless no tiene emojis.
 - Revisión: render v1 → mosaico `ffmpeg -i out/v1.mp4 -vf "fps=2,scale=180:320,tile=16x4" rev_%02d.png` → solapes,
@@ -353,7 +365,9 @@ nombre, ni logo. Emblema propio (nudo con alas): `Emblem`, `SkySignal` en `src/v
 - **Final "Sígueme":** móvil con el perfil de Instagram y botón SEGUIR; el avatar es la mascota sobre fondo pastel
   (nunca un círculo con "IA"). `FollowPhone` en `src/kit/motion.tsx`.
 
-## Kits y estilos (herramientas, no estilos por defecto: el defecto es la regla 0)
+## Kits y estilos (herramientas, no estilos por defecto: el defecto es la regla 0, estilo speedy)
+
+- **Firewall** (estilo base del 2026-11-07 al 2026-12-13): `src/firewall/` (`Win`, `Pop`, mapa, `SideMascot`). Ahora solo kit.
 
 - **Motion graphics** `src/kit/motion.tsx`: DOM/React con `spring()`. `In`, `Pill`, `Window`, `Burst`, `Waves`,
   subtítulos, `FollowPhone`, `MotionReel` (escenas + transiciones), `makeA(words)`.
@@ -426,10 +440,11 @@ nombre, ni logo. Emblema propio (nudo con alas): `Emblem`, `SkySignal` en `src/v
 
 ## Formatos especiales
 
+- **ESTILO SPEEDY** (2026-12-13, estilo base): `formatos/estilo-speedy.md`.
 - **FORMATO NEMOTRON** (2026-11-28, "a la gente le ha ENCANTADO"): herramienta/modelo GRATIS de una marca conocida que
   puedes usar hoy. 30–40 s, ~3,5 palabras/s, gancho objeto físico + marca + regalo (≤ 3 s), re-gancho con giro
   ("por dentro no es NVIDIA, es Gemma de Google"), cifras con imagen, respuesta = tutorial de 3 pasos. Capturas
-  reales o imágenes generadas (zoom/resaltado solo donde aporte), ritmo tranquilo (2026-12-07), fondo de color por bloque. Receta completa medida:
+  reales o imágenes generadas (zoom/resaltado solo donde aporte), ritmo de speedy (2026-12-13), fondo de color por bloque. Receta completa medida:
   `formatos/formato-nemotron.md`; código base `src/nemotron/`. **Primera opción para noticias de herramientas.**
 - **"¿Cómo narices funciona esto?"** (2026-10-30): Adnan a cámara en una toma (refs DcUSNYlAACU, Da6R0B0gMdK). Todo en
   `formatos/como-narices-funciona.md`; episodio 1 `guiones/modo-incognito.md`. Pocos cortes, subtítulos pequeños,

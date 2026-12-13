@@ -40,6 +40,6 @@ Dato: en el lote de Trials del 2026-11-28, China satélite tuvo muchas views (1.
 | Voz "Juanjo" y aceleración 1,15× | Vetadas |
 | Conectores "aquí viene lo bestia" / "lo más curioso" en reels que flojearon (2026-12-03) | Prohibidos; 10+ opciones de conectores por guion |
 | Coletilla "y es gratis" (2026-12-05) | Prohibida |
-| Vídeos demasiado rápidos: no daba tiempo a leer (2026-12-07) | Ritmo tranquilo como el Flipper One; rápido solo si lo pide |
+| Vídeos demasiado rápidos: no daba tiempo a leer (2026-12-07) | Ritmo tranquilo como el Flipper One (2026-12-07); el 2026-12-13 pasó al ritmo de speedy: la escena evoluciona cada 1–2,5 s, sin cortes sin parar |
 | Vídeos en el Mac llenándolo (2026-12-03) y versiones comprimidas en Drive (2026-12-04) | Solo Drive, solo máxima calidad |
 | Clon instantáneo de su voz | Sonaba mal; no se usa |

@@ -31,8 +31,8 @@ github.com/adnanbkz/ai-video-maker (rama main).
    pase humanize; tú revisas datos y me pasas solo el texto plano para grabar. Nunca "y es gratis", nunca "aquí viene
    lo bestia" ni "lo más curioso". Si te paso un reel de otro, es solo la fuente: guion 100 % original.
 3. Para montar y renderizar usa la carpeta proyecto/ (lee proyecto/README.md: npm ci, prueba de humo, reel nuevo
-   copiando src/ramb/). Ritmo TRANQUILO: todo lo que sale en pantalla se queda hasta poder leerlo, como el reel del
-   Flipper One. Ciberseguridad = estilo Gotham hacker.
+   copiando src/ramb/). Estilo base speedy, prueba C por defecto (formatos/estilo-speedy.md): gancho con imagen IA
+   que pasa a 3D, resto en 3D, ritmo de speedy (algo cambia cada 1-2,5 s, todo legible). Ciberseguridad = estilo Gotham hacker.
 4. Mi voz siempre: te mandaré la grabación; límpiala con el pipeline gold standard y mándamela para aprobar antes de
    renderizar.
 5. Entrega SOLO en mi Google Drive, carpeta VIDEOS/AAAA-MM-DD_slug/ (vídeo a máxima calidad, miniatura, descripción
