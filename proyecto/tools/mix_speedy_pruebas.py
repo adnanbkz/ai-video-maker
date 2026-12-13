@@ -1,11 +1,13 @@
-import subprocess, numpy as np, random, glob, sys, wave
+import subprocess, numpy as np, random, glob, sys, wave, os
+# rutas relativas al proyecto (carpeta padre de tools/)
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR=48000; DUR=12.0
 S=[0.15,2.5,5.45,7.75,9.0]
 def load(p):
     raw=subprocess.run(["ffmpeg","-v","quiet","-i",p,"-f","f32le","-ac","1","-ar",str(SR),"-"],capture_output=True).stdout
     return np.frombuffer(raw,dtype=np.float32)
 def pick(cat,i):
-    fs=sorted(glob.glob(f"/root/w/sfx/lib/{cat}/*.wav")); random.seed(cat+str(i)); return random.choice(fs)
+    fs=sorted(glob.glob(f"{ROOT}/sfx/lib/{cat}/*.wav")); random.seed(cat+str(i)); return random.choice(fs)
 def build(v):
     out=np.zeros(int(SR*DUR),np.float32)
     def add(cat,t,g,i=0):
@@ -36,7 +38,8 @@ def build(v):
     out[int(S[4]*SR):int(S[4]*SR)+len(hum)]+=hum.astype(np.float32)
     pk=np.abs(out).max(); out=out/pk*0.8 if pk>0.8 else out
     pcm=(out*32767).astype(np.int16)
-    with wave.open(f"/root/w/public/speedy/sfx_{v}.wav","wb") as w:
+    os.makedirs(f"{ROOT}/public/speedy",exist_ok=True)
+    with wave.open(f"{ROOT}/public/speedy/sfx_{v}.wav","wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
 for v in "ABC": build(v)
 print("ok")
