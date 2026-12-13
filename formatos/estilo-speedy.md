@@ -2,7 +2,7 @@
 
 Adnan, 2026-12-13: los vídeos no rinden y el estilo de zooms a capturas y textos marcados es "feo y poco visual". Nuevo
 estilo base copiado de **@speedy_devv** (explicadores de tech en inglés: 5 M, 10 M y 13,7 M de vistas), estudiado en
-sus 10 últimos reels con vidIQ (análisis en la carpeta del proyecto `analisis/2026-12-13_estilo-speedy-devv/`).
+sus 10 últimos reels con vidIQ (`/mnt/project-files/analisis/2026-12-13_estilo-speedy-devv/analisis-10-reels.md`).
 Se copia el ESTILO VISUAL, nunca el guion (los guiones siguen siendo 100 % originales, Haiku 5.5 + humanize).
 
 ## Qué hace speedy (medido)
@@ -27,7 +27,7 @@ Se copia el ESTILO VISUAL, nunca el guion (los guiones siguen siendo 100 % origi
 
 ## Cómo lo hacemos en noticiasde.ia
 
-- Base de código: `proyecto/src/speedy/SpeedyTest.tsx` (pruebas del PLC, 2026-12-13) y `proyecto/src/ag2/AG2Reel.tsx` (AlphaGenome 2,
+- Base de código: `src/speedy/SpeedyTest.tsx` (pruebas del PLC, 2026-12-13) y `src/ag2/AG2Reel.tsx` (AlphaGenome 2,
   23-nov). Piezas: `Captions` (caja de selección con 4 esquinas), `Presenter` (mascota abajo, gestos por frase),
   `Label` 3D (punto + línea + texto mono en sprite), `Adapter` (objeto procedural con `explode` 0..1), `CamRig` (cámara
   por planos con `io()` y "respiración"), `WifiRings`, `PowerWave`, `SvgLabel` para 2D.
@@ -45,11 +45,12 @@ Se copia el ESTILO VISUAL, nunca el guion (los guiones siguen siendo 100 % origi
 - **A**: 3D puro sobre negro (copia directa).
 - **B**: esquema 2D vectorial sobre negro (planta de la casa que se dibuja, iconos, onda que se transforma).
 - **C**: foto generada con IA de gancho (con etiquetas en los LEDs) + el 3D de A, con fondo azul petróleo + grano.
-Vídeos en la carpeta del proyecto `pruebas/2026-12-13_estilo-speedy/`.
+Vídeos en `/mnt/project-files/noticiasde-ia/pruebas/2026-12-13_estilo-speedy/`.
 
 ## Decidido por Adnan (2026-12-13)
 - **Ritmo:** el de speedy (algo cambia cada 1–2,5 s dentro de la escena; idea nueva cada ~3–4 s).
 - **Variante: MEZCLA SEGÚN EL TEMA.** 3D para aparatos y hardware; esquema 2D para conceptos, procesos y datos; imagen o
   clip generado con IA para el gancho cuando haya créditos. En un mismo reel se pueden combinar (ej. PLC: gancho con
   la foto IA del adaptador, casa y onda en 2D o 3D, vista explotada en 3D).
+- **PRUEBA C = ESTILO POR DEFECTO (Adnan, 2026-12-13: "deja el c como default"):** la referencia es `pruebas/2026-12-13_estilo-speedy/2026-12-13_estilo-speedy_prueba-C.mp4`: gancho con imagen IA del objeto (etiquetas encima) que pasa a 3D, y el resto en 3D sobre fondo azul petróleo (#0A1A24) con viñeta y grano (componente `World` variante C de `src/speedy/SpeedyTest.tsx`). Esquema 2D solo cuando un concepto no se pueda contar en 3D.
 - Fondo oscuro con viñeta o tinte del tema + grano (nunca negro plano sin profundidad).

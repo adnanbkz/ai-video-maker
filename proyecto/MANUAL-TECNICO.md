@@ -85,6 +85,7 @@ Manual de criterio completo (reglas, formatos, cómo usarlo desde otro Claude): 
      **esquema 2D vectorial** para conceptos, procesos y datos (dibujos que se transforman, cifras que cuentan);
      **imagen o clip generado con IA** para el gancho cuando haya créditos (con etiquetas encima). Las tres partes
      comparten subtítulos, etiquetas, mascota y paleta, así que se pueden mezclar en un mismo reel.
+   - **PRUEBA C = ESTILO POR DEFECTO (Adnan, 2026-12-13: "deja el c como default"):** la referencia es `pruebas/2026-12-13_estilo-speedy/2026-12-13_estilo-speedy_prueba-C.mp4`: gancho con imagen IA del objeto (etiquetas encima) que pasa a 3D, y el resto en 3D sobre fondo azul petróleo (#0A1A24) con viñeta y grano (componente `World` variante C de `src/speedy/SpeedyTest.tsx`). Esquema 2D solo cuando un concepto no se pueda contar en 3D.
    - Fondo oscuro casi negro con viñeta suave, o tinte del tema (azul petróleo) con grano; nunca un negro plano sin
      profundidad (la regla 13 se cumple con la viñeta/grano).
    - Ritmo de speedy (Reglas vigentes 1, elegido el 2026-12-13).

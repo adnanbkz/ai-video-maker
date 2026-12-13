@@ -49,6 +49,7 @@
 - Ritmo: el de speedy (sección 0).
 - **Mezcla según el tema (Adnan, 2026-12-13):** 3D para aparatos y hardware; esquema 2D vectorial para conceptos,
   procesos y datos; imagen o clip generado con IA para el gancho cuando haya créditos. Se combinan en un mismo reel.
+- **Prueba C = estilo por defecto (2026-12-13):** gancho con imagen IA que pasa a 3D y el resto en 3D sobre azul petróleo (#0A1A24) con viñeta y grano; 2D solo si un concepto no se puede contar en 3D (`formatos/estilo-speedy.md`).
 - Fondo oscuro con viñeta o tinte del tema + grano (nunca negro plano sin profundidad).
 - El estilo "firewall" (muchas ventanas, fondos que cambian, mascota que cambia de lado) queda como kit:
   `proyecto/src/firewall/`.
