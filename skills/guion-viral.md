@@ -33,6 +33,7 @@ Abrir una pregunta en el segundo 0 y NO responderla hasta el final. Cinco bloque
 - 4–12 palabras, una idea por frase, fáciles de leer en voz alta, segunda persona, ejemplos cotidianos.
 - Cada frase tiene que poder dibujarse; si no, reescribirla.
 - Datos comprobados con fuente. En TTS, números con letras.
+- Pase final de humanizar: que suene hablado y natural, como lo diría Adnan, nada de frases de IA.
 
 ## CAÑERO SIEMPRE (Adnan, 2026-11-22: "no enganchan NADA, tiene que ser todo mucho más cañero")
 - Gancho ≤ 10 palabras y < 2,5 s, lo más bestia primero. Prohibido abrir con "¿sabías que…?", saludo o contexto.
@@ -41,9 +42,10 @@ Abrir una pregunta en el segundo 0 y NO responderla hasta el final. Cinco bloque
 - Cero relleno: fuera "básicamente", "realmente", "la verdad es que", "como veis", "es decir", "de hecho", "pues",
   "bueno", "en este vídeo", "hoy os traigo". Si una frase se puede quitar sin perder nada, fuera.
 - Mejor 30–40 s que 60. Sin "…" ni pausas dramáticas; ¡exclamaciones! y 1–2 MAYÚSCULAS de énfasis por bloque.
-- Antes de entregar el guion: `python3 -I tools/voz/pronunciar.py check "<texto de voz>"` sin términos sin cubrir.
+- Se entrega a Adnan como TEXTO PLANO para leer tal cual (sin títulos ni bloques); el .md guarda la estructura.
+- Solo si va con TTS: `python3 -I tools/voz/pronunciar.py check "<texto de voz>"` sin términos sin cubrir.
 
 ## Checklist antes de entregar
-Gancho <2,5 s y ≤10 palabras · cero relleno · pronunciar.py OK · pregunta abierta y no respondida hasta el bloque 5 · retraso #1 · re-gancho fuerte a mitad · retraso #2 ·
+Gancho <2,5 s y ≤10 palabras · cero relleno · sin "y es gratis" ni "lo bestia" · pregunta abierta y no respondida hasta el bloque 5 · retraso #1 · re-gancho fuerte a mitad · retraso #2 ·
 respuesta clara al final · frases dibujables · fuentes · pregunta final o "mándaselo a…" · CTA · mascota explicando.
 Guardar en `guiones/<tema>.md` con los 5 bloques, los 3 ganchos y las fuentes.

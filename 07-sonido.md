@@ -1,11 +1,11 @@
 # 07 · Sonido
 
-## Cero música (2026-11-23)
+## Música: solo la que dé o apruebe Adnan (2026-12-08)
 
-> "Quitar el dark jazz completamente, suena muy raro."
-
-Ningún vídeo lleva música en la mezcla. Solo **voz + SFX del banco**. Prohibido copiar el bloque de música de mezclas
-antiguas (`mix_bug.py`, `mix_juegos.py`…).
+La regla "cero música" del 2026-11-23 ("quitar el dark jazz completamente, suena muy raro") queda así: **ninguna música
+que elijamos nosotros**. Si Adnan da o aprueba una pista, va muy baja ("flojo pero que se escuche", ~17 dB bajo la
+voz). Para los vídeos de Docker eligió "Your Late Night Ritual - Dark Jazz Noir" (`public/music/fondo_jazz.wav` del
+proyecto). Prohibido copiar el bloque de música de mezclas antiguas o usar `sfx/musica/`.
 
 ## Banco de efectos
 

@@ -1,17 +1,14 @@
-> Copia del manual técnico de comandos (`/mnt/project-files/noticiasde-ia/CLAUDE.md`) a 2026-12-07.
-> Si algo de aquí choca con el README del repo, **manda el README** (es la versión más reciente de las reglas).
-> Rutas como `/mnt/project-files/noticiasde-ia/` = la carpeta `proyecto/` de este repo cuando trabajes desde otro Claude.
-
 # noticiasde.ia: cómo hacemos los vídeos
 
 Canal de Instagram de noticias de IA y tecnología, en español. Objetivo: vídeos virales para crecer la cuenta.
-**Lee este archivo entero antes de generar nada.** Optimizado el 2026-11-11 (versión anterior:
-`backups/CLAUDE_2026-11-11_antes-de-optimizar.md`). Si una regla nueva choca con otra, **manda la más reciente** y se
-corrige aquí en el momento.
+**Lee este archivo entero antes de generar nada.** Limpiado el 2026-12-13 (fuera TTS legacy detallado, reglas anuladas
+y duplicados; versión anterior: `backups/CLAUDE_2026-12-13_antes-de-limpieza.md`). Si una regla nueva choca con otra,
+**manda la más reciente** y se corrige aquí en el momento. Vuelve a leer este archivo justo antes de escribir en él y
+nunca lo sobrescribas con una copia vieja.
 
 ---
 
-## ✅ REGLAS VIGENTES A 2026-12-07 (mandan sobre CUALQUIER cosa más antigua de este archivo)
+## ✅ REGLAS VIGENTES A 2026-12-13 (mandan sobre CUALQUIER cosa más antigua de este archivo)
 
 1. **RITMO TRANQUILO (Adnan, 2026-12-07).** Nada de vídeos súper rápidos: cada elemento en pantalla se queda el tiempo
    suficiente para **leerlo**. Ritmo calmado por defecto, como el reel del Flipper One ("buen ritmo"). Rápido solo si
@@ -24,73 +21,46 @@ corrige aquí en el momento.
 3. **Entrega SOLO en Google Drive** (carpeta VIDEOS, `AAAA-MM-DD_slug/` con vídeo, miniatura y descripción), **NUNCA en
    el Mac** (2026-12-03), y **solo el render a máxima calidad** (2026-12-04): nada de previews, versiones comprimidas ni
    duplicados. La sección "Entrega" de abajo ya está corregida.
-4. Su voz siempre (2026-12-02); ciberseguridad = estilo Gotham hacker; publicar = IG Trial con graduación automática,
-   confirmando antes qué se publica.
-5. En capturas reales, **pixelar siempre códigos, tokens y correos** (2026-12-06).
+4. **Su voz siempre** (2026-12-02): todo vídeo nuevo va con su grabación; TTS solo si él lo pide (ver "Voz").
+   Ciberseguridad = estilo Gotham hacker. Publicar = IG Trial con graduación automática, confirmando antes qué se
+   publica (Trial vs normal, graduación) y qué se sube exactamente.
+5. En capturas reales, **pixelar siempre códigos, tokens y correos** (2026-12-06). Las capturas se enseñan **enteras y
+   legibles** (contain, nunca recortadas, 2026-12-08).
+6. **IMÁGENES, ILUSTRACIONES, 3D Y CLIPS GENERADOS CON IA PERMITIDOS (Adnan, 2026-12-13: "quita la regla de nada de
+   imágenes generadas").** Anula el "material real primero / no generar imágenes propias" del 2026-11-27. Las capturas
+   y vídeos reales siguen siendo una opción buena (sobre todo para probar un dato), pero ya no son obligatorios: se
+   elige lo que quede más visual. Herramientas: Higgsfield (`generate_image`, `generate_video`, `generate_3d`), vidIQ
+   (`vidiq_image_generate`, `vidiq_generate_video`), ElevenLabs (`creative_generate_image/video`), Sculta para 3D por
+   código (ver "3D"). Gastan créditos: decir el precio antes de lanzar clips de vídeo. Siguen valiendo: datos
+   correctos, nada que se haga pasar por una captura o foto real de algo que no pasó, mascota nunca deformada.
+   El zoom + recuadro en cada cifra deja de ser obligatorio: solo cuando la captura lo pida.
+7. **Portadas SIN su cara** (2026-12-10: "deja de usar mi cara en las portadas pls"). Ver "Miniatura".
+8. **Música:** solo la que Adnan dé o apruebe (2026-12-08 eligió "Your Late Night Ritual - Dark Jazz Noir" para los
+   Docker, `public/music/fondo_jazz.wav`, ~17 dB bajo la voz: "flojo pero que se escuche"). Si no da ninguna: solo voz
+   + SFX del banco.
 
 Manual de criterio completo (reglas, formatos, cómo usarlo desde otro Claude): repo `github.com/adnanbkz/ai-video-maker`.
 
 ---
 
-## 🔥 ALARMA DE RENDIMIENTO (Adnan, 2026-11-22): "los últimos vídeos han performeado fatal, no enganchan NADA"
+## 🔥 ALARMA DE RENDIMIENTO (2026-11-22, sigue vigente lo que no es TTS)
 
-Tres causas que dijo él. Estas reglas mandan sobre cualquier otra más antigua de voz, pausas o ritmo:
+**A. Pronunciación (solo TTS):** ver "Voz > TTS legacy".
 
-**A. PRONUNCIACIÓN: la voz no puede decir mal ni un término en inglés o una sigla.**
-- **TODO TÉRMINO EN INGLÉS SE DICE EN INGLÉS (Adnan, 2026-11-22: "lo quiero así con cualquier término en inglés").**
-  Palabras y marcas inglesas tal cual, que la voz las diga como alguien que sabe inglés (GitHub, deploy, prompt, pull
-  request, Nvidia), nunca españolizadas ("guit jab", "diplói" quedan prohibidas). Siglas = nombres de letra en inglés
-  pegados con tilde en la última: MD → "emdí", API → "eipiái", MCP → "emsipí", GPU → "yipiú", GPT → "yipití".
-  **Excepción: siglas que en España se dicen en español de toda la vida (Adnan, 2026-11-23: "dices PISI en lugar de
-  PECE, pisi no es ni inglés")**: PC = "pecé", CD = "cedé", DVD = "deuvedé", USB = "uesebé", PDF = "pedeéfe", GPS, SMS,
-  5G = "cinco gé", FBI = "efebeí", CIA, NASA, ONU, OTAN, DNI, ONG… Lista en `siglas_espanolas` del diccionario; ante una
-  sigla nueva, preguntarse cómo la dice un español de la calle antes de dejar que se deletree en inglés.
-  Cuando dos letras se juntan por vocal se separan con guion o se funden: CEO = "si-i-óu" (Adnan oyó "CIO" el
-  2026-11-24), API = "eipi-ái". El script lo hace solo.
-  Otra excepción: IA, que se escribe "i a" para la voz (escrito "IA" a pelo se bugeó el 2026-11-22).
-- Todo texto para TTS pasa ANTES por `python3 -I tools/voz/pronunciar.py tts <texto.txt> -o voice_src/<tema>/tts.txt
-  --map voice_src/<tema>/map.json`. Aplica `tools/voz/pronunciacion.json` (GitHub → tal cual en inglés, MCP → "emsipí",
-  CLAUDE.md → "Claude punto emdí" (Adnan: GitHub dicho en inglés, nunca "guit jab"; .md con la M y la D pegadas), API → "eipiái"…). Siglas nuevas se deletrean solas en inglés y palabras inglesas nuevas se dejan tal
-  cual, pero las avisa para escucharlas; **FALLA** con lo que no sabe leer (letras y cifras mezcladas, símbolos). No se
-  genera voz hasta que diga "OK".
-- Término nuevo que la voz diga bien = se añade al diccionario (verificado). Una respelling que suene mal se corrige en el diccionario, no en el guion.
-- Al escuchar la toma, comprobar uno a uno los términos del `map.json`; los confirmados van a `verificado`.
-- Subtítulos con la grafía real: tras transcribir, `pronunciar.py restaurar voice_src/<tema>.words.json
-  voice_src/<tema>/map.json voice_src/<tema>.words.json` (si alguna respelling cambia la grafía).
-- Números y cifras con letras en multilingual_v2 (ya era regla). En el guion .md se sigue escribiendo normal.
-
-**B. PAUSAS: ningún silencio de más de 0,30 s en la voz (0,22 s en el gancho). Tope DURO y automático.**
-- Las tomas se unen SIEMPRE con `python3 -I tools/voz/unir_tomas.py public/voice/<tema>.wav b1.mp3 b2.mp3 …`
-  (recorta por energía, hueco de 0,12 s entre tomas, cada pausa interna a 0,16 s cortando por el centro del silencio,
-  nunca dentro de una palabra, la cola final intacta). **Prohibido** volver a los scripts sueltos tipo
-  `tools/mal_audio.py` / `nsa_audio.py`: metían 0,3 s de hueco + 0,25 s de cola entre bloques y medían pausas con
-  Whisper; de ahí salían las pausas de 0,6–1,2 s (medido el 2026-11-22 en el reel malware-repos: 10 pausas de 0,5–0,7 s).
+**B. PAUSAS: ningún silencio de más de 0,30 s en la voz (0,22 s en el gancho).**
 - Grabaciones de Adnan: después de `tighten.py`, `python3 -I tools/voz/pausas.py fix <in> <out> --keep 0.18`.
-- `python3 -I tools/voz/pausas.py check public/voice/<tema>.wav` mide el silencio real (energía, respiraciones
-  incluidas) y sale con error si algo pasa del tope. `tools/mix_plantilla.py` lo ejecuta antes de mezclar: sin check
-  no hay `public/mix/<tema>.wav` y no hay render. Render final con `bash tools/voz/render_final.sh <tema> <Comp> [--3d]`.
+- `python3 -I tools/voz/pausas.py check public/voice/<tema>.wav` mide el silencio real (respiraciones incluidas) y
+  sale con error si algo pasa del tope. `tools/mix_plantilla.py` lo ejecuta antes de mezclar: sin check no hay
+  `public/mix/<tema>.wav` y no hay render. Render final con `bash tools/voz/render_final.sh <tema> <Comp> [--3d]`.
 - En el vídeo tampoco puede haber "aire": entre la última frase y el "Sígueme" no más de 0,3 s.
 
-**C. TODO MUCHO MÁS CAÑERO, SIEMPRE.**
-- Guion: gancho de ≤ 10 palabras y < 2,5 s que suelta lo más bestia primero (sin "¿sabías que…?", sin contexto, sin
-  saludo). Frases de 3–10 palabras, presente, segunda persona, verbos fuertes. Un re-gancho cada ~7 s ("pero ojo",
-  una cifra nueva; NUNCA "aquí viene lo bestia", prohibido 2026-12-03). Cero relleno: fuera "básicamente", "realmente", "la verdad es que",
-  "como veis", "es decir", "de hecho", "pues", "bueno", "en este vídeo", "hoy os traigo". Si una frase se puede quitar
-  sin perder nada, se quita. Reels de 30–40 s mejor que de 60.
-- Sin puntos suspensivos ni pausas dramáticas en la TTS (ni `<break>`, ni "…", ni `[pause]`). Exclamaciones y
-  MAYÚSCULAS de énfasis en 1–2 palabras por bloque.
-- Entrega de la voz: la que gane la muestra del 2026-11-22 (`entregas/2026-11-22_voz-canera-demo/`, **elegida la A** (Adnan,
-  2026-11-22)). La voz es ahora Emilio (2026-11-24) con los mismos ajustes, energía alta, nunca leído plano. Cómo se genera cada opción (MCP de ElevenLabs):
-  - **A, multilingual_v2 cañero:** `creative_add_flow_node` (tts, voz Emilio `ZCh4e9eZSUf41K4cmCEL`) con `model_parameters.voice_settings =
-    {stability 0.3, similarity_boost 0.8, style 0.5, use_speaker_boost true, speed 1.08}` y luego
-    `creative_run_flow_nodes` (`creative_generate_speech` no acepta ajustes). Con stability 0.3 a veces mete una sílaba
-    rara (en la demo una toma dijo "gonto"): `check_voz.py` obligatorio y quedarse con la toma limpia.
-  - **B, eleven_v4 con etiquetas:** `[excited]` al principio, `[fast]`/`[intense]` donde sube la apuesta; sin `[pause]`.
-    Comprobar seseo (si sale acento latino, volver a A).
-  - Los nodos TTS aceptan `pronunciation_dictionary_locators`: si algún día se crea un diccionario en ElevenLabs, va
-    ahí; mientras, manda `pronunciar.py` (funciona con cualquier modelo).
-- Montaje: ~~cambio visual cada 1,5–2 s~~ **SUSTITUIDO el 2026-12-07 por el RITMO TRANQUILO (ver Reglas vigentes):**
-  cada cosa se queda lo que se tarda en leerla; zoom/resaltado en cada cifra sí; el primer plano ya es el gancho.
+**C. GUION DIRECTO.**
+- Gancho de ≤ 10–12 palabras y < 3 s con lo más fuerte primero (sin "¿sabías que…?", sin contexto, sin saludo).
+  Frases de 3–10 palabras, presente, segunda persona, verbos fuertes. Un re-gancho cada ~7 s (una cifra nueva, un
+  giro; NUNCA "aquí viene lo bestia" ni "lo más curioso"). Cero relleno: fuera "básicamente", "realmente", "la verdad
+  es que", "como veis", "es decir", "de hecho", "pues", "bueno", "en este vídeo", "hoy os traigo". Reels de 30–40 s
+  mejor que de 60 (máximo 1:30).
+- Montaje al RITMO TRANQUILO (Reglas vigentes 1); el primer plano ya es el gancho.
 
 ---
 
@@ -98,12 +68,12 @@ Tres causas que dijo él. Estas reglas mandan sobre cualquier otra más antigua 
 
 0. **ESTILO "FIREWALL": MUCHAS PANTALLAS, FONDOS QUE CAMBIAN, NADA ESTÁTICO (2026-11-07).** Es el estilo por defecto
    de todos los vídeos (sustituye al "presentador abajo" y al Estilo 2 fijo). Referencia: `src/firewall/FirewallReel.tsx`.
-   - Varias pantallas (ventanas, mapas, tarjetas, paneles) que se abren, cierran y sustituyen cada 2–3 s, cada una con
-     su entrada (muelle, zoom, barrido) y su SFX. Una pantalla "fija" que evoluciona + una de detalle que cambia con cada frase.
+   - Varias pantallas (ventanas, mapas, tarjetas, paneles, imágenes o clips generados) que se abren, cierran y
+     sustituyen al ritmo de las ideas (Reglas vigentes 1), cada una con su entrada (muelle, zoom, barrido) y su SFX. Una pantalla "fija" que evoluciona + una de detalle que cambia con cada frase.
    - Los fondos cambian por bloque o escena (color, textura, escenario), siempre con profundidad, grano y capas desenfocadas.
    - Todo se mueve: cámara que respira, objetos que fluyen, sacudidas en los golpes, mascota que cambia de lado en cada
      bloque (y la pantalla de detalle se desplaza con ella).
-   - Imágenes reales de internet siempre que se pueda (regla 10), integradas y con movimiento.
+   - Imágenes reales o generadas (Reglas vigentes 6), integradas y con movimiento.
    - Cada reel con su propio "mundo" visual que encaje con el tema (firewall = Windows 95 retro, Rust = fundición,
      Fable = carrusel de Claude…), sin repetir el del reel anterior.
    Piezas en `src/firewall/`: `Win`, `Pop`, mapa con sobres que circulan, `SideMascot` con cambio de lado, barra de tareas.
@@ -123,7 +93,7 @@ Tres causas que dijo él. Estas reglas mandan sobre cualquier otra más antigua 
    - Subtítulos estilo TikTok clásico: 2–3 palabras, letra limpia, sin animaciones exageradas ni píldoras/cajas de
      colores. Nada de titulares grandes, párrafos ni listas: lo que se cuenta se **dibuja**. Rótulos de 1–2 palabras;
      una cifra grande solo cuando el dato lo pide.
-   - Sin emojis ni iconos decorativos: capturas e imágenes reales en su lugar.
+   - Sin emojis ni iconos decorativos: imágenes (reales o generadas) en su lugar.
    - Pop-ups sobrios con aspecto nativo (notificaciones, ventanas reales), no efectos de plantilla.
    - En tomas en bruto de Adnan, quitar frases que se van del tema.
    - Clips en bruto: se pueden coger del conector de Google Drive. Inspiración viral: skill `ia-trends-research`.
@@ -142,25 +112,19 @@ Tres causas que dijo él. Estas reglas mandan sobre cualquier otra más antigua 
    - **Nunca cortar el final**: la última frase se deja entera, con su cola.
    Comandos en "Voz".
 
-8. **VOZ TTS SIN TRABAS (2026-11-03, muy enfadado).** ElevenLabs a veces se traba ("intelililigencia"). Antes de montar:
-   `python3 -I tools/check_voz.py <audio> <texto.txt> <modelo-whisper-medium>`. Cualquier palabra rara que no sea solo
-   grafía (cifras, "chat GPT") = regenerar **solo esa frase** (2 tomas, ~100 créditos), elegir la limpia con el mismo
-   script y empalmarla en un silencio. Ojo con los primeros 5 s. Si Whisper "corrige" una palabra, es una traba: se
-   arregla en el audio, no en el JSON.
+8. **VOZ TTS SIN TRABAS** (solo si hay TTS): `tools/check_voz.py` antes de montar (ver "Voz > TTS legacy").
 
 9. **CAMBIO DE TEXTO = CAMBIO EN EL .md.** Cualquier cambio del guion se escribe en el momento en `guiones/<tema>.md`
    (es desde donde graba). (2026-10-27)
 
-10. **IMÁGENES REALES Y PNG BONITOS (2026-10-30).** Marca, empresa o producto = su logo/imagen real en **PNG de calidad
-    con fondo transparente** (nunca JPG con fondo blanco, pixelado o con marca de agua). Siempre que se pueda, imágenes
-    reales combinadas con motion (muelle, flotar, girar, apilar, brillo), sin tapar la animación ni a la mascota. Si
-    Adnan pide fotos de internet, salen en el vídeo; nunca cambiarlas por un dibujo sin decírselo. Si una descarga
-    falla, avisar en el momento. **Sin licencias ni créditos de imágenes en el vídeo ni en la descripción.**
+10. **IMÁGENES BONITAS (2026-10-30, actualizada 2026-12-13).** Marca, empresa o producto = su logo real en **PNG de
+    calidad con fondo transparente** (nunca JPG con fondo blanco, pixelado o con marca de agua). Imágenes reales o
+    generadas, combinadas con motion (muelle, flotar, girar, apilar, brillo), sin tapar la animación ni a la mascota.
+    Si Adnan pide fotos concretas de internet, salen esas; nunca cambiarlas por otra cosa sin decírselo. Si una
+    descarga o generación falla, avisar en el momento. **Sin licencias ni créditos de imágenes en el vídeo ni en la
+    descripción.**
 
-11. **CERO MÚSICA DE FONDO, NADA DE DARK JAZZ (Adnan, 2026-11-23: "quitar el dark jazz completamente, suena muy raro").**
-    Ningún vídeo lleva música en la mezcla, tampoco los explicativos (anula la regla del 2026-11-21 de "dark jazz solo en
-    explicativos y bajo"). Prohibido usar `sfx/musica/dark-jazz_*` o copiar el bloque de música de las mezclas antiguas
-    (`mix_bug.py`, `mix_juegos.py`… lo llevan). Solo voz + SFX del banco.
+11. **MÚSICA:** ver Reglas vigentes 8 (solo la que él dé o apruebe; nunca la de `sfx/musica/` ni la de mezclas antiguas).
 
 11b. **SONIDOS VARIADOS, NUNCA LOS MISMOS (2026-11-08).** Efectos siempre del banco `sfx/lib/` con `tools/sfx_banco.py`
     (plantilla `tools/mix_plantilla.py`). Ver "Efectos de sonido".
@@ -182,8 +146,7 @@ Tres causas que dijo él. Estas reglas mandan sobre cualquier otra más antigua 
 17. **OTTO PARA TODO LO DE INSTAGRAM (2026-11-17, Adnan: "es el mejor agente de instagram").** Cualquier reel, post o
     enlace de Instagram se abre con Otto antes que con nada más: skill `watch` (`/watch <url>`, o
     `python3 <skill>/scripts/watch.py "<url>" --engine local --detail efficient --out-dir <dir>`), que baja el vídeo,
-    saca fotogramas y la descripción (`download/**/*.info.json`). El 2026-11-17 entró donde `yt-dlp` a pelo, vidIQ y
-    Exa fallaban. Copia antigua de ootto-watch en `tools/ootto-watch/`. Si Otto falla, entonces vidIQ/Playwright.
+    saca fotogramas y la descripción (`download/**/*.info.json`). Si Otto falla, entonces vidIQ/Playwright.
 
 ---
 
@@ -202,7 +165,7 @@ hasta el final**, retrasándola dos veces con un re-gancho en el centro.
 
 - `guiones/<tema>.md` marca los 5 bloques (`## 1. Gancho`…) con su duración, 3 ganchos alternativos y las fuentes.
 - La respuesta nunca antes del bloque 5. Si un dato la delata, va al final.
-- Reel de referencia = reescribirlo con nuestras palabras dentro de esta estructura (y comprobar sus datos).
+- Reel de referencia = solo fuente de la noticia: guion 100 % original dentro de esta estructura (y comprobar sus datos).
 - Montaje: cada bloque con su cambio visual fuerte (transición + SFX); el re-gancho con sacudida o golpe.
 - Longitud: 30 s ≈ 75–85 palabras; 45–60 s ≈ 120–160. Frases cortas (4–12 palabras), una idea y dibujable cada una.
 - Si la skill `guion-viral` no está, aplicar a mano su checklist (`tools/guion-viral/SKILL.md`) y decírselo a Adnan.
@@ -225,39 +188,31 @@ hasta el final**, retrasándola dos veces con un re-gancho en el centro.
 
 ## Voz
 
-- **Por defecto graba Adnan** (`.m4a`/`.mov`, al chat o a `/mnt/project-files/`).
-- **TTS con ElevenLabs Creator** (plan de Adnan desde 2026-11) cuando lo pide: `creative_generate_speech`, modelo
-  `eleven_multilingual_v2` (~1 crédito/carácter, ~1.000 por reel de 1 min). Guion de ~800–900 caracteres, **1 sola
-  toma**, nada de regenerar a ciegas. Escribir "noticias de punto i a" para que lo pronuncie bien (pronunciar.py ya lo hace).
-  - **VOZ PRINCIPAL = EMILIO (`ZCh4e9eZSUf41K4cmCEL`) desde el 2026-11-24 (Adnan: "volvemos a la voz de Emilio porque
-    triunfa mucho más").** Sustituye a Marcos The Agent como narrador de todos los vídeos nuevos. Se le aplican igual
-    las reglas de la alarma (pronunciar.py, tope de pausas, entrega cañera con los ajustes de la opción A).
-    - Segunda voz / vídeos explicativos, de historia o más calmados: **"Nico - History & Documentary"
-      (`FXn3GKRRt9FCEyTbrkaL`)**, peninsular, narrador tranquilo de documental.
-    - Con eleven_v3/v4 comprobar que no salga seseo (acento latino); si sale, volver a multilingual_v2.
-  - Antiguas (ya no por defecto): Marcos The Agent (`eEyWolF7iBpMA65GbtAm`, narrador del 2026-11-16 al 2026-11-24),
-    Gabriel Blanco (`RwzBDEn5f6FIgpAjH9YN`), Rafa N
-    (`iJQjCIhyynnZMKT6NN3H`). El reparto de personajes de los reels cómicos (Marc, Sofía, hacker) se mantiene.
-  - **Nunca Juanjo** (`30jLfQdV8RTduXvosh02`, "se escucha FATAL"), nunca Turbo/Flash para el final, nada de voces
-    graves tipo Batman (descartadas el 2026-11-07).
-  - **Nunca Scribe para transcribir** (~1.000 créditos): siempre Whisper local. Error 429 = reintentar en unos minutos (no cobra).
-  - Clon de Adnan: el instantáneo "Adnan Voz" (`VHmNmg6ehys35HybKK1l`) sonaba mal y NO se usa (2026-11-16). Adnan creará
-    un Professional Voice Clone (Creator, 30–60+ min de audio limpio); cuando exista, probarlo con multilingual_v2 y v4.
-  - **VOZ NATURAL (2026-11-11, Adnan: "suena demasiado antinatural" en el quiz de la oficina).** Nada de acelerar
-    la TTS (1,0×), nada de generar todo el guion en una toma y trocearlo con huecos fijos. Cada frase o línea de
-    diálogo en su propia toma, con emoción (eleven_v3/v4 con etiquetas tipo [curious], [worried]) y puntuación
-    conversacional; pausas naturales de la toma. Mandar primero una muestra de 1–2 frases para aprobar.
-  - Las previews de la biblioteca (`preview_url` de `creative_list_voices`) enseñan voces sin gastar créditos.
+- **Graba Adnan** (`.m4a`/`.mov`, al chat o a `/mnt/project-files/`). Estándar de oro (2026-11-25, "AUDIO PERFECTO, MÁS
+  ASÍ"): 64 s en bruto → 48 s, respiraciones y huecos fuera, ninguna pausa > 0,18 s, 1,08×, transcripción comparada
+  antes/después (no falta ni una palabra), final intacto.
 - **Limpieza (regla 7):**
   - A WAV: `ffmpeg -i voz.m4a -af adeclip -ar 44100 -ac 1 voice_src/<tema>_raw.wav`
-  - Grabación de Adnan: `THRESH=-32 CLEANGAP=1 python3 tools/tighten.py voice_src/<tema>_raw.wav public/voice/<tema>.wav 1.08 0.3 0.2`
+  - `THRESH=-32 CLEANGAP=1 python3 tools/tighten.py voice_src/<tema>_raw.wav public/voice/<tema>.wav 1.08 0.3 0.2`
     (respiraciones ≈ -45…-30 dBFS de 0,15–0,8 s entre frases → silencio limpio con fundidos cortos; márgenes de voz
-    60–80 ms). Acelerar como mucho 1,1×. Hacerlo **antes** de transcribir.
-  - TTS: tomas unidas con `tools/voz/unir_tomas.py` (alarma B), nunca a mano. Antiguo: `python3 tools/tighten.py raw.wav out.wav 1.05 0.3 0.18` (si ya está transcrita, añadir
-    `raw.words.json voice_src/<tema>.words.json` y recoloca los tiempos sin retranscribir).
+    60–80 ms), luego `pausas.py fix --keep 0.18` (alarma B). Acelerar como mucho 1,1×. Hacerlo **antes** de transcribir.
   - Escuchar el final antes de mandar: que no falte la última palabra.
-- Antes de mandarlo: `pronunciar.py` OK (alarma A) + `pausas.py check` OK (alarma B) + `check_voz.py` sin trabas.
-- Mandar `AAAA-MM-DD_<tema>_audio-para-aprobar.m4a` y **esperar el OK**.
+- Mandar `AAAA-MM-DD_<tema>_audio-para-aprobar.m4a` y **esperar el OK** (regla 6).
+- **Nunca Scribe para transcribir** (~1.000 créditos): siempre Whisper local.
+
+### TTS legacy (solo si Adnan lo pide expresamente; también la cuenta hermana snacksde.ia, que va siempre con TTS)
+- ElevenLabs (plan Creator), `eleven_multilingual_v2`. Narrador **Emilio** (`ZCh4e9eZSUf41K4cmCEL`; ajustes cañeros:
+  stability 0.3, similarity 0.8, style 0.5, speaker boost, speed 1.08 vía `creative_add_flow_node` +
+  `creative_run_flow_nodes`). Segunda voz calmada: "Nico - History & Documentary" (`FXn3GKRRt9FCEyTbrkaL`). Reparto
+  cómico: Gabriel Blanco (`RwzBDEn5f6FIgpAjH9YN`), Inés González, Johnny The Rogue, eleven_v3 línea a línea.
+  Nunca Juanjo, nunca voces graves tipo Batman, nunca el clon instantáneo "Adnan Voz".
+- Antes de generar: `python3 -I tools/voz/pronunciar.py tts <texto.txt> -o voice_src/<tema>/tts.txt --map
+  voice_src/<tema>/map.json` (todo término inglés en inglés; siglas en inglés pegadas con tilde; CEO = "si-i-óu"; PC,
+  USB, PDF, GPS, NSA, GTA, DNI… en español; IA → "i a"; diccionario `tools/voz/pronunciacion.json`). Tras transcribir,
+  `pronunciar.py restaurar …` para la grafía real de los subtítulos.
+- Natural: cada frase en su toma, sin acelerar, tomas unidas SOLO con `tools/voz/unir_tomas.py`; `pausas.py check`.
+- `python3 -I tools/check_voz.py <audio> <texto.txt> <modelo-whisper-medium>`: palabra trabada = regenerar solo esa
+  frase y empalmarla en un silencio. Ojo con los primeros 5 s.
 
 ## Transcripción y sincronía
 
@@ -297,11 +252,10 @@ hasta el final**, retrasándola dos veces con un re-gancho en el centro.
   `banco.get("whoosh/whoosh_017")` para uno concreto; al final **`banco.guardar()`** (apunta en `sfx/lib/usados.json`).
   No leer `public/sfx/*.wav` a mano para las entradas.
 - `sfx/make_sfx.py` → `public/sfx/` solo para lo que el banco no tiene (colchón `pad`, motores, latidos).
-- (¿Borrar?) **earshot** (opcional, github.com/Leonxlnx/earshot) para elegir entre candidatos con
-  `earshot rank "<descripción>" a.wav b.wav …`; instalarlo tarda ~30–40 min por sesión. Skills en `tools/earshot-skills/`.
 - Ampliar: `python3 sfx/make_sfx_variantes.py` (otra semilla) o packs CC0 de opengameart.org (`sfx/build_lib.py`).
   Desde la nube Freesound/Openverse/kenney.nl dan 403 al descargar. Solo CC0.
-- **Sin música (2026-11-23, regla 11):** ni dark jazz ni ninguna otra; las mezclas antiguas que la llevan no se copian.
+- **Música:** solo la que Adnan dé o apruebe (Reglas vigentes 8), muy baja (~17 dB bajo la voz). Nunca la de
+  `sfx/musica/` ni la copiada de mezclas antiguas.
 - **Volumen:** con voz, `cue()` ~0.08–0.2 y pad ~0.03 (la voz manda; si se queja, bajar más). Sin voz (él pone
   música en Instagram): un efecto en cada entrada (whoosh, pop, tap/ding, impact en el CTA, click en cada clic), sin pad, a ~0.2–0.35.
 - Mezcla → voz + SFX + pad, limitador suave, loudnorm -14 LUFS, pico ≤ -1,5 dB, sin distorsión → `public/mix/<tema>.wav`.
@@ -358,18 +312,22 @@ Si el reel es recreación de otro creador y Adnan lo pide, se le cita en la desc
   `_audio-para-aprobar.m4a`, `_fotogramas.png`.
 - Decir qué imágenes se usaron y de dónde (en el mensaje, no en el vídeo).
 
-## Miniatura: estilo colorido (obligatorio, 2026-10-27)
+## Miniatura / portada (SIN su cara desde 2026-12-10)
 
-Sea cual sea el estilo del vídeo. Kit `src/kit/thumb.ts`; ejemplo `src/ps5/Thumb.tsx` (`PS5ColorThumb`).
+Siempre 1080×1920 (+ 1280×720 si va a YouTube), sea cual sea el estilo del vídeo. **Nunca la cara de Adnan** ("deja de
+usar mi cara en las portadas pls", anula la regla del 2026-12-08). Del reel DgklN2Cy71l sigue valiendo la receta sin
+cara: 1 visual protagonista (objeto con flecha / split 2027-2035 / gráfica numerada / niveles) + 1–3 palabras con UNA
+en caja. Plantilla `tools/portada/` (`node render.js ejemplos/<x>.json <salida>`, quitar la capa de la cara); kit
+`src/kit/thumb.ts`, ejemplo `src/ps5/Thumb.tsx` (`PS5ColorThumb`).
 - Fondo degradado morado → ámbar (`thumbBg` con `PAL.dusk`; `PAL.alerta` rojo para hackeos/peligro, `PAL.ia`
   azul-turquesa para ciencia) + ciudad desenfocada con ventanas cálidas. Nunca negro con rejilla.
 - Rayos de cómic (`burst`) y destellos (`sparkle`) desde el protagonista.
-- Objeto protagonista grande y con volumen (degradados, contorno oscuro grueso, `floorShadow`) en y≈850–1480; dos
-  objetos con `curvyArrow` si es "A pasa a B". Logos o capturas reales en tarjetas inclinadas.
+- Objeto protagonista grande y con volumen (real, generado o 3D) en y≈850–1480; dos objetos con `curvyArrow` si es
+  "A pasa a B".
 - Mascota grande (s≈0.4–0.45, `thumbMascot`), boca abierta, gesto exagerado.
 - Titular pegatina (`headline`) de 2–4 palabras, y≈330–820: Montserrat 900 mayúsculas, contorno grueso, sombra sólida;
-  línea 1 crema, línea 2 más grande turquesa (IA) o roja (peligro). Una pegatina roja (`sticker`) y como mucho un
-  `starBurst`. Marca abajo (`thumbFinish`). Prohibido titular blanco plano y objetos pequeños y planos.
+  línea 1 crema, línea 2 más grande turquesa (IA) o roja (peligro). Marca abajo (`thumbFinish`). Prohibido titular
+  blanco plano y objetos pequeños y planos.
 
 ## Mascota del canal
 
@@ -423,6 +381,18 @@ nombre, ni logo. Emblema propio (nudo con alas): `Emblem`, `SkySignal` en `src/v
     `public/modelos3d/ventana/` (cerebro, servidor, libros, lupa, monedas, birrete, post-it; **la GPU sale rota**) y
     `public/modelos3d/nvidia/` (RTX 5090 con `Fan1/Fan2` girando en Y local, Steam Deck, Tux, caja fuerte, candado,
     RTX 3080, PC gamer). Gratis también: Poly Pizza, Kenney, Quaternius, Poly Haven, NASA 3D.
+  - **SCULTA (instalado 2026-12-13, Adnan: "instala wrong-nebula/sculta para el 3D de blender")**: motor 3D por código
+    sin GPU (github.com/wrong-nebula/sculta, npm `sculta-3d`, devDependency del proyecto). Para piezas a medida que no
+    están en Sketchfab (servidores, chips, carcasas, engranajes, logos/texto 3D, booleanas): se escribe en
+    Sculta-Pipe, sale un `.glb` y se anima en Remotion como cualquier GLB. Chuleta `npx sculta spec`;
+    `npx sculta eval --strict --scene --out public/modelos3d/<tema>/<pieza>.glb --render /tmp/<pieza>.png < pieza.sculta`
+    (SIEMPRE `--scene` con varias piezas; mirar el PNG de 4 vistas antes de usarlo). Guía, ejemplo y skill oficial en
+    `tools/sculta/`. No hace personajes orgánicos, rigging ni animación (eso: Remotion, Blender o Higgsfield
+    `generate_3d` desde una imagen).
+  - **Blender** (en su Mac, vía Remote Control): Sculta exporta `.blend` con
+    `BLENDER_BIN=/Applications/Blender.app/Contents/MacOS/Blender npx -y sculta-3d eval --scene --out x.blend < x.sculta`;
+    MCP `claude mcp add sculta -- npx -y -p sculta-3d sculta-mcp` (pedirle permiso antes de tocar su configuración).
+    Skill `finn-x-blender-mcp` para animaciones 4K con Blender MCP.
 
 ### Piezas reutilizables
 - `src/firewall/`: ver regla 0. `src/rust/RustReel.tsx`: ventanas de acero con remaches, brasas, engranajes.
@@ -432,12 +402,15 @@ nombre, ni logo. Emblema propio (nudo con alas): `Emblem`, `SkySignal` en `src/v
 - `src/llm/LLMReel.tsx`: barra de pasos con iconos, `Stack3D`. `src/influencers/scenes.ts`: `photo()` para capturas en
   móviles 2D. `src/zurich/ZurichReel.tsx`: pestañas y tarjetas blancas.
 
-## Material visual de internet
+## Material visual (real o generado, Reglas vigentes 6)
 
 - Red completa (entorno "VIDEOMAKER"). Wikimedia Commons → `public/refs/` (limita con 429: pocas búsquedas, URLs de
   miniatura de la API a 960/1280 px, 2–3 s entre descargas, o `en.wikipedia.org/api/rest_v1/page/summary/<página>`).
   Logos: simple-icons por jsdelivr (`cdn.jsdelivr.net/npm/simple-icons@13.21.0`), webs oficiales,
-  raw.githubusercontent. Capturas de webs reales: Playwright. Apuntar el origen en el guion, nunca en el vídeo.
+  raw.githubusercontent. Capturas de webs reales: Playwright (enteras, nunca recortadas). Apuntar el origen en el
+  guion, nunca en el vídeo.
+- Generado: imágenes/ilustraciones/clips con Higgsfield, vidIQ o ElevenLabs; 3D con Sculta o Higgsfield `generate_3d`.
+  Mismo "mundo" visual en todo el reel; nada generado que finja ser una captura o foto real de un hecho.
 - **Capturas que manda Adnan van dentro del vídeo** (en móviles o tarjetas), no solo de referencia.
 - **Recrear un reel de referencia: SIEMPRE con OTTO primero (regla 17).** Luego mosaicos de fotogramas, comprobar datos,
   reescribir en la estructura de engagement.
@@ -449,14 +422,14 @@ nombre, ni logo. Emblema propio (nudo con alas): `Emblem`, `SkySignal` en `src/v
 - `remotion.config.ts` apunta al Chrome headless preinstalado del contenedor.
 - Copia persistente (sin `node_modules`): `/mnt/project-files/noticiasde-ia/`. En un contenedor nuevo: copiar a
   `~/noticiasde-ia` y `npm install`. Al terminar, volver a copiar lo cambiado (código, guiones, tools, mix).
-- Instagram no está conectado: Adnan sube los vídeos a mano (o desde Edits).
+- Publicación: vidIQ (YouTube @noticiasde_ia, TikTok, IG con Trial Reels), ver "Reglas vigentes 4" y el manual (12-publicacion.md).
 
 ## Formatos especiales
 
 - **FORMATO NEMOTRON** (2026-11-28, "a la gente le ha ENCANTADO"): herramienta/modelo GRATIS de una marca conocida que
   puedes usar hoy. 30–40 s, ~3,5 palabras/s, gancho objeto físico + marca + regalo (≤ 3 s), re-gancho con giro
   ("por dentro no es NVIDIA, es Gemma de Google"), cifras con imagen, respuesta = tutorial de 3 pasos. Capturas
-  reales con zoom + resaltado en cada dato, ritmo tranquilo (2026-12-07), fondo de color por bloque. Receta completa medida:
+  reales o imágenes generadas (zoom/resaltado solo donde aporte), ritmo tranquilo (2026-12-07), fondo de color por bloque. Receta completa medida:
   `formatos/formato-nemotron.md`; código base `src/nemotron/`. **Primera opción para noticias de herramientas.**
 - **"¿Cómo narices funciona esto?"** (2026-10-30): Adnan a cámara en una toma (refs DcUSNYlAACU, Da6R0B0gMdK). Todo en
   `formatos/como-narices-funciona.md`; episodio 1 `guiones/modo-incognito.md`. Pocos cortes, subtítulos pequeños,

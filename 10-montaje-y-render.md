@@ -37,9 +37,29 @@ El detalle de comandos vive en el `CLAUDE.md` del proyecto. Lo esencial:
 - `src/kit/motion.tsx`: `FollowPhone` (final "Seguir"), `MotionReel`, subtítulos.
 - 3D: `src/ventana/VentanaReel.tsx`, GLB en `public/modelos3d/`.
 
-## Material de internet
+## 3D con Sculta (instalado 2026-12-13)
 
-- Capturas y grabaciones: Playwright (deviceScaleFactor 3 para zooms). Si la web bloquea desde la nube, usar el Mac.
+Adnan: "instala wrong-nebula/sculta para el 3D de blender". Sculta (github.com/wrong-nebula/sculta, npm `sculta-3d`,
+GPL-3.0) es un motor 3D por código, sin GPU, pensado para agentes: sustituye al Blender headless para piezas a medida
+(servidores, chips, carcasas, engranajes, texto 3D, booleanas). Está como devDependency del proyecto.
+
+- Chuleta del lenguaje: `npx sculta spec` (temas: `--topic deform|curves|uv|remesh|scene`).
+- Modelo → GLB + vista previa: `npx sculta eval --strict --scene --out public/modelos3d/<tema>/<pieza>.glb --render /tmp/<pieza>.png < pieza.sculta`.
+  SIEMPRE `--scene` con varias piezas (sin él solo exporta la última). Mirar el PNG de 4 vistas antes de usarlo.
+- El GLB se anima en Remotion como cualquier otro (`useGLB` fuera del `<ThreeCanvas>`; render 3D sin `--gl=angle`).
+- `.blend` para abrirlo en Blender (solo en un equipo con Blender, p. ej. el Mac de Adnan):
+  `BLENDER_BIN=/Applications/Blender.app/Contents/MacOS/Blender npx -y sculta-3d eval --scene --out x.blend < x.sculta`.
+- MCP (4 herramientas): `claude mcp add sculta -- npx -y -p sculta-3d sculta-mcp` (pedir permiso antes de tocar la
+  configuración de nadie).
+- No hace personajes orgánicos, rigging ni animación: eso va en Remotion, Blender (skill `finn-x-blender-mcp`) o
+  Higgsfield `generate_3d` (imagen → GLB).
+- Guía, ejemplo (`ejemplos/servidor.sculta`) y la skill oficial: `tools/sculta/` del proyecto (copia en
+  `proyecto/tools/sculta/`).
+
+## Material visual (real o generado)
+
+- Generado: Higgsfield, vidIQ o ElevenLabs (imagen, ilustración, clip); 3D con Sculta o Higgsfield `generate_3d`.
+- Capturas y grabaciones: Playwright (deviceScaleFactor 3), siempre enteras. Si la web bloquea desde la nube, usar el Mac.
 - Logos: simple-icons (jsdelivr), webs oficiales, raw.githubusercontent.
 - Wikimedia limita con 429: pocas búsquedas y pausas entre descargas.
 - Reels de referencia de Instagram: abrir con **Otto** (skill `watch`) antes que con nada más.

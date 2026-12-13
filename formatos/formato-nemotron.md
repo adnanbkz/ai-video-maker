@@ -4,6 +4,8 @@
 > (1) **nunca "y es gratis"** ni variantes (2026-12-05), (2) **nunca "aquí viene lo bestia" / "lo más curioso"**
 > (2026-12-03): usa conectores propios ("Pues no.", "Y no es casualidad.", "Fíjate en…"), y (3) **ritmo tranquilo**
 > (2026-12-07): cada captura y cada texto se quedan hasta poder leerlos; los "cortes cada ~2 s" de abajo ya no valen.
+> **2026-12-13:** las capturas reales ya no son obligatorias (se permiten imágenes, 3D y clips generados con IA) y el
+> zoom + recuadro en cada dato pasa a ser opcional: solo donde aporte.
 
 Reel de referencia: "NVIDIA ha metido una IA en un pendrive" (2026-11-27, IG Trial DgSl29nTgnG). A la gente le
 ENCANTÓ (Adnan, 2026-11-28). Código `src/nemotron/NemotronReel.tsx`, mezcla `tools/mix_nemotron.py`, guion

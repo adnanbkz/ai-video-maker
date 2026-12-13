@@ -31,7 +31,7 @@ descarga el suyo. Se puede forzar con `REMOTION_BROWSER=/ruta/al/chrome`.
 | `src/ramb/` | **Reel de referencia más reciente** (2026-12-07): capturas reales con la frase marcada en la web, mascota lateral, final "Seguir". Copiar este para un reel nuevo |
 | `src/flipper/` | El reel del Flipper One: referencia de **ritmo tranquilo** y de guion ganador |
 | `src/nemotron/`, `src/terminos/`, `src/sap/`, `src/cheat/`, `src/t3code/`, `src/alerta/`, `src/artexd/` | Formato Nemotron, `Shot` (zoom centrado), Gotham hacker con capturas reales |
-| `tools/` | Limpieza de voz (`tighten.py`, `voz/pausas.py`), transcripción (`transcribe_local.py`), mezclas (`mix_plantilla.py` + una por reel), `sfx_banco.py`, `mdat_md5.py`, skills `ig-research` y `ootto-watch` |
+| `tools/` | Limpieza de voz (`tighten.py`, `voz/pausas.py`), transcripción (`transcribe_local.py`), mezclas (`mix_plantilla.py` + una por reel), `sfx_banco.py`, `mdat_md5.py`, skill `ig-research`, guía de Sculta (`tools/sculta/`) |
 | `sfx/lib/` | Banco de ~1.000 efectos CC0 por categorías + `catalogo.json` |
 | `public/mascota/`, `public/logos/` | Mascota en PNG/SVG y logos PNG transparentes |
 | `public/ramb/`, `public/mix/ram-baja-2028.wav` | Material del reel de referencia (para la prueba de humo) |

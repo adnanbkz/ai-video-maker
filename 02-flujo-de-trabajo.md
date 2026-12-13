@@ -14,9 +14,9 @@
 6. **Limpiar el audio** con el pipeline "gold standard" (quitar respiraciones y huecos, nunca cortar el final,
    comparar transcripción antes/después) → **mandar el .m4a para aprobar** y esperar el OK. → [04-voz-y-audio.md](04-voz-y-audio.md)
 7. **Transcribir** con faster-whisper (palabra a palabra) → tiempos para escenas y subtítulos.
-8. **Conseguir material real** (códigos y correos pixelados): capturas y grabaciones de las webs de las fuentes (Playwright o el Mac), fotos y
-   vídeos reales, logos PNG transparentes.
-9. **SFX del banco** + mezcla `tools/mix_<tema>.py` desde `tools/mix_plantilla.py`. Sin música. → [07-sonido.md](07-sonido.md)
+8. **Conseguir el material visual**: imágenes/clips/3D generados con IA, fotos y vídeos reales, capturas enteras de
+   las fuentes (códigos y correos pixelados), logos PNG transparentes. Lo que quede más visual.
+9. **SFX del banco** + mezcla `tools/mix_<tema>.py` desde `tools/mix_plantilla.py`. Música solo si Adnan la da o aprueba. → [07-sonido.md](07-sonido.md)
 10. **Montaje en Remotion** ([proyecto/](proyecto/)) anclado a las palabras, **a ritmo tranquilo** (todo legible), → render de revisión → **mosaicos de fotogramas** y revisión una a
     una (solapes, incoherencias, fantasmas, zooms, sincronía) → corregir → render final. → [10-montaje-y-render.md](10-montaje-y-render.md)
 11. **Miniatura** 1080×1920 estilo pegatina morado/ámbar. → [09-miniaturas.md](09-miniaturas.md)
