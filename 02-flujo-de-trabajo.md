@@ -17,7 +17,7 @@
 8. **Conseguir el material visual**: imágenes/clips/3D generados con IA, fotos y vídeos reales, capturas enteras de
    las fuentes (códigos y correos pixelados), logos PNG transparentes. Lo que quede más visual.
 9. **SFX del banco** + mezcla `tools/mix_<tema>.py` desde `tools/mix_plantilla.py`. Música solo si Adnan la da o aprueba. → [07-sonido.md](07-sonido.md)
-10. **Montaje en Remotion** ([proyecto/](proyecto/)) anclado a las palabras, **a ritmo tranquilo** (todo legible), → render de revisión → **mosaicos de fotogramas** y revisión una a
+10. **Montaje en Remotion** ([proyecto/](proyecto/)) anclado a las palabras, **al ritmo de speedy** (todo legible), → render de revisión → **mosaicos de fotogramas** y revisión una a
     una (solapes, incoherencias, fantasmas, zooms, sincronía) → corregir → render final. → [10-montaje-y-render.md](10-montaje-y-render.md)
 11. **Miniatura** 1080×1920 estilo pegatina morado/ámbar. → [09-miniaturas.md](09-miniaturas.md)
 12. **Descripción de IG** (con hashtags) + **tags de YouTube** en `guiones/<tema>_descripcion.md`.
@@ -37,5 +37,5 @@
 ## Lotes de vídeos
 
 Cuando pide "muchos vídeos": buscar noticias en tendencia él mismo (xataka, infobae…), guiones claros de
-menos de 1:30 (montaje a ritmo tranquilo, 2026-12-07), súper visuales, nada raro, y **revisar fotogramas con cuidado** buscando incoherencias (como el error de
+menos de 1:30 (montaje al ritmo de speedy, 2026-12-13), súper visuales, nada raro, y **revisar fotogramas con cuidado** buscando incoherencias (como el error de
 la línea de tiempo del reel del primer virus).

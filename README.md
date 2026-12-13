@@ -30,16 +30,17 @@ música solo aprobada por Adnan; portadas sin su cara; limpieza de reglas legacy
 6. **Estructura de engagement:** Gancho → Retraso 1 → Re-gancho → Retraso 2 → Respuesta. La pregunta del gancho no se
    responde hasta el final.
 7. **Directo:** gancho de ≤ 10–12 palabras y < 3 s, frases cortas, cero relleno, reels de 30–60 s. Máximo 1:30.
-8. **RITMO TRANQUILO** (2026-12-07): nada de vídeos súper rápidos. Cada elemento en pantalla se queda **el tiempo
-   suficiente para leerlo**. Ritmo calmado por defecto, como el reel del Flipper One ("buen ritmo"). Rápido solo si
-   Adnan lo pide. → [05-estilo-visual.md](05-estilo-visual.md)
+8. **RITMO DE SPEEDY** (2026-12-13, sustituye al tranquilo del 2026-12-07): algo cambia cada 1–2,5 s, pero es la
+   misma escena evolucionando (no cortes sin parar); idea nueva cada ~3–4 s; todo se puede leer.
+   → [05-estilo-visual.md](05-estilo-visual.md)
 9. **Material visual real o generado** (2026-12-13, Adnan: "quita la regla de nada de imágenes generadas"): imágenes,
    ilustraciones, 3D y clips generados con IA permitidos (anula el "material real primero" del 2026-11-27). Las
    capturas reales siguen valiendo para probar datos: **enteras y legibles** (nunca recortadas) y con códigos, tokens y
    correos pixelados. → [05-estilo-visual.md](05-estilo-visual.md)
 10. **Estilo base "speedy" (2026-12-13, copiado de @speedy_devv):** un objeto grande por escena (3D, 2D o generado)
     con cámara que no para, vista explotada con etiquetas finas, transiciones por morph, subtítulos arriba con caja de
-    selección y mascota abajo en el centro. Variante y ritmo pendientes de Adnan. → [formatos/estilo-speedy.md](formatos/estilo-speedy.md)
+    selección y mascota abajo en el centro. **Mezcla según el tema:** 3D para aparatos, esquema 2D para conceptos,
+    imagen/clip IA en el gancho cuando haya créditos. → [formatos/estilo-speedy.md](formatos/estilo-speedy.md)
 11. **Ciberseguridad = estilo Gotham hacker** (ciudad nocturna de Gotham, edificios, estética hacker).
 12. **Los primeros fotogramas son del gancho**, nunca de la mascota.
 13. **La mascota sale en todos los vídeos**, explicando (salvo formato Historia). Nunca pixelada ni deformada. → [06-mascota.md](06-mascota.md)

@@ -1,18 +1,13 @@
 # 05 · Estilo visual
 
-## 0. RITMO TRANQUILO (2026-12-07, manda sobre todo lo demás de este archivo)
+## 0. RITMO DE SPEEDY (2026-12-13, manda sobre todo lo demás de este archivo)
 
-> "Nada de vídeos súper rápidos: cada elemento en pantalla tiene que quedarse el tiempo suficiente para leerlo."
-> Ritmo calmado por defecto, como el reel del Flipper One ("buen ritmo"). Rápido solo si Adnan lo pide.
+> Adnan eligió el 2026-12-13 pasar al ritmo de @speedy_devv. Sustituye al "ritmo tranquilo" del 2026-12-07.
 
-- Cada texto, cifra, rótulo, captura o titular se queda **hasta que se puede leer con calma** (orientativo: 1 s + ~0,3 s
-  por palabra visible, y nunca menos de ~2 s para algo con texto). Una captura con frase marcada se queda mientras la
-  voz habla de ella.
-- Una pantalla principal por idea: cambia cuando cambia la idea, no cada 1,5 s. Dentro de la idea, el movimiento es
-  suave (cámara que respira, zoom lento al dato, mascota gesticulando).
-- Nada de ráfagas de pantallas, sellos seguidos ni zooms encadenados. Sacudidas solo en 2–3 golpes del reel.
-- Referencia de ritmo: `proyecto/src/flipper/FlipperReel.tsx` (Flipper One) y `proyecto/src/ramb/RamReel.tsx`.
-- En la revisión de fotogramas se comprueba también: ¿se puede leer todo lo que aparece? Si no, se alarga o se quita.
+- Algo cambia en pantalla cada **1–2,5 s**, pero es la MISMA escena evolucionando (la cámara se mueve, una pieza se
+  abre, aparece una etiqueta, una cifra cuenta), no cortes sin parar. Una idea nueva cada ~3–4 s.
+- Lo que sigue valiendo del 2026-12-07: todo lo que sale se puede leer (subtítulos palabra a palabra sincronizados con
+  la voz, etiquetas de 1–3 palabras). En la revisión de fotogramas se comprueba.
 
 ## 1. Material visual: real o generado (2026-12-13)
 
@@ -51,8 +46,10 @@
 - Cifras grandes que cuentan en vivo; un acento de color por vídeo (verde/rojo/ámbar para estados).
 - Foley en cada movimiento + final en bucle con el plano del principio y "Sígueme".
 - Código base: `proyecto/src/speedy/SpeedyTest.tsx` (pruebas del PLC) y `proyecto/src/ag2/AG2Reel.tsx`.
-- **Pendiente de Adnan (2026-12-13):** variante base (A 3D sobre negro / B esquema 2D / C imagen IA + 3D con fondo de
-  marca) y si el ritmo pasa al de speedy (algo cambia cada 1–2,5 s) o se queda el tranquilo de la sección 0.
+- Ritmo: el de speedy (sección 0).
+- **Mezcla según el tema (Adnan, 2026-12-13):** 3D para aparatos y hardware; esquema 2D vectorial para conceptos,
+  procesos y datos; imagen o clip generado con IA para el gancho cuando haya créditos. Se combinan en un mismo reel.
+- Fondo oscuro con viñeta o tinte del tema + grano (nunca negro plano sin profundidad).
 - El estilo "firewall" (muchas ventanas, fondos que cambian, mascota que cambia de lado) queda como kit:
   `proyecto/src/firewall/`.
 

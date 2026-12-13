@@ -47,5 +47,9 @@ Se copia el ESTILO VISUAL, nunca el guion (los guiones siguen siendo 100 % origi
 - **C**: foto generada con IA de gancho (con etiquetas en los LEDs) + el 3D de A, con fondo azul petróleo + grano.
 Vídeos en la carpeta del proyecto `pruebas/2026-12-13_estilo-speedy/`.
 
-PENDIENTE DE ADNAN: qué variante es la base y si el ritmo pasa a ser el de speedy (cambio cada 1–2,5 s) o se queda el
-tranquilo del 2026-12-07. Cuando conteste, actualizar aquí, en el CLAUDE.md y en el repo ai-video-maker.
+## Decidido por Adnan (2026-12-13)
+- **Ritmo:** el de speedy (algo cambia cada 1–2,5 s dentro de la escena; idea nueva cada ~3–4 s).
+- **Variante: MEZCLA SEGÚN EL TEMA.** 3D para aparatos y hardware; esquema 2D para conceptos, procesos y datos; imagen o
+  clip generado con IA para el gancho cuando haya créditos. En un mismo reel se pueden combinar (ej. PLC: gancho con
+  la foto IA del adaptador, casa y onda en 2D o 3D, vista explotada en 3D).
+- Fondo oscuro con viñeta o tinte del tema + grano (nunca negro plano sin profundidad).

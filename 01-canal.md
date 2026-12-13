@@ -7,7 +7,7 @@
 
 - Público: gente de habla hispana (España) interesada en tecnología, no necesariamente experta. Todo tiene que
   entenderse sin saber de IA.
-- Tono: directo, segunda persona, presente, como un amigo que te cuenta algo que flipa. Ritmo tranquilo en pantalla
+- Tono: directo, segunda persona, presente, como un amigo que te cuenta algo que flipa. Ritmo de speedy en pantalla (2026-12-13)
   (2026-12-07).
 - Formato: 9:16, 1080×1920, 30 fps, 30–60 s normalmente (máximo 1:30).
 
