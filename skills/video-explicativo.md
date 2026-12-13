@@ -62,8 +62,8 @@ Manual de criterio: repo `github.com/adnanbkz/ai-video-maker`. Todo en español 
 - Escenas y subtítulos anclados SIEMPRE a la transcripción palabra a palabra del audio final (`A("palabra", n)`).
 
 ## 5. Visual
-- **RITMO TRANQUILO** (2026-12-07): cada elemento se queda en pantalla el tiempo suficiente para leerlo; rápido solo
-  si Adnan lo pide.
+- **RITMO DE SPEEDY** (2026-12-13, sustituye al tranquilo del 2026-12-07): algo cambia cada 1–2,5 s dentro de la
+  misma escena, idea nueva cada ~3–4 s, todo legible. Estilo por defecto: prueba C de `formatos/estilo-speedy.md`.
 - **Primer fotograma = el gancho**, nunca la mascota. La mascota entra después por un lado.
 - **Mascota en TODOS los vídeos explicando** (nudo turquesa con máscara y capa): presenta, reacciona, cambia de lado
   por bloque, se despide en el móvil final. Nunca deformarla, recolorearla ni pixelarla.
