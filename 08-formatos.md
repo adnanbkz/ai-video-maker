@@ -4,7 +4,7 @@
 
 "A la gente le ha ENCANTADO" (2026-11-28). Herramienta, modelo o app **gratis** de una marca conocida que puedes usar
 hoy. 30–40 s, ~3,5 palabras/s, gancho objeto físico + marca + regalo (≤ 3 s), re-gancho con giro, cifras con imagen,
-respuesta = tutorial de 3 pasos. Capturas reales con zoom + resaltado en cada dato, fondo de color por bloque, **al
+respuesta = tutorial de 3 pasos. Capturas reales o imágenes generadas (zoom/resaltado solo donde aporte), fondo de color por bloque, **al
 ritmo tranquilo** (2026-12-07: cada captura se queda hasta poder leerla). Sin "y es gratis" ni "aquí viene lo bestia"
 (la receta original los usaba; ya están prohibidos). Código base `src/nemotron/`.
 Receta completa con métricas y checklist: [formatos/formato-nemotron.md](formatos/formato-nemotron.md).
@@ -57,4 +57,4 @@ corte, solo cortar pausas largas de verdad.
 
 ## Pixel art / Windows XP
 
-Válidos como "mundo" del reel, siempre con capturas reales dentro y **la mascota sin pixelar**.
+Válidos como "mundo" del reel, con capturas o imágenes (reales o generadas) dentro y **la mascota sin pixelar**.

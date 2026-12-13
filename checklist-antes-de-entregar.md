@@ -15,11 +15,11 @@
 - [ ] Sin respiraciones ni pausas largas (≤ 0,18–0,3 s); final intacto
 - [ ] Transcripción antes/después comparada: no falta ninguna palabra
 - [ ] Audio aprobado por Adnan (o dijo "hazlo de una")
-- [ ] Sin música; SFX del banco variados, bajos pero audibles; clics en cada clic
+- [ ] Música solo aprobada por Adnan (o ninguna); SFX del banco variados, bajos pero audibles; clics en cada clic
 
 ## Vídeo
 - [ ] Fotograma 0 = gancho (no la mascota)
-- [ ] Material real: capturas/grabaciones/fotos/vídeos reales; logos PNG transparentes
+- [ ] Visual rico (real o generado, mismo "mundo"); capturas enteras y legibles; logos PNG transparentes
 - [ ] Ciberseguridad → estilo Gotham hacker
 - [ ] **Ritmo tranquilo**: todo lo que aparece se puede leer con calma (como el Flipper One); fondos que cambian por bloque; nunca negro plano
 - [ ] Códigos, tokens y correos pixelados en las capturas

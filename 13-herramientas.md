@@ -11,12 +11,14 @@
 | Skill `guion-viral` | Escribir guiones | Copia en [skills/guion-viral.md](skills/guion-viral.md) |
 | Skill `video-explicativo` | Flujo completo de un reel explicativo | Copia en [skills/video-explicativo.md](skills/video-explicativo.md) |
 | Skill `ia-trends-research` | Ideas virales en el nicho | Modo web sin claves |
-| Playwright | Capturas y grabaciones de webs reales | deviceScaleFactor 3 para zooms |
+| Playwright | Capturas y grabaciones de webs reales | deviceScaleFactor 3; enseñar la captura entera |
 | Mac de Adnan (Remote Control, navegador integrado) | Capturas que la nube no consigue, Edits, Roblox Studio, puente para subir a Drive | Los vídeos NO se guardan en el Mac. Si está apagado, decirlo |
 | Google Drive (conector + Drive para escritorio en el Mac) | Único destino de los vídeos: `VIDEOS`; assets en "noticIAs Misc" | El conector desde la nube solo sube ~3 MB: el vídeo va por Drive para escritorio |
 | Sketchfab / Poly Pizza / Kenney / Quaternius / Poly Haven | Modelos 3D | El token de Sketchfab NO va en este repo |
 | Roblox Studio (MCP) | Escenas de los personajes cómicos | **Avisar del coste antes**: gasta muchísimo uso |
-| Higgsfield / MiniMax | Generación de imagen/vídeo | Sin créditos; y la regla es material real primero |
+| Higgsfield / vidIQ / ElevenLabs | Imágenes, ilustraciones, clips de vídeo e imagen→3D generados con IA | Permitido desde 2026-12-13. Gastan créditos: decir el precio antes de lanzar vídeo |
+| **Sculta** (`sculta-3d`, github.com/wrong-nebula/sculta) | 3D por código sin GPU → `.glb` para Remotion, `.blend` con Blender | Instalado 2026-12-13 (devDependency). Ver [10-montaje-y-render.md](10-montaje-y-render.md) |
+| Blender (Mac de Adnan) + skill `finn-x-blender-mcp` | Escenas/animaciones 3D más complejas | Vía Remote Control; pedir permiso antes de tocar su config |
 
 ## Límites conocidos
 

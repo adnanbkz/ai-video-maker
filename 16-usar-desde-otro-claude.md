@@ -49,7 +49,7 @@ Hoy quiero: <tema o enlace de la noticia>
    leer.
 2. Grabas con el móvil y subes el audio al chat.
 3. Te devuelve el audio limpio (`…_audio-para-aprobar-tu-voz.m4a`) y espera tu OK (o dile "hazlo de una").
-4. Captura material real, monta, revisa fotogramas y renderiza a máxima calidad.
+4. Consigue el material visual (real o generado con IA), monta, revisa fotogramas y renderiza a máxima calidad.
 5. Lo sube a Drive `VIDEOS/AAAA-MM-DD_slug/` y te pega descripción + tags.
 6. Te pregunta cómo publicarlo (IG Trial auto por defecto) y solo publica con tu sí.
 

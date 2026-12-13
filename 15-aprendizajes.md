@@ -25,7 +25,7 @@ Dato: en el lote de Trials del 2026-11-28, China satélite tuvo muchas views (1.
 | TTS robótica en una sola toma acelerada | Una toma por frase, sin acelerar (y ahora: su voz) |
 | Sonidos siempre iguales | Banco de SFX con rotación |
 | Demasiados sonidos raros en face-cam | Pocos SFX, bien elegidos |
-| Dark jazz "suena muy raro" | Cero música |
+| Dark jazz "suena muy raro" | Ninguna música elegida por nosotros; solo la que él dé o apruebe (2026-12-08), muy baja |
 | Demasiada letra en pantalla | 1–3 palabras, dibujar en vez de escribir |
 | Miniaturas oscuras minimalistas | Estilo pegatina colorido |
 | Mascota en los primeros fotogramas | Fotograma 0 = gancho |
