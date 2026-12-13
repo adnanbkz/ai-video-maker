@@ -12,3 +12,5 @@ Cambios recientes:
 - 2026-12-13: se permiten imágenes, ilustraciones, 3D y clips generados con IA (anula "material real primero" del
   2026-11-27); Sculta instalado para 3D (ver `10-montaje-y-render.md`); música solo si Adnan la da o aprueba;
   portadas sin su cara (2026-12-10); TTS queda como legacy.
+- 2026-12-13: nuevo ESTILO BASE "speedy" (copiado de @speedy_devv) en lugar del "firewall": `formatos/estilo-speedy.md`,
+  `05-estilo-visual.md` sección 2, código `proyecto/src/speedy/`. Pendiente que Adnan elija variante (A/B/C) y ritmo.

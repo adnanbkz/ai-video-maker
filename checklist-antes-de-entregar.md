@@ -24,7 +24,7 @@
 - [ ] **Ritmo tranquilo**: todo lo que aparece se puede leer con calma (como el Flipper One); fondos que cambian por bloque; nunca negro plano
 - [ ] Códigos, tokens y correos pixelados en las capturas
 - [ ] Mascota explicando, con capa, sin pixelar ni deformar, cambiando de lado
-- [ ] Subtítulos 1–3 palabras, sin emojis, sincronizados con la transcripción
+- [ ] Subtítulos arriba palabra a palabra con caja de selección en la clave, sin emojis, sincronizados con la transcripción
 - [ ] Recuadros sobre la palabra exacta; zooms centrados
 - [ ] Nada se solapa; sin fantasmas en transiciones; ninguna línea cruzando texto
 - [ ] Sin incoherencias de contenido (fechas, líneas de tiempo, cifras) revisando mosaicos a 6 fps

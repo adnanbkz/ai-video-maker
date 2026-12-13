@@ -36,16 +36,25 @@
 - Si una descarga o generación falla, avisar. Si Adnan pide una foto concreta, sale esa.
 - Sin licencias ni créditos de imágenes ni en el vídeo ni en la descripción (el origen se apunta en el guion).
 
-## 2. Estilo "firewall" por defecto (2026-11-07)
+## 2. ESTILO BASE "SPEEDY" (2026-12-13; sustituye al "firewall" del 2026-11-07)
 
-- Varias pantallas (ventanas, mapas, tarjetas, paneles) que se abren, cierran y sustituyen **al ritmo de las ideas**
-  (ver sección 0), cada una con su entrada (muelle, zoom, barrido) y su SFX.
-- Fondos que cambian por bloque (color, textura, escenario), con profundidad, grano y capas desenfocadas.
-- Todo se mueve: cámara que respira, sacudidas en los golpes, mascota que cambia de lado en cada bloque.
-- Cada reel con su propio "mundo" visual que encaje con el tema (firewall = Windows 95, Rust = fundición…), sin
-  repetir el del anterior.
-- ~~Ritmo: cambio visual cada 1,5–2 s, nada quieto más de 2 s~~ → **sustituido el 2026-12-07 por el ritmo tranquilo**
-  (sección 0). Lo que sigue valiendo: nada totalmente congelado (algo respira siempre) y el fotograma 0 ya es el gancho.
+> Adnan, 2026-12-13: los vídeos no rinden y el estilo era feo y poco visual (solo zooms a capturas y textos marcados).
+> Nuevo estilo base copiado de **@speedy_devv** (explicadores tech de 5–14 M de vistas). Se copia el estilo visual,
+> nunca el guion. Receta medida completa: [formatos/estilo-speedy.md](formatos/estilo-speedy.md).
+
+- Un objeto protagonista grande por escena (3D de producto, 2D vectorial o imagen/clip generado) sobre fondo oscuro,
+  con **cámara que nunca para** (push-in, órbita, macro que entra en el objeto y se vuelve diagrama).
+- **Vista explotada** con **etiquetas técnicas finas** (punto + línea guía + texto mono en mayúsculas).
+- Transiciones por **morph / continuidad espacial**; corte duro solo en comparativas.
+- **Subtítulos ARRIBA** palabra a palabra, ya dichas en gris, palabra clave en **caja de selección tipo Figma**.
+- **Mascota abajo en el centro, de cintura para arriba**, cambiando de gesto con cada idea.
+- Cifras grandes que cuentan en vivo; un acento de color por vídeo (verde/rojo/ámbar para estados).
+- Foley en cada movimiento + final en bucle con el plano del principio y "Sígueme".
+- Código base: `proyecto/src/speedy/SpeedyTest.tsx` (pruebas del PLC) y `proyecto/src/ag2/AG2Reel.tsx`.
+- **Pendiente de Adnan (2026-12-13):** variante base (A 3D sobre negro / B esquema 2D / C imagen IA + 3D con fondo de
+  marca) y si el ritmo pasa al de speedy (algo cambia cada 1–2,5 s) o se queda el tranquilo de la sección 0.
+- El estilo "firewall" (muchas ventanas, fondos que cambian, mascota que cambia de lado) queda como kit:
+  `proyecto/src/firewall/`.
 
 ## 3. Ciberseguridad = estilo GOTHAM HACKER (instrucción del proyecto)
 
@@ -57,11 +66,11 @@ lienzo Gotham; también vale una Gotham generada con IA o en 3D.
 
 ## 4. Primeros fotogramas = gancho (2026-11-07)
 
-Desde el fotograma 0 se ve algo del gancho (imagen, pantalla, dato, escena). La mascota entra después, por un lado.
+Desde el fotograma 0 se ve algo del gancho (imagen, pantalla, dato, escena). La mascota entra después (en el estilo speedy, desde abajo, a ~0,9 s).
 
 ## 5. Poca letra y que no parezca hecho con IA (consejos de @gonzalo_lopezg)
 
-- Subtítulos estilo TikTok clásico: **1–3 palabras**, letra limpia (Montserrat 900, blanco con borde negro, palabras
+- ~~Subtítulos estilo TikTok clásico abajo~~ → desde 2026-12-13 subtítulos arriba con caja de selección (sección 2). Antes: **1–3 palabras**, letra limpia (Montserrat 900, blanco con borde negro, palabras
   clave en amarillo), sin animaciones exageradas ni píldoras de colores.
 - Nada de titulares grandes, párrafos ni listas: lo que se cuenta se **dibuja**. Rótulos de 1–2 palabras; una cifra
   grande solo cuando el dato lo pide.

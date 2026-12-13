@@ -22,7 +22,7 @@ nunca lo sobrescribas con una copia vieja.
    el Mac** (2026-12-03), y **solo el render a máxima calidad** (2026-12-04): nada de previews, versiones comprimidas ni
    duplicados. La sección "Entrega" de abajo ya está corregida.
 4. **Su voz siempre** (2026-12-02): todo vídeo nuevo va con su grabación; TTS solo si él lo pide (ver "Voz").
-   Ciberseguridad = estilo Gotham hacker. Publicar = IG Trial con graduación automática, confirmando antes qué se
+   Ciberseguridad = estilo Gotham hacker (con la composición speedy: subtítulos arriba, mascota abajo, etiquetas finas). Publicar = IG Trial con graduación automática, confirmando antes qué se
    publica (Trial vs normal, graduación) y qué se sube exactamente.
 5. En capturas reales, **pixelar siempre códigos, tokens y correos** (2026-12-06). Las capturas se enseñan **enteras y
    legibles** (contain, nunca recortadas, 2026-12-08).
@@ -66,17 +66,25 @@ Manual de criterio completo (reglas, formatos, cómo usarlo desde otro Claude): 
 
 ## ⚠️ REGLAS DE ORO (se comprueban antes de entregar cualquier cosa)
 
-0. **ESTILO "FIREWALL": MUCHAS PANTALLAS, FONDOS QUE CAMBIAN, NADA ESTÁTICO (2026-11-07).** Es el estilo por defecto
-   de todos los vídeos (sustituye al "presentador abajo" y al Estilo 2 fijo). Referencia: `src/firewall/FirewallReel.tsx`.
-   - Varias pantallas (ventanas, mapas, tarjetas, paneles, imágenes o clips generados) que se abren, cierran y
-     sustituyen al ritmo de las ideas (Reglas vigentes 1), cada una con su entrada (muelle, zoom, barrido) y su SFX. Una pantalla "fija" que evoluciona + una de detalle que cambia con cada frase.
-   - Los fondos cambian por bloque o escena (color, textura, escenario), siempre con profundidad, grano y capas desenfocadas.
-   - Todo se mueve: cámara que respira, objetos que fluyen, sacudidas en los golpes, mascota que cambia de lado en cada
-     bloque (y la pantalla de detalle se desplaza con ella).
-   - Imágenes reales o generadas (Reglas vigentes 6), integradas y con movimiento.
-   - Cada reel con su propio "mundo" visual que encaje con el tema (firewall = Windows 95 retro, Rust = fundición,
-     Fable = carrusel de Claude…), sin repetir el del reel anterior.
-   Piezas en `src/firewall/`: `Win`, `Pop`, mapa con sobres que circulan, `SideMascot` con cambio de lado, barra de tareas.
+0. **ESTILO BASE "SPEEDY" (Adnan, 2026-12-13; sustituye al estilo "firewall" del 2026-11-07, que queda solo como kit).**
+   Copiado de @speedy_devv (explicadores tech de 5–14 M de vistas). Receta medida y piezas: `formatos/estilo-speedy.md`;
+   código base `src/speedy/SpeedyTest.tsx` y `src/ag2/AG2Reel.tsx`. Se copia el estilo visual, nunca el guion.
+   - Un objeto protagonista grande por escena (3D de producto, 2D vectorial o imagen/clip generado con IA), sobre
+     fondo oscuro, con **cámara que nunca para** (push-in, órbita, macro que entra en el objeto).
+   - **Vista explotada** del aparato o concepto, con **etiquetas técnicas finas** (punto + línea guía + texto mono en
+     mayúsculas) en cada pieza.
+   - Transiciones por **morph / continuidad** (el objeto se convierte en el siguiente); corte duro solo en comparativas.
+   - **Subtítulos ARRIBA** (y≈290) palabra a palabra, ya dichas en gris, palabra clave en **caja de selección tipo
+     Figma** (borde de color + puntos en las esquinas). Sustituye a "subtítulos TikTok 2-3 palabras" de la regla 4.
+   - **Mascota abajo en el centro de cintura para arriba**, cambiando de gesto con cada idea (presentador fijo, ya no
+     cambia de lado).
+   - Cifras grandes que cuentan en vivo; un acento de color por vídeo (verde/rojo/ámbar solo para estados).
+   - Foley en cada movimiento (clic, snap, whoosh, zumbido de LED, tic de contador). Final en bucle con el plano del
+     principio + "Sígueme".
+   - Fondo: speedy usa negro casi puro; en pruebas A/B es negro con viñeta y en C azul petróleo con grano (la regla 13
+     de "nunca negro plano" queda en suspenso hasta que Adnan elija variante).
+   - **PENDIENTE DE ADNAN (2026-12-13):** variante base (A 3D negro / B esquema 2D / C imagen IA + 3D con fondo de
+     marca) y si el ritmo pasa al de speedy (algo cambia cada 1–2,5 s) o se queda el tranquilo (Reglas vigentes 1).
 
 1. **LOS PRIMEROS FOTOGRAMAS SON DEL GANCHO, NUNCA DE LA MASCOTA (2026-11-07).** Desde el fotograma 0 se ve algo del
    hook (imagen, pantalla, dato, escena). La mascota entra después, por un lado, con el gancho ya en pantalla.
@@ -353,7 +361,9 @@ nombre, ni logo. Emblema propio (nudo con alas): `Emblem`, `SkySignal` en `src/v
 - **Final "Sígueme":** móvil con el perfil de Instagram y botón SEGUIR; el avatar es la mascota sobre fondo pastel
   (nunca un círculo con "IA"). `FollowPhone` en `src/kit/motion.tsx`.
 
-## Kits y estilos (herramientas, no estilos por defecto: el defecto es la regla 0)
+## Kits y estilos (herramientas, no estilos por defecto: el defecto es la regla 0, estilo speedy)
+
+- **Firewall** (estilo base del 2026-11-07 al 2026-12-13): `src/firewall/` (`Win`, `Pop`, mapa, `SideMascot`). Ahora solo kit.
 
 - **Motion graphics** `src/kit/motion.tsx`: DOM/React con `spring()`. `In`, `Pill`, `Window`, `Burst`, `Waves`,
   subtítulos, `FollowPhone`, `MotionReel` (escenas + transiciones), `makeA(words)`.
@@ -426,6 +436,7 @@ nombre, ni logo. Emblema propio (nudo con alas): `Emblem`, `SkySignal` en `src/v
 
 ## Formatos especiales
 
+- **ESTILO SPEEDY** (2026-12-13, estilo base): `formatos/estilo-speedy.md`.
 - **FORMATO NEMOTRON** (2026-11-28, "a la gente le ha ENCANTADO"): herramienta/modelo GRATIS de una marca conocida que
   puedes usar hoy. 30–40 s, ~3,5 palabras/s, gancho objeto físico + marca + regalo (≤ 3 s), re-gancho con giro
   ("por dentro no es NVIDIA, es Gemma de Google"), cifras con imagen, respuesta = tutorial de 3 pasos. Capturas

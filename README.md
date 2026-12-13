@@ -37,12 +37,13 @@ música solo aprobada por Adnan; portadas sin su cara; limpieza de reglas legacy
    ilustraciones, 3D y clips generados con IA permitidos (anula el "material real primero" del 2026-11-27). Las
    capturas reales siguen valiendo para probar datos: **enteras y legibles** (nunca recortadas) y con códigos, tokens y
    correos pixelados. → [05-estilo-visual.md](05-estilo-visual.md)
-10. **Estilo "firewall" por defecto:** pantallas reales que se suceden, fondos que cambian por bloque, nada plano ni
-    negro; pero al ritmo de la regla 8.
+10. **Estilo base "speedy" (2026-12-13, copiado de @speedy_devv):** un objeto grande por escena (3D, 2D o generado)
+    con cámara que no para, vista explotada con etiquetas finas, transiciones por morph, subtítulos arriba con caja de
+    selección y mascota abajo en el centro. Variante y ritmo pendientes de Adnan. → [formatos/estilo-speedy.md](formatos/estilo-speedy.md)
 11. **Ciberseguridad = estilo Gotham hacker** (ciudad nocturna de Gotham, edificios, estética hacker).
 12. **Los primeros fotogramas son del gancho**, nunca de la mascota.
 13. **La mascota sale en todos los vídeos**, explicando (salvo formato Historia). Nunca pixelada ni deformada. → [06-mascota.md](06-mascota.md)
-14. **Poca letra:** subtítulos de 1–3 palabras estilo TikTok, sin emojis, sin titulares grandes. Nada se solapa.
+14. **Poca letra:** subtítulos arriba palabra a palabra (estilo speedy), sin emojis, sin titulares grandes. Nada se solapa.
 15. **Música solo la que Adnan dé o apruebe** (2026-12-08), muy baja; si no hay, solo voz + SFX del banco. → [07-sonido.md](07-sonido.md)
 15b. **Portadas sin la cara de Adnan** (2026-12-10). → [09-miniaturas.md](09-miniaturas.md)
 16. **Audio aprobado antes de renderizar** (salvo "hazlo de una" / "no me pidas okey").
@@ -68,7 +69,7 @@ música solo aprobada por Adnan; portadas sin su cara; limpieza de reglas legacy
 | [02-flujo-de-trabajo.md](02-flujo-de-trabajo.md) | El modus operandi paso a paso, de la noticia a la publicación |
 | [03-guion.md](03-guion.md) | Estructura de engagement, reglas de escritura, humanize, esqueletos ganadores |
 | [04-voz-y-audio.md](04-voz-y-audio.md) | Grabaciones de Adnan, limpieza "gold standard", TTS (solo si la pide) |
-| [05-estilo-visual.md](05-estilo-visual.md) | Firewall, material real o generado, 3D, Gotham, poca letra, transiciones, revisión |
+| [05-estilo-visual.md](05-estilo-visual.md) | Estilo speedy, material real o generado, 3D, Gotham, poca letra, transiciones, revisión |
 | [06-mascota.md](06-mascota.md) | La mascota del canal: aspecto, uso y prohibiciones |
 | [07-sonido.md](07-sonido.md) | Música solo aprobada, banco de SFX, clics reales, volúmenes |
 | [08-formatos.md](08-formatos.md) | Formatos que funcionan (Nemotron, Flipper, Historia, Laterales, Algoritmos…) |
