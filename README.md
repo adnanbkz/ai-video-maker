@@ -57,6 +57,9 @@ música solo aprobada por Adnan; portadas sin su cara; limpieza de reglas legacy
 22. **Publicar = IG Trial con graduación automática.** TikTok y YouTube solo cuando el Trial funciona bien. Nunca
     publicar con un ajuste por defecto sin confirmar: un "ok" suelto no responde preguntas abiertas. → [12-publicacion.md](12-publicacion.md)
 23. **Nombres claros:** `AAAA-MM-DD_<tema>_<qué-es>.<ext>`, nunca `video.mp4` a secas.
+24. **Portadas SIN la cara de Adnan** (2026-12-10, anula la de 2026-12-08): 1 visual de los formatos del reel
+    DgklN2Cy71l (objeto, split, gráfica, niveles…) + 1–3 palabras con una en caja. 9:16 y 16:9.
+    Plantilla `proyecto/tools/portada/` sin la capa de la cara. → [09-miniaturas.md](09-miniaturas.md)
 
 ---
 
@@ -72,7 +75,7 @@ música solo aprobada por Adnan; portadas sin su cara; limpieza de reglas legacy
 | [06-mascota.md](06-mascota.md) | La mascota del canal: aspecto, uso y prohibiciones |
 | [07-sonido.md](07-sonido.md) | Música solo aprobada, banco de SFX, clics reales, volúmenes |
 | [08-formatos.md](08-formatos.md) | Formatos que funcionan (Nemotron, Flipper, Historia, Laterales, Algoritmos…) |
-| [09-miniaturas.md](09-miniaturas.md) | Estilo de miniatura obligatorio |
+| [09-miniaturas.md](09-miniaturas.md) | Portadas sin cara (receta + plantilla) |
 | [10-montaje-y-render.md](10-montaje-y-render.md) | Remotion, kits, render final, comprobaciones técnicas |
 | [11-entrega.md](11-entrega.md) | Solo Drive y solo máxima calidad, nombres de archivos, descripción y tags |
 | [12-publicacion.md](12-publicacion.md) | vidIQ, Trial Reels, TikTok, YouTube, Edits |
