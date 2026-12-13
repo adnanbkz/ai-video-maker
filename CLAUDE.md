@@ -8,7 +8,8 @@ en `proyecto/` (ver `proyecto/README.md`). Si trabajas desde otro Claude u otra 
 
 Cuando Adnan dé una regla nueva o cambie una, escríbela aquí en el momento, con fecha. Nunca guardes tokens ni claves.
 
-## Reglas añadidas
-
-- 2026-12-08: todas las portadas llevan la CARA de Adnan y combinan los formatos del reel DgklN2Cy71l
-  ("10/10 Viral Thumbnail Formats"): cara + 1 visual + 1–3 palabras. Ver `09-miniaturas.md` y `proyecto/tools/portada/`.
+Cambios recientes:
+- 2026-12-13: se permiten imágenes, ilustraciones, 3D y clips generados con IA (anula "material real primero" del
+  2026-11-27); Sculta instalado para 3D (ver `10-montaje-y-render.md`); música solo si Adnan la da o aprueba;
+  portadas sin su cara (2026-12-10; la plantilla `proyecto/tools/portada/` se usa sin la capa de la cara); TTS
+  queda como legacy.

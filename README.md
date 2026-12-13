@@ -7,8 +7,8 @@ que funcionan, voz, estilo, sonido, mascota, miniaturas, entrega y publicación.
 > paso que toques.** Si una regla nueva choca con una antigua, **manda la más reciente** y se corrige aquí en el
 > momento (con fecha).
 
-Última revisión: **2026-12-07** (ritmo tranquilo, guiones con Haiku 5.5, entrega solo en Drive, código del proyecto
-dentro del repo).
+Última revisión: **2026-12-13** (se permiten imágenes, ilustraciones, 3D y clips generados con IA; Sculta para 3D;
+música solo aprobada por Adnan; portadas sin su cara; limpieza de reglas legacy).
 
 > **¿Vienes de otro Claude u otra cuenta?** Empieza por [16-usar-desde-otro-claude.md](16-usar-desde-otro-claude.md):
 > tiene el prompt de arranque para pegar. Todo el código para renderizar está en [proyecto/](proyecto/).
@@ -33,15 +33,18 @@ dentro del repo).
 8. **RITMO TRANQUILO** (2026-12-07): nada de vídeos súper rápidos. Cada elemento en pantalla se queda **el tiempo
    suficiente para leerlo**. Ritmo calmado por defecto, como el reel del Flipper One ("buen ritmo"). Rápido solo si
    Adnan lo pide. → [05-estilo-visual.md](05-estilo-visual.md)
-9. **Material REAL primero** (2026-11-27): capturas y grabaciones de webs reales, vídeos reales, fotos reales. No
-   generar ilustraciones propias si se puede usar algo real. Códigos, tokens y correos en capturas, siempre pixelados.
+9. **Material visual real o generado** (2026-12-13, Adnan: "quita la regla de nada de imágenes generadas"): imágenes,
+   ilustraciones, 3D y clips generados con IA permitidos (anula el "material real primero" del 2026-11-27). Las
+   capturas reales siguen valiendo para probar datos: **enteras y legibles** (nunca recortadas) y con códigos, tokens y
+   correos pixelados. → [05-estilo-visual.md](05-estilo-visual.md)
 10. **Estilo "firewall" por defecto:** pantallas reales que se suceden, fondos que cambian por bloque, nada plano ni
     negro; pero al ritmo de la regla 8.
 11. **Ciberseguridad = estilo Gotham hacker** (ciudad nocturna de Gotham, edificios, estética hacker).
 12. **Los primeros fotogramas son del gancho**, nunca de la mascota.
 13. **La mascota sale en todos los vídeos**, explicando (salvo formato Historia). Nunca pixelada ni deformada. → [06-mascota.md](06-mascota.md)
 14. **Poca letra:** subtítulos de 1–3 palabras estilo TikTok, sin emojis, sin titulares grandes. Nada se solapa.
-15. **Cero música.** Nada de dark jazz. Solo voz + SFX del banco, bajos pero audibles. → [07-sonido.md](07-sonido.md)
+15. **Música solo la que Adnan dé o apruebe** (2026-12-08), muy baja; si no hay, solo voz + SFX del banco. → [07-sonido.md](07-sonido.md)
+15b. **Portadas sin la cara de Adnan** (2026-12-10). → [09-miniaturas.md](09-miniaturas.md)
 16. **Audio aprobado antes de renderizar** (salvo "hazlo de una" / "no me pidas okey").
 17. **Escenas y subtítulos anclados a la transcripción real** (faster-whisper), nunca a los tiempos del guion.
 18. **Revisar fotograma a fotograma** antes de entregar: incoherencias, solapes, fantasmas en transiciones, zooms
@@ -54,9 +57,9 @@ dentro del repo).
 22. **Publicar = IG Trial con graduación automática.** TikTok y YouTube solo cuando el Trial funciona bien. Nunca
     publicar con un ajuste por defecto sin confirmar: un "ok" suelto no responde preguntas abiertas. → [12-publicacion.md](12-publicacion.md)
 23. **Nombres claros:** `AAAA-MM-DD_<tema>_<qué-es>.<ext>`, nunca `video.mp4` a secas.
-24. **Portadas con la cara de Adnan** (2026-12-08): CARA + 1 visual de los 10 formatos del reel DgklN2Cy71l
-    (objeto, split, gráfica, niveles…) + 1–3 palabras con una en caja. Combinar, simple. 9:16 y 16:9.
-    Plantilla `proyecto/tools/portada/`. → [09-miniaturas.md](09-miniaturas.md)
+24. **Portadas SIN la cara de Adnan** (2026-12-10, anula la de 2026-12-08): 1 visual de los formatos del reel
+    DgklN2Cy71l (objeto, split, gráfica, niveles…) + 1–3 palabras con una en caja. 9:16 y 16:9.
+    Plantilla `proyecto/tools/portada/` sin la capa de la cara. → [09-miniaturas.md](09-miniaturas.md)
 
 ---
 
@@ -68,11 +71,11 @@ dentro del repo).
 | [02-flujo-de-trabajo.md](02-flujo-de-trabajo.md) | El modus operandi paso a paso, de la noticia a la publicación |
 | [03-guion.md](03-guion.md) | Estructura de engagement, reglas de escritura, humanize, esqueletos ganadores |
 | [04-voz-y-audio.md](04-voz-y-audio.md) | Grabaciones de Adnan, limpieza "gold standard", TTS (solo si la pide) |
-| [05-estilo-visual.md](05-estilo-visual.md) | Firewall, material real, Gotham, poca letra, transiciones, zooms, revisión |
+| [05-estilo-visual.md](05-estilo-visual.md) | Firewall, material real o generado, 3D, Gotham, poca letra, transiciones, revisión |
 | [06-mascota.md](06-mascota.md) | La mascota del canal: aspecto, uso y prohibiciones |
-| [07-sonido.md](07-sonido.md) | Sin música, banco de SFX, clics reales, volúmenes |
+| [07-sonido.md](07-sonido.md) | Música solo aprobada, banco de SFX, clics reales, volúmenes |
 | [08-formatos.md](08-formatos.md) | Formatos que funcionan (Nemotron, Flipper, Historia, Laterales, Algoritmos…) |
-| [09-miniaturas.md](09-miniaturas.md) | Portadas con la cara de Adnan (receta + plantilla) |
+| [09-miniaturas.md](09-miniaturas.md) | Portadas sin cara (receta + plantilla) |
 | [10-montaje-y-render.md](10-montaje-y-render.md) | Remotion, kits, render final, comprobaciones técnicas |
 | [11-entrega.md](11-entrega.md) | Solo Drive y solo máxima calidad, nombres de archivos, descripción y tags |
 | [12-publicacion.md](12-publicacion.md) | vidIQ, Trial Reels, TikTok, YouTube, Edits |

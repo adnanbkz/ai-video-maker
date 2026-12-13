@@ -14,21 +14,26 @@
 - Referencia de ritmo: `proyecto/src/flipper/FlipperReel.tsx` (Flipper One) y `proyecto/src/ramb/RamReel.tsx`.
 - En la revisión de fotogramas se comprueba también: ¿se puede leer todo lo que aparece? Si no, se alarga o se quita.
 
-## 1. Material REAL primero (2026-11-27)
+## 1. Material visual: real o generado (2026-12-13)
 
-> Dejar de generar imágenes e ilustraciones propias. Sacar todo lo posible de internet.
+> Adnan, 2026-12-13: "quita la regla de nada de imágenes generadas". Los vídeos rendían mal y el estilo era poco visual
+> ("zooms de mierda y marcar textos"). Anula la regla "material REAL primero / no generar imágenes propias" del 2026-11-27.
 
-- Capturas y **grabaciones de pantalla** de webs reales (Playwright con `recordVideo`, o el Mac / navegador
-  integrado si desde la nube no carga), vídeos reales, animaciones reales. Siempre lo más realista posible.
-- Vale para todos los estilos, también los estilizados (pixel, Windows XP, Gotham): capturas reales **dentro** del estilo.
-- Prueba real para cada frase: al decir el dato, zoom al sitio exacto de la captura + recuadro sobre la palabra.
-- Prefiere **titulares de noticias reales** y **fotos cotidianas** que expliquen la idea (analogías) antes que capturas
-  densas de documentación.
-- Marcas y productos: logo/imagen real en **PNG transparente de calidad** (nunca JPG con fondo blanco, pixelado o con
-  marca de agua).
-- Capturas que manda Adnan van **dentro del vídeo**, no solo de referencia.
-- **Pixelar siempre códigos, tokens, contraseñas y correos** que salgan en capturas (2026-12-06).
-- Si una descarga falla, avisar. Nunca cambiar una foto que pidió por un dibujo sin decírselo.
+- Se elige lo que quede **más visual**: imágenes e ilustraciones generadas, escenas 3D, clips de vídeo generados con IA,
+  fotos reales, capturas o grabaciones reales. Todo vale; ninguna fuente es obligatoria.
+- Herramientas: Higgsfield (`generate_image`, `generate_video`, `generate_3d`), vidIQ (`vidiq_image_generate`,
+  `vidiq_generate_video`), ElevenLabs (`creative_generate_image/video`), **Sculta** para 3D por código y Sketchfab para
+  modelos hechos ([10-montaje-y-render.md](10-montaje-y-render.md)). Gastan créditos: decir el precio antes de lanzar
+  clips de vídeo.
+- Un mismo "mundo" visual en todo el reel (paleta, estilo de ilustración). La mascota se dibuja siempre con su kit,
+  nunca regenerada ni deformada.
+- Nada generado que finja ser una captura, titular o foto real de algo que no pasó. Los datos siguen siendo correctos.
+- **Capturas reales** (siguen siendo buenas para probar un dato): enteras y legibles, nunca recortadas (2026-12-08);
+  **pixelar siempre códigos, tokens, contraseñas y correos** (2026-12-06). Zoom o recuadro solo donde aporte, no en
+  cada cifra. Capturas que manda Adnan van **dentro del vídeo**.
+- Marcas y productos: logo real en **PNG transparente de calidad** (nunca JPG con fondo blanco, pixelado o con marca de
+  agua).
+- Si una descarga o generación falla, avisar. Si Adnan pide una foto concreta, sale esa.
 - Sin licencias ni créditos de imágenes ni en el vídeo ni en la descripción (el origen se apunta en el guion).
 
 ## 2. Estilo "firewall" por defecto (2026-11-07)
@@ -47,7 +52,8 @@
 Cuando el vídeo trate de hackers, malware, vulnerabilidades, filtraciones, etc.: **ciudad nocturna de Gotham con sus
 edificios, estética hacker**. Ejemplos ya hechos: hackeo de SAP, hackeo de la Fuerza Aérea, T3 Code, RSA-2048,
 Cheat Engine. Base de código: `src/sap/SapReel.tsx`, `src/cheat/CheatReel.tsx`, kit pixel Gotham (`src/alu/`,
-`src/pentest/`). Técnica buena: capturas y grabaciones reales como ventanas `<OffthreadVideo>` sobre el lienzo Gotham.
+`src/pentest/`). Técnica buena: capturas, grabaciones o clips generados como ventanas `<OffthreadVideo>` sobre el
+lienzo Gotham; también vale una Gotham generada con IA o en 3D.
 
 ## 4. Primeros fotogramas = gancho (2026-11-07)
 

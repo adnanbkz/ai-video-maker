@@ -1,0 +1,4 @@
+rack = box(0.6, 0.4, 1.2) | bevel(vertical, 0.03, segs=3) | mat("rack", color=(0.08,0.10,0.14), metallic=0.6, roughness=0.35) | align_z0(0)
+_slot = box(0.5, 0.02, 0.08) | mat("led", color=(0.08,0.83,0.84), emissive=(0.08,0.83,0.84))
+leds = _slot | array(7, (0,0,0.13)) | move(0,-0.205,0.12)
+logo = text3d("IA", height=0.12, depth=0.02) | rot(90,0,0) | mat("logo", color=(1,0.98,0.9)) | move(-0.08,-0.21,1.05)
