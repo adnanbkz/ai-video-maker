@@ -113,7 +113,7 @@ Manual de criterio: repo `github.com/adnanbkz/ai-video-maker`. Todo en español 
 - [ ] 5 bloques, gancho < 3 s, 30–40 s, CTA.
 - [ ] Audio aprobado, sin pausas largas, final entero.
 - [ ] Primer fotograma = gancho; mascota explicando; visual rico (real o generado); capturas enteras.
-- [ ] Ritmo tranquilo y legible, nada solapado, sin incoherencias.
+- [ ] Ritmo de speedy (algo cambia cada 1–2,5 s dentro de la escena) y legible, nada solapado, sin incoherencias.
 - [ ] Música solo aprobada; SFX bajos.
 - [ ] Drive (máxima calidad), miniatura sin cara, descripción y tags pegados en el chat.
 - [ ] Publicación solo con confirmación explícita.

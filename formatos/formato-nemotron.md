@@ -87,7 +87,7 @@ CTA 35–38,6 s.
 - [ ] Hay 3 pasos para probarlo que el espectador puede hacer en su PC/móvil.
 - [ ] 30–40 s, ~3,5 palabras/s, ninguna pausa > 0,3 s, gancho ≤ 3 s.
 - [ ] Capturas REALES de cada fuente (web oficial, repo, ficha) + 1 foto real + 1 vídeo real si existe.
-- [ ] Ritmo tranquilo: todo se puede leer; resaltado en cada cifra; 2–3 sellos máximo.
+- [ ] Ritmo de speedy (2026-12-13): todo se puede leer; resaltado en cada cifra; 2–3 sellos máximo.
 - [ ] Fondo cambia de color en cada bloque; el re-gancho en rojo.
 - [ ] Reutilizar `Browser`, `Stamp`, `Pop`, `SideMascot`, `Captions`, `useShake` de `src/nemotron/` (copiar a
       `src/<tema>/` y cambiar CUTS/T).

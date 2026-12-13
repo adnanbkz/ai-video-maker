@@ -21,7 +21,7 @@
 - [ ] Fotograma 0 = gancho (no la mascota)
 - [ ] Visual rico (real o generado, mismo "mundo"); capturas enteras y legibles; logos PNG transparentes
 - [ ] Ciberseguridad → estilo Gotham hacker
-- [ ] **Ritmo tranquilo**: todo lo que aparece se puede leer con calma (como el Flipper One); fondos que cambian por bloque; nunca negro plano
+- [ ] **Ritmo de speedy** (2026-12-13): algo cambia cada 1–2,5 s dentro de la escena y todo se puede leer; fondo oscuro con viñeta/grano, nunca negro plano
 - [ ] Códigos, tokens y correos pixelados en las capturas
 - [ ] Mascota explicando, con capa, sin pixelar ni deformar, cambiando de lado
 - [ ] Subtítulos arriba palabra a palabra con caja de selección en la clave, sin emojis, sincronizados con la transcripción
