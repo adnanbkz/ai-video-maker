@@ -1,0 +1,14 @@
+{
+  "comun": {
+    "paleta": "dusk",
+    "cara": { "src": "../caras/cara_sorpresa.png", "lado": "izq", "fundido": "der", "x": -90, "y": 1010, "h": 900 },
+    "visual": { "tipo": "objeto", "src": "muse_cut.png", "x": 600, "y": 640, "h": 900, "flechaPts": [[330,640],[575,880],[330,880]] },
+    "texto": { "lineas": [ [ {"t":"EL LLAVERO"} ], [ {"t":"CON"}, {"t":"IA","caja":"amarillo"} ] ] },
+    "pegatina": { "t": "299$", "x": 560, "y": 1560 }
+  },
+  "16x9": {
+    "cara": { "src": "../caras/cara_sorpresa.png", "lado": "izq", "fundido": "der", "x": -60, "y": 110, "h": 640 },
+    "visual": { "tipo": "objeto", "src": "muse_cut.png", "x": 930, "y": 250, "h": 470, "flechaPts": [[700,300],[905,430],[720,440]] },
+    "pegatina": { "t": "299$", "x": 600, "y": 560 }
+  }
+}

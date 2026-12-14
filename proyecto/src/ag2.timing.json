@@ -1,0 +1,1169 @@
+{
+ "duration": 58.237347,
+ "words": [
+  {
+   "w": "¿Cómo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "puede",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.48
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "w": "letra",
+   "line": 0,
+   "start": 0.72,
+   "end": 1.02
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.14
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.24
+  },
+  {
+   "w": "ADN",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.7
+  },
+  {
+   "w": "romperte",
+   "line": 0,
+   "start": 1.7,
+   "end": 2.42
+  },
+  {
+   "w": "solo",
+   "line": 0,
+   "start": 2.42,
+   "end": 2.6
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 2.6,
+   "end": 2.76
+  },
+  {
+   "w": "intestino?",
+   "line": 0,
+   "start": 2.76,
+   "end": 3.2
+  },
+  {
+   "w": "Para",
+   "line": 1,
+   "start": 3.38,
+   "end": 3.52
+  },
+  {
+   "w": "entenderlo",
+   "line": 1,
+   "start": 3.52,
+   "end": 4.04
+  },
+  {
+   "w": "imagina",
+   "line": 1,
+   "start": 4.04,
+   "end": 4.44
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 4.44,
+   "end": 4.6
+  },
+  {
+   "w": "cuerpo",
+   "line": 1,
+   "start": 4.6,
+   "end": 4.88
+  },
+  {
+   "w": "como",
+   "line": 1,
+   "start": 4.88,
+   "end": 5.16
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 5.16,
+   "end": 5.36
+  },
+  {
+   "w": "ciudad",
+   "line": 1,
+   "start": 5.36,
+   "end": 5.62
+  },
+  {
+   "w": "gigante.",
+   "line": 1,
+   "start": 5.62,
+   "end": 6.14
+  },
+  {
+   "w": "Cada",
+   "line": 2,
+   "start": 6.34,
+   "end": 6.5
+  },
+  {
+   "w": "célula",
+   "line": 2,
+   "start": 6.5,
+   "end": 6.86
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 6.86,
+   "end": 7.1
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 7.1,
+   "end": 7.22
+  },
+  {
+   "w": "edificio",
+   "line": 2,
+   "start": 7.22,
+   "end": 7.7
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 7.7,
+   "end": 7.92
+  },
+  {
+   "w": "todos",
+   "line": 2,
+   "start": 7.92,
+   "end": 8.12
+  },
+  {
+   "w": "guardan",
+   "line": 2,
+   "start": 8.12,
+   "end": 8.48
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 8.48,
+   "end": 8.62
+  },
+  {
+   "w": "mismo",
+   "line": 2,
+   "start": 8.62,
+   "end": 8.86
+  },
+  {
+   "w": "libro.",
+   "line": 2,
+   "start": 8.86,
+   "end": 9.12
+  },
+  {
+   "w": "Tu",
+   "line": 3,
+   "start": 9.4,
+   "end": 9.52
+  },
+  {
+   "w": "ADN,",
+   "line": 3,
+   "start": 9.52,
+   "end": 10.32
+  },
+  {
+   "w": "3.000",
+   "line": 3,
+   "start": 10.48,
+   "end": 10.88
+  },
+  {
+   "w": "millones",
+   "line": 3,
+   "start": 10.88,
+   "end": 11.22
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 11.22,
+   "end": 11.38
+  },
+  {
+   "w": "letras.",
+   "line": 3,
+   "start": 11.38,
+   "end": 11.68
+  },
+  {
+   "w": "Pero",
+   "line": 4,
+   "start": 11.94,
+   "end": 12.12
+  },
+  {
+   "w": "cada",
+   "line": 4,
+   "start": 12.12,
+   "end": 12.32
+  },
+  {
+   "w": "edificio",
+   "line": 4,
+   "start": 12.32,
+   "end": 12.78
+  },
+  {
+   "w": "lee",
+   "line": 4,
+   "start": 12.78,
+   "end": 13.04
+  },
+  {
+   "w": "páginas",
+   "line": 4,
+   "start": 13.04,
+   "end": 13.48
+  },
+  {
+   "w": "distintas,",
+   "line": 4,
+   "start": 13.48,
+   "end": 14.0
+  },
+  {
+   "w": "ahora",
+   "line": 4,
+   "start": 14.22,
+   "end": 14.44
+  },
+  {
+   "w": "cambia",
+   "line": 4,
+   "start": 14.44,
+   "end": 14.82
+  },
+  {
+   "w": "una",
+   "line": 4,
+   "start": 14.82,
+   "end": 15.02
+  },
+  {
+   "w": "sola",
+   "line": 4,
+   "start": 15.02,
+   "end": 15.24
+  },
+  {
+   "w": "letra.",
+   "line": 4,
+   "start": 15.24,
+   "end": 15.56
+  },
+  {
+   "w": "En",
+   "line": 5,
+   "start": 15.78,
+   "end": 15.9
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 15.9,
+   "end": 16.02
+  },
+  {
+   "w": "neurona",
+   "line": 5,
+   "start": 16.02,
+   "end": 16.44
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 16.44,
+   "end": 16.74
+  },
+  {
+   "w": "pasa",
+   "line": 5,
+   "start": 16.74,
+   "end": 16.96
+  },
+  {
+   "w": "nada,",
+   "line": 5,
+   "start": 16.96,
+   "end": 17.2
+  },
+  {
+   "w": "pero",
+   "line": 5,
+   "start": 17.34,
+   "end": 17.46
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 17.46,
+   "end": 17.6
+  },
+  {
+   "w": "una",
+   "line": 5,
+   "start": 17.6,
+   "end": 17.74
+  },
+  {
+   "w": "célula",
+   "line": 5,
+   "start": 17.74,
+   "end": 18.04
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 18.04,
+   "end": 18.16
+  },
+  {
+   "w": "defensa",
+   "line": 5,
+   "start": 18.16,
+   "end": 18.52
+  },
+  {
+   "w": "del",
+   "line": 5,
+   "start": 18.52,
+   "end": 18.7
+  },
+  {
+   "w": "intestino",
+   "line": 5,
+   "start": 18.7,
+   "end": 19.18
+  },
+  {
+   "w": "se",
+   "line": 5,
+   "start": 19.18,
+   "end": 19.5
+  },
+  {
+   "w": "enciende",
+   "line": 5,
+   "start": 19.5,
+   "end": 19.9
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 19.9,
+   "end": 20.1
+  },
+  {
+   "w": "interruptor",
+   "line": 5,
+   "start": 20.1,
+   "end": 20.64
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 20.64,
+   "end": 20.76
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 20.76,
+   "end": 20.9
+  },
+  {
+   "w": "toca",
+   "line": 5,
+   "start": 20.9,
+   "end": 21.12
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 21.12,
+   "end": 21.48
+  },
+  {
+   "w": "aquí",
+   "line": 5,
+   "start": 21.48,
+   "end": 21.7
+  },
+  {
+   "w": "viene",
+   "line": 5,
+   "start": 21.7,
+   "end": 21.98
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 21.98,
+   "end": 22.14
+  },
+  {
+   "w": "bestia.",
+   "line": 5,
+   "start": 22.14,
+   "end": 22.5
+  },
+  {
+   "w": "Hasta",
+   "line": 6,
+   "start": 22.68,
+   "end": 22.9
+  },
+  {
+   "w": "ahora",
+   "line": 6,
+   "start": 22.9,
+   "end": 23.18
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 23.18,
+   "end": 23.56
+  },
+  {
+   "w": "IA",
+   "line": 6,
+   "start": 23.56,
+   "end": 23.9
+  },
+  {
+   "w": "miraba",
+   "line": 6,
+   "start": 23.9,
+   "end": 24.28
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 24.28,
+   "end": 24.42
+  },
+  {
+   "w": "media",
+   "line": 6,
+   "start": 24.42,
+   "end": 24.62
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 24.62,
+   "end": 24.78
+  },
+  {
+   "w": "cada",
+   "line": 6,
+   "start": 24.78,
+   "end": 24.96
+  },
+  {
+   "w": "tejido,",
+   "line": 6,
+   "start": 24.96,
+   "end": 25.4
+  },
+  {
+   "w": "esa",
+   "line": 6,
+   "start": 25.5,
+   "end": 25.64
+  },
+  {
+   "w": "diferencia",
+   "line": 6,
+   "start": 25.64,
+   "end": 26.06
+  },
+  {
+   "w": "ni",
+   "line": 6,
+   "start": 26.06,
+   "end": 26.28
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 26.28,
+   "end": 26.42
+  },
+  {
+   "w": "veía.",
+   "line": 6,
+   "start": 26.42,
+   "end": 26.72
+  },
+  {
+   "w": "Hasta",
+   "line": 7,
+   "start": 26.72,
+   "end": 27.12
+  },
+  {
+   "w": "AlphaGenome",
+   "line": 7,
+   "start": 27.12,
+   "end": 27.74
+  },
+  {
+   "w": "2",
+   "line": 7,
+   "start": 27.74,
+   "end": 28.08
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 28.08,
+   "end": 28.56
+  },
+  {
+   "w": "Google",
+   "line": 7,
+   "start": 28.56,
+   "end": 28.82
+  },
+  {
+   "w": "DeepMind",
+   "line": 7,
+   "start": 28.82,
+   "end": 29.42
+  },
+  {
+   "w": "le",
+   "line": 7,
+   "start": 29.42,
+   "end": 29.72
+  },
+  {
+   "w": "das",
+   "line": 7,
+   "start": 29.72,
+   "end": 29.88
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 29.88,
+   "end": 30.08
+  },
+  {
+   "w": "millón",
+   "line": 7,
+   "start": 30.08,
+   "end": 30.4
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 30.4,
+   "end": 30.56
+  },
+  {
+   "w": "letras",
+   "line": 7,
+   "start": 30.56,
+   "end": 30.88
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 30.88,
+   "end": 31.12
+  },
+  {
+   "w": "ADN",
+   "line": 7,
+   "start": 31.12,
+   "end": 32.2
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 32.2,
+   "end": 32.58
+  },
+  {
+   "w": "le",
+   "line": 7,
+   "start": 32.58,
+   "end": 32.7
+  },
+  {
+   "w": "dices",
+   "line": 7,
+   "start": 32.7,
+   "end": 32.9
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 32.9,
+   "end": 33.08
+  },
+  {
+   "w": "qué",
+   "line": 7,
+   "start": 33.08,
+   "end": 33.16
+  },
+  {
+   "w": "célula",
+   "line": 7,
+   "start": 33.16,
+   "end": 33.42
+  },
+  {
+   "w": "estás.",
+   "line": 7,
+   "start": 33.42,
+   "end": 33.7
+  },
+  {
+   "w": "Ha",
+   "line": 8,
+   "start": 34.02,
+   "end": 34.18
+  },
+  {
+   "w": "aprendido",
+   "line": 8,
+   "start": 34.18,
+   "end": 34.58
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 34.58,
+   "end": 34.72
+  },
+  {
+   "w": "más",
+   "line": 8,
+   "start": 34.72,
+   "end": 34.84
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 34.84,
+   "end": 34.98
+  },
+  {
+   "w": "100",
+   "line": 8,
+   "start": 34.98,
+   "end": 35.14
+  },
+  {
+   "w": "millones",
+   "line": 8,
+   "start": 35.14,
+   "end": 35.46
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 35.46,
+   "end": 35.66
+  },
+  {
+   "w": "células",
+   "line": 8,
+   "start": 35.66,
+   "end": 35.98
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 35.98,
+   "end": 36.28
+  },
+  {
+   "w": "te",
+   "line": 8,
+   "start": 36.28,
+   "end": 36.42
+  },
+  {
+   "w": "predice",
+   "line": 8,
+   "start": 36.42,
+   "end": 36.78
+  },
+  {
+   "w": "qué",
+   "line": 8,
+   "start": 36.78,
+   "end": 37.08
+  },
+  {
+   "w": "hace",
+   "line": 8,
+   "start": 37.08,
+   "end": 37.3
+  },
+  {
+   "w": "esa",
+   "line": 8,
+   "start": 37.3,
+   "end": 37.52
+  },
+  {
+   "w": "letra",
+   "line": 8,
+   "start": 37.52,
+   "end": 37.74
+  },
+  {
+   "w": "justo",
+   "line": 8,
+   "start": 37.74,
+   "end": 37.98
+  },
+  {
+   "w": "ahí.",
+   "line": 8,
+   "start": 37.98,
+   "end": 38.26
+  },
+  {
+   "w": "Lo",
+   "line": 9,
+   "start": 38.48,
+   "end": 38.56
+  },
+  {
+   "w": "probaron",
+   "line": 9,
+   "start": 38.56,
+   "end": 38.94
+  },
+  {
+   "w": "con",
+   "line": 9,
+   "start": 38.94,
+   "end": 39.14
+  },
+  {
+   "w": "una",
+   "line": 9,
+   "start": 39.14,
+   "end": 39.28
+  },
+  {
+   "w": "inflamación",
+   "line": 9,
+   "start": 39.28,
+   "end": 39.74
+  },
+  {
+   "w": "intestinal,",
+   "line": 9,
+   "start": 39.74,
+   "end": 40.3
+  },
+  {
+   "w": "encontró",
+   "line": 9,
+   "start": 40.54,
+   "end": 40.94
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 40.94,
+   "end": 41.04
+  },
+  {
+   "w": "letra",
+   "line": 9,
+   "start": 41.04,
+   "end": 41.26
+  },
+  {
+   "w": "culpable",
+   "line": 9,
+   "start": 41.26,
+   "end": 41.74
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 41.74,
+   "end": 42.08
+  },
+  {
+   "w": "vio",
+   "line": 9,
+   "start": 42.08,
+   "end": 42.22
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 42.22,
+   "end": 42.34
+  },
+  {
+   "w": "solo",
+   "line": 9,
+   "start": 42.34,
+   "end": 42.52
+  },
+  {
+   "w": "dispara",
+   "line": 9,
+   "start": 42.52,
+   "end": 42.94
+  },
+  {
+   "w": "un",
+   "line": 9,
+   "start": 42.94,
+   "end": 43.12
+  },
+  {
+   "w": "gen",
+   "line": 9,
+   "start": 43.12,
+   "end": 43.32
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 43.32,
+   "end": 43.42
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 43.42,
+   "end": 43.54
+  },
+  {
+   "w": "macrófagos",
+   "line": 9,
+   "start": 43.54,
+   "end": 44.2
+  },
+  {
+   "w": "del",
+   "line": 9,
+   "start": 44.2,
+   "end": 44.34
+  },
+  {
+   "w": "intestino.",
+   "line": 9,
+   "start": 44.34,
+   "end": 44.8
+  },
+  {
+   "w": "En",
+   "line": 10,
+   "start": 45.02,
+   "end": 45.12
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 45.12,
+   "end": 45.22
+  },
+  {
+   "w": "resto",
+   "line": 10,
+   "start": 45.22,
+   "end": 45.48
+  },
+  {
+   "w": "nada.",
+   "line": 10,
+   "start": 45.48,
+   "end": 45.86
+  },
+  {
+   "w": "Encuentra",
+   "line": 11,
+   "start": 46.3,
+   "end": 46.78
+  },
+  {
+   "w": "casi",
+   "line": 11,
+   "start": 46.78,
+   "end": 47.12
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 47.12,
+   "end": 47.36
+  },
+  {
+   "w": "doble",
+   "line": 11,
+   "start": 47.36,
+   "end": 47.66
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 47.66,
+   "end": 47.8
+  },
+  {
+   "w": "variantes",
+   "line": 11,
+   "start": 47.8,
+   "end": 48.16
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 48.16,
+   "end": 48.36
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 48.36,
+   "end": 48.46
+  },
+  {
+   "w": "mejor",
+   "line": 11,
+   "start": 48.46,
+   "end": 48.72
+  },
+  {
+   "w": "modelo",
+   "line": 11,
+   "start": 48.72,
+   "end": 49.0
+  },
+  {
+   "w": "anterior.",
+   "line": 11,
+   "start": 49.0,
+   "end": 49.3
+  },
+  {
+   "w": "Ojo,",
+   "line": 12,
+   "start": 49.6,
+   "end": 49.82
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 50.08,
+   "end": 50.12
+  },
+  {
+   "w": "momento",
+   "line": 12,
+   "start": 50.12,
+   "end": 50.38
+  },
+  {
+   "w": "es",
+   "line": 12,
+   "start": 50.38,
+   "end": 50.64
+  },
+  {
+   "w": "solo",
+   "line": 12,
+   "start": 50.64,
+   "end": 50.82
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 50.82,
+   "end": 50.98
+  },
+  {
+   "w": "investigar,",
+   "line": 12,
+   "start": 50.98,
+   "end": 51.52
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 51.58,
+   "end": 51.64
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 51.64,
+   "end": 51.84
+  },
+  {
+   "w": "diagnosticar.",
+   "line": 12,
+   "start": 51.84,
+   "end": 52.48
+  },
+  {
+   "w": "No",
+   "line": 13,
+   "start": 52.72,
+   "end": 52.8
+  },
+  {
+   "w": "importa",
+   "line": 13,
+   "start": 52.8,
+   "end": 53.08
+  },
+  {
+   "w": "solo",
+   "line": 13,
+   "start": 53.08,
+   "end": 53.3
+  },
+  {
+   "w": "qué",
+   "line": 13,
+   "start": 53.3,
+   "end": 53.48
+  },
+  {
+   "w": "letra",
+   "line": 13,
+   "start": 53.48,
+   "end": 53.74
+  },
+  {
+   "w": "cambia,",
+   "line": 13,
+   "start": 53.74,
+   "end": 54.12
+  },
+  {
+   "w": "importa",
+   "line": 13,
+   "start": 54.3,
+   "end": 54.6
+  },
+  {
+   "w": "quién",
+   "line": 13,
+   "start": 54.6,
+   "end": 54.92
+  },
+  {
+   "w": "la",
+   "line": 13,
+   "start": 54.92,
+   "end": 55.12
+  },
+  {
+   "w": "lee.",
+   "line": 13,
+   "start": 55.12,
+   "end": 55.4
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 55.4,
+   "end": 55.88
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 55.88,
+   "end": 56.0
+  },
+  {
+   "w": "Noticias",
+   "line": 14,
+   "start": 56.0,
+   "end": 56.38
+  },
+  {
+   "w": "de",
+   "line": 14,
+   "start": 56.38,
+   "end": 56.56
+  },
+  {
+   "w": "punto",
+   "line": 14,
+   "start": 56.56,
+   "end": 56.8
+  },
+  {
+   "w": "IA",
+   "line": 14,
+   "start": 56.8,
+   "end": 57.14
+  },
+  {
+   "w": "para",
+   "line": 14,
+   "start": 57.14,
+   "end": 57.34
+  },
+  {
+   "w": "el",
+   "line": 14,
+   "start": 57.34,
+   "end": 57.46
+  },
+  {
+   "w": "siguiente.",
+   "line": 14,
+   "start": 57.46,
+   "end": 57.64
+  }
+ ]
+}

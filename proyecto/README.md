@@ -5,7 +5,8 @@ Remotion 4.0.538 + React 18 + three.js. Herramientas de voz y mezcla en Python. 
 ## Puesta en marcha
 
 ```bash
-npm ci
+npm ci                                   # incluye Sculta y Playwright
+npx playwright install chromium          # una vez, fuera de la nube (para la portada)
 python3 -m venv .venv && .venv/bin/pip install faster-whisper numpy   # en el Mac ya está hecho
 # Prueba de humo (3 s del reel de referencia y su miniatura)
 npx remotion still  src/index.ts RamBajaThumb out/prueba_miniatura.png
@@ -16,27 +17,25 @@ npx remotion render src/index.ts RamBaja out/prueba.mp4 --frames=0-89 --gl=angle
 
 | Carpeta | Qué es |
 |---|---|
-| `src/kit/` | Mascota 2D (`mascota.ts`) y 3D, letras y colores (`core.ts`), miniaturas |
-| `src/flipper2/engine.tsx` | Motor de los reels con capturas reales (ventanas, subtítulos, anclas a palabras) |
-| `src/ramb/` | **Plantilla** para un reel nuevo (con su material, para la prueba de humo) |
+| `src/speedy/SpeedyTest.tsx` | **Base del estilo speedy**: `World` (variante C = estilo por defecto), `Captions` (caja de selección), `Presenter` (mascota abajo), etiquetas 3D, cámara |
+| `src/ag2/AG2Reel.tsx` | Reel completo en estilo speedy con voz, tiempos y mascota |
+| `src/fijo/glb.tsx` | `useGLB` para cargar modelos `.glb` en Remotion |
+| `src/kit/` | Mascota 2D (`mascota.ts`) y 3D, `motion.tsx`, personajes |
 | `src/cpp3d/`, `src/universalbrain/`, `src/explore/` | Últimos reels: 3D con assets reales, capturas grabadas, mezcla con música |
-| `src/sap/` + `batman/` + `github/` | Base del estilo Gotham (ciberseguridad) |
+| `src/sap/` + `batman/` + `github/` | Base del mundo Gotham (ciberseguridad) |
+| `src/ramb/` + `src/flipper2/` | Estilo anterior (capturas reales); `ramb` se usa para la prueba de humo |
 | `src/roc/`, `src/xp/` | Vídeos horizontales en curso |
-| `tools/` | Voz, transcripción, mezcla (`mix_plantilla.py`), banco de SFX (`sfx_banco.py`) |
+| `tools/` | Voz, transcripción, mezcla (`mix_plantilla.py`), banco de SFX, `portada/`, guía de `sculta/` |
 | `sfx/lib/` | ~1.000 efectos CC0 por categorías + `catalogo.json` |
-| `public/` | Material: `mascota/`, `logos/`, `music/` (su canción, no va a GitHub), `voice/`, `mix/`, uno por reel |
+| `public/` | Material: `mascota/`, `logos/`, `music/` (su canción), `voice/`, `mix/`, uno por reel (no va a GitHub) |
 
 `npx remotion studio` abre todas las composiciones. Cada reel tiene también su entrada `src/index_<tema>.ts`.
 
 ## Reel nuevo
 
-```bash
-cp -r src/ramb src/<tema>          # renombrar componentes y staticFile("ramb/…") → "<tema>/…"
-# crear src/Root<Tema>.tsx + src/index_<tema>.ts copiando RootRamb.tsx / index_ramb.ts y añadirlo a src/Root.tsx
-```
-
-Las escenas se anclan a las palabras con `A("palabra", n)` (`makeAnchor(timing.words)`; n = enésima vez que se
-dice). Nunca segundos a mano. Para montar antes de tener la voz: `tools/placeholder_timing.py`.
+Crear `src/<tema>/`, `src/Root<Tema>.tsx` y `src/index_<tema>.ts` partiendo de `src/ag2/` (reel con voz) y de las
+piezas de `src/speedy/SpeedyTest.tsx`; añadirlo a `src/Root.tsx`. Las escenas se anclan a las palabras de la
+transcripción (`timing.words`), nunca a segundos a mano. Para montar antes de tener la voz: `tools/placeholder_timing.py`.
 
 ## Voz
 
@@ -75,31 +74,43 @@ cp tools/mix_plantilla.py tools/mix_<tema>.py   # cambiar TEMA y escribir los cu
 ```
 
 - Nunca partir de una mezcla antigua. `cue(t, "whoosh", 0.09)` da otra variante cada vez; `banco.guardar()` al final.
-- Un efecto por entrada (whoosh en cortes, pop/tap en elementos, impact en el giro). Volumen con voz ~0,05–0,2.
-- **Cada clic en pantalla lleva su sonido** (`click` o `toggle`), el mismo aparato en todo el reel, en el fotograma
-  exacto del clic.
-- La plantilla ya mete su canción ~26 dB por debajo de la voz. Resultado: -14 LUFS, pico ≤ -1,5 dB.
+- Foley en cada movimiento (whoosh en giros de cámara, tap al encajar piezas, pop en etiquetas, toggle en LEDs,
+  success/error en estados). Volumen con voz ~0,05–0,2.
+- **Cada clic en pantalla lleva su sonido** (`click` o `toggle`), el mismo aparato en todo el reel.
+- La plantilla mete su canción ~26 dB por debajo de la voz. Resultado: -14 LUFS, pico ≤ -1,5 dB.
 - Si el reel abre con un tramo sin voz, el `loudnorm` sube la música ahí: usar ganancia fija + limitador
   (ver `tools/mix_cpp3d.py`).
 - Remotion solo reproduce `public/mix/<tema>.wav` (si falta, el render falla con `EPIPE`).
+
+## 3D
+
+- **Sculta** (3D por código, sin GPU) para piezas a medida: servidores, chips, carcasas, texto 3D. Chuleta:
+  `npx sculta spec`. Modelo → GLB + vista previa de 4 ángulos (mirarla antes de usarlo; `--scene` siempre que haya
+  varias piezas):
+  `npx sculta eval --strict --scene --out public/modelos3d/<tema>/<pieza>.glb --render /tmp/<pieza>.png < pieza.sculta`.
+  Guía y ejemplo en `tools/sculta/`. No hace personajes ni animación.
+- **Blender** (Mac, addon MCP): modelos de Sketchfab y HDRI de Poly Haven (casillas en N → MCP for Blender).
+- **Imagen → 3D:** Higgsfield `generate_3d` (gasta créditos).
+- En Remotion: `useGLB` fuera del `<ThreeCanvas>`. Fotogramas de prueba antes del render largo. Cuando el vídeo esté
+  en Drive, los fotogramas renderizados sobran (ocupan GB): proponer a Adnan borrarlos.
 
 ## Render
 
 ```bash
 # revisión
 npx remotion render src/index_<tema>.ts <Comp> out/<tema>_v1.mp4 --concurrency=4 --gl=angle
-# final (siempre PNG; 3D con three.js: el mismo comando SIN --gl=angle)
+# final (siempre PNG; con three.js: el mismo comando SIN --gl=angle)
 npx remotion render src/index_<tema>.ts <Comp> out/AAAA-MM-DD_<tema>_video-calidad-maxima.mp4 \
   --concurrency=4 --crf=16 --image-format=png --x264-preset=slow --gl=angle
 ```
 
 Gotcha: un componente que hace `return null` antes de un hook rompe el render (error React #300).
 
-## 3D con Blender
+## Portada
 
-Modelos de Sketchfab y HDRI de Poly Haven con el addon MCP de Blender (casillas en N → MCP for Blender). Fotogramas
-de prueba antes del render largo. Cuando el vídeo esté en Drive, los fotogramas renderizados sobran (ocupan GB):
-proponer a Adnan borrarlos.
+`tools/portada/`: `node render.js ejemplos/muse-charm.json /ruta/AAAA-MM-DD_<tema>` saca la vertical (1080×1920) y
+la de YouTube (1280×720) desde un JSON. Sin la capa de la cara (2026-12-10). El estilo de portada está por decidir:
+ver README.
 
 ## Subir a Drive
 
@@ -110,7 +121,7 @@ El vídeo no se queda en el Mac.
 
 ## Material de internet
 
-- Capturas y grabaciones: Playwright (deviceScaleFactor 3) o el navegador del Mac si la web bloquea.
+- Capturas y grabaciones: Playwright (deviceScaleFactor 3), enteras. Si la web bloquea, el navegador del Mac.
 - Logos: simple-icons (jsdelivr), webs oficiales. Wikimedia limita con 429: pocas búsquedas y pausas.
-- Reels de referencia de Instagram: Otto (`tools/ootto-watch`) o `rea-video` para despiezarlos.
+- Reels de referencia: `rea-video` para despiezarlos.
 - TTS solo si Adnan lo pide: ElevenLabs, voz Emilio (`ZCh4e9eZSUf41K4cmCEL`), `eleven_multilingual_v2`.

@@ -7,12 +7,12 @@ Reels verticales en español (España) sobre IA, software y ciberseguridad, para
 |---|---|
 | Este README | Siempre, entero |
 | [guion.md](guion.md) | Al escribir el guion (se lo pasas al subagente Opus 5.5) |
-| [sello-visual.md](sello-visual.md) | Al montar el vídeo |
-| [proyecto/README.md](proyecto/README.md) | Comandos: voz, transcripción, mezcla, render, subir a Drive |
+| [estilo.md](estilo.md) | Al montar el vídeo (estilo speedy) |
+| [proyecto/README.md](proyecto/README.md) | Comandos: voz, transcripción, mezcla, 3D, render, portada, subir a Drive |
 
-Si dos reglas chocan, manda la más reciente. Regla nueva de Adnan → se escribe aquí en el momento, con fecha.
-Nunca guardes tokens ni claves en el repo. Desde otro Claude: dale acceso a este repo (`adnanbkz/ai-video-maker`) y
-pídele que lea `CLAUDE.md`.
+Si dos reglas chocan, manda la más reciente. Regla nueva de Adnan → se escribe en el momento en el archivo que toque,
+con fecha, quitando la vieja. Nunca guardes tokens ni claves en el repo. Desde otro Claude: dale acceso a este repo
+(`adnanbkz/ai-video-maker`) y pídele que lea `CLAUDE.md`.
 
 ## Reglas de oro
 
@@ -22,25 +22,29 @@ pídele que lea `CLAUDE.md`.
 3. **Prohibido:** "y es gratis", "aquí viene lo bestia", "lo más curioso". Si pasa un reel de otro, es solo la fuente
    de la noticia: guion 100 % propio.
 4. **Datos comprobados** en fuentes recientes. Lo no confirmado se dice como rumor.
-5. **Material real primero:** capturas, grabaciones, fotos y vídeos reales. Códigos, tokens y correos, pixelados.
-6. **Sello visual fijo** (2026-12-14): fondo "casa", 3 composiciones, Helvetica condensada, turquesa, mascota abajo a
-   la derecha. Ciberseguridad = mundo Gotham, solo en la zona de contenido. → [sello-visual.md](sello-visual.md)
-7. **Ritmo tranquilo:** todo lo que sale se queda hasta poder leerlo. Rápido solo si lo pide.
-8. **Que no se note hecho con IA** (lista en [sello-visual.md](sello-visual.md)).
-9. **El fotograma 0 es el gancho**, nunca la mascota.
-10. **Sonido:** su canción bajita debajo de todo (2026-12-09) + SFX variados del banco. Nunca música de stock.
+5. **Estilo speedy** (2026-12-13, confirmado el 2026-12-14 frente al sello visual): un objeto grande por escena (3D,
+   2D o imagen IA) con cámara que no para, subtítulos arriba con caja de selección y mascota abajo en el centro.
+   Ciberseguridad = mundo Gotham. → [estilo.md](estilo.md)
+6. **Ritmo de speedy:** algo cambia cada 1–2,5 s dentro de la misma escena, idea nueva cada ~3–4 s, y todo se puede leer.
+7. **Material real o generado con IA** (2026-12-13): lo que quede más visual. Las capturas reales que prueban un dato
+   van enteras y legibles, con códigos, tokens y correos pixelados. Nada generado que finja ser una captura o foto real.
+   Generar vídeo gasta créditos: decir el precio antes.
+8. **Que no se note hecho con IA** (lista en [estilo.md](estilo.md)).
+9. **El fotograma 0 es el gancho**; la mascota entra a ~0,9 s.
+10. **Sonido:** solo la música que Adnan da o aprueba (ahora su canción "I Can Do Anything", bajita en todos los
+    vídeos, 2026-12-09) + SFX del banco en cada movimiento. Nunca música elegida por nosotros.
 11. **Audio aprobado antes de renderizar** (salvo "hazlo de una" / "no me pidas okey").
 12. **Escenas y subtítulos anclados a la transcripción real**, nunca a los tiempos del guion.
 13. **Final:** el reel acaba ~1 s después de su última palabra, con un fundido corto. Sin perfil ni móvil de "Sígueme"
     (2026-12-12). La frase de CTA hablada sí puede ir.
-14. **3D con modelos reales** (Sketchfab + HDRI de Poly Haven desde Blender), nunca cajas ni fondo plano. Enseñar
-    fotogramas de prueba antes del render largo. Créditos CC-BY al final de la descripción.
+14. **3D bonito, nunca cajas:** modelos de Sketchfab y HDRI de Poly Haven (Blender), piezas a medida con Sculta, o
+    imagen → 3D. Fotogramas de prueba antes del render largo. Créditos CC-BY al final de la descripción.
 15. **Revisar fotograma a fotograma** antes de entregar.
 16. **Entrega solo en Google Drive**, solo a máxima calidad. Nunca en el Mac. Descripción y tags pegados en el chat.
 17. **Nunca publicar sin confirmar** qué y cómo. Un "ok" suelto no responde una pregunta abierta.
 
-**Pedir permiso para:** aprobar el audio, publicar, borrar cosas y gastar mucho uso (Roblox Studio, renders enormes).
-"Déjalo para la noche" = no gastar su uso de día.
+**Pedir permiso para:** aprobar el audio, publicar, borrar cosas, gastar créditos o mucho uso (clips IA, Roblox
+Studio, renders enormes) y tocar configuraciones. "Déjalo para la noche" = no gastar su uso de día.
 
 ## Flujo
 
@@ -51,26 +55,25 @@ pídele que lea `CLAUDE.md`.
 4. **Adnan graba** (.m4a). Las notas de voz adjuntas suelen estar ya en `~/Downloads` (`New Recording N.m4a`).
 5. **Limpiar la voz** y mandarle `…_audio-para-aprobar-tu-voz.m4a`. Esperar su OK.
 6. **Transcribir** palabra a palabra.
-7. **Material real:** capturas y grabaciones de las fuentes, fotos, vídeos, logos en PNG transparente.
-8. **Montar** en Remotion con el sello visual → mezcla de voz, SFX y música.
+7. **Material:** 3D, imágenes o clips generados, fotos y capturas reales, logos en PNG transparente.
+8. **Montar** en Remotion con el estilo speedy → mezcla de voz, SFX y música.
 9. **Render de revisión** → mosaicos de fotogramas → corregir → **render final**.
-10. **Miniatura** y **descripción**.
+10. **Portada** y **descripción**.
 11. **Subir a Drive** y pegar descripción y tags en el chat.
 12. **Publicar** solo con su sí.
 
-Cada reel trabaja en `~/Documents/noticiasde.ia.videos/AAAA-MM-DD_<tema>/` (guiones, voz, material, miniatura) y su
+Cada reel trabaja en `~/Documents/noticiasde.ia.videos/AAAA-MM-DD_<tema>/` (guiones, voz, material, portada) y su
 código en `proyecto/src/<tema>/`.
 
-## Miniatura
+## Portada
 
-1080×1920 PNG. **Ahora mismo sin su cara** (2026-12-08, hasta que mande fotos mejores): título en Helvetica Neue
-Condensed Bold blanca, 128 px, arriba a la izquierda (x≈88, y≈290), y debajo la imagen del tema fundida a negro, con
-grano suave. Nada más: ni subtextos, ni "noticiasde.ia", ni mascota, flechas, glow o pills.
+1080×1920 PNG (+ 1280×720 si va a YouTube). **Nunca su cara** (2026-12-10: "deja de usar mi cara en las portadas").
+Un solo visual protagonista y un título corto; nada de subtextos ni de "noticiasde.ia".
 
-- Plantilla: `~/Documents/noticiasde.ia.videos/2026-12-08_carpetas-agentes/miniatura/sin-cara.html` (imagen
-  apaisada: la de `2026-12-08_nano-banana-3/miniatura/`). Render con Chrome headless a 1080×1920, `?f=B&t=1`.
-- Con cara (cuando haya fotos): `2026-12-07_miniaturas-nuevas/t2.html` (`?f=A` portada oscura, `?f=B` pantalla).
-- Formato Historia: la miniatura no destripa el final.
+**Estilo por decidir (2026-12-14):** pidió 5 propuestas en 3D para elegir una. Hasta que elija, preguntarle. Plantillas
+que existen: `proyecto/tools/portada/` (receta del reel DgklN2Cy71l, Montserrat con una palabra en caja) y
+`~/Documents/noticiasde.ia.videos/2026-12-08_carpetas-agentes/miniatura/sin-cara.html` (Helvetica condensada blanca
++ imagen del tema). Formato Historia: la portada no destripa el final.
 
 ## Entrega
 
