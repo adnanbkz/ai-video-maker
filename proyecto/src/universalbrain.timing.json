@@ -1,0 +1,1565 @@
+{
+ "duration": 66.03356,
+ "words": [
+  {
+   "w": "Meta",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "w": "quiere",
+   "line": 0,
+   "start": 0.38,
+   "end": 0.56
+  },
+  {
+   "w": "leerte",
+   "line": 0,
+   "start": 0.56,
+   "end": 0.84
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 0.84,
+   "end": 1.04
+  },
+  {
+   "w": "mente.",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.3
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 1.5,
+   "end": 1.58
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 1.58,
+   "end": 1.7
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 1.7,
+   "end": 1.74
+  },
+  {
+   "w": "ha",
+   "line": 1,
+   "start": 1.74,
+   "end": 1.84
+  },
+  {
+   "w": "metido",
+   "line": 1,
+   "start": 1.84,
+   "end": 2.12
+  },
+  {
+   "w": "13",
+   "line": 1,
+   "start": 2.12,
+   "end": 2.38
+  },
+  {
+   "w": "años",
+   "line": 1,
+   "start": 2.38,
+   "end": 2.6
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 2.6,
+   "end": 2.76
+  },
+  {
+   "w": "actividad",
+   "line": 1,
+   "start": 2.76,
+   "end": 3.02
+  },
+  {
+   "w": "cerebral",
+   "line": 1,
+   "start": 3.02,
+   "end": 3.38
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 3.38,
+   "end": 3.6
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 3.6,
+   "end": 3.8
+  },
+  {
+   "w": "sola",
+   "line": 1,
+   "start": 3.8,
+   "end": 4.02
+  },
+  {
+   "w": "IA.",
+   "line": 1,
+   "start": 4.02,
+   "end": 4.2
+  },
+  {
+   "w": "Hasta",
+   "line": 2,
+   "start": 4.42,
+   "end": 4.66
+  },
+  {
+   "w": "ahora,",
+   "line": 2,
+   "start": 4.66,
+   "end": 4.84
+  },
+  {
+   "w": "cada",
+   "line": 2,
+   "start": 4.96,
+   "end": 5.12
+  },
+  {
+   "w": "aparato",
+   "line": 2,
+   "start": 5.12,
+   "end": 5.44
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 5.44,
+   "end": 5.6
+  },
+  {
+   "w": "mide",
+   "line": 2,
+   "start": 5.6,
+   "end": 5.78
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 5.78,
+   "end": 5.94
+  },
+  {
+   "w": "cerebro",
+   "line": 2,
+   "start": 5.94,
+   "end": 6.18
+  },
+  {
+   "w": "tenía",
+   "line": 2,
+   "start": 6.18,
+   "end": 6.42
+  },
+  {
+   "w": "su",
+   "line": 2,
+   "start": 6.42,
+   "end": 6.64
+  },
+  {
+   "w": "propia",
+   "line": 2,
+   "start": 6.64,
+   "end": 6.86
+  },
+  {
+   "w": "IA.",
+   "line": 2,
+   "start": 6.86,
+   "end": 7.16
+  },
+  {
+   "w": "La",
+   "line": 3,
+   "start": 7.36,
+   "end": 7.52
+  },
+  {
+   "w": "del",
+   "line": 3,
+   "start": 7.52,
+   "end": 7.74
+  },
+  {
+   "w": "electroencefalograma",
+   "line": 3,
+   "start": 7.74,
+   "end": 8.78
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 8.78,
+   "end": 8.92
+  },
+  {
+   "w": "sabía",
+   "line": 3,
+   "start": 8.92,
+   "end": 9.18
+  },
+  {
+   "w": "leer",
+   "line": 3,
+   "start": 9.18,
+   "end": 9.38
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 9.38,
+   "end": 9.62
+  },
+  {
+   "w": "resonancia.",
+   "line": 3,
+   "start": 9.62,
+   "end": 10.12
+  },
+  {
+   "w": "Esta",
+   "line": 4,
+   "start": 10.36,
+   "end": 10.5
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 10.5,
+   "end": 10.66
+  },
+  {
+   "w": "llama",
+   "line": 4,
+   "start": 10.66,
+   "end": 10.82
+  },
+  {
+   "w": "Universal",
+   "line": 4,
+   "start": 10.82,
+   "end": 11.32
+  },
+  {
+   "w": "Brain",
+   "line": 4,
+   "start": 11.32,
+   "end": 11.52
+  },
+  {
+   "w": "Model",
+   "line": 4,
+   "start": 11.52,
+   "end": 11.84
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 11.84,
+   "end": 12.02
+  },
+  {
+   "w": "lee",
+   "line": 4,
+   "start": 12.02,
+   "end": 12.16
+  },
+  {
+   "w": "cinco",
+   "line": 4,
+   "start": 12.16,
+   "end": 12.44
+  },
+  {
+   "w": "tipos",
+   "line": 4,
+   "start": 12.44,
+   "end": 12.72
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 12.72,
+   "end": 12.88
+  },
+  {
+   "w": "escáner",
+   "line": 4,
+   "start": 12.88,
+   "end": 13.1
+  },
+  {
+   "w": "distintos.",
+   "line": 4,
+   "start": 13.1,
+   "end": 13.6
+  },
+  {
+   "w": "Fíjate",
+   "line": 5,
+   "start": 13.82,
+   "end": 14.16
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 14.16,
+   "end": 14.32
+  },
+  {
+   "w": "esta",
+   "line": 5,
+   "start": 14.32,
+   "end": 14.44
+  },
+  {
+   "w": "prueba.",
+   "line": 5,
+   "start": 14.44,
+   "end": 14.7
+  },
+  {
+   "w": "Gente",
+   "line": 6,
+   "start": 14.94,
+   "end": 15.16
+  },
+  {
+   "w": "tecleando",
+   "line": 6,
+   "start": 15.16,
+   "end": 15.6
+  },
+  {
+   "w": "frases",
+   "line": 6,
+   "start": 15.6,
+   "end": 15.88
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 15.88,
+   "end": 16.08
+  },
+  {
+   "w": "español",
+   "line": 6,
+   "start": 16.08,
+   "end": 16.36
+  },
+  {
+   "w": "dentro",
+   "line": 6,
+   "start": 16.36,
+   "end": 16.64
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 16.64,
+   "end": 16.74
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 16.74,
+   "end": 16.86
+  },
+  {
+   "w": "escáner.",
+   "line": 6,
+   "start": 16.86,
+   "end": 17.24
+  },
+  {
+   "w": "Solo",
+   "line": 7,
+   "start": 17.36,
+   "end": 17.52
+  },
+  {
+   "w": "con",
+   "line": 7,
+   "start": 17.52,
+   "end": 17.7
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 17.7,
+   "end": 17.82
+  },
+  {
+   "w": "señal",
+   "line": 7,
+   "start": 17.82,
+   "end": 18.1
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 18.1,
+   "end": 18.2
+  },
+  {
+   "w": "su",
+   "line": 7,
+   "start": 18.2,
+   "end": 18.28
+  },
+  {
+   "w": "cerebro,",
+   "line": 7,
+   "start": 18.28,
+   "end": 18.7
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 18.84,
+   "end": 18.92
+  },
+  {
+   "w": "modelo",
+   "line": 7,
+   "start": 18.92,
+   "end": 19.14
+  },
+  {
+   "w": "acierta",
+   "line": 7,
+   "start": 19.14,
+   "end": 19.48
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 19.48,
+   "end": 19.66
+  },
+  {
+   "w": "71",
+   "line": 7,
+   "start": 19.66,
+   "end": 20.2
+  },
+  {
+   "w": "%",
+   "line": 7,
+   "start": 20.2,
+   "end": 20.78
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 20.78,
+   "end": 20.96
+  },
+  {
+   "w": "las",
+   "line": 7,
+   "start": 20.96,
+   "end": 21.12
+  },
+  {
+   "w": "letras.",
+   "line": 7,
+   "start": 21.12,
+   "end": 21.42
+  },
+  {
+   "w": "La",
+   "line": 8,
+   "start": 21.58,
+   "end": 21.72
+  },
+  {
+   "w": "IA",
+   "line": 8,
+   "start": 21.72,
+   "end": 21.94
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 21.94,
+   "end": 22.14
+  },
+  {
+   "w": "estaba",
+   "line": 8,
+   "start": 22.14,
+   "end": 22.3
+  },
+  {
+   "w": "hecha",
+   "line": 8,
+   "start": 22.3,
+   "end": 22.6
+  },
+  {
+   "w": "solo",
+   "line": 8,
+   "start": 22.6,
+   "end": 22.78
+  },
+  {
+   "w": "para",
+   "line": 8,
+   "start": 22.78,
+   "end": 23.02
+  },
+  {
+   "w": "eso",
+   "line": 8,
+   "start": 23.02,
+   "end": 23.22
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 23.22,
+   "end": 23.4
+  },
+  {
+   "w": "queda",
+   "line": 8,
+   "start": 23.4,
+   "end": 23.52
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 23.52,
+   "end": 23.64
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 23.64,
+   "end": 23.72
+  },
+  {
+   "w": "63.",
+   "line": 8,
+   "start": 23.72,
+   "end": 24.22
+  },
+  {
+   "w": "Vale,",
+   "line": 9,
+   "start": 24.54,
+   "end": 24.76
+  },
+  {
+   "w": "pero",
+   "line": 9,
+   "start": 24.8,
+   "end": 24.96
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 24.96,
+   "end": 25.16
+  },
+  {
+   "w": "pregunta",
+   "line": 9,
+   "start": 25.16,
+   "end": 25.38
+  },
+  {
+   "w": "es",
+   "line": 9,
+   "start": 25.38,
+   "end": 25.6
+  },
+  {
+   "w": "¿cómo",
+   "line": 9,
+   "start": 25.6,
+   "end": 25.74
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 25.74,
+   "end": 26.0
+  },
+  {
+   "w": "consigue?",
+   "line": 9,
+   "start": 26.0,
+   "end": 26.4
+  },
+  {
+   "w": "Esa",
+   "line": 10,
+   "start": 26.52,
+   "end": 26.76
+  },
+  {
+   "w": "es",
+   "line": 10,
+   "start": 26.76,
+   "end": 26.82
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 26.82,
+   "end": 26.94
+  },
+  {
+   "w": "clave.",
+   "line": 10,
+   "start": 26.94,
+   "end": 27.18
+  },
+  {
+   "w": "En",
+   "line": 11,
+   "start": 27.42,
+   "end": 27.52
+  },
+  {
+   "w": "vez",
+   "line": 11,
+   "start": 27.52,
+   "end": 27.62
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 27.62,
+   "end": 27.72
+  },
+  {
+   "w": "una",
+   "line": 11,
+   "start": 27.72,
+   "end": 27.82
+  },
+  {
+   "w": "IA",
+   "line": 11,
+   "start": 27.82,
+   "end": 28.02
+  },
+  {
+   "w": "para",
+   "line": 11,
+   "start": 28.02,
+   "end": 28.24
+  },
+  {
+   "w": "cada",
+   "line": 11,
+   "start": 28.24,
+   "end": 28.38
+  },
+  {
+   "w": "escáner",
+   "line": 11,
+   "start": 28.38,
+   "end": 28.84
+  },
+  {
+   "w": "aprende",
+   "line": 11,
+   "start": 28.84,
+   "end": 29.2
+  },
+  {
+   "w": "una",
+   "line": 11,
+   "start": 29.2,
+   "end": 29.36
+  },
+  {
+   "w": "sola",
+   "line": 11,
+   "start": 29.36,
+   "end": 29.52
+  },
+  {
+   "w": "forma",
+   "line": 11,
+   "start": 29.52,
+   "end": 29.76
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 29.76,
+   "end": 29.94
+  },
+  {
+   "w": "entender",
+   "line": 11,
+   "start": 29.94,
+   "end": 30.14
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 30.14,
+   "end": 30.4
+  },
+  {
+   "w": "cerebro.",
+   "line": 11,
+   "start": 30.4,
+   "end": 30.76
+  },
+  {
+   "w": "Venga",
+   "line": 12,
+   "start": 30.94,
+   "end": 31.06
+  },
+  {
+   "w": "del",
+   "line": 12,
+   "start": 31.06,
+   "end": 31.2
+  },
+  {
+   "w": "aparato",
+   "line": 12,
+   "start": 31.2,
+   "end": 31.52
+  },
+  {
+   "w": "que",
+   "line": 12,
+   "start": 31.52,
+   "end": 31.72
+  },
+  {
+   "w": "venga.",
+   "line": 12,
+   "start": 31.72,
+   "end": 31.94
+  },
+  {
+   "w": "Y",
+   "line": 13,
+   "start": 32.14,
+   "end": 32.28
+  },
+  {
+   "w": "así",
+   "line": 13,
+   "start": 32.28,
+   "end": 32.44
+  },
+  {
+   "w": "queda",
+   "line": 13,
+   "start": 32.44,
+   "end": 32.7
+  },
+  {
+   "w": "primera",
+   "line": 13,
+   "start": 32.7,
+   "end": 33.08
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 33.08,
+   "end": 33.24
+  },
+  {
+   "w": "los",
+   "line": 13,
+   "start": 33.24,
+   "end": 33.38
+  },
+  {
+   "w": "cinco",
+   "line": 13,
+   "start": 33.38,
+   "end": 33.58
+  },
+  {
+   "w": "tipos",
+   "line": 13,
+   "start": 33.58,
+   "end": 33.82
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 33.82,
+   "end": 33.98
+  },
+  {
+   "w": "aparatos",
+   "line": 13,
+   "start": 33.98,
+   "end": 34.24
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 34.24,
+   "end": 34.38
+  },
+  {
+   "w": "NeuralBench.",
+   "line": 13,
+   "start": 34.38,
+   "end": 35.02
+  },
+  {
+   "w": "Un",
+   "line": 14,
+   "start": 35.14,
+   "end": 35.28
+  },
+  {
+   "w": "examen",
+   "line": 14,
+   "start": 35.28,
+   "end": 35.66
+  },
+  {
+   "w": "de",
+   "line": 14,
+   "start": 35.66,
+   "end": 35.82
+  },
+  {
+   "w": "74",
+   "line": 14,
+   "start": 35.82,
+   "end": 36.32
+  },
+  {
+   "w": "pruebas.",
+   "line": 14,
+   "start": 36.32,
+   "end": 36.82
+  },
+  {
+   "w": "Y",
+   "line": 15,
+   "start": 36.94,
+   "end": 37.04
+  },
+  {
+   "w": "su",
+   "line": 15,
+   "start": 37.04,
+   "end": 37.16
+  },
+  {
+   "w": "gran",
+   "line": 15,
+   "start": 37.16,
+   "end": 37.32
+  },
+  {
+   "w": "resultado",
+   "line": 15,
+   "start": 37.32,
+   "end": 37.68
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 37.68,
+   "end": 37.84
+  },
+  {
+   "w": "es",
+   "line": 15,
+   "start": 37.84,
+   "end": 37.92
+  },
+  {
+   "w": "la",
+   "line": 15,
+   "start": 37.92,
+   "end": 38.04
+  },
+  {
+   "w": "nota.",
+   "line": 15,
+   "start": 38.04,
+   "end": 38.26
+  },
+  {
+   "w": "Es",
+   "line": 16,
+   "start": 38.5,
+   "end": 38.6
+  },
+  {
+   "w": "que",
+   "line": 16,
+   "start": 38.6,
+   "end": 38.68
+  },
+  {
+   "w": "cuanto",
+   "line": 16,
+   "start": 38.68,
+   "end": 38.88
+  },
+  {
+   "w": "más",
+   "line": 16,
+   "start": 38.88,
+   "end": 39.1
+  },
+  {
+   "w": "grande",
+   "line": 16,
+   "start": 39.1,
+   "end": 39.24
+  },
+  {
+   "w": "lo",
+   "line": 16,
+   "start": 39.24,
+   "end": 39.44
+  },
+  {
+   "w": "haces",
+   "line": 16,
+   "start": 39.44,
+   "end": 39.6
+  },
+  {
+   "w": "y",
+   "line": 16,
+   "start": 39.6,
+   "end": 39.74
+  },
+  {
+   "w": "más",
+   "line": 16,
+   "start": 39.74,
+   "end": 39.94
+  },
+  {
+   "w": "cálculo",
+   "line": 16,
+   "start": 39.94,
+   "end": 40.18
+  },
+  {
+   "w": "le",
+   "line": 16,
+   "start": 40.18,
+   "end": 40.4
+  },
+  {
+   "w": "das,",
+   "line": 16,
+   "start": 40.4,
+   "end": 40.64
+  },
+  {
+   "w": "mejor",
+   "line": 16,
+   "start": 40.82,
+   "end": 40.94
+  },
+  {
+   "w": "funciona.",
+   "line": 16,
+   "start": 40.94,
+   "end": 41.36
+  },
+  {
+   "w": "Lo",
+   "line": 17,
+   "start": 41.56,
+   "end": 41.72
+  },
+  {
+   "w": "mismo",
+   "line": 17,
+   "start": 41.72,
+   "end": 41.9
+  },
+  {
+   "w": "que",
+   "line": 17,
+   "start": 41.9,
+   "end": 42.06
+  },
+  {
+   "w": "hizo",
+   "line": 17,
+   "start": 42.06,
+   "end": 42.16
+  },
+  {
+   "w": "despegar",
+   "line": 17,
+   "start": 42.16,
+   "end": 42.56
+  },
+  {
+   "w": "a",
+   "line": 17,
+   "start": 42.56,
+   "end": 42.7
+  },
+  {
+   "w": "los",
+   "line": 17,
+   "start": 42.7,
+   "end": 42.84
+  },
+  {
+   "w": "modelos",
+   "line": 17,
+   "start": 42.84,
+   "end": 43.04
+  },
+  {
+   "w": "de",
+   "line": 17,
+   "start": 43.04,
+   "end": 43.18
+  },
+  {
+   "w": "lenguaje",
+   "line": 17,
+   "start": 43.18,
+   "end": 43.5
+  },
+  {
+   "w": "como",
+   "line": 17,
+   "start": 43.5,
+   "end": 43.66
+  },
+  {
+   "w": "ChatGPT",
+   "line": 17,
+   "start": 43.66,
+   "end": 44.36
+  },
+  {
+   "w": "ahora",
+   "line": 17,
+   "start": 44.36,
+   "end": 44.62
+  },
+  {
+   "w": "con",
+   "line": 17,
+   "start": 44.62,
+   "end": 44.8
+  },
+  {
+   "w": "el",
+   "line": 17,
+   "start": 44.8,
+   "end": 44.96
+  },
+  {
+   "w": "cerebro",
+   "line": 17,
+   "start": 44.96,
+   "end": 45.22
+  },
+  {
+   "w": "humano.",
+   "line": 17,
+   "start": 45.22,
+   "end": 45.5
+  },
+  {
+   "w": "Eso",
+   "line": 18,
+   "start": 45.7,
+   "end": 45.94
+  },
+  {
+   "w": "sí,",
+   "line": 18,
+   "start": 45.94,
+   "end": 46.24
+  },
+  {
+   "w": "sigue",
+   "line": 18,
+   "start": 46.4,
+   "end": 46.52
+  },
+  {
+   "w": "siendo",
+   "line": 18,
+   "start": 46.52,
+   "end": 46.74
+  },
+  {
+   "w": "una",
+   "line": 18,
+   "start": 46.74,
+   "end": 46.94
+  },
+  {
+   "w": "herramienta",
+   "line": 18,
+   "start": 46.94,
+   "end": 47.24
+  },
+  {
+   "w": "de",
+   "line": 18,
+   "start": 47.24,
+   "end": 47.4
+  },
+  {
+   "w": "investigación.",
+   "line": 18,
+   "start": 47.4,
+   "end": 47.84
+  },
+  {
+   "w": "Lo",
+   "line": 19,
+   "start": 48.06,
+   "end": 48.24
+  },
+  {
+   "w": "publicado",
+   "line": 19,
+   "start": 48.24,
+   "end": 48.64
+  },
+  {
+   "w": "es",
+   "line": 19,
+   "start": 48.64,
+   "end": 48.8
+  },
+  {
+   "w": "una",
+   "line": 19,
+   "start": 48.8,
+   "end": 48.98
+  },
+  {
+   "w": "primera",
+   "line": 19,
+   "start": 48.98,
+   "end": 49.18
+  },
+  {
+   "w": "versión",
+   "line": 19,
+   "start": 49.18,
+   "end": 49.6
+  },
+  {
+   "w": "entrenada",
+   "line": 19,
+   "start": 49.6,
+   "end": 50.28
+  },
+  {
+   "w": "solo",
+   "line": 19,
+   "start": 50.28,
+   "end": 50.5
+  },
+  {
+   "w": "con",
+   "line": 19,
+   "start": 50.5,
+   "end": 50.84
+  },
+  {
+   "w": "parte",
+   "line": 19,
+   "start": 50.84,
+   "end": 50.86
+  },
+  {
+   "w": "de",
+   "line": 19,
+   "start": 50.86,
+   "end": 50.98
+  },
+  {
+   "w": "los",
+   "line": 19,
+   "start": 50.98,
+   "end": 51.1
+  },
+  {
+   "w": "datos",
+   "line": 19,
+   "start": 51.1,
+   "end": 51.36
+  },
+  {
+   "w": "y",
+   "line": 19,
+   "start": 51.36,
+   "end": 51.68
+  },
+  {
+   "w": "solo",
+   "line": 19,
+   "start": 51.68,
+   "end": 51.88
+  },
+  {
+   "w": "para",
+   "line": 19,
+   "start": 51.88,
+   "end": 52.1
+  },
+  {
+   "w": "uso",
+   "line": 19,
+   "start": 52.1,
+   "end": 52.26
+  },
+  {
+   "w": "no",
+   "line": 19,
+   "start": 52.26,
+   "end": 52.42
+  },
+  {
+   "w": "comercial.",
+   "line": 19,
+   "start": 52.42,
+   "end": 52.8
+  },
+  {
+   "w": "Y",
+   "line": 20,
+   "start": 53.02,
+   "end": 53.16
+  },
+  {
+   "w": "no",
+   "line": 20,
+   "start": 53.16,
+   "end": 53.26
+  },
+  {
+   "w": "te",
+   "line": 20,
+   "start": 53.26,
+   "end": 53.36
+  },
+  {
+   "w": "lee",
+   "line": 20,
+   "start": 53.36,
+   "end": 53.46
+  },
+  {
+   "w": "la",
+   "line": 20,
+   "start": 53.46,
+   "end": 53.58
+  },
+  {
+   "w": "mente.",
+   "line": 20,
+   "start": 53.58,
+   "end": 53.82
+  },
+  {
+   "w": "Descifra",
+   "line": 21,
+   "start": 54.1,
+   "end": 54.44
+  },
+  {
+   "w": "patrones",
+   "line": 21,
+   "start": 54.44,
+   "end": 54.88
+  },
+  {
+   "w": "en",
+   "line": 21,
+   "start": 54.88,
+   "end": 55.06
+  },
+  {
+   "w": "experimentos",
+   "line": 21,
+   "start": 55.06,
+   "end": 55.52
+  },
+  {
+   "w": "de",
+   "line": 21,
+   "start": 55.52,
+   "end": 55.64
+  },
+  {
+   "w": "laboratorio.",
+   "line": 21,
+   "start": 55.64,
+   "end": 56.1
+  },
+  {
+   "w": "Pero",
+   "line": 22,
+   "start": 56.32,
+   "end": 56.44
+  },
+  {
+   "w": "apunta",
+   "line": 22,
+   "start": 56.44,
+   "end": 56.74
+  },
+  {
+   "w": "a",
+   "line": 22,
+   "start": 56.74,
+   "end": 56.84
+  },
+  {
+   "w": "un",
+   "line": 22,
+   "start": 56.84,
+   "end": 56.92
+  },
+  {
+   "w": "futuro",
+   "line": 22,
+   "start": 56.92,
+   "end": 57.12
+  },
+  {
+   "w": "sin",
+   "line": 22,
+   "start": 57.12,
+   "end": 57.34
+  },
+  {
+   "w": "una",
+   "line": 22,
+   "start": 57.34,
+   "end": 57.62
+  },
+  {
+   "w": "IA",
+   "line": 22,
+   "start": 57.62,
+   "end": 57.8
+  },
+  {
+   "w": "para",
+   "line": 22,
+   "start": 57.8,
+   "end": 58.06
+  },
+  {
+   "w": "cada",
+   "line": 22,
+   "start": 58.06,
+   "end": 58.18
+  },
+  {
+   "w": "aparato.",
+   "line": 22,
+   "start": 58.18,
+   "end": 58.64
+  },
+  {
+   "w": "Solo",
+   "line": 23,
+   "start": 58.84,
+   "end": 59.02
+  },
+  {
+   "w": "una",
+   "line": 23,
+   "start": 59.02,
+   "end": 59.24
+  },
+  {
+   "w": "que",
+   "line": 23,
+   "start": 59.24,
+   "end": 59.4
+  },
+  {
+   "w": "aprende",
+   "line": 23,
+   "start": 59.4,
+   "end": 59.7
+  },
+  {
+   "w": "a",
+   "line": 23,
+   "start": 59.7,
+   "end": 59.84
+  },
+  {
+   "w": "leer",
+   "line": 23,
+   "start": 59.84,
+   "end": 59.9
+  },
+  {
+   "w": "el",
+   "line": 23,
+   "start": 59.9,
+   "end": 60.12
+  },
+  {
+   "w": "cerebro",
+   "line": 23,
+   "start": 60.12,
+   "end": 60.38
+  },
+  {
+   "w": "a",
+   "line": 23,
+   "start": 60.38,
+   "end": 60.52
+  },
+  {
+   "w": "través",
+   "line": 23,
+   "start": 60.52,
+   "end": 60.68
+  },
+  {
+   "w": "de",
+   "line": 23,
+   "start": 60.68,
+   "end": 60.86
+  },
+  {
+   "w": "muchas",
+   "line": 23,
+   "start": 60.86,
+   "end": 61.02
+  },
+  {
+   "w": "lentes.",
+   "line": 23,
+   "start": 61.02,
+   "end": 61.4
+  },
+  {
+   "w": "¿Avance",
+   "line": 24,
+   "start": 61.58,
+   "end": 61.86
+  },
+  {
+   "w": "enorme",
+   "line": 24,
+   "start": 61.86,
+   "end": 62.14
+  },
+  {
+   "w": "o",
+   "line": 24,
+   "start": 62.14,
+   "end": 62.3
+  },
+  {
+   "w": "todavía",
+   "line": 24,
+   "start": 62.3,
+   "end": 62.7
+  },
+  {
+   "w": "es",
+   "line": 24,
+   "start": 62.7,
+   "end": 62.94
+  },
+  {
+   "w": "mucho",
+   "line": 24,
+   "start": 62.94,
+   "end": 63.14
+  },
+  {
+   "w": "humo?",
+   "line": 24,
+   "start": 63.14,
+   "end": 63.42
+  },
+  {
+   "w": "Te",
+   "line": 25,
+   "start": 63.6,
+   "end": 63.68
+  },
+  {
+   "w": "leo",
+   "line": 25,
+   "start": 63.68,
+   "end": 63.8
+  },
+  {
+   "w": "en",
+   "line": 25,
+   "start": 63.8,
+   "end": 63.96
+  },
+  {
+   "w": "comentarios.",
+   "line": 25,
+   "start": 63.96,
+   "end": 64.36
+  },
+  {
+   "w": "Sígueme",
+   "line": 26,
+   "start": 64.62,
+   "end": 64.88
+  },
+  {
+   "w": "en",
+   "line": 26,
+   "start": 64.88,
+   "end": 64.96
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 26,
+   "start": 64.96,
+   "end": 65.76
+  }
+ ]
+}

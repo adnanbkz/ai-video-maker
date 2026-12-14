@@ -58,6 +58,18 @@ v = voice - np.convolve(voice, np.ones(200) / 200, mode="same")
 v = v / np.max(np.abs(v)) * 0.7
 mixbuf[: len(v)] += v
 
+# música de fondo BAJITA en todos los vídeos (regla 2026-12-09): canción de public/music/, unos 20 dB por debajo de la voz
+MUSICA = os.path.join(ROOT, "public/music/i-can-do-anything-finale.wav")
+if os.path.exists(MUSICA):
+    m = read_wav(MUSICA)
+    m = np.tile(m, int(np.ceil(len(mixbuf) / len(m))))[: len(mixbuf)]
+    vr = np.sqrt(np.mean(v[np.abs(v) > 0.02] ** 2))
+    m = m / max(np.sqrt(np.mean(m ** 2)), 1e-9) * vr * 0.05
+    fi, fo = int(0.3 * SR), int(2.0 * SR)
+    m[:fi] *= np.linspace(0, 1, fi)
+    m[-fo:] *= np.linspace(1, 0, fo)
+    mixbuf += m
+
 def cue(t, name, gain):
     x = banco.get(name) * gain  # cada llamada = otra variante
     i = int(max(0, t) * SR)
