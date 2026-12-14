@@ -1,9 +1,7 @@
 # Para Claude
 
-Este repositorio (adnanbkz/ai-video-maker) es el manual de criterio de noticiasde.ia. Antes de hacer cualquier vídeo, lee `README.md` (las reglas)
-y el archivo del paso que vayas a hacer. El manual técnico de comandos está en
-`/mnt/project-files/noticiasde-ia/CLAUDE.md` (copia en `proyecto/MANUAL-TECNICO.md`). El código para renderizar está
-en `proyecto/` (ver `proyecto/README.md`). Si trabajas desde otro Claude u otra cuenta, empieza por
-`16-usar-desde-otro-claude.md`.
+Manual de los reels de noticiasde.ia. Antes de cualquier vídeo, lee `README.md` entero; después, `guion.md` (se lo
+pasas al subagente Opus 5.5 que escribe el guion), `sello-visual.md` al montar y `proyecto/README.md` para los comandos.
 
-Cuando Adnan dé una regla nueva o cambie una, escríbela aquí en el momento, con fecha. Nunca guardes tokens ni claves.
+Cuando Adnan dé una regla nueva o cambie una, escríbela en el momento en el archivo que toque, con fecha, y quita la
+regla vieja que sustituye (que no queden dos versiones). Breve. Nunca guardes tokens ni claves.

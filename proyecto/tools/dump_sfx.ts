@@ -1,4 +1,4 @@
-// Vuelca la lista SFX exportada por un reel a JSON (para tools/mix_<tema>.py). Uso: npx tsx tools/dump_sfx.ts src/flipper2/ZeroReel.tsx out.json
+// Vuelca la lista SFX exportada por un reel a JSON (para tools/mix_<tema>.py). Uso: npx tsx tools/dump_sfx.ts src/<tema>/<Reel>.tsx out.json
 import { writeFileSync } from "fs";
 import { resolve } from "path";
 const [, , mod, out] = process.argv;

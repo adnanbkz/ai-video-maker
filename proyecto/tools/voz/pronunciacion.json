@@ -54,7 +54,12 @@
   "ChatGPT": "chat yipití",
   "GPT-5": "yipití cinco",
   "GPT-6": "yipití seis",
-  "noticiasde.ia": "noticias de punto i a"
+  "noticiasde.ia": "noticias de punto i a",
+  "MIT": "emaití",
+  "PATH": "path",
+  "DO": "du",
+  "NOT": "not",
+  "TRACK": "track"
  },
  "palabras": {
   "GitHub": "GitHub",
@@ -209,7 +214,15 @@
   "debugging": "debugging",
   "Grace Hopper": "Grace Hopper",
   "wargame": "wargame",
-  "Smithsonian": "Smithsonian"
+  "Smithsonian": "Smithsonian",
+  "Theo": "Theo",
+  "Homebrew": "Homebrew",
+  "auth": "auth",
+  "path": "path",
+  "worktree": "worktree",
+  "worktrees": "worktrees",
+  "Worktrees": "Worktrees",
+  "Threads": "Threads"
  },
  "ok": [
   "IA",
@@ -258,7 +271,8 @@
   "Grok",
   "Arduino",
   "Mac",
-  "Instagram"
+  "Instagram",
+  "proveedor"
  ],
  "verificado": {
   "_nota": "Términos escuchados y confirmados (fecha, modelo). Verificados con Marcos hasta el 2026-11-24; desde entonces la voz es Emilio (ZCh4e9eZSUf41K4cmCEL): escuchar con atención las primeras tomas por si pronuncia distinto. Lo que no está aquí es una respelling sin probar: escuchar la toma con atención.",
