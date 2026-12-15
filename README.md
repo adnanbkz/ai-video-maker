@@ -7,7 +7,7 @@ Reels verticales en español (España) sobre IA, software y ciberseguridad, para
 |---|---|
 | Este README | Siempre, entero |
 | [guion.md](guion.md) | Al escribir el guion (se lo pasas al subagente Opus 5.5) |
-| [estilo.md](estilo.md) | Al montar el vídeo (estilo speedy) |
+| [estilos.md](estilos.md) | Antes de montar: enséñale la lista y pregúntale el estilo. Luego lee solo la guía del elegido |
 | [proyecto/README.md](proyecto/README.md) | Comandos: voz, transcripción, mezcla, 3D, render, portada, subir a Drive |
 
 Si dos reglas chocan, manda la más reciente. Regla nueva de Adnan → se escribe en el momento en el archivo que toque,
@@ -22,26 +22,25 @@ con fecha, quitando la vieja. Nunca guardes tokens ni claves en el repo. Desde o
 3. **Prohibido:** "y es gratis", "aquí viene lo bestia", "lo más curioso". Si pasa un reel de otro, es solo la fuente
    de la noticia: guion 100 % propio.
 4. **Datos comprobados** en fuentes recientes. Lo no confirmado se dice como rumor.
-5. **Estilo speedy** (2026-12-13, confirmado el 2026-12-14 frente al sello visual): un objeto grande por escena (3D,
-   2D o imagen IA) con cámara que no para, subtítulos arriba con caja de selección y mascota abajo en el centro.
-   Ciberseguridad = mundo Gotham. → [estilo.md](estilo.md)
-6. **Ritmo de speedy:** algo cambia cada 1–2,5 s dentro de la misma escena, idea nueva cada ~3–4 s, y todo se puede leer.
-7. **Material real o generado con IA** (2026-12-13): lo que quede más visual. Las capturas reales que prueban un dato
+5. **El estilo se pregunta siempre** (2026-12-15): antes de leer ninguna guía de estilo, enséñale a Adnan la lista de
+   [estilos.md](estilos.md) y que elija; después se lee solo la guía de ese. Ciberseguridad = mundo Gotham dentro del
+   estilo elegido.
+6. **Material real o generado con IA** (2026-12-13): lo que quede más visual. Las capturas reales que prueban un dato
    van enteras y legibles, con códigos, tokens y correos pixelados. Nada generado que finja ser una captura o foto real.
    Generar vídeo gasta créditos: decir el precio antes.
-8. **Que no se note hecho con IA** (lista en [estilo.md](estilo.md)).
-9. **El fotograma 0 es el gancho**; la mascota entra a ~0,9 s.
-10. **Sonido:** solo la música que Adnan da o aprueba (ahora su canción "I Can Do Anything", bajita en todos los
+7. **Que no se note hecho con IA** (la lista está en la guía de cada estilo).
+8. **El fotograma 0 es el gancho**; la mascota entra a ~0,9 s.
+9. **Sonido:** solo la música que Adnan da o aprueba (ahora su canción "I Can Do Anything", bajita en todos los
     vídeos, 2026-12-09) + SFX del banco en cada movimiento. Nunca música elegida por nosotros.
-11. **Audio aprobado antes de renderizar** (salvo "hazlo de una" / "no me pidas okey").
-12. **Escenas y subtítulos anclados a la transcripción real**, nunca a los tiempos del guion.
-13. **Final:** el reel acaba ~1 s después de su última palabra, con un fundido corto. Sin perfil ni móvil de "Sígueme"
+10. **Audio aprobado antes de renderizar** (salvo "hazlo de una" / "no me pidas okey").
+11. **Escenas y subtítulos anclados a la transcripción real**, nunca a los tiempos del guion.
+12. **Final:** el reel acaba ~1 s después de su última palabra, con un fundido corto. Sin perfil ni móvil de "Sígueme"
     (2026-12-12). La frase de CTA hablada sí puede ir.
-14. **3D bonito, nunca cajas:** modelos de Sketchfab y HDRI de Poly Haven (Blender), piezas a medida con Sculta, o
+13. **3D bonito, nunca cajas:** modelos de Sketchfab y HDRI de Poly Haven (Blender), piezas a medida con Sculta, o
     imagen → 3D. Fotogramas de prueba antes del render largo. Créditos CC-BY al final de la descripción.
-15. **Revisar fotograma a fotograma** antes de entregar.
-16. **Entrega solo en Google Drive**, solo a máxima calidad. Nunca en el Mac. Descripción y tags pegados en el chat.
-17. **Nunca publicar sin confirmar** qué y cómo. Un "ok" suelto no responde una pregunta abierta.
+14. **Revisar fotograma a fotograma** antes de entregar.
+15. **Entrega solo en Google Drive**, solo a máxima calidad. Nunca en el Mac. Descripción y tags pegados en el chat.
+16. **Nunca publicar sin confirmar** qué y cómo. Un "ok" suelto no responde una pregunta abierta.
 
 **Pedir permiso para:** aprobar el audio, publicar, borrar cosas, gastar créditos o mucho uso (clips IA, Roblox
 Studio, renders enormes) y tocar configuraciones. "Déjalo para la noche" = no gastar su uso de día.
@@ -56,7 +55,7 @@ Studio, renders enormes) y tocar configuraciones. "Déjalo para la noche" = no g
 5. **Limpiar la voz** y mandarle `…_audio-para-aprobar-tu-voz.m4a`. Esperar su OK.
 6. **Transcribir** palabra a palabra.
 7. **Material:** 3D, imágenes o clips generados, fotos y capturas reales, logos en PNG transparente.
-8. **Montar** en Remotion con el estilo speedy → mezcla de voz, SFX y música.
+8. **Montar** en Remotion con el estilo que haya elegido → mezcla de voz, SFX y música.
 9. **Render de revisión** → mosaicos de fotogramas → corregir → **render final**.
 10. **Portada** y **descripción**.
 11. **Subir a Drive** y pegar descripción y tags en el chat.

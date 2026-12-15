@@ -17,7 +17,7 @@ npx remotion render src/index.ts RamBaja out/prueba.mp4 --frames=0-89 --gl=angle
 
 | Carpeta | Qué es |
 |---|---|
-| `src/speedy/SpeedyTest.tsx` | **Base del estilo speedy**: `World` (variante C = estilo por defecto), `Captions` (caja de selección), `Presenter` (mascota abajo), etiquetas 3D, cámara |
+| `src/speedy/SpeedyTest.tsx` | **Base del estilo speedy**: `World` (variante C = la base de speedy), `Captions` (caja de selección), `Presenter` (mascota abajo), etiquetas 3D, cámara |
 | `src/ag2/AG2Reel.tsx` | Reel completo en estilo speedy con voz, tiempos y mascota |
 | `src/fijo/glb.tsx` | `useGLB` para cargar modelos `.glb` en Remotion |
 | `src/kit/` | Mascota 2D (`mascota.ts`) y 3D, `motion.tsx`, personajes |
@@ -33,8 +33,8 @@ npx remotion render src/index.ts RamBaja out/prueba.mp4 --frames=0-89 --gl=angle
 
 ## Reel nuevo
 
-Crear `src/<tema>/`, `src/Root<Tema>.tsx` y `src/index_<tema>.ts` partiendo de `src/ag2/` (reel con voz) y de las
-piezas de `src/speedy/SpeedyTest.tsx`; añadirlo a `src/Root.tsx`. Las escenas se anclan a las palabras de la
+Crear `src/<tema>/`, `src/Root<Tema>.tsx` y `src/index_<tema>.ts` partiendo del código del estilo que haya elegido
+Adnan (ver `../estilos.md`; en speedy, `src/ag2/` y las piezas de `src/speedy/SpeedyTest.tsx`); añadirlo a `src/Root.tsx`. Las escenas se anclan a las palabras de la
 transcripción (`timing.words`), nunca a segundos a mano. Para montar antes de tener la voz: `tools/placeholder_timing.py`.
 
 ## Voz
