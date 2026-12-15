@@ -59,3 +59,18 @@ leer, cortes a media palabra ni sonidos genéricos.
 Mosaicos del render (`ffmpeg -i v1.mp4 -vf "fps=6,scale=180:320,tile=10x4" mosaico_%02d.png`) y stills de cada
 escena. Buscar: datos o fechas incoherentes, solapes, fantasmas en transiciones, etiquetas sobre la pieza equivocada,
 desfase con la voz, zonas de la interfaz de IG tapadas (arriba ~250 px) y cualquier texto que no se pueda leer.
+
+## Formato "Explicación 2D" (2026-12-15)
+
+Nombre que le dio Adnan al estilo copiado del reel de Instagram Dg8BcyCuJ5u. Pendiente de que diga si sustituye al
+speedy o queda como formato alternativo; hasta entonces el de por defecto sigue siendo el speedy.
+
+- Fondo de papel claro (#EEECE8) con grano y viñeta; marcas de esquina finas.
+- Cada escena: etiqueta roja pequeña en mono ("■ LA SOLUCIÓN") y título Barlow Condensed ExtraBold en mayúsculas,
+  dos líneas (la primera negra, la segunda roja #D42A2F).
+- Debajo se apilan tarjetas que entran una a una: filas con borde, paneles negros de código o barras, imágenes
+  (3D, IA o capturas enteras) con etiquetas "X = Y", pasos numerados con el último en rojo y cifras enormes en rojo.
+- Gancho: imagen partida en diagonal con línea blanca + bloque negro con una palabra tachada y una frase enorme en rojo.
+- Final: fondo negro con "COMENTA" + palabra en caja roja (solo si hay CTA hablado).
+- Sin subtítulos palabra a palabra: el título de cada escena es el texto. Mascota abajo en el centro, como en speedy.
+- Fuentes: Barlow Condensed + IBM Plex Mono.
