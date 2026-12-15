@@ -1,0 +1,953 @@
+{
+ "duration": 42.980363,
+ "words": [
+  {
+   "w": "Un",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "estudiante",
+   "line": 0,
+   "start": 0.12,
+   "end": 0.5
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 0.5,
+   "end": 0.68
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.84
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 0.84,
+   "end": 0.9
+  },
+  {
+   "w": "resuelto",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.28
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "w": "podría",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.64
+  },
+  {
+   "w": "jubilar",
+   "line": 0,
+   "start": 1.64,
+   "end": 1.94
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 1.94,
+   "end": 2.12
+  },
+  {
+   "w": "ChatGPT.",
+   "line": 0,
+   "start": 2.12,
+   "end": 2.62
+  },
+  {
+   "w": "Junhan",
+   "line": 1,
+   "start": 2.84,
+   "end": 3.2
+  },
+  {
+   "w": "Sun,",
+   "line": 1,
+   "start": 3.2,
+   "end": 3.46
+  },
+  {
+   "w": "primer",
+   "line": 1,
+   "start": 3.68,
+   "end": 3.84
+  },
+  {
+   "w": "año",
+   "line": 1,
+   "start": 3.84,
+   "end": 4.04
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.04,
+   "end": 4.16
+  },
+  {
+   "w": "doctorado",
+   "line": 1,
+   "start": 4.16,
+   "end": 4.56
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 4.56,
+   "end": 4.66
+  },
+  {
+   "w": "China.",
+   "line": 1,
+   "start": 4.66,
+   "end": 4.88
+  },
+  {
+   "w": "En",
+   "line": 2,
+   "start": 5.14,
+   "end": 5.24
+  },
+  {
+   "w": "X,",
+   "line": 2,
+   "start": 5.24,
+   "end": 5.4
+  },
+  {
+   "w": "tres",
+   "line": 2,
+   "start": 5.64,
+   "end": 5.78
+  },
+  {
+   "w": "millones",
+   "line": 2,
+   "start": 5.78,
+   "end": 6.0
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 6.0,
+   "end": 6.18
+  },
+  {
+   "w": "visitas",
+   "line": 2,
+   "start": 6.18,
+   "end": 6.5
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 6.5,
+   "end": 6.64
+  },
+  {
+   "w": "24",
+   "line": 2,
+   "start": 6.64,
+   "end": 7.02
+  },
+  {
+   "w": "horas.",
+   "line": 2,
+   "start": 7.02,
+   "end": 7.38
+  },
+  {
+   "w": "Yann",
+   "line": 3,
+   "start": 7.62,
+   "end": 7.86
+  },
+  {
+   "w": "LeCun,",
+   "line": 3,
+   "start": 7.86,
+   "end": 8.24
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 8.58,
+   "end": 8.68
+  },
+  {
+   "w": "creador",
+   "line": 3,
+   "start": 8.68,
+   "end": 9.0
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 9.0,
+   "end": 9.12
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 9.12,
+   "end": 9.2
+  },
+  {
+   "w": "idea,",
+   "line": 3,
+   "start": 9.2,
+   "end": 9.4
+  },
+  {
+   "w": "contestó",
+   "line": 3,
+   "start": 9.66,
+   "end": 10.0
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 10.0,
+   "end": 10.08
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 10.08,
+   "end": 10.18
+  },
+  {
+   "w": "emoji",
+   "line": 3,
+   "start": 10.18,
+   "end": 10.38
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.38,
+   "end": 10.54
+  },
+  {
+   "w": "ojos.",
+   "line": 3,
+   "start": 10.54,
+   "end": 10.72
+  },
+  {
+   "w": "Vale,",
+   "line": 4,
+   "start": 11.04,
+   "end": 11.18
+  },
+  {
+   "w": "pero",
+   "line": 4,
+   "start": 11.3,
+   "end": 11.4
+  },
+  {
+   "w": "¿qué",
+   "line": 4,
+   "start": 11.4,
+   "end": 11.68
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 11.68,
+   "end": 11.86
+  },
+  {
+   "w": "JEPA?",
+   "line": 4,
+   "start": 11.86,
+   "end": 12.12
+  },
+  {
+   "w": "ChatGPT",
+   "line": 5,
+   "start": 12.44,
+   "end": 12.8
+  },
+  {
+   "w": "adivina",
+   "line": 5,
+   "start": 12.8,
+   "end": 13.16
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 13.16,
+   "end": 13.26
+  },
+  {
+   "w": "siguiente",
+   "line": 5,
+   "start": 13.26,
+   "end": 13.44
+  },
+  {
+   "w": "palabra.",
+   "line": 5,
+   "start": 13.44,
+   "end": 13.74
+  },
+  {
+   "w": "JEPA",
+   "line": 6,
+   "start": 14.08,
+   "end": 14.42
+  },
+  {
+   "w": "predice",
+   "line": 6,
+   "start": 14.42,
+   "end": 14.8
+  },
+  {
+   "w": "qué",
+   "line": 6,
+   "start": 14.8,
+   "end": 15.1
+  },
+  {
+   "w": "va",
+   "line": 6,
+   "start": 15.1,
+   "end": 15.28
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 15.28,
+   "end": 15.38
+  },
+  {
+   "w": "pasar.",
+   "line": 6,
+   "start": 15.38,
+   "end": 15.64
+  },
+  {
+   "w": "Por",
+   "line": 7,
+   "start": 15.92,
+   "end": 16.0
+  },
+  {
+   "w": "ejemplo,",
+   "line": 7,
+   "start": 16.0,
+   "end": 16.2
+  },
+  {
+   "w": "si",
+   "line": 7,
+   "start": 16.36,
+   "end": 16.42
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 16.42,
+   "end": 16.52
+  },
+  {
+   "w": "cae",
+   "line": 7,
+   "start": 16.52,
+   "end": 16.66
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 16.66,
+   "end": 16.78
+  },
+  {
+   "w": "vaso,",
+   "line": 7,
+   "start": 16.78,
+   "end": 17.02
+  },
+  {
+   "w": "sabes",
+   "line": 7,
+   "start": 17.1,
+   "end": 17.24
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 17.24,
+   "end": 17.38
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 17.38,
+   "end": 17.5
+  },
+  {
+   "w": "rompe",
+   "line": 7,
+   "start": 17.5,
+   "end": 17.84
+  },
+  {
+   "w": "sin",
+   "line": 7,
+   "start": 17.84,
+   "end": 18.0
+  },
+  {
+   "w": "imaginarte",
+   "line": 7,
+   "start": 18.0,
+   "end": 18.48
+  },
+  {
+   "w": "cada",
+   "line": 7,
+   "start": 18.48,
+   "end": 18.66
+  },
+  {
+   "w": "trozo.",
+   "line": 7,
+   "start": 18.66,
+   "end": 19.02
+  },
+  {
+   "w": "Así",
+   "line": 8,
+   "start": 19.22,
+   "end": 19.42
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 19.42,
+   "end": 19.56
+  },
+  {
+   "w": "IA",
+   "line": 8,
+   "start": 19.56,
+   "end": 19.72
+  },
+  {
+   "w": "aprende",
+   "line": 8,
+   "start": 19.72,
+   "end": 20.04
+  },
+  {
+   "w": "cómo",
+   "line": 8,
+   "start": 20.04,
+   "end": 20.2
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 20.2,
+   "end": 20.3
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 20.3,
+   "end": 20.38
+  },
+  {
+   "w": "mundo.",
+   "line": 8,
+   "start": 20.38,
+   "end": 20.56
+  },
+  {
+   "w": "El",
+   "line": 9,
+   "start": 20.82,
+   "end": 20.94
+  },
+  {
+   "w": "problema",
+   "line": 9,
+   "start": 20.94,
+   "end": 21.22
+  },
+  {
+   "w": "es",
+   "line": 9,
+   "start": 21.22,
+   "end": 21.66
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 21.66,
+   "end": 21.74
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 21.74,
+   "end": 21.82
+  },
+  {
+   "w": "modelo",
+   "line": 9,
+   "start": 21.82,
+   "end": 21.98
+  },
+  {
+   "w": "hace",
+   "line": 9,
+   "start": 21.98,
+   "end": 22.18
+  },
+  {
+   "w": "trampa,",
+   "line": 9,
+   "start": 22.18,
+   "end": 22.46
+  },
+  {
+   "w": "responde",
+   "line": 9,
+   "start": 22.7,
+   "end": 23.04
+  },
+  {
+   "w": "casi",
+   "line": 9,
+   "start": 23.04,
+   "end": 23.18
+  },
+  {
+   "w": "igual",
+   "line": 9,
+   "start": 23.18,
+   "end": 23.46
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 23.46,
+   "end": 23.6
+  },
+  {
+   "w": "todo",
+   "line": 9,
+   "start": 23.6,
+   "end": 23.8
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 23.8,
+   "end": 24.04
+  },
+  {
+   "w": "aprueba",
+   "line": 9,
+   "start": 24.04,
+   "end": 24.32
+  },
+  {
+   "w": "sin",
+   "line": 9,
+   "start": 24.32,
+   "end": 24.48
+  },
+  {
+   "w": "aprender.",
+   "line": 9,
+   "start": 24.48,
+   "end": 24.82
+  },
+  {
+   "w": "Mmm,",
+   "line": 10,
+   "start": 25.18,
+   "end": 25.38
+  },
+  {
+   "w": "¿esto",
+   "line": 10,
+   "start": 25.56,
+   "end": 25.72
+  },
+  {
+   "w": "quiere",
+   "line": 10,
+   "start": 25.72,
+   "end": 25.84
+  },
+  {
+   "w": "decir",
+   "line": 10,
+   "start": 25.84,
+   "end": 26.02
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 26.02,
+   "end": 26.2
+  },
+  {
+   "w": "lo",
+   "line": 10,
+   "start": 26.2,
+   "end": 26.36
+  },
+  {
+   "w": "ha",
+   "line": 10,
+   "start": 26.36,
+   "end": 26.44
+  },
+  {
+   "w": "arreglado?",
+   "line": 10,
+   "start": 26.44,
+   "end": 26.76
+  },
+  {
+   "w": "Pues",
+   "line": 11,
+   "start": 26.98,
+   "end": 27.12
+  },
+  {
+   "w": "aún",
+   "line": 11,
+   "start": 27.12,
+   "end": 27.32
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 27.32,
+   "end": 27.44
+  },
+  {
+   "w": "hay",
+   "line": 11,
+   "start": 27.44,
+   "end": 27.54
+  },
+  {
+   "w": "paper",
+   "line": 11,
+   "start": 27.54,
+   "end": 27.82
+  },
+  {
+   "w": "ni",
+   "line": 11,
+   "start": 27.82,
+   "end": 27.94
+  },
+  {
+   "w": "código,",
+   "line": 11,
+   "start": 27.94,
+   "end": 28.26
+  },
+  {
+   "w": "ni",
+   "line": 11,
+   "start": 28.48,
+   "end": 28.64
+  },
+  {
+   "w": "dice",
+   "line": 11,
+   "start": 28.64,
+   "end": 28.86
+  },
+  {
+   "w": "qué",
+   "line": 11,
+   "start": 28.86,
+   "end": 29.04
+  },
+  {
+   "w": "ha",
+   "line": 11,
+   "start": 29.04,
+   "end": 29.12
+  },
+  {
+   "w": "resuelto",
+   "line": 11,
+   "start": 29.12,
+   "end": 29.52
+  },
+  {
+   "w": "exactamente.",
+   "line": 11,
+   "start": 29.52,
+   "end": 29.74
+  },
+  {
+   "w": "Eso",
+   "line": 12,
+   "start": 30.3,
+   "end": 30.46
+  },
+  {
+   "w": "sí,",
+   "line": 12,
+   "start": 30.46,
+   "end": 30.64
+  },
+  {
+   "w": "el",
+   "line": 12,
+   "start": 30.86,
+   "end": 30.94
+  },
+  {
+   "w": "año",
+   "line": 12,
+   "start": 30.94,
+   "end": 31.06
+  },
+  {
+   "w": "pasado",
+   "line": 12,
+   "start": 31.06,
+   "end": 31.3
+  },
+  {
+   "w": "frenó",
+   "line": 12,
+   "start": 31.3,
+   "end": 31.9
+  },
+  {
+   "w": "esa",
+   "line": 12,
+   "start": 31.9,
+   "end": 32.02
+  },
+  {
+   "w": "trampa.",
+   "line": 12,
+   "start": 32.02,
+   "end": 32.36
+  },
+  {
+   "w": "En",
+   "line": 13,
+   "start": 32.56,
+   "end": 32.66
+  },
+  {
+   "w": "una",
+   "line": 13,
+   "start": 32.66,
+   "end": 32.84
+  },
+  {
+   "w": "prueba,",
+   "line": 13,
+   "start": 32.84,
+   "end": 33.1
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 33.44,
+   "end": 33.56
+  },
+  {
+   "w": "5",
+   "line": 13,
+   "start": 33.56,
+   "end": 33.86
+  },
+  {
+   "w": "fallos",
+   "line": 13,
+   "start": 33.86,
+   "end": 34.28
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 34.28,
+   "end": 34.34
+  },
+  {
+   "w": "cada",
+   "line": 13,
+   "start": 34.34,
+   "end": 34.5
+  },
+  {
+   "w": "10,",
+   "line": 13,
+   "start": 34.5,
+   "end": 34.8
+  },
+  {
+   "w": "pasaron",
+   "line": 13,
+   "start": 34.96,
+   "end": 35.26
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 35.26,
+   "end": 35.42
+  },
+  {
+   "w": "cero.",
+   "line": 13,
+   "start": 35.42,
+   "end": 35.62
+  },
+  {
+   "w": "Si",
+   "line": 14,
+   "start": 35.86,
+   "end": 35.9
+  },
+  {
+   "w": "funciona,",
+   "line": 14,
+   "start": 35.9,
+   "end": 36.32
+  },
+  {
+   "w": "llegan",
+   "line": 14,
+   "start": 36.64,
+   "end": 36.88
+  },
+  {
+   "w": "robots",
+   "line": 14,
+   "start": 36.88,
+   "end": 37.08
+  },
+  {
+   "w": "que",
+   "line": 14,
+   "start": 37.08,
+   "end": 37.26
+  },
+  {
+   "w": "entienden",
+   "line": 14,
+   "start": 37.26,
+   "end": 37.54
+  },
+  {
+   "w": "el",
+   "line": 14,
+   "start": 37.54,
+   "end": 37.66
+  },
+  {
+   "w": "mundo.",
+   "line": 14,
+   "start": 37.66,
+   "end": 37.88
+  },
+  {
+   "w": "ChatGPT",
+   "line": 15,
+   "start": 38.12,
+   "end": 38.56
+  },
+  {
+   "w": "podría",
+   "line": 15,
+   "start": 38.56,
+   "end": 38.82
+  },
+  {
+   "w": "quedarse",
+   "line": 15,
+   "start": 38.82,
+   "end": 39.16
+  },
+  {
+   "w": "viejo",
+   "line": 15,
+   "start": 39.16,
+   "end": 39.44
+  },
+  {
+   "w": "totalmente.",
+   "line": 15,
+   "start": 39.44,
+   "end": 39.78
+  },
+  {
+   "w": "¿Genio",
+   "line": 16,
+   "start": 40.22,
+   "end": 40.66
+  },
+  {
+   "w": "o",
+   "line": 16,
+   "start": 40.66,
+   "end": 40.88
+  },
+  {
+   "w": "es",
+   "line": 16,
+   "start": 40.88,
+   "end": 41.02
+  },
+  {
+   "w": "humo?",
+   "line": 16,
+   "start": 41.02,
+   "end": 41.4
+  },
+  {
+   "w": "Sígueme,",
+   "line": 17,
+   "start": 41.56,
+   "end": 41.86
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 17,
+   "start": 41.86,
+   "end": 42.66
+  }
+ ]
+}
