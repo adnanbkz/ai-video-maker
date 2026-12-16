@@ -1,5 +1,5 @@
 {
- "duration": 42.980363,
+ "duration": 42.32,
  "words": [
   {
    "w": "Un",
@@ -728,226 +728,208 @@
    "end": 30.64
   },
   {
-   "w": "el",
-   "line": 12,
-   "start": 30.86,
-   "end": 30.94
-  },
-  {
-   "w": "año",
-   "line": 12,
-   "start": 30.94,
-   "end": 31.06
-  },
-  {
-   "w": "pasado",
-   "line": 12,
-   "start": 31.06,
-   "end": 31.3
-  },
-  {
    "w": "frenó",
    "line": 12,
-   "start": 31.3,
-   "end": 31.9
+   "start": 30.76,
+   "end": 31.24
   },
   {
    "w": "esa",
    "line": 12,
-   "start": 31.9,
-   "end": 32.02
+   "start": 31.24,
+   "end": 31.36
   },
   {
    "w": "trampa.",
    "line": 12,
-   "start": 32.02,
-   "end": 32.36
+   "start": 31.36,
+   "end": 31.7
   },
   {
    "w": "En",
    "line": 13,
-   "start": 32.56,
-   "end": 32.66
+   "start": 31.9,
+   "end": 32.0
   },
   {
    "w": "una",
    "line": 13,
-   "start": 32.66,
-   "end": 32.84
+   "start": 32.0,
+   "end": 32.18
   },
   {
    "w": "prueba,",
    "line": 13,
-   "start": 32.84,
-   "end": 33.1
+   "start": 32.18,
+   "end": 32.44
   },
   {
    "w": "de",
    "line": 13,
-   "start": 33.44,
-   "end": 33.56
+   "start": 32.78,
+   "end": 32.9
   },
   {
    "w": "5",
    "line": 13,
-   "start": 33.56,
-   "end": 33.86
+   "start": 32.9,
+   "end": 33.2
   },
   {
    "w": "fallos",
    "line": 13,
-   "start": 33.86,
-   "end": 34.28
+   "start": 33.2,
+   "end": 33.62
   },
   {
    "w": "de",
    "line": 13,
-   "start": 34.28,
-   "end": 34.34
+   "start": 33.62,
+   "end": 33.68
   },
   {
    "w": "cada",
    "line": 13,
-   "start": 34.34,
-   "end": 34.5
+   "start": 33.68,
+   "end": 33.84
   },
   {
    "w": "10,",
    "line": 13,
-   "start": 34.5,
-   "end": 34.8
+   "start": 33.84,
+   "end": 34.14
   },
   {
    "w": "pasaron",
    "line": 13,
-   "start": 34.96,
-   "end": 35.26
+   "start": 34.3,
+   "end": 34.6
   },
   {
    "w": "a",
    "line": 13,
-   "start": 35.26,
-   "end": 35.42
+   "start": 34.6,
+   "end": 34.76
   },
   {
    "w": "cero.",
    "line": 13,
-   "start": 35.42,
-   "end": 35.62
+   "start": 34.76,
+   "end": 34.96
   },
   {
    "w": "Si",
    "line": 14,
-   "start": 35.86,
-   "end": 35.9
+   "start": 35.2,
+   "end": 35.24
   },
   {
    "w": "funciona,",
    "line": 14,
-   "start": 35.9,
-   "end": 36.32
+   "start": 35.24,
+   "end": 35.66
   },
   {
    "w": "llegan",
    "line": 14,
-   "start": 36.64,
-   "end": 36.88
+   "start": 35.98,
+   "end": 36.22
   },
   {
    "w": "robots",
    "line": 14,
-   "start": 36.88,
-   "end": 37.08
+   "start": 36.22,
+   "end": 36.42
   },
   {
    "w": "que",
    "line": 14,
-   "start": 37.08,
-   "end": 37.26
+   "start": 36.42,
+   "end": 36.6
   },
   {
    "w": "entienden",
    "line": 14,
-   "start": 37.26,
-   "end": 37.54
+   "start": 36.6,
+   "end": 36.88
   },
   {
    "w": "el",
    "line": 14,
-   "start": 37.54,
-   "end": 37.66
+   "start": 36.88,
+   "end": 37.0
   },
   {
    "w": "mundo.",
    "line": 14,
-   "start": 37.66,
-   "end": 37.88
+   "start": 37.0,
+   "end": 37.22
   },
   {
    "w": "ChatGPT",
    "line": 15,
-   "start": 38.12,
-   "end": 38.56
+   "start": 37.46,
+   "end": 37.9
   },
   {
    "w": "podría",
    "line": 15,
-   "start": 38.56,
-   "end": 38.82
+   "start": 37.9,
+   "end": 38.16
   },
   {
    "w": "quedarse",
    "line": 15,
-   "start": 38.82,
-   "end": 39.16
+   "start": 38.16,
+   "end": 38.5
   },
   {
    "w": "viejo",
    "line": 15,
-   "start": 39.16,
-   "end": 39.44
+   "start": 38.5,
+   "end": 38.78
   },
   {
    "w": "totalmente.",
    "line": 15,
-   "start": 39.44,
-   "end": 39.78
+   "start": 38.78,
+   "end": 39.12
   },
   {
    "w": "¿Genio",
    "line": 16,
-   "start": 40.22,
-   "end": 40.66
+   "start": 39.56,
+   "end": 40.0
   },
   {
    "w": "o",
    "line": 16,
-   "start": 40.66,
-   "end": 40.88
+   "start": 40.0,
+   "end": 40.22
   },
   {
    "w": "es",
    "line": 16,
-   "start": 40.88,
-   "end": 41.02
+   "start": 40.22,
+   "end": 40.36
   },
   {
    "w": "humo?",
    "line": 16,
-   "start": 41.02,
-   "end": 41.4
+   "start": 40.36,
+   "end": 40.74
   },
   {
    "w": "Sígueme,",
    "line": 17,
-   "start": 41.56,
-   "end": 41.86
+   "start": 40.9,
+   "end": 41.2
   },
   {
    "w": "noticiasde.ia",
    "line": 17,
-   "start": 41.86,
-   "end": 42.66
+   "start": 41.2,
+   "end": 42.0
   }
  ]
 }

@@ -2,7 +2,7 @@
 // fondo azul petróleo con viñeta y grano, un objeto 3D grande por escena con cámara que no para, etiquetas finas,
 // subtítulos arriba con caja de selección y la mascota abajo en el centro. Todo anclado a la transcripción.
 import React, { useEffect, useLayoutEffect, useMemo, useState } from "react";
-import { AbsoluteFill, Audio, Easing, continueRender, delayRender, staticFile } from "remotion";
+import { AbsoluteFill, Audio, Easing, Img, continueRender, delayRender, staticFile } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
@@ -61,7 +61,6 @@ export const T = {
   codigo: A("codigo"),
   dice1: A("dice", 1),
   eso: A("eso"),
-  pasado: A("pasado"),
   freno: A("freno"),
   prueba: A("prueba"),
   cinco: A("5"),
@@ -358,7 +357,7 @@ const buildTexs = () => ({
     causa: techTex("CAUSA Y EFECTO"),
     modelo: techTex("MODELO", "entrada distinta"),
     colapso: techTex("COLAPSO", "misma respuesta para todo", RED),
-    nov: techTex("NOV 2025", "su método anterior", TEAL),
+    nov: techTex("NOV 2026", "su paper SADL", TEAL),
     runs: techTex("10 ENTRENAMIENTOS", "prueba de su paper"),
     robot: techTex("ROBOT", "entiende qué va a pasar", TEAL),
     genio: techTex("GENIO", "", AMBER),
@@ -527,7 +526,7 @@ const StudentScene: React.FC<{ x: Texs }> = ({ x }) => {
         <Cap s={1.6} />
       </group>
       <Glow tex={x.glow} color={AMBER} pos={[0, 0.7, -1]} size={5} o={0.25} />
-      <Label tex={x.lbl.junhan} at={[0.8, 1.75, 0.4]} anchor={[0.3, 1.25, 0.2]} o={outc(t, T.junhan, 0.3)} />
+      <Label tex={x.lbl.junhan} at={[0.8, 1.75, 0.4]} anchor={[0.3, 1.25, 0.2]} o={0} />
       <Label tex={x.lbl.zhejiang} at={[-0.6, -0.15, 0.5]} anchor={[-0.4, 0.55, 0.2]} o={outc(t, T.primer + 0.2, 0.3) * (1 - outc(t, T.enX, 0.2))} />
       {/* anillo de 24 h que se llena */}
       <group position={[0, -0.9, 0]} rotation={[0, 0, Math.PI / 2]}>
@@ -804,7 +803,7 @@ const RunsScene: React.FC<{ x: Texs }> = ({ x }) => {
           </mesh>
         );
       })}
-      <Label tex={x.lbl.nov} at={[0.3, -1.35, 0.4]} o={outc(t, T.pasado, 0.3)} />
+      <Label tex={x.lbl.nov} at={[0.3, -1.35, 0.4]} o={outc(t, T.freno, 0.3)} />
     </group>
   );
 };
@@ -1158,6 +1157,68 @@ const Captions: React.FC = () => {
   );
 };
 
+
+// ---------- capturas reales (enteras, sin recortar) con caja de selección sobre lo que dice la voz ----------
+type Hi = { at: number; r: [number, number, number, number]; col: string };
+type Shot = { src: string; iw: number; ih: number; from: number; to: number; w: number; top: number; site: string; light?: boolean; hi: Hi[] };
+const SHOTS: Shot[] = [
+  { src: "jepa/x_junhan_post.png", iw: 1644, ih: 813, from: T.junhan - 0.08, to: T.yann - 0.08, w: 960, top: 500, site: "x.com/DavidSunok47",
+    hi: [ { at: T.junhan, r: [196, 46, 280, 66], col: TEAL }, { at: T.enX, r: [40, 216, 830, 76], col: AMBER } ] },
+  { src: "jepa/x_lecun_ojos.png", iw: 1644, ih: 1011, from: T.yann - 0.08, to: T.vale - 0.08, w: 960, top: 470, site: "x.com/ylecun",
+    hi: [ { at: T.yann, r: [196, 384, 290, 64], col: TEAL }, { at: T.emoji, r: [40, 550, 104, 80], col: AMBER } ] },
+  { src: "jepa/cellcog_sin_codigo.png", iw: 1182, ih: 430, from: T.paper - 0.45, to: T.eso - 0.1, w: 960, top: 560, site: "cellcog.ai · 15 dic 2026", light: true,
+    hi: [ { at: T.paper - 0.05, r: [264, 238, 574, 76], col: RED } ] },
+  { src: "jepa/arxiv_sadl.png", iw: 1290, ih: 484, from: T.eso - 0.1, to: T.cinco - 0.12, w: 960, top: 560, site: "arxiv.org · paper SADL", light: true,
+    hi: [ { at: T.eso, r: [24, 333, 210, 58], col: TEAL }, { at: T.freno, r: [240, 4, 206, 52], col: AMBER } ] },
+];
+const Shots: React.FC = () => {
+  const { t } = useT();
+  const sh = SHOTS.find((s) => t >= s.from && t < s.to);
+  if (!sh) return null;
+  const k = sh.w / sh.iw;
+  const h = sh.ih * k;
+  const left = (1080 - sh.w) / 2;
+  const inn = back(t, sh.from, 0.4);
+  const out = 1 - outc(t, sh.to - 0.16, 0.16);
+  const cur = [...sh.hi].reverse().find((x) => t >= x.at - 0.05);
+  // empuje lento hacia lo que se marca (máx 1.08: la captura nunca se sale del encuadre)
+  const z = 1 + 0.06 * io(t, sh.from + 0.2, sh.to - sh.from - 0.2) + (cur ? 0.02 * outc(t, cur.at, 0.4) : 0);
+  const ox = sh.w / 2; // centrado en horizontal: con el zoom la captura sigue entera dentro del encuadre
+  const oy = cur ? (cur.r[1] + cur.r[3] / 2) * k : h / 2;
+  const tilt = (1 - inn) * 14;
+  return (
+    <>
+      <AbsoluteFill style={{ background: `rgba(6,16,22,${0.9 * Math.min(inn, out)})` }} />
+      <Abs style={{ left, top: sh.top - 52, width: sh.w, fontFamily: MONO, fontWeight: 700, fontSize: 26, letterSpacing: 2, color: "rgba(200,225,235,0.85)", opacity: Math.min(inn, out) }}>
+        CAPTURA REAL · {sh.site.toUpperCase()}
+      </Abs>
+      <div
+        style={{
+          position: "absolute", left, top: sh.top, width: sh.w, height: h,
+          transformOrigin: `${ox}px ${oy}px`,
+          transform: `perspective(1600px) translateY(${(1 - inn) * 120}px) rotateX(${tilt}deg) scale(${(0.86 + 0.14 * inn) * z})`,
+          opacity: Math.min(1, inn * 1.5) * out,
+        }}
+      >
+        <div style={{ position: "absolute", inset: 0, borderRadius: 26, overflow: "hidden", boxShadow: "0 30px 80px rgba(0,0,0,0.65)", outline: sh.light ? "none" : "2px solid rgba(255,255,255,0.12)", background: sh.light ? "#fff" : "#15202B" }}>
+          <Img src={staticFile(sh.src)} style={{ width: sh.w, height: h, display: "block" }} />
+        </div>
+        {sh.hi.map((x, i) => {
+          if (t < x.at - 0.05) return null;
+          const d = outc(t, x.at - 0.05, 0.22);
+          const [rx, ry, rw, rh] = x.r.map((v) => v * k);
+          return (
+            <div key={i} style={{ position: "absolute", left: rx - 6, top: ry - 6, width: (rw + 12) * d, height: rh + 12, border: `4px solid ${x.col}`, background: `${x.col}22`, borderRadius: 4, opacity: cur === x ? 1 : 0.55 }}>
+              <Corner x="left" y="top" col={x.col} />
+              {d > 0.95 ? <Corner x="right" y="bottom" col={x.col} /> : null}
+            </div>
+          );
+        })}
+      </div>
+    </>
+  );
+};
+
 const Grain: React.FC = () => {
   const { frame } = useT();
   return (
@@ -1196,6 +1257,7 @@ export const JepaReel: React.FC = () => {
       ) : null}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,26,36,0.88) 0%, rgba(10,26,36,0) 24%, rgba(10,26,36,0) 68%, rgba(10,26,36,0.75) 100%)", pointerEvents: "none" }} />
       <Grain />
+      <Shots />
       <BigNumbers />
       <Brand />
       <Presenter />

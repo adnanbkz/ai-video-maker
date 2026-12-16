@@ -86,6 +86,7 @@ cue(at("junhan") - 0.1, "whoosh", 0.07)
 cue(at("junhan"), "pop", 0.06)
 cue(at("primer") + 0.2, "pop", 0.05)
 cue(at("x") - 0.05, "whoosh", 0.06)
+cue(at("x"), "click", 0.06)            # caja sobre el post real
 for k in range(10):
     cue(at("tres") + k * 0.1, "tick" if False else "typing", 0.025)
 cue(at("24"), "ding", 0.06)
@@ -118,10 +119,12 @@ for i in range(4):
     cue(at("responde") - 0.1 + i * 0.3 + 0.5, "tap", 0.04)
 cue(at("aprueba") - 0.05, "stamp", 0.09)
 cue(at("mmm") - 0.1, "whoosh", 0.06)
+cue(at("paper") - 0.5, "swipe", 0.06)   # entra la captura de CellCog
 cue(at("paper"), "error", 0.05)
 cue(at("codigo"), "error", 0.05)
 cue(at("dice", 1) + 0.2, "error", 0.05)
 cue(at("eso") - 0.1, "whoosh", 0.07)
+cue(at("freno"), "click", 0.06)        # fecha del paper en arXiv
 for i in range(10):
     cue(at("eso") + 0.1 + i * 0.05, "tap", 0.025)
 cue(at("5") - 0.05, "error", 0.06)
