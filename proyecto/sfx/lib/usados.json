@@ -171,6 +171,9 @@
 "click/asus-kbd-space_02.wav": [
 "nombre-procesador"
 ],
+"click/asus-kbd-space_05.wav": [
+"veracrypt"
+],
 "click/asus-mouse_01.wav": [
 "freehand"
 ],
@@ -258,6 +261,9 @@
 "click/ps5-clicky_07.wav": [
 "pc"
 ],
+"click/ps5-snappy_02.wav": [
+"veracrypt"
+],
 "click/ps5-snappy_03.wav": [
 "explore"
 ],
@@ -269,6 +275,9 @@
 ],
 "click/raddy-medium_02.wav": [
 "claude_oauth"
+],
+"click/raddy-medium_03.wav": [
+"veracrypt"
 ],
 "click/rival-3-middle_01.wav": [
 "claude_oauth"
@@ -410,7 +419,8 @@
 ],
 "ding/ding_025.wav": [
 "switch",
-"mal"
+"mal",
+"veracrypt"
 ],
 "ding/ding_026.wav": [
 "xcode",
@@ -560,7 +570,8 @@
 "error/error_008.wav": [
 "osi",
 "ram",
-"g61"
+"g61",
+"veracrypt"
 ],
 "error/error_009.wav": [
 "fone",
@@ -648,7 +659,8 @@
 ],
 "glitch/glitch_001.wav": [
 "osi",
-"rmrf"
+"rmrf",
+"veracrypt"
 ],
 "glitch/glitch_002.wav": [
 "fone",
@@ -885,6 +897,9 @@
 "impact/impact_043.wav": [
 "cali"
 ],
+"impact/impact_044.wav": [
+"veracrypt"
+],
 "impact/impact_045.wav": [
 "gta6"
 ],
@@ -905,6 +920,9 @@
 ],
 "impact/impact_052.wav": [
 "fable"
+],
+"impact/impact_054.wav": [
+"veracrypt"
 ],
 "impact/impact_055.wav": [
 "pc"
@@ -996,6 +1014,9 @@
 "impact/impact_086.wav": [
 "roblox"
 ],
+"impact/impact_087.wav": [
+"veracrypt"
+],
 "impact/impact_088.wav": [
 "rtx"
 ],
@@ -1067,6 +1088,9 @@
 ],
 "impact/impact_114.wav": [
 "roblox"
+],
+"impact/impact_115.wav": [
+"veracrypt"
 ],
 "impact/impact_116.wav": [
 "xcode"
@@ -1245,7 +1269,8 @@
 "rtx",
 "claude_oauth",
 "claude-apple-watch",
-"pc"
+"pc",
+"veracrypt"
 ],
 "pop/pop_002.wav": [
 "fone",
@@ -1273,7 +1298,8 @@
 "cheat-engine",
 "gemma",
 "ram-baja-2028",
-"carpetas"
+"carpetas",
+"veracrypt"
 ],
 "pop/pop_004.wav": [
 "osi",
@@ -1317,7 +1343,8 @@
 "nemotron",
 "gemma",
 "ram-baja-2028",
-"nombre-procesador"
+"nombre-procesador",
+"veracrypt"
 ],
 "pop/pop_007.wav": [
 "fzero",
@@ -1331,7 +1358,8 @@
 "claude-apps",
 "claude_oauth",
 "sonnet56",
-"explore"
+"explore",
+"veracrypt"
 ],
 "pop/pop_008.wav": [
 "bubble",
@@ -1519,7 +1547,8 @@
 "nemotron",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"veracrypt"
 ],
 "pop/pop_021.wav": [
 "fzero",
@@ -1607,7 +1636,8 @@
 "rtx",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"veracrypt"
 ],
 "riser/riser_001.wav": [
 "todo-a-rust",
@@ -1817,7 +1847,8 @@
 "rmrf",
 "tortugas",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"veracrypt"
 ],
 "stamp/stamp_015.wav": [
 "switch",
@@ -1873,7 +1904,8 @@
 "gta6",
 "gtaleak",
 "t3code",
-"gemma"
+"gemma",
+"veracrypt"
 ],
 "stamp/stamp_023.wav": [
 "osi",
@@ -2098,7 +2130,8 @@
 "gemma",
 "sonnet56",
 "pc",
-"ytcarpetas"
+"ytcarpetas",
+"veracrypt"
 ],
 "swipe/swipe_003.wav": [
 "quick",
@@ -2243,7 +2276,8 @@
 "gemma",
 "sonnet56",
 "nombre-procesador",
-"pc"
+"pc",
+"veracrypt"
 ],
 "swipe/swipe_015.wav": [
 "bubble",
@@ -2279,7 +2313,8 @@
 "gemma",
 "sonnet56",
 "nombre-procesador",
-"carpetas"
+"carpetas",
+"veracrypt"
 ],
 "swipe/swipe_018.wav": [
 "fzero",
@@ -2377,14 +2412,16 @@
 "gp"
 ],
 "tap/tap_009.wav": [
-"chmod"
+"chmod",
+"veracrypt"
 ],
 "tap/tap_010.wav": [
 "xcode",
 "claude-apple-watch"
 ],
 "tap/tap_011.wav": [
-"oficina"
+"oficina",
+"veracrypt"
 ],
 "tap/tap_012.wav": [
 "bubble"
@@ -2437,7 +2474,8 @@
 "chmod"
 ],
 "tap/tap_026.wav": [
-"pentest"
+"pentest",
+"veracrypt"
 ],
 "tap/tap_027.wav": [
 "rmrf"
@@ -2632,7 +2670,8 @@
 "rtx"
 ],
 "tap/tap_078.wav": [
-"rmrf"
+"rmrf",
+"veracrypt"
 ],
 "tap/tap_079.wav": [
 "huggingbay",
@@ -2972,7 +3011,8 @@
 "pentest",
 "xcode",
 "negocios",
-"claude-apps"
+"claude-apps",
+"veracrypt"
 ],
 "typing/typing_002.wav": [
 "fone",
@@ -3185,7 +3225,8 @@
 "xcode",
 "inversa",
 "openworks",
-"claude_oauth"
+"claude_oauth",
+"veracrypt"
 ],
 "whoosh/whoosh_011.wav": [
 "todo-a-rust",
@@ -3232,7 +3273,8 @@
 "roblox",
 "gaming",
 "claude-apps",
-"freehand"
+"freehand",
+"veracrypt"
 ],
 "whoosh/whoosh_017.wav": [
 "fone",
@@ -3247,7 +3289,8 @@
 "huggingbay",
 "chmod",
 "openworks",
-"freehand"
+"freehand",
+"veracrypt"
 ],
 "whoosh/whoosh_019.wav": [
 "pentest",
@@ -3366,7 +3409,8 @@
 "xcode",
 "mal",
 "nemotron",
-"nanobanana"
+"nanobanana",
+"veracrypt"
 ],
 "whoosh/whoosh_034.wav": [
 "fone",
@@ -3381,7 +3425,8 @@
 "ram",
 "g61",
 "cali",
-"claude_oauth"
+"claude_oauth",
+"veracrypt"
 ],
 "whoosh/whoosh_036.wav": [
 "fable",
@@ -3476,7 +3521,8 @@
 "top5db",
 "chmod",
 "cali",
-"karpathy"
+"karpathy",
+"veracrypt"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",
