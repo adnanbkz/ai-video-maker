@@ -151,3 +151,10 @@ artículos; alternativas legales: Project Gutenberg, OpenStax, arXiv. Nunca reco
 ## Cambios de texto
 
 - 2026-12-18: versión inicial (137 palabras).
+
+## Lo que grabó Adnan (2026-12-18, transcripción real, manda sobre el guion)
+
+¿Te suena Anna's Archive? Pues lo han cerrado. Lastimosamente lo han tumbado, nadie sabe quién y el gigante que la usó para su IA sigue tan tranquilo. 16 de diciembre, avisaron en Reddit, les han echado de sus servidores y probablemente es el final. Más de 63 millones de libros, fuera. Era literalmente la biblioteca de Alejandría moderna. ¿Y cómo es que han llegado hasta aquí? Copiaron 86 millones de canciones de Spotify y un juez les condenó a pagar 322 millones de dólares. Pero nadie sabe quién está detrás, así que nadie cobra. Y el gigante que es Meta, se bajó de ahí más de 80 terabytes de libros para entrenar a su IA. A Meta no lo ha cerrado nadie. Y ojo, las webs que salgan diciendo ser la nueva son falsas, lo avisan ellos mismos. Y yo te quiero hacer una pregunta, ¿has usado esta web alguna vez? Dímelo en comentarios.
+
+Cambios suyos: gancho "¿Te suena…? Pues lo han cerrado", añade "biblioteca de Alejandría moderna" y el CTA pasa a pregunta en comentarios.
+Nota de datos: Wikipedia (8-dic-2026) da 72.049.838 libros y 239.545.477 artículos; "más de 63 millones" sigue siendo cierto.
