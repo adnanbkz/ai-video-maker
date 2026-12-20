@@ -1,0 +1,11 @@
+Si se te acaban los tokens antes de tiempo, esto te puede interesar.
+Con esta herramienta Claude Code gasta hasta setenta veces menos tokens.
+La clave está en cómo hace la búsqueda: cada pregunta lee todo tu contexto y es un gasto enorme.
+Graphify lo arregla de manera sencilla.
+Escribes barra graphify en tu proyecto y lo lee todo, pero una sola vez: código, notas, PDF, hasta fotos de la pizarra.
+Lo convierte en un mapa de ideas conectadas.
+Después, Claude mira el mapa y abre solo lo que necesita.
+¿Siempre setenta? Solo en la prueba de su creador, con un proyecto grande.
+Con pocos archivos, casi no ahorra.
+Instálalo con dos íes griegas: el de una no es el oficial.
+Mándaselo a quien se queda sin tokens antes de tiempo.
