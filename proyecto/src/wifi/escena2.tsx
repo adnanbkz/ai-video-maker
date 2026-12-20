@@ -164,130 +164,146 @@ export const NeonFloor: React.FC = () => {
   );
 };
 
-// ---------- presentador "Claude Code": robot-terminal naranja ----------
+// ---------- estudio oscuro como el reel de referencia (2026-12-20 v3, Adnan: "intenta copiar el video de referencia") ----------
+export const StudioSky: React.FC = () => {
+  const tex = useMemo(() => {
+    const cv = document.createElement("canvas");
+    cv.width = 8;
+    cv.height = 512;
+    const g = cv.getContext("2d")!;
+    const gr = g.createLinearGradient(0, 0, 0, 512);
+    gr.addColorStop(0, "#0B0909");
+    gr.addColorStop(0.45, "#17110F");
+    gr.addColorStop(0.5, "#2A1A16");
+    gr.addColorStop(0.56, "#140F0E");
+    gr.addColorStop(1, "#0B0909");
+    g.fillStyle = gr;
+    g.fillRect(0, 0, 8, 512);
+    const t = new THREE.CanvasTexture(cv);
+    t.colorSpace = THREE.SRGBColorSpace;
+    return t;
+  }, []);
+  return (
+    <mesh>
+      <sphereGeometry args={[90, 24, 24]} />
+      <meshBasicMaterial map={tex} side={THREE.BackSide} fog={false} />
+    </mesh>
+  );
+};
+
+// Suelo mate oscuro con rejilla roja cálida que se pierde en la niebla
+export const StudioFloor: React.FC = () => {
+  const grid = useMemo(() => {
+    const g = new THREE.GridHelper(120, 60, "#8A3324", "#8A3324");
+    (g.material as THREE.Material).transparent = true;
+    (g.material as THREE.Material).opacity = 0.55;
+    return g;
+  }, []);
+  return (
+    <group>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.01, 0]}>
+        <planeGeometry args={[160, 160]} />
+        <meshStandardMaterial color="#231C1A" roughness={0.85} metalness={0} />
+      </mesh>
+      <primitive object={grid} position={[0, 0.005, 0]} />
+    </group>
+  );
+};
+
+// ---------- presentador "Claude Code": terminal de plastilina (diseño propio) ----------
 export type GestoBot = "idle" | "wave" | "point" | "thumbs" | "stop" | "cheer" | "explain";
 
-const ORANGE = "#E2785A";
-const ORANGE_D = "#B9573C";
-const CREAM = "#FFF1DC";
+const CLAY = "#E0805F";
+const CLAY_D = "#C2664A";
+const INK = "#2A1713";
+const CREAM = "#FFE9D6";
 
-const Arm: React.FC<{ side: 1 | -1; ang: number; fore: number }> = ({ side, ang, fore }) => (
-  <group position={[side * 0.74, 1.62, 0]} rotation={[0, 0, side * ang]}>
-    <mesh position={[0, -0.22, 0]}>
-      <capsuleGeometry args={[0.1, 0.32, 4, 10]} />
-      <meshPhysicalMaterial color={ORANGE} roughness={0.35} clearcoat={1} />
-    </mesh>
-    <group position={[0, -0.44, 0]} rotation={[0, 0, side * fore]}>
-      <mesh position={[0, -0.18, 0]}>
-        <capsuleGeometry args={[0.09, 0.24, 4, 10]} />
-        <meshPhysicalMaterial color={ORANGE} roughness={0.35} clearcoat={1} />
-      </mesh>
-      <mesh position={[0, -0.4, 0]}>
-        <sphereGeometry args={[0.15, 16, 16]} />
-        <meshPhysicalMaterial color={CREAM} roughness={0.4} clearcoat={0.6} />
-      </mesh>
-    </group>
-  </group>
-);
+const clay = (c: string) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.78, metalness: 0 });
+
+const softBox = (w: number, h: number, d: number, r: number) => {
+  const sh = new THREE.Shape();
+  const x = -w / 2, y = -h / 2;
+  sh.moveTo(x + r, y);
+  sh.lineTo(x + w - r, y);
+  sh.quadraticCurveTo(x + w, y, x + w, y + r);
+  sh.lineTo(x + w, y + h - r);
+  sh.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  sh.lineTo(x + r, y + h);
+  sh.quadraticCurveTo(x, y + h, x, y + h - r);
+  sh.lineTo(x, y + r);
+  sh.quadraticCurveTo(x, y, x + r, y);
+  const g = new THREE.ExtrudeGeometry(sh, { depth: d - r, bevelEnabled: true, bevelThickness: r / 2, bevelSize: r / 2, bevelSegments: 5, curveSegments: 10 });
+  g.center();
+  return g;
+};
 
 export const CodeBot: React.FC<{ t: number; gesto: GestoBot; boca: number; giro?: number }> = ({ t, gesto, boca, giro = 0.3 }) => {
-  const bob = Math.sin(t * 4.2) * 0.04;
-  const w = Math.sin(t * 9);
-  // ángulos de brazo (0 = colgando; positivo = hacia fuera)
-  let r = 0.25 + Math.sin(t * 3) * 0.05,
-    rf = 0.3,
-    l = 0.25 + Math.sin(t * 3 + 1) * 0.05,
-    lf = 0.3,
-    hop = 0;
-  if (gesto === "explain") {
-    r = 0.7 + Math.sin(t * 5) * 0.25;
-    rf = 0.9 + Math.sin(t * 5) * 0.3;
-    l = 0.5;
-    lf = 0.6;
-  } else if (gesto === "point") {
-    r = 1.6;
-    rf = 0.05;
-  } else if (gesto === "wave") {
-    r = 2.4;
-    rf = 0.4 + w * 0.5;
-  } else if (gesto === "cheer") {
-    r = 2.7;
-    l = 2.7;
-    rf = lf = 0.2;
-    hop = Math.abs(Math.sin(t * 7)) * 0.18;
-  } else if (gesto === "thumbs") {
-    r = 1.2;
-    rf = 1.4;
-  } else if (gesto === "stop") {
-    r = 1.3;
-    rf = 1.2;
-    l = 0.3;
-  }
+  // Diseño propio: monitor-terminal color crema con barra de título naranja, pantalla oscura con ">_<",
+  // cuello corto, base redonda y dos pies. Nada que ver con la mascota de nadie.
+  const head = useMemo(() => softBox(1.55, 1.08, 0.7, 0.26), []);
+  const bar = useMemo(() => softBox(1.56, 0.24, 0.72, 0.1), []);
+  const screen = useMemo(() => softBox(1.2, 0.68, 0.08, 0.14), []);
+  const hand = useMemo(() => softBox(0.24, 0.36, 0.24, 0.1), []);
+  const foot = useMemo(() => softBox(0.32, 0.18, 0.4, 0.08), []);
+  const mCream = useMemo(() => clay("#EFE4D6"), []);
+  const mBar = useMemo(() => clay(CLAY), []);
+  const mBase = useMemo(() => clay("#CFC2B2"), []);
+  const mInk = useMemo(() => new THREE.MeshStandardMaterial({ color: INK, roughness: 0.4 }), []);
+  const mGlow = useMemo(() => new THREE.MeshBasicMaterial({ color: "#FF9F6E", toneMapped: false }), []);
+  const talk = Math.min(1, boca * 2.2);
+  let r = 0.2, l = 0.2, hop = 0, tilt = Math.sin(t * 2.2) * 0.035;
+  if (gesto === "explain") { r = 0.55 + Math.sin(t * 5) * 0.25; l = 0.3; tilt += 0.04; }
+  else if (gesto === "point") { r = 1.4; tilt -= 0.05; }
+  else if (gesto === "wave") { r = 2.3 + Math.sin(t * 9) * 0.35; }
+  else if (gesto === "cheer") { r = 2.5; l = 2.5; hop = Math.abs(Math.sin(t * 7)) * 0.2; }
+  else if (gesto === "thumbs") { r = 1.0; hop = Math.abs(Math.sin(t * 6)) * 0.05; }
+  else if (gesto === "stop") { r = 1.2; l = 0.4; }
   const blink = (t * 30) % 95 > 90 ? 0.12 : 1;
-  const mouth = 0.25 + Math.min(1, boca * 2.2) * 0.9;
+  const step = Math.sin(t * 4.2);
+  const nod = Math.sin(t * 7) * 0.04 * talk;
   return (
-    <group position={[0, hop + bob, 0]} rotation={[0, giro, 0]}>
-      {/* piernas */}
-      {[-0.28, 0.28].map((x) => (
-        <group key={x} position={[x, 0, 0]}>
-          <mesh position={[0, 0.3, 0]}>
-            <capsuleGeometry args={[0.1, 0.3, 4, 10]} />
-            <meshPhysicalMaterial color={ORANGE_D} roughness={0.4} clearcoat={0.8} />
-          </mesh>
-          <mesh position={[0, 0.07, 0.08]} scale={[1, 0.6, 1.4]}>
-            <sphereGeometry args={[0.16, 14, 14]} />
-            <meshPhysicalMaterial color={CREAM} roughness={0.4} />
-          </mesh>
-        </group>
+    <group position={[0, hop, 0]} rotation={[0, giro, tilt]}>
+      {[-0.28, 0.28].map((x, i) => (
+        <mesh key={x} geometry={foot} material={mBar} position={[x, 0.09 + Math.max(0, i ? step : -step) * 0.03, 0.08]} />
       ))}
-      {/* cuerpo-ventana de terminal */}
-      <mesh position={[0, 1.4, 0]}>
-        <boxGeometry args={[1.4, 1.35, 0.85]} />
-        <meshPhysicalMaterial color={ORANGE} roughness={0.3} clearcoat={1} clearcoatRoughness={0.15} />
+      {/* base redonda y cuello */}
+      <mesh material={mBase} position={[0, 0.26, 0]}>
+        <cylinderGeometry args={[0.42, 0.5, 0.2, 28]} />
       </mesh>
-      {/* barra de título con tres puntos */}
-      <mesh position={[0, 2.16, 0]}>
-        <boxGeometry args={[1.4, 0.2, 0.85]} />
-        <meshPhysicalMaterial color={ORANGE_D} roughness={0.35} clearcoat={1} />
+      <mesh material={mBase} position={[0, 0.5, 0]}>
+        <cylinderGeometry args={[0.13, 0.16, 0.35, 16]} />
       </mesh>
-      {["#FF5F57", "#FEBC2E", "#28C840"].map((c, i) => (
-        <mesh key={c} position={[-0.52 + i * 0.16, 2.16, 0.43]}>
-          <circleGeometry args={[0.05, 12]} />
-          <meshBasicMaterial color={c} />
-        </mesh>
-      ))}
-      {/* pantalla-cara */}
-      <mesh position={[0, 1.42, 0.43]}>
-        <planeGeometry args={[1.12, 1.0]} />
-        <meshStandardMaterial color="#1A0F14" roughness={0.25} />
-      </mesh>
-      {/* ojos: chevrones ">" "<" de terminal */}
-      {[-1, 1].map((s) => (
-        <group key={s} position={[s * 0.25, 1.58, 0.44]} scale={[1, blink, 1]}>
-          {[1, -1].map((k) => (
-            <mesh key={k} position={[0, k * 0.055, 0]} rotation={[0, 0, s * k * 0.75]}>
-              <boxGeometry args={[0.19, 0.05, 0.01]} />
-              <meshBasicMaterial color={CREAM} toneMapped={false} />
-            </mesh>
-          ))}
-        </group>
-      ))}
-      {/* boca: cursor que se abre al hablar */}
-      <mesh position={[0, 1.2, 0.44]} scale={[1, mouth, 1]}>
-        <boxGeometry args={[0.26, 0.07, 0.01]} />
-        <meshBasicMaterial color={CREAM} toneMapped={false} />
-      </mesh>
-      {/* chispa en la cabeza */}
-      <group position={[0, 2.42, 0]} rotation={[0, t * 1.2, 0]}>
-        {[0, 1, 2, 3].map((i) => (
-          <mesh key={i} rotation={[0, 0, (i * Math.PI) / 4]}>
-            <boxGeometry args={[0.34, 0.06, 0.06]} />
-            <meshStandardMaterial color={CREAM} emissive={ORANGE} emissiveIntensity={0.6} />
+      {/* cabeza-monitor */}
+      <group position={[0, 1.18, 0]} rotation={[nod, 0, 0]}>
+        <mesh geometry={head} material={mCream} />
+        <mesh geometry={bar} material={mBar} position={[0, 0.44, 0]} />
+        {["#FFF4E8", "#FFF4E8", "#FFF4E8"].map((c, i) => (
+          <mesh key={i} position={[-0.6 + i * 0.13, 0.45, 0.37]}>
+            <circleGeometry args={[0.038, 14]} />
+            <meshBasicMaterial color={c} />
           </mesh>
         ))}
+        <mesh geometry={screen} material={mInk} position={[0, -0.08, 0.34]} />
+        {[-1, 1].map((sd) => (
+          <group key={sd} position={[sd * 0.24, 0.0, 0.39]} scale={[1, blink, 1]}>
+            {[1, -1].map((k) => (
+              <mesh key={k} position={[0, k * 0.045, 0]} rotation={[0, 0, sd * k * 0.75]} material={mGlow}>
+                <boxGeometry args={[0.15, 0.045, 0.01]} />
+              </mesh>
+            ))}
+          </group>
+        ))}
+        <mesh position={[0, -0.22, 0.39]} scale={[1, 0.5 + talk * 1.6, 1]} material={mGlow}>
+          <boxGeometry args={[0.2, 0.05, 0.01]} />
+        </mesh>
+        {/* manos a los lados del monitor */}
+        <group position={[0.86, -0.05, 0]} rotation={[0, 0, r]}>
+          <mesh geometry={hand} material={mBar} position={[0, -0.14, 0]} />
+        </group>
+        <group position={[-0.86, -0.05, 0]} rotation={[0, 0, -l]}>
+          <mesh geometry={hand} material={mBar} position={[0, -0.14, 0]} />
+        </group>
       </group>
-      <Arm side={1} ang={r} fore={rf} />
-      <Arm side={-1} ang={l} fore={lf} />
     </group>
   );
 };

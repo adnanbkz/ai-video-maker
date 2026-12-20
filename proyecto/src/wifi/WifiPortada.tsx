@@ -7,11 +7,11 @@ import { World, C, ClaudeMark } from "./WifiReel";
 export const WifiPortada: React.FC = () => {
   const t = 3.2;
   return (
-    <AbsoluteFill style={{ background: "#2A0E6B" }}>
+    <AbsoluteFill style={{ background: "#0E0B0A" }}>
       <ThreeCanvas width={1080} height={1920} gl={{ antialias: true }} camera={{ position: [0, 3.3, 9.6], fov: 44 }} style={{ position: "absolute", left: 0, top: 0 }}>
         <World t={t} boca={0} />
       </ThreeCanvas>
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(30,8,80,0.85) 0%, rgba(30,8,80,0.0) 42%)" }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,7,6,0.85) 0%, rgba(10,7,6,0.0) 42%)" }} />
       <div style={{ position: "absolute", top: 230, width: 1080, textAlign: "center", fontFamily: "Inter", fontWeight: 900, color: "#fff", letterSpacing: -3 }}>
         <div style={{ display: "inline-flex", alignItems: "center", gap: 22, fontSize: 96, background: "#fff", color: "#1C1530", borderRadius: 30, padding: "10px 40px", transform: "rotate(-2deg)" }}>
           <ClaudeMark s={88} /> Claude Code
