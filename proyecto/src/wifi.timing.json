@@ -1,0 +1,749 @@
+{
+ "duration": 33.804308,
+ "words": [
+  {
+   "w": "Tu",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "wifi",
+   "line": 0,
+   "start": 0.12,
+   "end": 0.28
+  },
+  {
+   "w": "va",
+   "line": 0,
+   "start": 0.28,
+   "end": 0.423
+  },
+  {
+   "w": "lento",
+   "line": 0,
+   "start": 0.423,
+   "end": 0.78
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 0.78,
+   "end": 1.0
+  },
+  {
+   "w": "Claude",
+   "line": 0,
+   "start": 1.0,
+   "end": 1.24
+  },
+  {
+   "w": "Code",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.42
+  },
+  {
+   "w": "sabe",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.64
+  },
+  {
+   "w": "por",
+   "line": 0,
+   "start": 1.64,
+   "end": 1.94
+  },
+  {
+   "w": "qué.",
+   "line": 0,
+   "start": 1.94,
+   "end": 2.24
+  },
+  {
+   "w": "Así",
+   "line": 1,
+   "start": 2.24,
+   "end": 2.42
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 2.42,
+   "end": 2.6
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 2.6,
+   "end": 2.74
+  },
+  {
+   "w": "reinicies",
+   "line": 1,
+   "start": 2.74,
+   "end": 3.16
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 3.16,
+   "end": 3.38
+  },
+  {
+   "w": "router",
+   "line": 1,
+   "start": 3.38,
+   "end": 3.6
+  },
+  {
+   "w": "todavía.",
+   "line": 1,
+   "start": 3.6,
+   "end": 4.36
+  },
+  {
+   "w": "Le",
+   "line": 2,
+   "start": 4.36,
+   "end": 4.44
+  },
+  {
+   "w": "escribes:",
+   "line": 2,
+   "start": 4.44,
+   "end": 5.14
+  },
+  {
+   "w": "\"averigua",
+   "line": 2,
+   "start": 5.14,
+   "end": 5.54
+  },
+  {
+   "w": "por",
+   "line": 2,
+   "start": 5.54,
+   "end": 5.74
+  },
+  {
+   "w": "qué",
+   "line": 2,
+   "start": 5.74,
+   "end": 5.84
+  },
+  {
+   "w": "va",
+   "line": 2,
+   "start": 5.84,
+   "end": 5.937
+  },
+  {
+   "w": "lento",
+   "line": 2,
+   "start": 5.937,
+   "end": 6.18
+  },
+  {
+   "w": "mi",
+   "line": 2,
+   "start": 6.18,
+   "end": 6.34
+  },
+  {
+   "w": "wifi\".",
+   "line": 2,
+   "start": 6.34,
+   "end": 6.9
+  },
+  {
+   "w": "Mide",
+   "line": 3,
+   "start": 6.9,
+   "end": 7.14
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 7.14,
+   "end": 7.34
+  },
+  {
+   "w": "velocidad",
+   "line": 3,
+   "start": 7.34,
+   "end": 7.7
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 7.7,
+   "end": 8.08
+  },
+  {
+   "w": "pilla",
+   "line": 3,
+   "start": 8.08,
+   "end": 8.36
+  },
+  {
+   "w": "qué",
+   "line": 3,
+   "start": 8.36,
+   "end": 8.54
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 8.54,
+   "end": 8.7
+  },
+  {
+   "w": "come",
+   "line": 3,
+   "start": 8.7,
+   "end": 8.9
+  },
+  {
+   "w": "tu",
+   "line": 3,
+   "start": 8.9,
+   "end": 9.06
+  },
+  {
+   "w": "conexión.",
+   "line": 3,
+   "start": 9.06,
+   "end": 9.76
+  },
+  {
+   "w": "Luego",
+   "line": 4,
+   "start": 9.76,
+   "end": 9.98
+  },
+  {
+   "w": "mira",
+   "line": 4,
+   "start": 9.98,
+   "end": 10.38
+  },
+  {
+   "w": "qué",
+   "line": 4,
+   "start": 10.38,
+   "end": 10.42
+  },
+  {
+   "w": "canal",
+   "line": 4,
+   "start": 10.42,
+   "end": 10.74
+  },
+  {
+   "w": "usan",
+   "line": 4,
+   "start": 10.74,
+   "end": 11.14
+  },
+  {
+   "w": "tus",
+   "line": 4,
+   "start": 11.14,
+   "end": 11.28
+  },
+  {
+   "w": "vecinos:",
+   "line": 4,
+   "start": 11.28,
+   "end": 11.96
+  },
+  {
+   "w": "si",
+   "line": 4,
+   "start": 11.96,
+   "end": 12.1
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 12.1,
+   "end": 12.24
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 12.24,
+   "end": 12.36
+  },
+  {
+   "w": "mismo,",
+   "line": 4,
+   "start": 12.36,
+   "end": 12.88
+  },
+  {
+   "w": "hay",
+   "line": 4,
+   "start": 12.88,
+   "end": 12.955
+  },
+  {
+   "w": "atasco,",
+   "line": 4,
+   "start": 12.955,
+   "end": 13.38
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 13.38,
+   "end": 13.7
+  },
+  {
+   "w": "te",
+   "line": 4,
+   "start": 13.7,
+   "end": 13.82
+  },
+  {
+   "w": "dice",
+   "line": 4,
+   "start": 13.82,
+   "end": 14.06
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 14.06,
+   "end": 14.24
+  },
+  {
+   "w": "cuál",
+   "line": 4,
+   "start": 14.24,
+   "end": 14.46
+  },
+  {
+   "w": "cambiarte.",
+   "line": 4,
+   "start": 14.46,
+   "end": 15.22
+  },
+  {
+   "w": "Entra",
+   "line": 5,
+   "start": 15.22,
+   "end": 15.5
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 15.5,
+   "end": 15.64
+  },
+  {
+   "w": "tu",
+   "line": 5,
+   "start": 15.64,
+   "end": 15.76
+  },
+  {
+   "w": "router",
+   "line": 5,
+   "start": 15.76,
+   "end": 16.06
+  },
+  {
+   "w": "con",
+   "line": 5,
+   "start": 16.06,
+   "end": 16.26
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 16.26,
+   "end": 16.4
+  },
+  {
+   "w": "clave",
+   "line": 5,
+   "start": 16.4,
+   "end": 16.66
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 16.66,
+   "end": 16.78
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 16.78,
+   "end": 16.86
+  },
+  {
+   "w": "pegatina",
+   "line": 5,
+   "start": 16.86,
+   "end": 17.32
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 17.32,
+   "end": 17.62
+  },
+  {
+   "w": "te",
+   "line": 5,
+   "start": 17.62,
+   "end": 17.74
+  },
+  {
+   "w": "propone",
+   "line": 5,
+   "start": 17.74,
+   "end": 18.12
+  },
+  {
+   "w": "arreglos.",
+   "line": 5,
+   "start": 18.12,
+   "end": 18.9
+  },
+  {
+   "w": "Pero",
+   "line": 6,
+   "start": 18.9,
+   "end": 19.04
+  },
+  {
+   "w": "no",
+   "line": 6,
+   "start": 19.04,
+   "end": 19.2
+  },
+  {
+   "w": "toca",
+   "line": 6,
+   "start": 19.2,
+   "end": 19.34
+  },
+  {
+   "w": "nada",
+   "line": 6,
+   "start": 19.34,
+   "end": 19.6
+  },
+  {
+   "w": "hasta",
+   "line": 6,
+   "start": 19.6,
+   "end": 19.92
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 19.92,
+   "end": 20.04
+  },
+  {
+   "w": "le",
+   "line": 6,
+   "start": 20.04,
+   "end": 20.16
+  },
+  {
+   "w": "dices",
+   "line": 6,
+   "start": 20.16,
+   "end": 20.38
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 20.38,
+   "end": 20.54
+  },
+  {
+   "w": "sí.",
+   "line": 6,
+   "start": 20.54,
+   "end": 20.96
+  },
+  {
+   "w": "Y",
+   "line": 7,
+   "start": 20.96,
+   "end": 21.04
+  },
+  {
+   "w": "ahora",
+   "line": 7,
+   "start": 21.04,
+   "end": 21.22
+  },
+  {
+   "w": "sí,",
+   "line": 7,
+   "start": 21.22,
+   "end": 21.48
+  },
+  {
+   "w": "reinicia",
+   "line": 7,
+   "start": 21.48,
+   "end": 22.16
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 22.16,
+   "end": 22.32
+  },
+  {
+   "w": "router.",
+   "line": 7,
+   "start": 22.32,
+   "end": 22.9
+  },
+  {
+   "w": "Cuánto",
+   "line": 8,
+   "start": 22.9,
+   "end": 23.16
+  },
+  {
+   "w": "mejora",
+   "line": 8,
+   "start": 23.16,
+   "end": 23.54
+  },
+  {
+   "w": "depende",
+   "line": 8,
+   "start": 23.54,
+   "end": 23.8
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 23.8,
+   "end": 24.0
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 24.0,
+   "end": 24.14
+  },
+  {
+   "w": "casa",
+   "line": 8,
+   "start": 24.14,
+   "end": 24.34
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 24.34,
+   "end": 24.5
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 24.5,
+   "end": 24.6
+  },
+  {
+   "w": "router.",
+   "line": 8,
+   "start": 24.6,
+   "end": 25.2
+  },
+  {
+   "w": "Va",
+   "line": 9,
+   "start": 25.2,
+   "end": 25.32
+  },
+  {
+   "w": "con",
+   "line": 9,
+   "start": 25.32,
+   "end": 25.52
+  },
+  {
+   "w": "Claude",
+   "line": 9,
+   "start": 25.52,
+   "end": 25.86
+  },
+  {
+   "w": "Pro.",
+   "line": 9,
+   "start": 25.86,
+   "end": 26.24
+  },
+  {
+   "w": "Extra:",
+   "line": 10,
+   "start": 26.24,
+   "end": 26.8
+  },
+  {
+   "w": "pídele",
+   "line": 10,
+   "start": 26.8,
+   "end": 27.0
+  },
+  {
+   "w": "los",
+   "line": 10,
+   "start": 27.0,
+   "end": 27.14
+  },
+  {
+   "w": "aparatos",
+   "line": 10,
+   "start": 27.14,
+   "end": 27.52
+  },
+  {
+   "w": "conectados.",
+   "line": 10,
+   "start": 27.52,
+   "end": 28.0
+  },
+  {
+   "w": "Si",
+   "line": 11,
+   "start": 28.0,
+   "end": 28.42
+  },
+  {
+   "w": "uno",
+   "line": 11,
+   "start": 28.42,
+   "end": 28.58
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 28.58,
+   "end": 28.72
+  },
+  {
+   "w": "te",
+   "line": 11,
+   "start": 28.72,
+   "end": 28.82
+  },
+  {
+   "w": "suena,",
+   "line": 11,
+   "start": 28.82,
+   "end": 29.26
+  },
+  {
+   "w": "fuera,",
+   "line": 11,
+   "start": 29.26,
+   "end": 29.48
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 29.48,
+   "end": 29.78
+  },
+  {
+   "w": "cambias",
+   "line": 11,
+   "start": 29.78,
+   "end": 30.12
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 30.12,
+   "end": 30.22
+  },
+  {
+   "w": "clave.",
+   "line": 11,
+   "start": 30.22,
+   "end": 30.64
+  },
+  {
+   "w": "Comenta",
+   "line": 12,
+   "start": 30.64,
+   "end": 31.02
+  },
+  {
+   "w": "WIFI",
+   "line": 12,
+   "start": 31.02,
+   "end": 31.32
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 31.32,
+   "end": 31.6
+  },
+  {
+   "w": "te",
+   "line": 12,
+   "start": 31.6,
+   "end": 31.68
+  },
+  {
+   "w": "paso",
+   "line": 12,
+   "start": 31.68,
+   "end": 31.88
+  },
+  {
+   "w": "los",
+   "line": 12,
+   "start": 31.88,
+   "end": 32.0
+  },
+  {
+   "w": "mensajes",
+   "line": 12,
+   "start": 32.0,
+   "end": 32.44
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 32.44,
+   "end": 32.64
+  },
+  {
+   "w": "copiar",
+   "line": 12,
+   "start": 32.64,
+   "end": 33.02
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 33.02,
+   "end": 33.12
+  },
+  {
+   "w": "pegar.",
+   "line": 12,
+   "start": 33.12,
+   "end": 33.34
+  }
+ ]
+}
