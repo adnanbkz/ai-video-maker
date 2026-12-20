@@ -8,7 +8,8 @@ import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { Abs, SANS, MONO, Timing, clamp01, ease, norm, useT } from "../kit/motion";
-import { Mascota3DModel, Gesto3D } from "../kit/mascota3d";
+import { Gesto3D } from "../kit/mascota3d";
+import { NeonCity, NightSky, NeonFloor, CodeBot, GestoBot } from "./escena2";
 import timingJson from "../wifi.timing.json";
 import envJson from "../wifi.env.json";
 
@@ -389,16 +390,16 @@ const camFor = (t: number): { pos: [number, number, number]; look: [number, numb
   const sw = Math.sin(t * 0.6) * 0.35;
   if (inPh(t, "road")) {
     const k = ease(t, PH.road[0], 1.2);
-    return { pos: [sw * 0.5, 6.4 - k * 0.6, 9.5 - k * 1.2], look: [0, 0, -7] };
+    return { pos: [sw * 0.3, 6.6 - k * 0.6, 12.5 - k * 1.0], look: [0, 0, -7] };
   }
   if (inPh(t, "devices")) {
     const k = ease(t, PH.devices[0], 1.6);
-    return { pos: [sw * 0.6 + 0.2 - k * 0.2, 6.2, 17.5 - k * 0.6], look: [0, 2.0, 1.2] };
+    return { pos: [sw * 0.3, 8.0, 19.5 - k * 0.6], look: [0, 2.6, 1.2] };
   }
-  if (inPh(t, "cta")) return { pos: [sw, 4.6, 14.5], look: [0, 4.0, 0] };
+  if (inPh(t, "cta")) return { pos: [sw * 0.5, 4.6, 16.5], look: [0, 4.2, 0] };
   // escena base: router + mascota. Empuje lento hacia dentro
   const local = t % 6;
-  return { pos: [sw + Math.sin(t * 0.25) * 0.8, 4.4 - local * 0.05, 13.6 - local * 0.22], look: [0, 3.5, 0] };
+  return { pos: [sw * 0.6 + Math.sin(t * 0.25) * 0.3, 4.4 - local * 0.04, 16.6 - local * 0.15], look: [0, 3.6, 0] };
 };
 
 const CamRig: React.FC<{ t: number }> = ({ t }) => {
@@ -458,60 +459,62 @@ export const World: React.FC<{ t: number; boca: number }> = ({ t, boca }) => {
   const mood = healthy ? 1 : t > T.si ? 0 : -1;
   const level = healthy ? 3 : 1 + (Math.sin(t * 5) > 0.6 ? 1 : 0);
   const base = !inPh(t, "road");
-  const routerX = inPh(t, "devices") ? 0 : 1.15;
+  const routerX = inPh(t, "devices") ? 0 : 1.35;
   const mascIn = clamp01((t - 0.9) / 0.4);
-  const mascX = inPh(t, "devices") ? -2.9 : inPh(t, "cta") ? -2.3 : -2.1;
+  const mascX = inPh(t, "devices") ? -3.45 : -1.95;
   // monstruos
   const mon = inPh(t, "speed") ? ease(t, T.pilla - 0.15, 0.35) : 0;
   const unknownBlocked = ease(t, T.fuera, 0.4);
   const dv = inPh(t, "devices") ? ease(t, PH.devices[0], 0.5) : 0;
   return (
     <>
-      <SkyDome />
+      <NightSky />
+      <fog attach="fog" args={["#1B0A4A", 26, 80]} />
+      <NeonCity t={t} />
       <ambientLight intensity={0.55} />
       <hemisphereLight args={["#FFE3F6", "#3B1A8C", 0.9]} />
       <directionalLight position={[-4, 8, 6]} intensity={2.0} color="#FFF1E0" />
       <directionalLight position={[6, 3, -4]} intensity={1.6} color={C.cyan} />
-      <pointLight position={[4, 2, 4]} intensity={18} distance={14} color={C.pink} />
+      <pointLight position={[4, 5, 4]} intensity={14} distance={14} color={C.pink} />
       <pointLight position={[0, 3.5, 2]} intensity={10 * (healthy ? 1 : 0.6)} distance={8} color={wifiCol} />
       <CamRig t={t} />
-      <Floor />
+      <NeonFloor />
       {base && (
         <group>
           <Router t={t} mood={mood} color={wifiCol} blinkOff={rebootBlink} position={[routerX, 0, 0]} bounce={t > T.reinicia + 0.6 && t < T.reinicia + 1.1 ? (t - T.reinicia - 0.6) / 0.5 : 0} />
           {!inPh(t, "cta") && !inPh(t, "compare") && !(inPh(t, "devices") && t > T.aparatos - 0.4) && <WifiArcs color={wifiCol} level={level} pulse={0.5 + 0.5 * Math.sin(t * 6)} position={[routerX, 2.95 + reboot * 0.05, -0.2]} scale={healthy ? 1.15 : 1} />}
-          <group position={[mascX, 0, inPh(t, "devices") ? -0.8 : 0.6]} scale={0.78 * mascIn}>
-            <group position={[0, 2.05, 0]}>
-              <Mascota3DModel f={t * 30} gesto={gestureAt(t)} boca={boca} giro={0.35} />
+          <group position={[mascX, 0, inPh(t, "devices") ? -1.8 : 0.4]} scale={1.1 * mascIn}>
+            <group>
+              <CodeBot t={t} gesto={gestureAt(t) as GestoBot} boca={boca} giro={0.3} />
             </group>
           </group>
           {mon > 0 && (
             <group>
               {[
-                { x: -0.9, z: 2.0, c: C.red },
-                { x: 1.2, z: 2.4, c: C.pink },
-                { x: 3.2, z: 1.8, c: C.orange },
+                { x: -0.15, z: 3.7, c: C.red },
+                { x: 1.25, z: 3.9, c: C.pink },
+                { x: 2.5, z: 3.6, c: C.orange },
               ].map((m, i) => (
                 <group key={i}>
-                  <Cable from={new THREE.Vector3(routerX, 0.4, 0.6)} to={new THREE.Vector3(m.x, 0.5, m.z)} color={C.cyan} t={t} on={mon} />
-                  <Monster t={t} color={m.c} position={[m.x, 0, m.z]} s={0.75 * ease(t, T.pilla - 0.15 + i * 0.18, 0.3)} phase={i * 2} />
+                  <Cable from={new THREE.Vector3(routerX + (i - 1) * 0.6, 0.12, 0.85)} to={new THREE.Vector3(m.x, 0.12, m.z - 0.3)} color={C.cyan} t={t} on={mon} />
+                  <Monster t={t} color={m.c} position={[m.x, 0, m.z]} s={0.6 * ease(t, T.pilla - 0.15 + i * 0.18, 0.3)} phase={i * 2} />
                 </group>
               ))}
             </group>
           )}
           {dv > 0 && (
             <group>
-              <Cable from={new THREE.Vector3(0, 0.5, 0.5)} to={new THREE.Vector3(-2.5, 0.3, 2.4)} color={C.cyan} t={t} on={dv} />
-              <Cable from={new THREE.Vector3(0, 0.5, 0.5)} to={new THREE.Vector3(2.2, 0.3, 2.3)} color={C.yellow} t={t} on={dv} />
-              <Cable from={new THREE.Vector3(0, 0.5, 0.5)} to={new THREE.Vector3(1.2, 0.3, 3.4)} color={C.pink} t={t} on={dv} />
-              <Cable from={new THREE.Vector3(0, 0.5, 0.5)} to={new THREE.Vector3(-1.4, 0.3, 3.4)} color={C.red} t={t} on={dv * (1 - unknownBlocked)} />
+              <Cable from={new THREE.Vector3(0, 0.1, 0.85)} to={new THREE.Vector3(-2.3, 0.1, 3.0)} color={C.cyan} t={t} on={dv} />
+              <Cable from={new THREE.Vector3(0, 0.1, 0.85)} to={new THREE.Vector3(2.85, 0.1, 2.8)} color={C.yellow} t={t} on={dv} />
+              <Cable from={new THREE.Vector3(0, 0.1, 0.85)} to={new THREE.Vector3(1.25, 0.1, 3.4)} color={C.pink} t={t} on={dv} />
+              <Cable from={new THREE.Vector3(0, 0.1, 0.85)} to={new THREE.Vector3(-0.6, 0.1, 3.4)} color={C.red} t={t} on={dv * (1 - unknownBlocked)} />
               <group scale={dv}>
-                <Phone position={[-2.5, 0, 2.4]} color={C.blue} />
-                <Tv position={[2.2, 0, 2.3]} color={C.violet} />
-                <Laptop position={[1.2, 0, 3.4]} color="#E9E4FF" />
+                <Phone position={[-2.3, 0, 3.2]} color={C.blue} />
+                <group position={[2.85, 0, 3.0]} scale={0.8}><Tv position={[0, 0, 0]} color={C.violet} /></group>
+                <Laptop position={[1.25, 0, 3.7]} color="#E9E4FF" />
               </group>
-              <group position={[unknownBlocked * -3.5, 0, unknownBlocked * 1.5]} scale={dv * (1 - unknownBlocked * 0.6)}>
-                <Unknown t={t} position={[-1.4, 0, 3.4]} blocked={unknownBlocked} />
+              <group position={[unknownBlocked * -0.2, -unknownBlocked * 0.0, unknownBlocked * 2.5]} scale={dv * (1 - unknownBlocked)}>
+                <Unknown t={t} position={[-0.6, 0, 3.7]} blocked={unknownBlocked} />
               </group>
             </group>
           )}
@@ -523,7 +526,7 @@ export const World: React.FC<{ t: number; boca: number }> = ({ t, boca }) => {
 };
 
 // Autopista de canales
-const LANES = [-2.6, 0, 2.6]; // canal 1, 6, 11
+const LANES = [-2.1, 0, 2.1]; // canal 1, 6, 11
 const Road: React.FC<{ t: number }> = ({ t }) => {
   const free = ease(t, T.cambiarte, 0.6);
   const laneMat = (i: number) => (i === 2 ? new THREE.Color("#3A2A7A").lerp(new THREE.Color("#1FCB72"), free) : i === 1 ? new THREE.Color("#B8144A") : new THREE.Color("#3A2A7A"));
@@ -532,19 +535,18 @@ const Road: React.FC<{ t: number }> = ({ t }) => {
   const neighbourCols = [C.yellow, C.blue, C.cyan, C.lime, C.violet, "#FFFFFF", C.orange];
   const cars: { lane: number; z: number; col: string }[] = [];
   // carril 6 lleno de vecinos (atasco)
-  for (let i = 0; i < 9; i++) cars.push({ lane: 1, z: -2 - i * 2.0 + (1 - jam) * ((t * 2) % 2), col: neighbourCols[i % neighbourCols.length] });
+  for (let i = 0; i < 9; i++) cars.push({ lane: 1, z: -2.9 - i * 2.1 + (1 - jam) * ((t * 2) % 2), col: neighbourCols[i % neighbourCols.length] });
   // carriles 1 y 11 con poco tráfico
-  cars.push({ lane: 0, z: -6 + ((t * 4) % 12) - 6, col: C.blue });
-  cars.push({ lane: 2, z: -14 + ((t * 5) % 16), col: C.yellow });
+  cars.push({ lane: 0, z: -1.2 - (t - PH.road[0]) * 0.5, col: C.blue });
   return (
     <group>
       {LANES.map((x, i) => (
         <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[x, 0.01, -10]}>
-          <planeGeometry args={[2.3, 40]} />
+          <planeGeometry args={[1.95, 40]} />
           <meshStandardMaterial color={laneMat(i)} emissive={laneMat(i)} emissiveIntensity={0.25} roughness={0.5} />
         </mesh>
       ))}
-      {[-1.3, 1.3].map((x) =>
+      {[-1.05, 1.05].map((x) =>
         Array.from({ length: 14 }).map((_, k) => (
           <mesh key={`${x}${k}`} rotation={[-Math.PI / 2, 0, 0]} position={[x, 0.02, 4 - k * 3 + ((t * 3) % 3)]}>
             <planeGeometry args={[0.1, 1.4]} />
@@ -556,7 +558,7 @@ const Road: React.FC<{ t: number }> = ({ t }) => {
         <Car key={i} color={c.col} position={[LANES[c.lane], 0, c.z]} />
       ))}
       {/* tu coche */}
-      <group position={[youLane, 0, -0.5 - ease(t, T.cambiarte + 0.3, 1.2) * 6]} scale={1.1}>
+      <group position={[youLane, 0, -0.5 - ease(t, T.cambiarte + 0.3, 1.2) * 6]} scale={1.0}>
         <Car color={C.pink} position={[0, 0, 0]} rotY={(ease(t, T.cambiarte, 0.4) - ease(t, T.cambiarte + 0.4, 0.4)) * -0.45} />
       </group>
     </group>
@@ -853,11 +855,11 @@ const DeviceTags: React.FC<{ t: number }> = ({ t }) => {
           <span style={{ marginLeft: "auto", padding: "6px 20px", borderRadius: 12, background: blocked ? "#E9E6F0" : C.red, color: blocked ? "#5A5470" : "#fff", fontSize: 26 }}>{blocked ? "Bloqueado" : "Bloquear"}</span>
         </div>
       </Abs>
-      {tag("Tu móvil", 24, 1320, C.blue, 0.1)}
-      {tag("Tele", 820, 1110, C.yellow, 0.25)}
-      {tag("Portátil", 600, 1330, C.violet, 0.4)}
-      <Abs style={{ left: 250, top: 1440, opacity: ease(t, T.suena - 0.3, 0.2) * v * (1 - ease(t, T.fuera, 0.3)), background: C.red, borderRadius: 16, padding: "8px 18px", fontFamily: SANS, fontWeight: 900, fontSize: 30, color: "#fff" }}>¿Y este?</Abs>
-      <Abs style={{ left: 270, top: 1540, opacity: newKey * v, transform: `scale(${0.8 + 0.2 * newKey})`, background: C.yellow, borderRadius: 18, padding: "12px 26px", fontFamily: SANS, fontWeight: 900, fontSize: 36, color: "#3B2A00" }}>Y cambia la clave del wifi</Abs>
+      {tag("Tu móvil", 110, 1400, C.blue, 0.1)}
+      {tag("Tele", 830, 1400, C.yellow, 0.25)}
+      {tag("Portátil", 600, 1455, C.violet, 0.4)}
+      <Abs style={{ left: 370, top: 1475, opacity: ease(t, T.suena - 0.3, 0.2) * v * (1 - ease(t, T.fuera, 0.3)), background: C.red, borderRadius: 16, padding: "8px 18px", fontFamily: SANS, fontWeight: 900, fontSize: 30, color: "#fff" }}>¿Y este?</Abs>
+      <Abs style={{ left: 270, top: 1590, opacity: newKey * v, transform: `scale(${0.8 + 0.2 * newKey})`, background: C.yellow, borderRadius: 18, padding: "12px 26px", fontFamily: SANS, fontWeight: 900, fontSize: 36, color: "#3B2A00" }}>Y cambia la clave del wifi</Abs>
     </>
   );
 };
@@ -997,6 +999,7 @@ export const WifiReel: React.FC = () => {
       <ThreeCanvas width={1080} height={1920} gl={{ antialias: true }} camera={{ position: [0, 3.3, 9.6], fov: 44 }} style={{ position: "absolute", left: 0, top: 0 }}>
         <World t={t} boca={boca} />
       </ThreeCanvas>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(8,3,30,0.62) 0%, rgba(8,3,30,0.35) 30%, rgba(8,3,30,0) 48%)" }} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(27,11,77,0.9) 0%, rgba(27,11,77,0) 22%)", pointerEvents: "none" }} />
       <Hook t={t} />
       <ClaudeWindow t={t} />
