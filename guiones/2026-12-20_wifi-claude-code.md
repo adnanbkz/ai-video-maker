@@ -122,6 +122,32 @@ voz alta 4 · CTA 4 (cambia a "mándaselo", pero el brief pide WIFI). Descartada
    sin que te diga que sí."
 4. "Dame la lista de aparatos conectados a mi wifi y dime cuáles no reconoces."
 
+## 2026-12-20 gancho v2 (Adnan: Claude y wifi en la primera frase)
+
+Adnan rechazó "Deja de reiniciar el router cuando el wifi va lento. Que te lo diagnostique Claude Code.": Claude y wifi
+tienen que estar ya en la primera frase. Solo cambia el arranque (frases 1 y 2); el resto del guion y el cierre
+"Y ahora sí, reinicia el router" se mantienen. Sin copiar el gancho del reel de referencia.
+
+1. **Tu wifi va lento y Claude Code sabe por qué.** ← elegido (10 palabras, ~2,5 s; le toca su wifi lento; abre el
+   bucle "por qué" que se paga en el cuerpo; Adnan lo diría así en un bar; no vale para otro tema ni otro creador).
+2. Si tu wifi va lento, no reinicies el router: pregúntale a Claude. (12 palabras, justo de tiempo para 3 s)
+3. Antes de reiniciar el router, deja que Claude Code mire tu wifi. (12; arranca por el router, la marca llega tarde)
+4. Claude Code puede entrar en tu router y arreglarte el wifi. (asusta y promete "arreglar" de más)
+5. Pon a Claude Code de técnico de tu wifi. (no le toca nada suyo: no dice que va lento)
+6. Reiniciar el router no arregla tu wifi; Claude Code, sí. (exagera por los dos lados)
+7. Le he pedido a Claude Code que arregle mi wifi lento. (primera persona, no le habla al espectador)
+8. Tu wifi lento tiene arreglo, y te lo dice Claude Code. ("tiene arreglo" no siempre es verdad)
+
+Segunda frase nueva: "Así que no reinicies el router todavía." El "todavía" deja el bucle abierto y se cierra con
+"Y ahora sí, reinicia el router" (sin tocar esa frase). Fotograma 0: router 3D con barras rojas parpadeando y el
+logo/ventana de Claude Code al lado; en la frase 2, la mascota tapa el botón de reset.
+
+Diccionario de pronunciación: `python3 -I tools/voz/pronunciar.py check` sobre el texto completo → "OK: todo
+cubierto" (Claude Code, wifi, router, Claude Pro, WIFI ya están).
+
+Recuento: 124 palabras (antes 123), ~42–45 s.
+
 ## Cambios de texto
 
 - 2026-12-20: versión inicial (A).
+- 2026-12-20: gancho v2 (Adnan): "Tu wifi va lento y Claude Code sabe por qué. / Así que no reinicies el router todavía."

@@ -1,5 +1,5 @@
-Deja de reiniciar el router cuando el wifi va lento.
-Que te lo diagnostique Claude Code.
+Tu wifi va lento y Claude Code sabe por qué.
+Así que no reinicies el router todavía.
 Le escribes: "averigua por qué va lento mi wifi".
 Mide la velocidad y pilla qué se come tu conexión.
 Luego mira qué canal usan tus vecinos: si es el mismo, hay atasco, y te dice a cuál cambiarte.
