@@ -18,6 +18,8 @@ quién se va en los 3 primeros segundos. Cada guion tiene que ganar tres cosas, 
 
 ## El gancho (0–3 s)
 
+- **La primera frase nombra la marca y el tema** (2026-12-20, Adnan: "hay que mencionar Claude y wifi ya en la primera
+  frase"): nada de ganchos que dejen la herramienta para la segunda frase.
 - Como mucho 12 palabras y menos de 3 s. Sin saludo ni contexto. Lo que se dice y lo que se ve en el fotograma 0
   cuentan lo mismo.
 - Le habla a **una persona** y le toca algo suyo (su tiempo, su dinero, su trabajo, algo que hace mal sin saberlo):
