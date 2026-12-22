@@ -1,0 +1,11 @@
+OpenAI deja que una IA use tu ordenador. NVIDIA prefiere darle otro.
+
+Lo de OpenAI se llama Skydive, está en ChatGPT y ve tu pantalla en directo: hace clics y escribe mientras le hablas. Pero ve todo lo que tienes abierto. Tu correo, tu banco.
+
+NVIDIA hace lo contrario con NOCA, un kit de código abierto para investigadores. La IA vive encerrada en una sandbox y maneja otra máquina, no la tuya. Tus claves nunca entran. Y si quiere cambiar algo, te pide permiso.
+
+¿Y funciona? Según NVIDIA, completa nueve de cada diez tareas reales de ordenador.
+
+Y si la lía, borras esa máquina y listo.
+
+Comenta NOCA y te paso el enlace, antes de dejarle tu ordenador a nadie.

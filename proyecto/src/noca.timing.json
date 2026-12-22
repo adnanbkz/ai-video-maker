@@ -1,0 +1,726 @@
+{
+ "duration": 43.38,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "OpenAI",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.74
+  },
+  {
+   "w": "deja",
+   "line": 0,
+   "start": 0.77,
+   "end": 1.03
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.28
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 1.31,
+   "end": 1.53
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.74
+  },
+  {
+   "w": "use",
+   "line": 0,
+   "start": 1.77,
+   "end": 1.99
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 2.02,
+   "end": 2.2
+  },
+  {
+   "w": "ordenador.",
+   "line": 0,
+   "start": 2.23,
+   "end": 2.69
+  },
+  {
+   "w": "NVIDIA",
+   "line": 1,
+   "start": 3.07,
+   "end": 3.41
+  },
+  {
+   "w": "prefiere",
+   "line": 1,
+   "start": 3.44,
+   "end": 3.86
+  },
+  {
+   "w": "darle",
+   "line": 1,
+   "start": 3.89,
+   "end": 4.19
+  },
+  {
+   "w": "otro.",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.48
+  },
+  {
+   "w": "Lo",
+   "line": 2,
+   "start": 4.86,
+   "end": 5.04
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 5.07,
+   "end": 5.25
+  },
+  {
+   "w": "OpenAI",
+   "line": 2,
+   "start": 5.28,
+   "end": 5.62
+  },
+  {
+   "w": "se",
+   "line": 2,
+   "start": 5.65,
+   "end": 5.83
+  },
+  {
+   "w": "llama",
+   "line": 2,
+   "start": 5.86,
+   "end": 6.16
+  },
+  {
+   "w": "Skydive,",
+   "line": 2,
+   "start": 6.19,
+   "end": 6.57
+  },
+  {
+   "w": "está",
+   "line": 2,
+   "start": 6.75,
+   "end": 7.01
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 7.04,
+   "end": 7.22
+  },
+  {
+   "w": "ChatGPT",
+   "line": 2,
+   "start": 7.25,
+   "end": 7.63
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 7.66,
+   "end": 7.8
+  },
+  {
+   "w": "ve",
+   "line": 2,
+   "start": 7.83,
+   "end": 8.01
+  },
+  {
+   "w": "tu",
+   "line": 2,
+   "start": 8.04,
+   "end": 8.22
+  },
+  {
+   "w": "pantalla",
+   "line": 2,
+   "start": 8.25,
+   "end": 8.67
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 8.7,
+   "end": 8.88
+  },
+  {
+   "w": "directo:",
+   "line": 2,
+   "start": 8.91,
+   "end": 9.29
+  },
+  {
+   "w": "hace",
+   "line": 3,
+   "start": 9.67,
+   "end": 9.93
+  },
+  {
+   "w": "clics",
+   "line": 3,
+   "start": 9.96,
+   "end": 10.26
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 10.29,
+   "end": 10.43
+  },
+  {
+   "w": "escribe",
+   "line": 3,
+   "start": 10.46,
+   "end": 10.84
+  },
+  {
+   "w": "mientras",
+   "line": 3,
+   "start": 10.87,
+   "end": 11.29
+  },
+  {
+   "w": "le",
+   "line": 3,
+   "start": 11.32,
+   "end": 11.5
+  },
+  {
+   "w": "hablas.",
+   "line": 3,
+   "start": 11.53,
+   "end": 11.87
+  },
+  {
+   "w": "Pero",
+   "line": 4,
+   "start": 12.25,
+   "end": 12.51
+  },
+  {
+   "w": "ve",
+   "line": 4,
+   "start": 12.54,
+   "end": 12.72
+  },
+  {
+   "w": "todo",
+   "line": 4,
+   "start": 12.75,
+   "end": 13.01
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 13.04,
+   "end": 13.22
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 13.25,
+   "end": 13.47
+  },
+  {
+   "w": "tienes",
+   "line": 4,
+   "start": 13.5,
+   "end": 13.84
+  },
+  {
+   "w": "abierto.",
+   "line": 4,
+   "start": 13.87,
+   "end": 14.25
+  },
+  {
+   "w": "Tu",
+   "line": 5,
+   "start": 14.63,
+   "end": 14.81
+  },
+  {
+   "w": "correo,",
+   "line": 5,
+   "start": 14.84,
+   "end": 15.18
+  },
+  {
+   "w": "tu",
+   "line": 5,
+   "start": 15.36,
+   "end": 15.54
+  },
+  {
+   "w": "banco.",
+   "line": 5,
+   "start": 15.57,
+   "end": 15.87
+  },
+  {
+   "w": "NVIDIA",
+   "line": 6,
+   "start": 16.25,
+   "end": 16.59
+  },
+  {
+   "w": "hace",
+   "line": 6,
+   "start": 16.62,
+   "end": 16.88
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 16.91,
+   "end": 17.09
+  },
+  {
+   "w": "contrario",
+   "line": 6,
+   "start": 17.12,
+   "end": 17.58
+  },
+  {
+   "w": "con",
+   "line": 6,
+   "start": 17.61,
+   "end": 17.83
+  },
+  {
+   "w": "NOCA,",
+   "line": 6,
+   "start": 17.86,
+   "end": 18.12
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 18.3,
+   "end": 18.48
+  },
+  {
+   "w": "kit",
+   "line": 6,
+   "start": 18.51,
+   "end": 18.73
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 18.76,
+   "end": 18.94
+  },
+  {
+   "w": "código",
+   "line": 6,
+   "start": 18.97,
+   "end": 19.31
+  },
+  {
+   "w": "abierto",
+   "line": 6,
+   "start": 19.34,
+   "end": 19.72
+  },
+  {
+   "w": "para",
+   "line": 6,
+   "start": 19.75,
+   "end": 20.01
+  },
+  {
+   "w": "investigadores.",
+   "line": 6,
+   "start": 20.04,
+   "end": 20.7
+  },
+  {
+   "w": "La",
+   "line": 7,
+   "start": 21.08,
+   "end": 21.26
+  },
+  {
+   "w": "IA",
+   "line": 7,
+   "start": 21.29,
+   "end": 21.47
+  },
+  {
+   "w": "vive",
+   "line": 7,
+   "start": 21.5,
+   "end": 21.76
+  },
+  {
+   "w": "encerrada",
+   "line": 7,
+   "start": 21.79,
+   "end": 22.25
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 22.28,
+   "end": 22.46
+  },
+  {
+   "w": "una",
+   "line": 7,
+   "start": 22.49,
+   "end": 22.71
+  },
+  {
+   "w": "sandbox",
+   "line": 7,
+   "start": 22.74,
+   "end": 23.12
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 23.15,
+   "end": 23.29
+  },
+  {
+   "w": "maneja",
+   "line": 7,
+   "start": 23.32,
+   "end": 23.66
+  },
+  {
+   "w": "otra",
+   "line": 7,
+   "start": 23.69,
+   "end": 23.95
+  },
+  {
+   "w": "máquina,",
+   "line": 7,
+   "start": 23.98,
+   "end": 24.36
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 24.54,
+   "end": 24.72
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 24.75,
+   "end": 24.93
+  },
+  {
+   "w": "tuya.",
+   "line": 7,
+   "start": 24.96,
+   "end": 25.22
+  },
+  {
+   "w": "Tus",
+   "line": 8,
+   "start": 25.6,
+   "end": 25.82
+  },
+  {
+   "w": "claves",
+   "line": 8,
+   "start": 25.85,
+   "end": 26.19
+  },
+  {
+   "w": "nunca",
+   "line": 8,
+   "start": 26.22,
+   "end": 26.52
+  },
+  {
+   "w": "entran.",
+   "line": 8,
+   "start": 26.55,
+   "end": 26.89
+  },
+  {
+   "w": "Y",
+   "line": 9,
+   "start": 27.27,
+   "end": 27.41
+  },
+  {
+   "w": "si",
+   "line": 9,
+   "start": 27.44,
+   "end": 27.62
+  },
+  {
+   "w": "quiere",
+   "line": 9,
+   "start": 27.65,
+   "end": 27.99
+  },
+  {
+   "w": "cambiar",
+   "line": 9,
+   "start": 28.02,
+   "end": 28.4
+  },
+  {
+   "w": "algo,",
+   "line": 9,
+   "start": 28.43,
+   "end": 28.69
+  },
+  {
+   "w": "te",
+   "line": 9,
+   "start": 28.87,
+   "end": 29.05
+  },
+  {
+   "w": "pide",
+   "line": 9,
+   "start": 29.08,
+   "end": 29.34
+  },
+  {
+   "w": "permiso.",
+   "line": 9,
+   "start": 29.37,
+   "end": 29.75
+  },
+  {
+   "w": "¿Y",
+   "line": 10,
+   "start": 30.13,
+   "end": 30.27
+  },
+  {
+   "w": "funciona?",
+   "line": 10,
+   "start": 30.3,
+   "end": 30.72
+  },
+  {
+   "w": "Según",
+   "line": 11,
+   "start": 31.1,
+   "end": 31.4
+  },
+  {
+   "w": "NVIDIA,",
+   "line": 11,
+   "start": 31.43,
+   "end": 31.77
+  },
+  {
+   "w": "completa",
+   "line": 11,
+   "start": 31.95,
+   "end": 32.37
+  },
+  {
+   "w": "nueve",
+   "line": 11,
+   "start": 32.4,
+   "end": 32.7
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 32.73,
+   "end": 32.91
+  },
+  {
+   "w": "cada",
+   "line": 11,
+   "start": 32.94,
+   "end": 33.2
+  },
+  {
+   "w": "diez",
+   "line": 11,
+   "start": 33.23,
+   "end": 33.49
+  },
+  {
+   "w": "tareas",
+   "line": 11,
+   "start": 33.52,
+   "end": 33.86
+  },
+  {
+   "w": "reales",
+   "line": 11,
+   "start": 33.89,
+   "end": 34.23
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 34.26,
+   "end": 34.44
+  },
+  {
+   "w": "ordenador.",
+   "line": 11,
+   "start": 34.47,
+   "end": 34.93
+  },
+  {
+   "w": "Y",
+   "line": 12,
+   "start": 35.31,
+   "end": 35.45
+  },
+  {
+   "w": "si",
+   "line": 12,
+   "start": 35.48,
+   "end": 35.66
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 35.69,
+   "end": 35.87
+  },
+  {
+   "w": "lía,",
+   "line": 12,
+   "start": 35.9,
+   "end": 36.12
+  },
+  {
+   "w": "borras",
+   "line": 12,
+   "start": 36.3,
+   "end": 36.64
+  },
+  {
+   "w": "esa",
+   "line": 12,
+   "start": 36.67,
+   "end": 36.89
+  },
+  {
+   "w": "máquina",
+   "line": 12,
+   "start": 36.92,
+   "end": 37.3
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 37.33,
+   "end": 37.47
+  },
+  {
+   "w": "listo.",
+   "line": 12,
+   "start": 37.5,
+   "end": 37.8
+  },
+  {
+   "w": "Comenta",
+   "line": 13,
+   "start": 38.18,
+   "end": 38.56
+  },
+  {
+   "w": "NOCA",
+   "line": 13,
+   "start": 38.59,
+   "end": 38.85
+  },
+  {
+   "w": "y",
+   "line": 13,
+   "start": 38.88,
+   "end": 39.02
+  },
+  {
+   "w": "te",
+   "line": 13,
+   "start": 39.05,
+   "end": 39.23
+  },
+  {
+   "w": "paso",
+   "line": 13,
+   "start": 39.26,
+   "end": 39.52
+  },
+  {
+   "w": "el",
+   "line": 13,
+   "start": 39.55,
+   "end": 39.73
+  },
+  {
+   "w": "enlace,",
+   "line": 13,
+   "start": 39.76,
+   "end": 40.1
+  },
+  {
+   "w": "antes",
+   "line": 13,
+   "start": 40.28,
+   "end": 40.58
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 40.61,
+   "end": 40.79
+  },
+  {
+   "w": "dejarle",
+   "line": 13,
+   "start": 40.82,
+   "end": 41.2
+  },
+  {
+   "w": "tu",
+   "line": 13,
+   "start": 41.23,
+   "end": 41.41
+  },
+  {
+   "w": "ordenador",
+   "line": 13,
+   "start": 41.44,
+   "end": 41.9
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 41.93,
+   "end": 42.07
+  },
+  {
+   "w": "nadie.",
+   "line": 13,
+   "start": 42.1,
+   "end": 42.4
+  }
+ ]
+}
