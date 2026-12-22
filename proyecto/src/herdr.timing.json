@@ -1,0 +1,701 @@
+{
+ "duration": 39.73,
+ "words": [
+  {
+   "w": "Mira",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "mi",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.36
+  },
+  {
+   "w": "pantalla,",
+   "line": 0,
+   "start": 0.36,
+   "end": 0.64
+  },
+  {
+   "w": "tengo",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.28
+  },
+  {
+   "w": "OpenCode,",
+   "line": 0,
+   "start": 1.28,
+   "end": 1.98
+  },
+  {
+   "w": "Codex",
+   "line": 0,
+   "start": 2.24,
+   "end": 2.6
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 2.6,
+   "end": 2.82
+  },
+  {
+   "w": "Claude",
+   "line": 0,
+   "start": 2.82,
+   "end": 3.18
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 3.18,
+   "end": 3.4
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "w": "misma,",
+   "line": 0,
+   "start": 3.52,
+   "end": 3.82
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 4.12,
+   "end": 4.34
+  },
+  {
+   "w": "tres",
+   "line": 0,
+   "start": 4.34,
+   "end": 4.56
+  },
+  {
+   "w": "terminales",
+   "line": 0,
+   "start": 4.56,
+   "end": 5.32
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 5.32,
+   "end": 5.62
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 5.62,
+   "end": 5.74
+  },
+  {
+   "w": "comunican",
+   "line": 0,
+   "start": 5.74,
+   "end": 6.24
+  },
+  {
+   "w": "entre",
+   "line": 0,
+   "start": 6.24,
+   "end": 6.52
+  },
+  {
+   "w": "ellos.",
+   "line": 0,
+   "start": 6.52,
+   "end": 6.84
+  },
+  {
+   "w": "Se",
+   "line": 1,
+   "start": 7.14,
+   "end": 7.38
+  },
+  {
+   "w": "llama",
+   "line": 1,
+   "start": 7.38,
+   "end": 7.7
+  },
+  {
+   "w": "herdr.",
+   "line": 1,
+   "start": 7.7,
+   "end": 8.3
+  },
+  {
+   "w": "En",
+   "line": 2,
+   "start": 8.62,
+   "end": 8.76
+  },
+  {
+   "w": "inglés,",
+   "line": 2,
+   "start": 8.76,
+   "end": 9.0
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 9.5,
+   "end": 9.66
+  },
+  {
+   "w": "pastor",
+   "line": 2,
+   "start": 9.66,
+   "end": 10.06
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 10.06,
+   "end": 10.32
+  },
+  {
+   "w": "lleva",
+   "line": 2,
+   "start": 10.32,
+   "end": 10.58
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 10.58,
+   "end": 10.72
+  },
+  {
+   "w": "rebaño.",
+   "line": 2,
+   "start": 10.72,
+   "end": 11.16
+  },
+  {
+   "w": "Cada",
+   "line": 3,
+   "start": 11.42,
+   "end": 11.58
+  },
+  {
+   "w": "agente",
+   "line": 3,
+   "start": 11.58,
+   "end": 11.96
+  },
+  {
+   "w": "va",
+   "line": 3,
+   "start": 11.96,
+   "end": 12.16
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 12.16,
+   "end": 12.28
+  },
+  {
+   "w": "su",
+   "line": 3,
+   "start": 12.28,
+   "end": 12.4
+  },
+  {
+   "w": "panel",
+   "line": 3,
+   "start": 12.4,
+   "end": 12.62
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 12.62,
+   "end": 13.06
+  },
+  {
+   "w": "esta",
+   "line": 3,
+   "start": 13.06,
+   "end": 13.3
+  },
+  {
+   "w": "barra",
+   "line": 3,
+   "start": 13.3,
+   "end": 13.58
+  },
+  {
+   "w": "te",
+   "line": 3,
+   "start": 13.58,
+   "end": 13.72
+  },
+  {
+   "w": "dice",
+   "line": 3,
+   "start": 13.72,
+   "end": 13.96
+  },
+  {
+   "w": "cuál",
+   "line": 3,
+   "start": 13.96,
+   "end": 14.26
+  },
+  {
+   "w": "trabaja,",
+   "line": 3,
+   "start": 14.26,
+   "end": 15.0
+  },
+  {
+   "w": "cuál",
+   "line": 3,
+   "start": 15.12,
+   "end": 15.26
+  },
+  {
+   "w": "ha",
+   "line": 3,
+   "start": 15.26,
+   "end": 15.34
+  },
+  {
+   "w": "terminado",
+   "line": 3,
+   "start": 15.34,
+   "end": 15.84
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 15.84,
+   "end": 16.16
+  },
+  {
+   "w": "cuál",
+   "line": 3,
+   "start": 16.16,
+   "end": 16.38
+  },
+  {
+   "w": "te",
+   "line": 3,
+   "start": 16.38,
+   "end": 16.6
+  },
+  {
+   "w": "está",
+   "line": 3,
+   "start": 16.6,
+   "end": 16.82
+  },
+  {
+   "w": "esperando.",
+   "line": 3,
+   "start": 16.82,
+   "end": 17.12
+  },
+  {
+   "w": "Vale,",
+   "line": 4,
+   "start": 17.58,
+   "end": 17.98
+  },
+  {
+   "w": "pero",
+   "line": 4,
+   "start": 18.3,
+   "end": 18.52
+  },
+  {
+   "w": "¿cómo",
+   "line": 4,
+   "start": 18.52,
+   "end": 19.06
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 19.06,
+   "end": 19.26
+  },
+  {
+   "w": "hablan?",
+   "line": 4,
+   "start": 19.26,
+   "end": 19.56
+  },
+  {
+   "w": "Los",
+   "line": 5,
+   "start": 19.8,
+   "end": 20.02
+  },
+  {
+   "w": "propios",
+   "line": 5,
+   "start": 20.02,
+   "end": 20.36
+  },
+  {
+   "w": "agentes",
+   "line": 5,
+   "start": 20.36,
+   "end": 20.8
+  },
+  {
+   "w": "pueden",
+   "line": 5,
+   "start": 20.8,
+   "end": 21.28
+  },
+  {
+   "w": "manejar",
+   "line": 5,
+   "start": 21.28,
+   "end": 21.7
+  },
+  {
+   "w": "herdr.",
+   "line": 5,
+   "start": 21.7,
+   "end": 22.06
+  },
+  {
+   "w": "Claude",
+   "line": 6,
+   "start": 22.24,
+   "end": 22.52
+  },
+  {
+   "w": "acaba",
+   "line": 6,
+   "start": 22.52,
+   "end": 22.76
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 22.76,
+   "end": 22.96
+  },
+  {
+   "w": "código,",
+   "line": 6,
+   "start": 22.96,
+   "end": 23.3
+  },
+  {
+   "w": "le",
+   "line": 6,
+   "start": 23.68,
+   "end": 23.8
+  },
+  {
+   "w": "pide",
+   "line": 6,
+   "start": 23.8,
+   "end": 23.98
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 23.98,
+   "end": 24.08
+  },
+  {
+   "w": "Codex",
+   "line": 6,
+   "start": 24.08,
+   "end": 24.44
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 24.44,
+   "end": 24.54
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 24.54,
+   "end": 24.66
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 24.66,
+   "end": 24.76
+  },
+  {
+   "w": "revise",
+   "line": 6,
+   "start": 24.76,
+   "end": 25.02
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 25.02,
+   "end": 25.5
+  },
+  {
+   "w": "espera.",
+   "line": 6,
+   "start": 25.5,
+   "end": 25.84
+  },
+  {
+   "w": "Codex",
+   "line": 7,
+   "start": 26.16,
+   "end": 26.58
+  },
+  {
+   "w": "contesta.",
+   "line": 7,
+   "start": 26.58,
+   "end": 27.14
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 27.14,
+   "end": 27.52
+  },
+  {
+   "w": "Claude",
+   "line": 8,
+   "start": 27.52,
+   "end": 27.92
+  },
+  {
+   "w": "lee",
+   "line": 8,
+   "start": 27.92,
+   "end": 28.26
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 28.26,
+   "end": 28.42
+  },
+  {
+   "w": "respuesta.",
+   "line": 8,
+   "start": 28.42,
+   "end": 28.8
+  },
+  {
+   "w": "Tú",
+   "line": 9,
+   "start": 29.18,
+   "end": 29.26
+  },
+  {
+   "w": "solo",
+   "line": 9,
+   "start": 29.26,
+   "end": 29.6
+  },
+  {
+   "w": "se",
+   "line": 9,
+   "start": 29.6,
+   "end": 29.76
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 29.76,
+   "end": 29.84
+  },
+  {
+   "w": "pides",
+   "line": 9,
+   "start": 29.84,
+   "end": 30.16
+  },
+  {
+   "w": "una",
+   "line": 9,
+   "start": 30.16,
+   "end": 30.36
+  },
+  {
+   "w": "vez.",
+   "line": 9,
+   "start": 30.36,
+   "end": 30.64
+  },
+  {
+   "w": "Es",
+   "line": 10,
+   "start": 30.86,
+   "end": 31.02
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 31.02,
+   "end": 31.18
+  },
+  {
+   "w": "código",
+   "line": 10,
+   "start": 31.18,
+   "end": 31.42
+  },
+  {
+   "w": "abierto",
+   "line": 10,
+   "start": 31.42,
+   "end": 31.96
+  },
+  {
+   "w": "y",
+   "line": 10,
+   "start": 31.96,
+   "end": 32.14
+  },
+  {
+   "w": "lleva",
+   "line": 10,
+   "start": 32.14,
+   "end": 32.34
+  },
+  {
+   "w": "unas",
+   "line": 10,
+   "start": 32.34,
+   "end": 32.5
+  },
+  {
+   "w": "56.000",
+   "line": 10,
+   "start": 32.5,
+   "end": 33.76
+  },
+  {
+   "w": "estrellas",
+   "line": 10,
+   "start": 33.76,
+   "end": 34.3
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 34.3,
+   "end": 34.4
+  },
+  {
+   "w": "GitHub.",
+   "line": 10,
+   "start": 34.4,
+   "end": 34.76
+  },
+  {
+   "w": "Mándaselo",
+   "line": 11,
+   "start": 35.08,
+   "end": 35.56
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 35.56,
+   "end": 35.68
+  },
+  {
+   "w": "ese",
+   "line": 11,
+   "start": 35.68,
+   "end": 35.8
+  },
+  {
+   "w": "amigo",
+   "line": 11,
+   "start": 35.8,
+   "end": 36.04
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 36.04,
+   "end": 36.24
+  },
+  {
+   "w": "tiene",
+   "line": 11,
+   "start": 36.24,
+   "end": 36.46
+  },
+  {
+   "w": "tres",
+   "line": 11,
+   "start": 36.46,
+   "end": 36.74
+  },
+  {
+   "w": "terminales",
+   "line": 11,
+   "start": 36.74,
+   "end": 37.38
+  },
+  {
+   "w": "abiertas",
+   "line": 11,
+   "start": 37.38,
+   "end": 37.9
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 37.9,
+   "end": 38.08
+  },
+  {
+   "w": "ninguna",
+   "line": 11,
+   "start": 38.08,
+   "end": 38.52
+  },
+  {
+   "w": "se",
+   "line": 11,
+   "start": 38.52,
+   "end": 38.8
+  },
+  {
+   "w": "habla",
+   "line": 11,
+   "start": 38.8,
+   "end": 39.04
+  },
+  {
+   "w": "con",
+   "line": 11,
+   "start": 39.04,
+   "end": 39.24
+  },
+  {
+   "w": "otra.",
+   "line": 11,
+   "start": 39.24,
+   "end": 39.46
+  }
+ ]
+}
