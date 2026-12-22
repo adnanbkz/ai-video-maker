@@ -124,4 +124,7 @@ El vídeo no se queda en el Mac.
 - Capturas y grabaciones: Playwright (deviceScaleFactor 3), enteras. Si la web bloquea, el navegador del Mac.
 - Logos: simple-icons (jsdelivr), webs oficiales. Wikimedia limita con 429: pocas búsquedas y pausas.
 - Reels de referencia: `rea-video` para despiezarlos.
-- TTS solo si Adnan lo pide: ElevenLabs, voz Emilio (`ZCh4e9eZSUf41K4cmCEL`), `eleven_multilingual_v2`.
+- TTS solo si Adnan lo pide: ElevenLabs, voz Emilio (`ZCh4e9eZSUf41K4cmCEL`), `eleven_v4`, una toma por frase con 1-2
+  etiquetas en inglés, `pronunciar.py` antes y `unir_tomas.py --keep 0.2`. Tono (2026-12-22): algo contenido, no eufórico
+  (stability ~0.5, etiquetas tipo [confident] [curious] [serious], sin [excited]). Un cambio de estilo vale para los
+  vídeos siguientes: no rehagas los ya hechos salvo que lo pida.
