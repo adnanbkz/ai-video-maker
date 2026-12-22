@@ -1,0 +1,11 @@
+Tu wifi va lento y Claude Code sabe por qué.
+Así que no reinicies el router todavía.
+Le escribes: "averigua por qué va lento mi wifi".
+Mide la velocidad y pilla qué se come tu conexión.
+Luego mira qué canal usan tus vecinos: si es el mismo, hay atasco, y te dice a cuál cambiarte.
+Entra en tu router con la clave de la pegatina y te propone arreglos.
+Pero no toca nada hasta que le dices que sí.
+Y ahora sí, reinicia el router.
+Cuánto mejora depende de tu casa y tu router. Va con Claude Pro.
+Extra: pídele los aparatos conectados. Si uno no te suena, fuera, y cambias la clave.
+Comenta WIFI y te paso los mensajes para copiar y pegar.
