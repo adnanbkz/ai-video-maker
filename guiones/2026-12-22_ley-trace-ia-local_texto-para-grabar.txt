@@ -1,0 +1,11 @@
+Dicen que te multan con diez mil dólares por descargar Qwen. Pues no. La multa existe, pero no es por eso.
+
+Es la ley TRACE, un proyecto en Estados Unidos. Hugging Face y GitHub tendrían que pedirte nombre, email y teléfono para bajarte IAs chinas como Qwen o DeepSeek. Y guardar qué bajaste, y desde qué IP, durante dos años.
+
+¿La multa? Diez mil dólares si das datos falsos. Por mentir, no por descargar.
+
+Aunque estés en España, esas webs son americanas: te tocaría igual.
+
+Pero aún no es ley: si no se aprueba antes del tres de enero, se cae. Hoy Qwen 4 se baja en Ollama sin registrarte.
+
+¿Te parece bien dar tus datos para bajarte una IA?

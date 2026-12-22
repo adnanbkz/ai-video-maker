@@ -1,0 +1,15 @@
+# Investigación: TRACE Act (fuente: vídeo YouTube zk7fX6rsPfI de Zubair Lutfullah Kakakhel, "$10,000 Fine for downloading QWEN 4 Is Coming")
+El vídeo de YouTube es SOLO la fuente; el guion tiene que ser 100 % propio.
+
+Datos comprobados (ppc.land, mindstudio.ai, congress records):
+- Proyecto de ley TRACE Act, H.R. 11301, presentado en la Cámara de Representantes de EE. UU. el 9 de diciembre de 2026 por Josh Gottheimer (demócrata) y John Moolenaar (republicano, preside el comité de la Cámara sobre China). Bipartidista. Enviado al comité de Energía y Comercio. NO es ley. Si no se aprueba antes del 3 de enero de 2027 (fin del Congreso 119), decae y tendría que volver a presentarse.
+- Qué pide: las webs que alojan modelos (nombran a Hugging Face y GitHub) tendrían que registrar a quien descargue modelos "cubiertos": nombre, país, organización, email y teléfono verificados y datos de pago si aplica. Quien SUBE un modelo, DNI/documento oficial. Guardan fecha, hora, IP y qué modelo bajaste, durante 2 años.
+- Modelos cubiertos: modelos de IA de empresas de "países de interés" (China, Rusia, Irán, Corea del Norte), y también sus derivados (afinados, destilados, cuantizados) — Qwen (Alibaba) y DeepSeek entrarían, aunque depende de un umbral de tamaño que fijaría el Departamento de Comercio (sin número aún).
+- Multas: hasta 50.000 $ por infracción a la plataforma. Hasta 10.000 $ al usuario que dé datos FALSOS a sabiendas. OJO: en redes se dice "multa de 10.000 $ por descargar Qwen" y es exagerado: la multa es por mentir en el registro, no por descargar.
+- Motivo oficial: hackers apoyados por estados usan modelos abiertos y "cualquiera puede descargar estas herramientas sin dejar rastro" (Gottheimer). Críticos (The New Stack): registrar quién descarga no dice quién usa luego una copia en un ataque. En X hubo mucho revuelo (tweets virales: "bájatelo todo a un disco duro antes de que lo prohíban"); algunos acusan a OpenAI/Anthropic de querer frenar a los modelos abiertos, pero NO hay pruebas públicas de que hayan presionado (no afirmarlo).
+- Contexto: Qwen 4 de Alibaba salió el 3 de diciembre de 2026 con pesos abiertos (Qwen4-35B-A3B en Hugging Face) y ya está en Ollama (`ollama run qwen4`, unos 36 GB). Un modelo "de pesos abiertos" es un archivo que te bajas y corre en tu ordenador, sin internet y sin pagar suscripción. ChatGPT y Claude son cerrados: solo los usas en sus servidores.
+- Para España: la ley sería de EE. UU., pero Hugging Face y GitHub son empresas estadounidenses, así que el registro afectaría a cualquiera que descargue desde ahí, estés donde estés (deducción razonable: decirlo como "si se aprueba, te tocaría también a ti porque las webs son americanas").
+- Hoy: descargarlo es legal y no pide nada.
+
+Visual previsto: estilo speedy (fondo azul petróleo, 3D, subtítulos arriba, mascota abajo). Voz IA (Emilio) moderada, no demasiado entusiasta.
+CTA posible: palabra clave (ej. "Comenta LOCAL y te paso cómo instalarlo") o pregunta binaria ("¿Te parece bien que te pidan el DNI para bajarte una IA?").
