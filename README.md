@@ -16,7 +16,7 @@ con fecha, quitando la vieja. Nunca guardes tokens ni claves en el repo. Desde o
 
 ## Reglas de oro
 
-1. **Su voz siempre.** TTS solo si él lo pide.
+1. **Su voz siempre.** TTS solo si él lo pide. Si pide voz IA: Emilio, una toma por frase, con algo menos de entusiasmo que en los reels del 20-12 (2026-12-22: "bájale un poco el entusiasmo"). Un comentario de estilo vale para los vídeos siguientes: no se rehacen los ya terminados salvo que lo pida.
 2. **El guion lo escribe Claude Opus 5.5** (subagente con model `opus`, 2026-12-14) con [guion.md](guion.md).
    A Adnan se le pasa **solo el texto plano** para leer tal cual.
 3. **Prohibido:** "y es gratis", "aquí viene lo bestia", "lo más curioso". Si pasa un reel de otro, es solo la fuente
