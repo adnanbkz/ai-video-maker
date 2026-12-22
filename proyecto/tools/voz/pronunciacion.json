@@ -222,7 +222,12 @@
   "worktree": "worktree",
   "worktrees": "worktrees",
   "Worktrees": "Worktrees",
-  "Threads": "Threads"
+  "Threads": "Threads",
+  "CLAUDE.md": "Claude punto emdí",
+  "AGENTS.md": "éiyents punto emdí",
+  ".md": "punto emdí",
+  "Markdown": "Markdown",
+  "Word": "Word"
  },
  "ok": [
   "IA",
@@ -272,7 +277,9 @@
   "Arduino",
   "Mac",
   "Instagram",
-  "proveedor"
+  "proveedor",
+  "lee",
+  "lees"
  ],
  "verificado": {
   "_nota": "Términos escuchados y confirmados (fecha, modelo). Verificados con Marcos hasta el 2026-11-24; desde entonces la voz es Emilio (ZCh4e9eZSUf41K4cmCEL): escuchar con atención las primeras tomas por si pronuncia distinto. Lo que no está aquí es una respelling sin probar: escuchar la toma con atención.",
