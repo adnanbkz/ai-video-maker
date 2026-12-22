@@ -1,0 +1,881 @@
+{
+ "duration": 54.419864,
+ "words": [
+  {
+   "w": "Si",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "w": "internet",
+   "line": 0,
+   "start": 0.1,
+   "end": 0.42
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 0.42,
+   "end": 0.58
+  },
+  {
+   "w": "va",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.76
+  },
+  {
+   "w": "lento,",
+   "line": 0,
+   "start": 0.76,
+   "end": 1.18
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.6
+  },
+  {
+   "w": "comando",
+   "line": 0,
+   "start": 1.6,
+   "end": 1.96
+  },
+  {
+   "w": "ping",
+   "line": 0,
+   "start": 1.96,
+   "end": 2.4
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 2.4,
+   "end": 2.72
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 2.72,
+   "end": 2.94
+  },
+  {
+   "w": "quién",
+   "line": 0,
+   "start": 2.94,
+   "end": 3.28
+  },
+  {
+   "w": "tiene",
+   "line": 0,
+   "start": 3.28,
+   "end": 3.66
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 3.66,
+   "end": 3.78
+  },
+  {
+   "w": "culpa,",
+   "line": 0,
+   "start": 3.78,
+   "end": 4.04
+  },
+  {
+   "w": "pero",
+   "line": 0,
+   "start": 4.32,
+   "end": 4.54
+  },
+  {
+   "w": "antes",
+   "line": 0,
+   "start": 4.54,
+   "end": 5.02
+  },
+  {
+   "w": "tienes",
+   "line": 0,
+   "start": 5.02,
+   "end": 5.44
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 5.44,
+   "end": 5.64
+  },
+  {
+   "w": "saber",
+   "line": 0,
+   "start": 5.64,
+   "end": 5.86
+  },
+  {
+   "w": "leerlo.",
+   "line": 0,
+   "start": 5.86,
+   "end": 6.46
+  },
+  {
+   "w": "Ping",
+   "line": 1,
+   "start": 6.62,
+   "end": 6.8
+  },
+  {
+   "w": "manda",
+   "line": 1,
+   "start": 6.8,
+   "end": 7.22
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 7.22,
+   "end": 7.32
+  },
+  {
+   "w": "paquete",
+   "line": 1,
+   "start": 7.32,
+   "end": 7.72
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 7.72,
+   "end": 8.04
+  },
+  {
+   "w": "cronometra",
+   "line": 1,
+   "start": 8.04,
+   "end": 8.56
+  },
+  {
+   "w": "cuánto",
+   "line": 1,
+   "start": 8.56,
+   "end": 9.1
+  },
+  {
+   "w": "tarda",
+   "line": 1,
+   "start": 9.1,
+   "end": 9.36
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 9.36,
+   "end": 9.6
+  },
+  {
+   "w": "volver.",
+   "line": 1,
+   "start": 9.6,
+   "end": 9.84
+  },
+  {
+   "w": "Entre",
+   "line": 2,
+   "start": 9.98,
+   "end": 10.2
+  },
+  {
+   "w": "paréntesis,",
+   "line": 2,
+   "start": 10.2,
+   "end": 10.74
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 11.26,
+   "end": 11.4
+  },
+  {
+   "w": "IP.",
+   "line": 2,
+   "start": 11.4,
+   "end": 11.68
+  },
+  {
+   "w": "El",
+   "line": 3,
+   "start": 12.04,
+   "end": 12.2
+  },
+  {
+   "w": "DNS",
+   "line": 3,
+   "start": 12.2,
+   "end": 12.54
+  },
+  {
+   "w": "ha",
+   "line": 3,
+   "start": 12.54,
+   "end": 12.86
+  },
+  {
+   "w": "traducido",
+   "line": 3,
+   "start": 12.86,
+   "end": 13.34
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 13.34,
+   "end": 13.48
+  },
+  {
+   "w": "nombre.",
+   "line": 3,
+   "start": 13.48,
+   "end": 13.74
+  },
+  {
+   "w": "Cada",
+   "line": 4,
+   "start": 14.0,
+   "end": 14.18
+  },
+  {
+   "w": "línea",
+   "line": 4,
+   "start": 14.18,
+   "end": 14.5
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 14.5,
+   "end": 14.78
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 14.78,
+   "end": 14.9
+  },
+  {
+   "w": "paquete",
+   "line": 4,
+   "start": 14.9,
+   "end": 15.36
+  },
+  {
+   "w": "numerado.",
+   "line": 4,
+   "start": 15.36,
+   "end": 15.92
+  },
+  {
+   "w": "¿Ves",
+   "line": 5,
+   "start": 16.24,
+   "end": 16.44
+  },
+  {
+   "w": "este",
+   "line": 5,
+   "start": 16.44,
+   "end": 16.78
+  },
+  {
+   "w": "Request",
+   "line": 5,
+   "start": 16.78,
+   "end": 17.26
+  },
+  {
+   "w": "timeout?",
+   "line": 5,
+   "start": 17.26,
+   "end": 17.76
+  },
+  {
+   "w": "Ese",
+   "line": 6,
+   "start": 18.04,
+   "end": 18.38
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 18.38,
+   "end": 18.6
+  },
+  {
+   "w": "perdió.",
+   "line": 6,
+   "start": 18.6,
+   "end": 19.18
+  },
+  {
+   "w": "El",
+   "line": 7,
+   "start": 19.4,
+   "end": 19.54
+  },
+  {
+   "w": "TTL",
+   "line": 7,
+   "start": 19.54,
+   "end": 19.94
+  },
+  {
+   "w": "baja",
+   "line": 7,
+   "start": 19.94,
+   "end": 20.04
+  },
+  {
+   "w": "uno",
+   "line": 7,
+   "start": 20.04,
+   "end": 20.4
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 20.4,
+   "end": 20.58
+  },
+  {
+   "w": "cada",
+   "line": 7,
+   "start": 20.58,
+   "end": 20.8
+  },
+  {
+   "w": "router,",
+   "line": 7,
+   "start": 20.8,
+   "end": 21.14
+  },
+  {
+   "w": "con",
+   "line": 7,
+   "start": 21.34,
+   "end": 21.52
+  },
+  {
+   "w": "117,",
+   "line": 7,
+   "start": 21.52,
+   "end": 22.62
+  },
+  {
+   "w": "unos",
+   "line": 7,
+   "start": 22.88,
+   "end": 23.12
+  },
+  {
+   "w": "11",
+   "line": 7,
+   "start": 23.12,
+   "end": 23.5
+  },
+  {
+   "w": "saltos.",
+   "line": 7,
+   "start": 23.5,
+   "end": 24.08
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 24.08,
+   "end": 24.38
+  },
+  {
+   "w": "time",
+   "line": 8,
+   "start": 24.38,
+   "end": 24.74
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 24.74,
+   "end": 25.1
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 25.1,
+   "end": 25.24
+  },
+  {
+   "w": "ping",
+   "line": 8,
+   "start": 25.24,
+   "end": 25.62
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 25.62,
+   "end": 25.82
+  },
+  {
+   "w": "los",
+   "line": 8,
+   "start": 25.82,
+   "end": 25.94
+  },
+  {
+   "w": "juegos.",
+   "line": 8,
+   "start": 25.94,
+   "end": 26.26
+  },
+  {
+   "w": "Menos",
+   "line": 9,
+   "start": 26.6,
+   "end": 27.06
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 27.06,
+   "end": 27.22
+  },
+  {
+   "w": "30.",
+   "line": 9,
+   "start": 27.22,
+   "end": 27.48
+  },
+  {
+   "w": "Genial.",
+   "line": 10,
+   "start": 27.9,
+   "end": 28.46
+  },
+  {
+   "w": "Pasa",
+   "line": 11,
+   "start": 28.68,
+   "end": 28.94
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 28.94,
+   "end": 29.12
+  },
+  {
+   "w": "100",
+   "line": 11,
+   "start": 29.12,
+   "end": 29.42
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 29.42,
+   "end": 29.8
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 29.8,
+   "end": 29.9
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 29.9,
+   "end": 30.0
+  },
+  {
+   "w": "shooter",
+   "line": 11,
+   "start": 30.0,
+   "end": 30.3
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 30.3,
+   "end": 30.6
+  },
+  {
+   "w": "notas.",
+   "line": 11,
+   "start": 30.6,
+   "end": 31.06
+  },
+  {
+   "w": "Con",
+   "line": 12,
+   "start": 31.3,
+   "end": 31.46
+  },
+  {
+   "w": "Control",
+   "line": 12,
+   "start": 31.46,
+   "end": 31.8
+  },
+  {
+   "w": "C",
+   "line": 12,
+   "start": 31.8,
+   "end": 32.14
+  },
+  {
+   "w": "sale",
+   "line": 12,
+   "start": 32.14,
+   "end": 32.66
+  },
+  {
+   "w": "el",
+   "line": 12,
+   "start": 32.66,
+   "end": 32.84
+  },
+  {
+   "w": "resumen.",
+   "line": 12,
+   "start": 32.84,
+   "end": 33.22
+  },
+  {
+   "w": "Packet",
+   "line": 13,
+   "start": 33.42,
+   "end": 33.74
+  },
+  {
+   "w": "loss.",
+   "line": 13,
+   "start": 33.74,
+   "end": 33.92
+  },
+  {
+   "w": "Siempre",
+   "line": 14,
+   "start": 34.46,
+   "end": 34.8
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 34.8,
+   "end": 35.0
+  },
+  {
+   "w": "0.",
+   "line": 14,
+   "start": 35.0,
+   "end": 35.16
+  },
+  {
+   "w": "Y",
+   "line": 15,
+   "start": 35.46,
+   "end": 35.54
+  },
+  {
+   "w": "stddev",
+   "line": 15,
+   "start": 35.54,
+   "end": 36.36
+  },
+  {
+   "w": "es",
+   "line": 15,
+   "start": 36.36,
+   "end": 36.64
+  },
+  {
+   "w": "cuánto",
+   "line": 15,
+   "start": 36.64,
+   "end": 37.2
+  },
+  {
+   "w": "salta.",
+   "line": 15,
+   "start": 37.2,
+   "end": 37.6
+  },
+  {
+   "w": "Mejor",
+   "line": 16,
+   "start": 37.88,
+   "end": 38.18
+  },
+  {
+   "w": "20",
+   "line": 16,
+   "start": 38.18,
+   "end": 38.5
+  },
+  {
+   "w": "estable",
+   "line": 16,
+   "start": 38.5,
+   "end": 38.96
+  },
+  {
+   "w": "que",
+   "line": 16,
+   "start": 38.96,
+   "end": 39.32
+  },
+  {
+   "w": "de",
+   "line": 16,
+   "start": 39.32,
+   "end": 39.48
+  },
+  {
+   "w": "10",
+   "line": 16,
+   "start": 39.48,
+   "end": 39.72
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 39.72,
+   "end": 39.8
+  },
+  {
+   "w": "200.",
+   "line": 16,
+   "start": 39.8,
+   "end": 40.04
+  },
+  {
+   "w": "Ahora,",
+   "line": 17,
+   "start": 40.6,
+   "end": 40.98
+  },
+  {
+   "w": "la",
+   "line": 17,
+   "start": 41.48,
+   "end": 41.6
+  },
+  {
+   "w": "culpa.",
+   "line": 17,
+   "start": 41.6,
+   "end": 41.88
+  },
+  {
+   "w": "Haz",
+   "line": 18,
+   "start": 42.36,
+   "end": 42.52
+  },
+  {
+   "w": "ping",
+   "line": 18,
+   "start": 42.52,
+   "end": 42.78
+  },
+  {
+   "w": "a",
+   "line": 18,
+   "start": 42.78,
+   "end": 42.9
+  },
+  {
+   "w": "tu",
+   "line": 18,
+   "start": 42.9,
+   "end": 42.98
+  },
+  {
+   "w": "router.",
+   "line": 18,
+   "start": 42.98,
+   "end": 43.2
+  },
+  {
+   "w": "Si",
+   "line": 19,
+   "start": 43.58,
+   "end": 43.7
+  },
+  {
+   "w": "ya",
+   "line": 19,
+   "start": 43.7,
+   "end": 43.86
+  },
+  {
+   "w": "pierde,",
+   "line": 19,
+   "start": 43.86,
+   "end": 44.26
+  },
+  {
+   "w": "es",
+   "line": 19,
+   "start": 44.44,
+   "end": 44.72
+  },
+  {
+   "w": "tu",
+   "line": 19,
+   "start": 44.72,
+   "end": 44.84
+  },
+  {
+   "w": "wifi.",
+   "line": 19,
+   "start": 44.84,
+   "end": 45.06
+  },
+  {
+   "w": "Si",
+   "line": 20,
+   "start": 45.44,
+   "end": 45.6
+  },
+  {
+   "w": "el",
+   "line": 20,
+   "start": 45.6,
+   "end": 45.7
+  },
+  {
+   "w": "router",
+   "line": 20,
+   "start": 45.7,
+   "end": 45.94
+  },
+  {
+   "w": "va",
+   "line": 20,
+   "start": 45.94,
+   "end": 46.14
+  },
+  {
+   "w": "fino",
+   "line": 20,
+   "start": 46.14,
+   "end": 46.42
+  },
+  {
+   "w": "y",
+   "line": 20,
+   "start": 46.42,
+   "end": 46.7
+  },
+  {
+   "w": "el",
+   "line": 20,
+   "start": 46.7,
+   "end": 46.8
+  },
+  {
+   "w": "8.8.8.8",
+   "line": 20,
+   "start": 46.8,
+   "end": 48.98
+  },
+  {
+   "w": "no,",
+   "line": 20,
+   "start": 48.98,
+   "end": 49.36
+  },
+  {
+   "w": "es",
+   "line": 20,
+   "start": 49.74,
+   "end": 50.02
+  },
+  {
+   "w": "tu",
+   "line": 20,
+   "start": 50.02,
+   "end": 50.16
+  },
+  {
+   "w": "compañía.",
+   "line": 20,
+   "start": 50.16,
+   "end": 50.76
+  },
+  {
+   "w": "Mándaselo",
+   "line": 21,
+   "start": 51.06,
+   "end": 51.62
+  },
+  {
+   "w": "a",
+   "line": 21,
+   "start": 51.62,
+   "end": 51.78
+  },
+  {
+   "w": "ese",
+   "line": 21,
+   "start": 51.78,
+   "end": 51.9
+  },
+  {
+   "w": "amigo",
+   "line": 21,
+   "start": 51.9,
+   "end": 52.22
+  },
+  {
+   "w": "que",
+   "line": 21,
+   "start": 52.22,
+   "end": 52.4
+  },
+  {
+   "w": "siempre",
+   "line": 21,
+   "start": 52.4,
+   "end": 52.74
+  },
+  {
+   "w": "culpa",
+   "line": 21,
+   "start": 52.74,
+   "end": 53.3
+  },
+  {
+   "w": "a",
+   "line": 21,
+   "start": 53.3,
+   "end": 53.46
+  },
+  {
+   "w": "la",
+   "line": 21,
+   "start": 53.46,
+   "end": 53.5
+  },
+  {
+   "w": "compañía.",
+   "line": 21,
+   "start": 53.5,
+   "end": 54.06
+  }
+ ]
+}

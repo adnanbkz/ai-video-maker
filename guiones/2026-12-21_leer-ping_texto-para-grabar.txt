@@ -1,0 +1,9 @@
+Si internet te va lento, este comando te dice quién tiene la culpa. Pero antes tienes que saber leerlo.
+Ping manda un paquete y cronometra cuánto tarda en volver.
+Entre paréntesis, la IP: el DNS ha traducido el nombre.
+Cada línea es un paquete numerado. ¿Ves este Request timeout? Ese se perdió.
+El ttl baja uno en cada router: con 117, unos once saltos.
+Y time es tu ping de los juegos. Menos de 30, genial. Pasa de 100 y en un shooter lo notas.
+Con Control C sale el resumen. Packet loss, siempre a cero. Y stddev es cuánto salta: mejor 20 estable que de 10 a 200.
+Ahora, la culpa. Haz ping a tu router: si ya pierde, es tu wifi. Si el router va fino y 8.8.8.8 no, es tu compañía.
+Mándaselo a ese amigo que siempre culpa a la compañía.
