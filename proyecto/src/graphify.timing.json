@@ -1,0 +1,785 @@
+{
+ "duration": 45.169955,
+ "words": [
+  {
+   "w": "Si",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.38
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 0.38,
+   "end": 0.48
+  },
+  {
+   "w": "acaban",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.78
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 0.78,
+   "end": 0.94
+  },
+  {
+   "w": "tokens",
+   "line": 0,
+   "start": 0.94,
+   "end": 1.3
+  },
+  {
+   "w": "antes",
+   "line": 0,
+   "start": 1.3,
+   "end": 1.64
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.64,
+   "end": 1.8
+  },
+  {
+   "w": "tiempo,",
+   "line": 0,
+   "start": 1.8,
+   "end": 2.18
+  },
+  {
+   "w": "esto",
+   "line": 0,
+   "start": 2.52,
+   "end": 2.86
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 2.86,
+   "end": 3.1
+  },
+  {
+   "w": "puede",
+   "line": 0,
+   "start": 3.1,
+   "end": 3.34
+  },
+  {
+   "w": "interesar.",
+   "line": 0,
+   "start": 3.34,
+   "end": 3.86
+  },
+  {
+   "w": "Con",
+   "line": 1,
+   "start": 4.06,
+   "end": 4.2
+  },
+  {
+   "w": "esta",
+   "line": 1,
+   "start": 4.2,
+   "end": 4.42
+  },
+  {
+   "w": "herramienta,",
+   "line": 1,
+   "start": 4.42,
+   "end": 5.0
+  },
+  {
+   "w": "Claude",
+   "line": 1,
+   "start": 5.24,
+   "end": 5.42
+  },
+  {
+   "w": "Code",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.68
+  },
+  {
+   "w": "gasta",
+   "line": 1,
+   "start": 5.68,
+   "end": 6.04
+  },
+  {
+   "w": "hasta",
+   "line": 1,
+   "start": 6.04,
+   "end": 6.28
+  },
+  {
+   "w": "70",
+   "line": 1,
+   "start": 6.28,
+   "end": 6.8
+  },
+  {
+   "w": "veces",
+   "line": 1,
+   "start": 6.8,
+   "end": 7.34
+  },
+  {
+   "w": "menos",
+   "line": 1,
+   "start": 7.34,
+   "end": 7.62
+  },
+  {
+   "w": "tokens.",
+   "line": 1,
+   "start": 7.62,
+   "end": 8.06
+  },
+  {
+   "w": "La",
+   "line": 2,
+   "start": 8.48,
+   "end": 8.7
+  },
+  {
+   "w": "clave",
+   "line": 2,
+   "start": 8.7,
+   "end": 8.98
+  },
+  {
+   "w": "está",
+   "line": 2,
+   "start": 8.98,
+   "end": 9.22
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 9.22,
+   "end": 9.42
+  },
+  {
+   "w": "cómo",
+   "line": 2,
+   "start": 9.42,
+   "end": 9.78
+  },
+  {
+   "w": "hace",
+   "line": 2,
+   "start": 9.78,
+   "end": 10.08
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 10.08,
+   "end": 10.2
+  },
+  {
+   "w": "búsqueda.",
+   "line": 2,
+   "start": 10.2,
+   "end": 10.6
+  },
+  {
+   "w": "Cada",
+   "line": 3,
+   "start": 10.78,
+   "end": 10.94
+  },
+  {
+   "w": "pregunta",
+   "line": 3,
+   "start": 10.94,
+   "end": 11.3
+  },
+  {
+   "w": "lee",
+   "line": 3,
+   "start": 11.3,
+   "end": 11.64
+  },
+  {
+   "w": "todo",
+   "line": 3,
+   "start": 11.64,
+   "end": 12.02
+  },
+  {
+   "w": "tu",
+   "line": 3,
+   "start": 12.02,
+   "end": 12.26
+  },
+  {
+   "w": "contexto.",
+   "line": 3,
+   "start": 12.26,
+   "end": 12.66
+  },
+  {
+   "w": "Y",
+   "line": 4,
+   "start": 13.02,
+   "end": 13.16
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 13.16,
+   "end": 13.32
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 13.32,
+   "end": 13.48
+  },
+  {
+   "w": "gasto",
+   "line": 4,
+   "start": 13.48,
+   "end": 13.84
+  },
+  {
+   "w": "enorme.",
+   "line": 4,
+   "start": 13.84,
+   "end": 14.16
+  },
+  {
+   "w": "Graphify",
+   "line": 5,
+   "start": 14.62,
+   "end": 15.18
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 15.18,
+   "end": 15.46
+  },
+  {
+   "w": "arregla",
+   "line": 5,
+   "start": 15.46,
+   "end": 15.88
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 15.88,
+   "end": 16.0
+  },
+  {
+   "w": "manera",
+   "line": 5,
+   "start": 16.0,
+   "end": 16.2
+  },
+  {
+   "w": "sencilla.",
+   "line": 5,
+   "start": 16.2,
+   "end": 16.84
+  },
+  {
+   "w": "Escribes",
+   "line": 6,
+   "start": 17.12,
+   "end": 17.56
+  },
+  {
+   "w": "/graphify",
+   "line": 6,
+   "start": 17.56,
+   "end": 18.6
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 18.6,
+   "end": 18.78
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 18.78,
+   "end": 18.9
+  },
+  {
+   "w": "proyecto",
+   "line": 6,
+   "start": 18.9,
+   "end": 19.18
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 19.18,
+   "end": 19.62
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 19.62,
+   "end": 19.76
+  },
+  {
+   "w": "lee",
+   "line": 6,
+   "start": 19.76,
+   "end": 19.92
+  },
+  {
+   "w": "todo.",
+   "line": 6,
+   "start": 19.92,
+   "end": 20.24
+  },
+  {
+   "w": "Pero",
+   "line": 7,
+   "start": 20.5,
+   "end": 20.68
+  },
+  {
+   "w": "una",
+   "line": 7,
+   "start": 20.68,
+   "end": 21.0
+  },
+  {
+   "w": "sola",
+   "line": 7,
+   "start": 21.0,
+   "end": 21.22
+  },
+  {
+   "w": "vez,",
+   "line": 7,
+   "start": 21.22,
+   "end": 21.54
+  },
+  {
+   "w": "código,",
+   "line": 7,
+   "start": 21.72,
+   "end": 22.02
+  },
+  {
+   "w": "notas,",
+   "line": 7,
+   "start": 22.42,
+   "end": 22.84
+  },
+  {
+   "w": "PDF,",
+   "line": 7,
+   "start": 23.08,
+   "end": 23.4
+  },
+  {
+   "w": "hasta",
+   "line": 7,
+   "start": 23.72,
+   "end": 23.98
+  },
+  {
+   "w": "fotos",
+   "line": 7,
+   "start": 23.98,
+   "end": 24.28
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 24.28,
+   "end": 24.46
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 24.46,
+   "end": 24.56
+  },
+  {
+   "w": "pizarra,",
+   "line": 7,
+   "start": 24.56,
+   "end": 25.02
+  },
+  {
+   "w": "lo",
+   "line": 7,
+   "start": 25.2,
+   "end": 25.38
+  },
+  {
+   "w": "convierte",
+   "line": 7,
+   "start": 25.38,
+   "end": 25.84
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 25.84,
+   "end": 26.04
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 26.04,
+   "end": 26.14
+  },
+  {
+   "w": "mapa",
+   "line": 7,
+   "start": 26.14,
+   "end": 26.44
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 26.44,
+   "end": 26.62
+  },
+  {
+   "w": "ideas",
+   "line": 7,
+   "start": 26.62,
+   "end": 26.86
+  },
+  {
+   "w": "conectadas.",
+   "line": 7,
+   "start": 26.86,
+   "end": 27.52
+  },
+  {
+   "w": "Después,",
+   "line": 8,
+   "start": 27.52,
+   "end": 28.24
+  },
+  {
+   "w": "Claude",
+   "line": 8,
+   "start": 28.74,
+   "end": 29.06
+  },
+  {
+   "w": "mira",
+   "line": 8,
+   "start": 29.06,
+   "end": 29.26
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 29.26,
+   "end": 29.42
+  },
+  {
+   "w": "mapa",
+   "line": 8,
+   "start": 29.42,
+   "end": 29.64
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 29.64,
+   "end": 29.98
+  },
+  {
+   "w": "abre",
+   "line": 8,
+   "start": 29.98,
+   "end": 30.2
+  },
+  {
+   "w": "solo",
+   "line": 8,
+   "start": 30.2,
+   "end": 30.58
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 30.58,
+   "end": 30.8
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 30.8,
+   "end": 30.9
+  },
+  {
+   "w": "necesita.",
+   "line": 8,
+   "start": 30.9,
+   "end": 31.36
+  },
+  {
+   "w": "¿Siempre",
+   "line": 9,
+   "start": 31.62,
+   "end": 32.08
+  },
+  {
+   "w": "setenta?",
+   "line": 9,
+   "start": 32.08,
+   "end": 32.48
+  },
+  {
+   "w": "Solo",
+   "line": 10,
+   "start": 32.84,
+   "end": 33.08
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 33.08,
+   "end": 33.26
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 33.26,
+   "end": 33.36
+  },
+  {
+   "w": "prueba",
+   "line": 10,
+   "start": 33.36,
+   "end": 33.6
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 33.6,
+   "end": 33.78
+  },
+  {
+   "w": "su",
+   "line": 10,
+   "start": 33.78,
+   "end": 33.88
+  },
+  {
+   "w": "creador,",
+   "line": 10,
+   "start": 33.88,
+   "end": 34.34
+  },
+  {
+   "w": "con",
+   "line": 10,
+   "start": 34.52,
+   "end": 34.68
+  },
+  {
+   "w": "un",
+   "line": 10,
+   "start": 34.68,
+   "end": 34.8
+  },
+  {
+   "w": "proyecto",
+   "line": 10,
+   "start": 34.8,
+   "end": 35.12
+  },
+  {
+   "w": "grande.",
+   "line": 10,
+   "start": 35.12,
+   "end": 35.58
+  },
+  {
+   "w": "Con",
+   "line": 11,
+   "start": 35.82,
+   "end": 35.98
+  },
+  {
+   "w": "pocos",
+   "line": 11,
+   "start": 35.98,
+   "end": 36.3
+  },
+  {
+   "w": "archivos,",
+   "line": 11,
+   "start": 36.3,
+   "end": 36.74
+  },
+  {
+   "w": "casi",
+   "line": 11,
+   "start": 37.02,
+   "end": 37.3
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 37.3,
+   "end": 37.56
+  },
+  {
+   "w": "ahorra.",
+   "line": 11,
+   "start": 37.56,
+   "end": 37.98
+  },
+  {
+   "w": "Instálalo",
+   "line": 12,
+   "start": 38.26,
+   "end": 38.74
+  },
+  {
+   "w": "con",
+   "line": 12,
+   "start": 38.74,
+   "end": 39.02
+  },
+  {
+   "w": "dos",
+   "line": 12,
+   "start": 39.02,
+   "end": 39.28
+  },
+  {
+   "w": "íes",
+   "line": 12,
+   "start": 39.28,
+   "end": 39.58
+  },
+  {
+   "w": "griegas.",
+   "line": 12,
+   "start": 39.58,
+   "end": 40.04
+  },
+  {
+   "w": "El",
+   "line": 13,
+   "start": 40.28,
+   "end": 40.48
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 40.48,
+   "end": 40.6
+  },
+  {
+   "w": "una",
+   "line": 13,
+   "start": 40.6,
+   "end": 40.84
+  },
+  {
+   "w": "no",
+   "line": 13,
+   "start": 40.84,
+   "end": 41.3
+  },
+  {
+   "w": "es",
+   "line": 13,
+   "start": 41.3,
+   "end": 41.52
+  },
+  {
+   "w": "el",
+   "line": 13,
+   "start": 41.52,
+   "end": 41.62
+  },
+  {
+   "w": "oficial.",
+   "line": 13,
+   "start": 41.62,
+   "end": 41.84
+  },
+  {
+   "w": "Mándaselo",
+   "line": 14,
+   "start": 42.34,
+   "end": 42.82
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 42.82,
+   "end": 42.94
+  },
+  {
+   "w": "quien",
+   "line": 14,
+   "start": 42.94,
+   "end": 43.06
+  },
+  {
+   "w": "se",
+   "line": 14,
+   "start": 43.06,
+   "end": 43.26
+  },
+  {
+   "w": "queda",
+   "line": 14,
+   "start": 43.26,
+   "end": 43.46
+  },
+  {
+   "w": "sin",
+   "line": 14,
+   "start": 43.46,
+   "end": 43.62
+  },
+  {
+   "w": "tokens",
+   "line": 14,
+   "start": 43.62,
+   "end": 43.94
+  },
+  {
+   "w": "antes",
+   "line": 14,
+   "start": 43.94,
+   "end": 44.4
+  },
+  {
+   "w": "de",
+   "line": 14,
+   "start": 44.4,
+   "end": 44.58
+  },
+  {
+   "w": "tiempo.",
+   "line": 14,
+   "start": 44.58,
+   "end": 44.92
+  }
+ ]
+}
