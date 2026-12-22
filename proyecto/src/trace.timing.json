@@ -1,0 +1,713 @@
+{
+ "duration": 41.209977,
+ "words": [
+  {
+   "w": "Dicen",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.44,
+   "end": 0.58
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.7
+  },
+  {
+   "w": "multan",
+   "line": 0,
+   "start": 0.7,
+   "end": 1.08
+  },
+  {
+   "w": "con",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.26
+  },
+  {
+   "w": "10.000",
+   "line": 0,
+   "start": 1.26,
+   "end": 1.92
+  },
+  {
+   "w": "dólares",
+   "line": 0,
+   "start": 1.92,
+   "end": 2.28
+  },
+  {
+   "w": "por",
+   "line": 0,
+   "start": 2.28,
+   "end": 2.52
+  },
+  {
+   "w": "descargar",
+   "line": 0,
+   "start": 2.52,
+   "end": 3.02
+  },
+  {
+   "w": "Qwen.",
+   "line": 0,
+   "start": 3.02,
+   "end": 3.42
+  },
+  {
+   "w": "Pues",
+   "line": 1,
+   "start": 3.64,
+   "end": 3.84
+  },
+  {
+   "w": "no.",
+   "line": 1,
+   "start": 3.84,
+   "end": 4.06
+  },
+  {
+   "w": "La",
+   "line": 2,
+   "start": 4.32,
+   "end": 4.46
+  },
+  {
+   "w": "multa",
+   "line": 2,
+   "start": 4.46,
+   "end": 4.76
+  },
+  {
+   "w": "existe,",
+   "line": 2,
+   "start": 4.76,
+   "end": 5.22
+  },
+  {
+   "w": "pero",
+   "line": 2,
+   "start": 5.44,
+   "end": 5.66
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 5.66,
+   "end": 5.96
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 5.96,
+   "end": 6.14
+  },
+  {
+   "w": "por",
+   "line": 2,
+   "start": 6.14,
+   "end": 6.3
+  },
+  {
+   "w": "eso.",
+   "line": 2,
+   "start": 6.3,
+   "end": 6.5
+  },
+  {
+   "w": "Es",
+   "line": 3,
+   "start": 6.7,
+   "end": 6.86
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 6.86,
+   "end": 7.02
+  },
+  {
+   "w": "ley",
+   "line": 3,
+   "start": 7.02,
+   "end": 7.18
+  },
+  {
+   "w": "TRACE,",
+   "line": 3,
+   "start": 7.18,
+   "end": 7.62
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 7.88,
+   "end": 8.04
+  },
+  {
+   "w": "proyecto",
+   "line": 3,
+   "start": 8.04,
+   "end": 8.36
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 8.36,
+   "end": 8.64
+  },
+  {
+   "w": "Estados",
+   "line": 3,
+   "start": 8.64,
+   "end": 8.84
+  },
+  {
+   "w": "Unidos.",
+   "line": 3,
+   "start": 8.84,
+   "end": 9.3
+  },
+  {
+   "w": "Hugging",
+   "line": 4,
+   "start": 9.64,
+   "end": 9.98
+  },
+  {
+   "w": "Face",
+   "line": 4,
+   "start": 9.98,
+   "end": 10.22
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 10.22,
+   "end": 10.44
+  },
+  {
+   "w": "GitHub",
+   "line": 4,
+   "start": 10.44,
+   "end": 10.84
+  },
+  {
+   "w": "tendrían",
+   "line": 4,
+   "start": 10.84,
+   "end": 11.36
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 11.36,
+   "end": 11.48
+  },
+  {
+   "w": "pedirte",
+   "line": 4,
+   "start": 11.48,
+   "end": 11.92
+  },
+  {
+   "w": "nombre,",
+   "line": 4,
+   "start": 11.92,
+   "end": 12.3
+  },
+  {
+   "w": "email",
+   "line": 4,
+   "start": 12.64,
+   "end": 12.84
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 12.84,
+   "end": 13.16
+  },
+  {
+   "w": "teléfono",
+   "line": 4,
+   "start": 13.16,
+   "end": 13.6
+  },
+  {
+   "w": "para",
+   "line": 4,
+   "start": 13.6,
+   "end": 13.86
+  },
+  {
+   "w": "bajarte",
+   "line": 4,
+   "start": 13.86,
+   "end": 14.4
+  },
+  {
+   "w": "IAs",
+   "line": 4,
+   "start": 14.4,
+   "end": 14.8
+  },
+  {
+   "w": "chinas",
+   "line": 4,
+   "start": 14.8,
+   "end": 15.1
+  },
+  {
+   "w": "como",
+   "line": 4,
+   "start": 15.1,
+   "end": 15.42
+  },
+  {
+   "w": "Qwen",
+   "line": 4,
+   "start": 15.42,
+   "end": 15.98
+  },
+  {
+   "w": "o",
+   "line": 4,
+   "start": 15.98,
+   "end": 16.18
+  },
+  {
+   "w": "DeepSeek.",
+   "line": 4,
+   "start": 16.18,
+   "end": 16.84
+  },
+  {
+   "w": "Y",
+   "line": 5,
+   "start": 17.02,
+   "end": 17.12
+  },
+  {
+   "w": "guardar",
+   "line": 5,
+   "start": 17.12,
+   "end": 17.48
+  },
+  {
+   "w": "qué",
+   "line": 5,
+   "start": 17.48,
+   "end": 17.74
+  },
+  {
+   "w": "bajaste",
+   "line": 5,
+   "start": 17.74,
+   "end": 18.28
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 18.28,
+   "end": 18.62
+  },
+  {
+   "w": "desde",
+   "line": 5,
+   "start": 18.62,
+   "end": 18.78
+  },
+  {
+   "w": "qué",
+   "line": 5,
+   "start": 18.78,
+   "end": 19.08
+  },
+  {
+   "w": "IP",
+   "line": 5,
+   "start": 19.08,
+   "end": 19.38
+  },
+  {
+   "w": "durante",
+   "line": 5,
+   "start": 19.38,
+   "end": 19.92
+  },
+  {
+   "w": "dos",
+   "line": 5,
+   "start": 19.92,
+   "end": 20.4
+  },
+  {
+   "w": "años.",
+   "line": 5,
+   "start": 20.4,
+   "end": 20.7
+  },
+  {
+   "w": "¿La",
+   "line": 6,
+   "start": 21.12,
+   "end": 21.32
+  },
+  {
+   "w": "multa?",
+   "line": 6,
+   "start": 21.32,
+   "end": 21.7
+  },
+  {
+   "w": "10.000",
+   "line": 7,
+   "start": 22.02,
+   "end": 22.56
+  },
+  {
+   "w": "dólares",
+   "line": 7,
+   "start": 22.56,
+   "end": 22.84
+  },
+  {
+   "w": "si",
+   "line": 7,
+   "start": 22.84,
+   "end": 23.24
+  },
+  {
+   "w": "das",
+   "line": 7,
+   "start": 23.24,
+   "end": 23.42
+  },
+  {
+   "w": "datos",
+   "line": 7,
+   "start": 23.42,
+   "end": 23.72
+  },
+  {
+   "w": "falsos.",
+   "line": 7,
+   "start": 23.72,
+   "end": 24.32
+  },
+  {
+   "w": "Por",
+   "line": 8,
+   "start": 24.44,
+   "end": 24.66
+  },
+  {
+   "w": "mentir,",
+   "line": 8,
+   "start": 24.66,
+   "end": 25.16
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "start": 25.46,
+   "end": 25.68
+  },
+  {
+   "w": "por",
+   "line": 8,
+   "start": 25.68,
+   "end": 25.88
+  },
+  {
+   "w": "descargar.",
+   "line": 8,
+   "start": 25.88,
+   "end": 26.42
+  },
+  {
+   "w": "Aunque",
+   "line": 9,
+   "start": 26.56,
+   "end": 26.78
+  },
+  {
+   "w": "estés",
+   "line": 9,
+   "start": 26.78,
+   "end": 27.06
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 27.06,
+   "end": 27.22
+  },
+  {
+   "w": "España,",
+   "line": 9,
+   "start": 27.22,
+   "end": 27.58
+  },
+  {
+   "w": "esas",
+   "line": 9,
+   "start": 27.98,
+   "end": 28.18
+  },
+  {
+   "w": "webs",
+   "line": 9,
+   "start": 28.18,
+   "end": 28.5
+  },
+  {
+   "w": "son",
+   "line": 9,
+   "start": 28.5,
+   "end": 28.84
+  },
+  {
+   "w": "americanas:",
+   "line": 9,
+   "start": 28.84,
+   "end": 29.54
+  },
+  {
+   "w": "te",
+   "line": 9,
+   "start": 29.54,
+   "end": 29.8
+  },
+  {
+   "w": "tocaría",
+   "line": 9,
+   "start": 29.8,
+   "end": 30.22
+  },
+  {
+   "w": "igual.",
+   "line": 9,
+   "start": 30.22,
+   "end": 30.46
+  },
+  {
+   "w": "Pero",
+   "line": 10,
+   "start": 30.78,
+   "end": 30.9
+  },
+  {
+   "w": "aún",
+   "line": 10,
+   "start": 30.9,
+   "end": 31.24
+  },
+  {
+   "w": "no",
+   "line": 10,
+   "start": 31.24,
+   "end": 31.48
+  },
+  {
+   "w": "es",
+   "line": 10,
+   "start": 31.48,
+   "end": 31.62
+  },
+  {
+   "w": "ley:",
+   "line": 10,
+   "start": 31.62,
+   "end": 31.84
+  },
+  {
+   "w": "si",
+   "line": 10,
+   "start": 32.12,
+   "end": 32.28
+  },
+  {
+   "w": "no",
+   "line": 10,
+   "start": 32.28,
+   "end": 32.42
+  },
+  {
+   "w": "se",
+   "line": 10,
+   "start": 32.42,
+   "end": 32.56
+  },
+  {
+   "w": "aprueba",
+   "line": 10,
+   "start": 32.56,
+   "end": 32.96
+  },
+  {
+   "w": "antes",
+   "line": 10,
+   "start": 32.96,
+   "end": 33.22
+  },
+  {
+   "w": "del",
+   "line": 10,
+   "start": 33.22,
+   "end": 33.44
+  },
+  {
+   "w": "3",
+   "line": 10,
+   "start": 33.44,
+   "end": 33.66
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 33.66,
+   "end": 33.82
+  },
+  {
+   "w": "enero,",
+   "line": 10,
+   "start": 33.82,
+   "end": 34.14
+  },
+  {
+   "w": "se",
+   "line": 10,
+   "start": 34.44,
+   "end": 34.56
+  },
+  {
+   "w": "cae.",
+   "line": 10,
+   "start": 34.56,
+   "end": 34.92
+  },
+  {
+   "w": "Hoy",
+   "line": 11,
+   "start": 35.04,
+   "end": 35.22
+  },
+  {
+   "w": "Qwen",
+   "line": 11,
+   "start": 35.22,
+   "end": 35.54
+  },
+  {
+   "w": "4",
+   "line": 11,
+   "start": 35.54,
+   "end": 35.86
+  },
+  {
+   "w": "se",
+   "line": 11,
+   "start": 35.86,
+   "end": 36.14
+  },
+  {
+   "w": "baja",
+   "line": 11,
+   "start": 36.14,
+   "end": 36.36
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 36.36,
+   "end": 36.54
+  },
+  {
+   "w": "Ollama",
+   "line": 11,
+   "start": 36.54,
+   "end": 36.9
+  },
+  {
+   "w": "sin",
+   "line": 11,
+   "start": 36.9,
+   "end": 37.14
+  },
+  {
+   "w": "registrarte.",
+   "line": 11,
+   "start": 37.14,
+   "end": 37.96
+  },
+  {
+   "w": "¿Te",
+   "line": 12,
+   "start": 38.16,
+   "end": 38.28
+  },
+  {
+   "w": "parece",
+   "line": 12,
+   "start": 38.28,
+   "end": 38.56
+  },
+  {
+   "w": "bien",
+   "line": 12,
+   "start": 38.56,
+   "end": 38.76
+  },
+  {
+   "w": "dar",
+   "line": 12,
+   "start": 38.76,
+   "end": 39.02
+  },
+  {
+   "w": "tus",
+   "line": 12,
+   "start": 39.02,
+   "end": 39.24
+  },
+  {
+   "w": "datos",
+   "line": 12,
+   "start": 39.24,
+   "end": 39.5
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 39.5,
+   "end": 39.82
+  },
+  {
+   "w": "bajarte",
+   "line": 12,
+   "start": 39.82,
+   "end": 40.28
+  },
+  {
+   "w": "una",
+   "line": 12,
+   "start": 40.28,
+   "end": 40.48
+  },
+  {
+   "w": "IA?",
+   "line": 12,
+   "start": 40.48,
+   "end": 40.82
+  }
+ ]
+}

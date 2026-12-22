@@ -678,7 +678,7 @@ const Spain: React.FC<{ t: number }> = ({ t }) => {
         <Logo src="trace/lobe_huggingface-color.svg" size={34} />
         <Logo src="trace/github.svg" size={34} />
       </Abs>
-      <Chip v={v * c} top={1060} bg={C.yellow} color="#1C1530" rot={-2} size={46}>
+      <Chip v={v * c} top={420} bg={C.yellow} color="#1C1530" rot={-2} size={46}>
         Te tocaría igual
       </Chip>
     </>

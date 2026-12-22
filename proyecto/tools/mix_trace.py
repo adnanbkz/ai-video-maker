@@ -79,8 +79,8 @@ def cue(t, name, gain):
 
 # SFX bajos (0.05-0.12 con voz)
 cue(0.0, "whoosh", 0.09)
-cue(at("diez") - 0.15, "whoosh", 0.07)
-cue(at("diez") + 0.2, "stamp", 0.1)
+cue(at("diez|10.000|10000") - 0.15, "whoosh", 0.07)
+cue(at("diez|10.000|10000") + 0.2, "stamp", 0.1)
 cue(at("pues") - 0.05, "swipe", 0.08)
 cue(at("no") + 0.1, "success", 0.06)
 cue(at("existe"), "pop", 0.07)
