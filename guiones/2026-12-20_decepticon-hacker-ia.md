@@ -129,3 +129,12 @@ Lo generado se etiqueta "Ilustración"; nada generado finge ser una captura real
 
 ## Cambios del hilo (2026-12-20)
 Texto final retocado tras revisión: "¿Lista? Fíjate." → "Mira cómo lo hace."; frase Shadowserver → "ya la están detectando funcionando en internet" (lo dijo Shadowserver; la cita de mal uso es del fundador de Decepticon, no de Shadowserver). Cifras en letra para leer.
+
+## 2026-12-22 — V2 para grabar con su voz (Adnan: "este ha ido bien, lo haremos con mi voz y tweakaremos un poco el guion para que sea aún más enganchino")
+
+Opus 5.5, 3 versiones. Elegida (media 4,8: scroll 5, bucle 5, concreción 5, valor 4, voz alta 5, CTA 5), texto en
+`2026-12-22_decepticon-v2-tu-voz_texto-para-grabar.txt`. Cambios: gancho en <3 s con IA + amenaza a "tu web", teaser
+"lo peor viene apagado de serie" en una línea, analogía desde el lado de la IA, fuera relleno, 22.000 estrellas (captura
+de GitHub del 20-12 ya marcaba 22,2k), CTA que vuelve a "sin saber hackear".
+Descartadas: "Apúntate este nombre" con 3 puntos (4,5: el nombre no dice nada en el segundo 0) y la del 98 % como
+rehook (4,2: desvío, el bucle se abre tarde).
