@@ -1,0 +1,13 @@
+Que tu videollamada se pixele en vez de congelarse no es un fallo. Alguien eligió ese protocolo, y como ingeniero de software lo elegirás tú.
+
+Primero, HTTP: pides algo y te responde. Pero no recuerda quién eres, por eso las webs usan cookies o tokens.
+
+¿Y un chat? Si pregunta al servidor cada segundo, lo ahoga. Pues con WebSocket la conexión se queda abierta y el mensaje llega solo.
+
+Entre los servicios de tu backend, gRPC, de Google: mensajes binarios, más pequeños que un JSON.
+
+Para sensores con poca batería y mala cobertura, MQTT: una cabecera mínima de dos bytes y un broker que reparte los datos.
+
+¿Y la videollamada? Suele ir por UDP, que no reenvía lo que se pierde. Mejor un fotograma pixelado que una cara congelada.
+
+Mándaselo a ese amigo que está empezando a programar.

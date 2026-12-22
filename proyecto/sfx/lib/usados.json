@@ -313,7 +313,8 @@
 ],
 "ding/ding_004.wav": [
 "xcode",
-"inversa"
+"inversa",
+"protocolos"
 ],
 "ding/ding_005.wav": [
 "pentest",
@@ -457,7 +458,8 @@
 ],
 "ding/ding_035.wav": [
 "gta6",
-"roblox"
+"roblox",
+"protocolos"
 ],
 "ding/ding_036.wav": [
 "fone",
@@ -537,7 +539,8 @@
 "error/error_004.wav": [
 "switch",
 "chmod",
-"claude-apps"
+"claude-apps",
+"protocolos"
 ],
 "error/error_005.wav": [
 "osi",
@@ -555,12 +558,14 @@
 "fone",
 "gta6",
 "t3code",
-"gemma"
+"gemma",
+"protocolos"
 ],
 "error/error_008.wav": [
 "osi",
 "ram",
-"g61"
+"g61",
+"protocolos"
 ],
 "error/error_009.wav": [
 "fone",
@@ -578,7 +583,8 @@
 "pentest",
 "chmod",
 "enter",
-"claude-apple-watch"
+"claude-apple-watch",
+"protocolos"
 ],
 "error/error_012.wav": [
 "osi",
@@ -906,6 +912,9 @@
 "impact/impact_052.wav": [
 "fable"
 ],
+"impact/impact_054.wav": [
+"protocolos"
+],
 "impact/impact_055.wav": [
 "pc"
 ],
@@ -1167,6 +1176,9 @@
 "laser/laser_010.wav": [
 "fzero"
 ],
+"laser/laser_011.wav": [
+"protocolos"
+],
 "laser/laser_017.wav": [
 "pentest"
 ],
@@ -1245,7 +1257,8 @@
 "rtx",
 "claude_oauth",
 "claude-apple-watch",
-"pc"
+"pc",
+"protocolos"
 ],
 "pop/pop_002.wav": [
 "fone",
@@ -1259,7 +1272,8 @@
 "t3code",
 "rtx",
 "sonnet56",
-"freehand"
+"freehand",
+"protocolos"
 ],
 "pop/pop_003.wav": [
 "fone",
@@ -1404,7 +1418,8 @@
 "t3code",
 "gemma",
 "sonnet56",
-"explore"
+"explore",
+"protocolos"
 ],
 "pop/pop_013.wav": [
 "fone",
@@ -1462,7 +1477,8 @@
 "t3code",
 "claude_oauth",
 "claude-apple-watch",
-"nanobanana"
+"nanobanana",
+"protocolos"
 ],
 "pop/pop_017.wav": [
 "switch",
@@ -1519,7 +1535,8 @@
 "nemotron",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"protocolos"
 ],
 "pop/pop_021.wav": [
 "fzero",
@@ -1607,7 +1624,8 @@
 "rtx",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"protocolos"
 ],
 "riser/riser_001.wav": [
 "todo-a-rust",
@@ -1620,7 +1638,8 @@
 ],
 "riser/riser_003.wav": [
 "pentest",
-"ag2"
+"ag2",
+"protocolos"
 ],
 "riser/riser_004.wav": [
 "fone",
@@ -1718,7 +1737,8 @@
 ],
 "riser/riser_s12.wav": [
 "pentest",
-"claude_oauth"
+"claude_oauth",
+"protocolos"
 ],
 "stamp/stamp_001.wav": [
 "fone",
@@ -1887,7 +1907,8 @@
 "inversa",
 "enter",
 "nemotron",
-"claude_oauth"
+"claude_oauth",
+"protocolos"
 ],
 "stamp/stamp_025.wav": [
 "pentest",
@@ -1941,7 +1962,8 @@
 ],
 "success/success_003.wav": [
 "pentest",
-"top5db"
+"top5db",
+"protocolos"
 ],
 "success/success_004.wav": [
 "fable",
@@ -1962,7 +1984,8 @@
 ],
 "success/success_008.wav": [
 "pentest",
-"roblox"
+"roblox",
+"protocolos"
 ],
 "success/success_009.wav": [
 "quick",
@@ -2001,7 +2024,8 @@
 ],
 "success/success_017.wav": [
 "switch",
-"mal"
+"mal",
+"protocolos"
 ],
 "success/success_018.wav": [
 "fzero",
@@ -2134,7 +2158,8 @@
 "claude-apple-watch",
 "carpetas",
 "nombre-procesador",
-"ytcarpetas"
+"ytcarpetas",
+"protocolos"
 ],
 "swipe/swipe_006.wav": [
 "switch",
@@ -2158,7 +2183,8 @@
 "claude-apple-watch",
 "sonnet56",
 "pc",
-"cpp3d"
+"cpp3d",
+"protocolos"
 ],
 "swipe/swipe_008.wav": [
 "bubble",
@@ -2243,7 +2269,8 @@
 "gemma",
 "sonnet56",
 "nombre-procesador",
-"pc"
+"pc",
+"protocolos"
 ],
 "swipe/swipe_015.wav": [
 "bubble",
@@ -2384,7 +2411,8 @@
 "claude-apple-watch"
 ],
 "tap/tap_011.wav": [
-"oficina"
+"oficina",
+"protocolos"
 ],
 "tap/tap_012.wav": [
 "bubble"
@@ -2434,7 +2462,8 @@
 "ag2"
 ],
 "tap/tap_025.wav": [
-"chmod"
+"chmod",
+"protocolos"
 ],
 "tap/tap_026.wav": [
 "pentest"
@@ -2618,7 +2647,8 @@
 "claude_oauth"
 ],
 "tap/tap_074.wav": [
-"rmrf"
+"rmrf",
+"protocolos"
 ],
 "tap/tap_075.wav": [
 "xcode"
@@ -2698,7 +2728,8 @@
 "nanobanana"
 ],
 "tap/tap_095.wav": [
-"inversa"
+"inversa",
+"protocolos"
 ],
 "tap/tap_096.wav": [
 "fone",
@@ -2768,7 +2799,8 @@
 "claude_oauth"
 ],
 "tap/tap_113.wav": [
-"rmrf"
+"rmrf",
+"protocolos"
 ],
 "tap/tap_114.wav": [
 "roblox"
@@ -2790,7 +2822,8 @@
 "claude_oauth"
 ],
 "tap/tap_119.wav": [
-"gta6"
+"gta6",
+"protocolos"
 ],
 "tap/tap_120.wav": [
 "xcode",
@@ -3185,7 +3218,8 @@
 "xcode",
 "inversa",
 "openworks",
-"claude_oauth"
+"claude_oauth",
+"protocolos"
 ],
 "whoosh/whoosh_011.wav": [
 "todo-a-rust",
@@ -3232,7 +3266,8 @@
 "roblox",
 "gaming",
 "claude-apps",
-"freehand"
+"freehand",
+"protocolos"
 ],
 "whoosh/whoosh_017.wav": [
 "fone",
@@ -3247,7 +3282,8 @@
 "huggingbay",
 "chmod",
 "openworks",
-"freehand"
+"freehand",
+"protocolos"
 ],
 "whoosh/whoosh_019.wav": [
 "pentest",
@@ -3366,7 +3402,8 @@
 "xcode",
 "mal",
 "nemotron",
-"nanobanana"
+"nanobanana",
+"protocolos"
 ],
 "whoosh/whoosh_034.wav": [
 "fone",
@@ -3381,7 +3418,8 @@
 "ram",
 "g61",
 "cali",
-"claude_oauth"
+"claude_oauth",
+"protocolos"
 ],
 "whoosh/whoosh_036.wav": [
 "fable",
@@ -3476,7 +3514,8 @@
 "top5db",
 "chmod",
 "cali",
-"karpathy"
+"karpathy",
+"protocolos"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",
