@@ -125,7 +125,8 @@ El vídeo no se queda en el Mac.
 - Logos: simple-icons (jsdelivr), webs oficiales. Wikimedia limita con 429: pocas búsquedas y pausas.
 - Reels de referencia: `rea-video` para despiezarlos.
 - TTS solo si Adnan lo pide: ElevenLabs, voz Emilio (`ZCh4e9eZSUf41K4cmCEL`). Receta con más vida (2026-12-20, Adnan:
-  "perfecto"; con una sola toma de `eleven_multilingual_v2` "suena igual toda la frase"): `eleven_v4`, stability 0,3,
-  similarity 0,8, **una toma por frase** con 1–2 etiquetas de tono en inglés (`[curious]`, `[excited]`, `[confident]`,
-  `[playful]`, `[serious]`, `[reassuring]`), texto pasado antes por `tools/voz/pronunciar.py tts` y tomas unidas con
+  "perfecto"; con una sola toma de `eleven_multilingual_v2` "suena igual toda la frase"): `eleven_v4`, stability 0,45
+  (2026-12-22, Adnan: "bájale un poco el entusiasmo, está bien pero demasiado"; antes 0,3), similarity 0,8, **una toma
+  por frase** con 1 etiqueta de tono en inglés, sin `[excited]` (`[curious]`, `[confident]`, `[warm]`, `[serious]`,
+  `[reassuring]`, `[playful]` solo en el cierre), texto pasado antes por `tools/voz/pronunciar.py tts` y tomas unidas con
   `tools/voz/unir_tomas.py --keep 0.2`. Ejemplo: `tools/mix_graphify.py` / `src/graphify/`.
