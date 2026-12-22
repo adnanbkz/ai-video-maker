@@ -723,7 +723,7 @@ const Overlay: React.FC = () => {
   const hPress = ph === "H" ? out(t, T.permiso + 0.25, 0.25) : 0;
   const hOk = ph === "H" ? back(t, T.permiso + 0.45, 0.35) : 0;
   // I: 9 de 10
-  const iC = ph === "I" ? back(t, T.segun - 0.05, 0.45) : 0;
+  const iC = ph === "I" ? back(t, T.funciona - 0.05, 0.45) : 0;
   const pct = ph === "I" ? 90.8 * io(t, T.nueve - 0.2, 1.1) : 0;
   const ticks = ph === "I" ? Math.floor(io(t, T.nueve - 0.1, 1.0) * 9.999) : 0;
   // J

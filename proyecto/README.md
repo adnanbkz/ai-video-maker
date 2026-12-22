@@ -106,6 +106,10 @@ npx remotion render src/index_<tema>.ts <Comp> out/AAAA-MM-DD_<tema>_video-calid
 
 Gotcha: un componente que hace `return null` antes de un hook rompe el render (error React #300).
 
+Gotcha (2026-12-22, reel NOCA): con three.js y `--concurrency=4` el render final salió con fantasmas de rótulos de
+escenas anteriores detrás de las piezas 3D, aunque los fotogramas sueltos salían limpios. Con `--concurrency=1` se
+fueron. Revisar fotogramas del MP4 final, no solo los stills.
+
 ## Portada
 
 `tools/portada/`: `node render.js ejemplos/muse-charm.json /ruta/AAAA-MM-DD_<tema>` saca la vertical (1080×1920) y
