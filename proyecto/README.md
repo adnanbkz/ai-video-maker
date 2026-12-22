@@ -125,3 +125,4 @@ El vídeo no se queda en el Mac.
 - Logos: simple-icons (jsdelivr), webs oficiales. Wikimedia limita con 429: pocas búsquedas y pausas.
 - Reels de referencia: `rea-video` para despiezarlos.
 - TTS solo si Adnan lo pide: ElevenLabs, voz Emilio (`ZCh4e9eZSUf41K4cmCEL`), `eleven_multilingual_v2`.
+  Ajustes (2026-12-22, Adnan: "bájale un poco el entusiasmo"): stability 0.5, similarity_boost 0.8, style 0.2, speaker boost, speed 1.06, language_code es. Una toma por frase. Para los vídeos nuevos; los ya hechos no se rehacen.
