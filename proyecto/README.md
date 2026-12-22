@@ -129,3 +129,6 @@ El vídeo no se queda en el Mac.
   similarity 0,8, **una toma por frase** con 1–2 etiquetas de tono en inglés (`[curious]`, `[excited]`, `[confident]`,
   `[playful]`, `[serious]`, `[reassuring]`), texto pasado antes por `tools/voz/pronunciar.py tts` y tomas unidas con
   `tools/voz/unir_tomas.py --keep 0.2`. Ejemplo: `tools/mix_graphify.py` / `src/graphify/`.
+  **Menos entusiasmo (2026-12-22, Adnan: "bájale un poco el entusiasmo... está bien pero demasiado", para los próximos
+  vídeos):** nada de `[excited]` ni `[playful]`; usar `[confident]`, `[curious]`, `[warm]` y stability 0,5. Animación
+  igual de tranquila: entradas sin rebote, sin saltos de la mascota y cámara suave.

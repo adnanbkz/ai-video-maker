@@ -59,12 +59,14 @@ v = v / np.max(np.abs(v)) * 0.7
 mixbuf[: len(v)] += v
 
 # música de fondo BAJITA en todos los vídeos (regla 2026-12-09): canción de public/music/, unos 20 dB por debajo de la voz
-MUSICA = os.path.join(ROOT, "public/music/i-can-do-anything-finale.wav")
+# MÚSICA (2026-12-22): Adnan pidió música en este reel. Su canción "I Can Do Anything" no está en la nube, así que va
+# el jazz que él eligió para los vídeos de Docker. Para cambiarla: MUSICA=public/music/<otra>.wav python3 tools/mix_protocolos.py
+MUSICA = os.path.join(ROOT, os.environ.get("MUSICA", "public/music/fondo_jazz.wav"))
 if os.path.exists(MUSICA):
     m = read_wav(MUSICA)
     m = np.tile(m, int(np.ceil(len(mixbuf) / len(m))))[: len(mixbuf)]
     vr = np.sqrt(np.mean(v[np.abs(v) > 0.02] ** 2))
-    m = m / max(np.sqrt(np.mean(m ** 2)), 1e-9) * vr * 0.05
+    m = m / max(np.sqrt(np.mean(m ** 2)), 1e-9) * vr * 0.14  # ~17 dB bajo la voz: "flojo pero que se escuche"
     fi, fo = int(0.3 * SR), int(2.0 * SR)
     m[:fi] *= np.linspace(0, 1, fi)
     m[-fo:] *= np.linspace(1, 0, fo)

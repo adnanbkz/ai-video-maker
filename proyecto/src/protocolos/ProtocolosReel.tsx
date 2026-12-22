@@ -14,6 +14,8 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
 import { Abs, SANS, clamp01, ease, norm, useT } from "../kit/motion";
 import { GEST, mascot } from "../kit/mascota";
 import { blinkAt } from "../kit/chars";
+import { GLB } from "../fijo/glb";
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import timing from "../protocolos.timing.json";
 
 type Wd = { w: string; line: number; start: number; end: number };
@@ -117,9 +119,9 @@ const KEY: Record<string, string> = {
 
 const io = (t: number, t0: number, d: number) => ease(t, t0, d, Easing.inOut(Easing.cubic));
 const out = (t: number, t0: number, d: number) => ease(t, t0, d, Easing.out(Easing.cubic));
-const back = (t: number, t0: number, d: number) => ease(t, t0, d, Easing.out(Easing.back(1.7)));
+const back = (t: number, t0: number, d: number) => ease(t, t0, d, Easing.out(Easing.back(0.8)));
 const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
-const win = (t: number, a: number, b: number, fi = 0.3, fo = 0.3) => Math.min(back(t, a, fi), 1 - io(t, b - fo, fo));
+const win = (t: number, a: number, b: number, fi = 0.35, fo = 0.3) => Math.min(out(t, a, fi), 1 - io(t, b - fo, fo));
 const winS = (t: number, a: number, b: number, fi = 0.3, fo = 0.3) => Math.min(out(t, a, fi), 1 - io(t, b - fo, fo));
 const rnd = (i: number) => {
   const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
@@ -477,7 +479,7 @@ const CamRig: React.FC = () => {
     p = p.map((v, j) => lerp(v, s.pos[j], k)) as V3;
     l = l.map((v, j) => lerp(v, s.look[j], k)) as V3;
   }
-  camera.position.set(p[0] + Math.sin(t * 0.7) * 0.1, p[1] + Math.sin(t * 0.9) * 0.06, p[2]);
+  camera.position.set(p[0] + Math.sin(t * 0.5) * 0.08, p[1] + 0.35 + Math.sin(t * 0.6) * 0.04, p[2]);
   camera.lookAt(l[0], l[1], l[2]);
   return null;
 };
@@ -500,11 +502,63 @@ const Bokeh: React.FC<{ t: number }> = ({ t }) => {
 // =====================================================================================
 // mundo
 // =====================================================================================
-const CLIENT: V3 = [-1.45, -0.25, 0];
-const SERVER: V3 = [1.45, -0.15, 0];
+const CLIENT: V3 = [-1.3, -0.3, 0];
+const SERVER: V3 = [1.4, -0.15, -0.3];
 const HEADER_Y = 1.55;
 
-const World: React.FC = () => {
+const Floor: React.FC = () => {
+  const tex = useMemo(
+    () =>
+      canvasTex(1024, 1024, (c) => {
+        c.fillStyle = "#1A1412";
+        c.fillRect(0, 0, 1024, 1024);
+        c.strokeStyle = "rgba(255,110,80,0.28)";
+        c.lineWidth = 2;
+        for (let i = 0; i <= 16; i++) {
+          c.beginPath(); c.moveTo(i * 64, 0); c.lineTo(i * 64, 1024); c.stroke();
+          c.beginPath(); c.moveTo(0, i * 64); c.lineTo(1024, i * 64); c.stroke();
+        }
+      }),
+    []
+  );
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(3, 3);
+  return (
+    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -1.55, -2]}>
+      <planeGeometry args={[40, 40]} />
+      <meshStandardMaterial map={tex} roughness={0.95} />
+    </mesh>
+  );
+};
+
+const NAMES = ["laptop", "rack", "movil", "router", "sensor", "monitor"] as const;
+let modelsP: Promise<THREE.Group[]> | null = null;
+const useModels = (): Models | null => {
+  const [m, setM] = useState<Models | null>(null);
+  const [h] = useState(() => delayRender("modelos protocolos", { timeoutInMilliseconds: 120000 }));
+  useEffect(() => {
+    modelsP =
+      modelsP ??
+      Promise.all(NAMES.map((n) => new Promise<THREE.Group>((res, rej) => new GLTFLoader().load(staticFile(`protocolos/glb/${n}.glb`), (g) => res(g.scene), undefined, rej))));
+    modelsP
+      .then((arr) => {
+        const o = {} as Models;
+        NAMES.forEach((n, i) => (o[n] = arr[i]));
+        setM(o);
+      })
+      .catch((e) => {
+        console.error("GLB", e);
+        continueRender(h);
+      });
+  }, [h]);
+  useEffect(() => {
+    if (m) requestAnimationFrame(() => requestAnimationFrame(() => continueRender(h)));
+  }, [m, h]);
+  return m;
+};
+
+type Models = Record<"laptop" | "rack" | "movil" | "router" | "sensor" | "monitor", THREE.Group | null>;
+const World: React.FC<{ m: Models }> = ({ m }) => {
   const { t } = useT();
   const glow = useMemo(glowTex, []);
   const tx = useMemo(
@@ -632,11 +686,13 @@ const World: React.FC = () => {
   return (
     <>
       <CamRig />
-      <ambientLight intensity={0.6} />
-      <directionalLight position={[3, 5, 6]} intensity={1.6} />
-      <pointLight position={[-4, 1, 4]} intensity={14} color={C_WS} />
-      <pointLight position={[4, -1, 4]} intensity={14} color={C_HTTP} />
-      <Bokeh t={t} />
+      <fog attach="fog" args={["#141110", 9, 19]} />
+      <hemisphereLight args={["#FFE9D6", "#3A2A22", 1.6]} />
+      <directionalLight position={[3, 6, 5]} intensity={3.2} color="#FFD9B8" />
+      <directionalLight position={[0, 1, 8]} intensity={1.2} color="#FFFFFF" />
+      <directionalLight position={[-4, 2, -3]} intensity={0.8} color="#7FB8FF" />
+      <pointLight position={[-4, 1, 4]} intensity={6} color={C_WS} />
+      <Floor />
 
       {/* 1. videollamada */}
       {callO > 0.01 ? (
@@ -707,22 +763,23 @@ const World: React.FC = () => {
       <Plane pos={planePos} rot={[-0.4, 1.2, -0.2]} s={fly > 0 && fly < 1 ? 0.8 : 0} />
 
       {/* 3-4. cliente y servidor */}
-      <Laptop pos={CLIENT} s={http * 1.0} screen={t > T.mensaje && t < T.entre ? "#2E1065" : "#0F2A3A"} />
-      <Server pos={SERVER} s={http * 1.0} led={heat > 0.4 ? RED : serverOk ? GREEN : C_HTTP} shake={heat} heat={heat} />
+      {http > 0.01 ? <GLB scene={m.laptop} size={1.3} position={CLIENT} rotation={[0.1, 0.5, 0]} scale={http} /> : null}
+      {http > 0.01 ? <GLB scene={m.rack} size={1.6} position={[SERVER[0] + heat * Math.sin(t * 60) * 0.04, SERVER[1], SERVER[2]]} rotation={[0, -0.45, 0]} scale={http} /> : null}
+      {http > 0.01 ? <Sprite map={glow} pos={[SERVER[0], SERVER[1], -0.6]} scale={[2.6, 2.6]} o={http * Math.max(heat, serverOk ? 0.6 : 0, 0.2)} add color={heat > 0.4 ? RED : serverOk ? GREEN : C_HTTP} /> : null}
       {http > 0.01 ? (
         <>
-          <Packet pos={along([-0.8, 0.35, 0.3], [0.9, 0.35, 0.3], kReq)} col={C_HTTP} tex={tx.get} o={reqO} w={1.0} />
-          <Packet pos={along([0.9, -0.55, 0.3], [-0.8, -0.55, 0.3], kRes)} col={GREEN} tex={tx.ok} o={resO} w={0.9} />
+          <Packet pos={along([-0.8, 0.45, 0.9], [0.9, 0.45, 0.9], kReq)} col={C_HTTP} tex={tx.get} o={reqO} w={1.0} />
+          <Packet pos={along([0.9, -0.45, 0.9], [-0.8, -0.45, 0.9], kRes)} col={GREEN} tex={tx.ok} o={resO} w={0.9} />
           <Sprite map={tx.q} pos={[1.5, 1.1, 0.4]} scale={[0.7, 0.7]} o={qO} />
-          <Cookie pos={along([-0.8, 0.45, 0.4], [1.0, 0.45, 0.4], kCookie)} s={cookieO * 0.9} />
-          <Packet pos={along([-0.8, -0.05, 0.4], [1.0, -0.05, 0.4], io(t, T.tokens - 0.05, 0.75))} col={C_MQTT} tex={tx.tok} o={t > T.tokens - 0.05 && t < T.chat - 0.1 ? 1 : 0} w={0.9} />
+          <Cookie pos={along([-0.8, 0.5, 0.9], [0.95, 0.5, 0.9], kCookie)} s={cookieO * 0.9} />
+          <Packet pos={along([-0.8, -0.05, 0.9], [0.95, -0.05, 0.9], io(t, T.tokens - 0.05, 0.75))} col={C_MQTT} tex={tx.tok} o={t > T.tokens - 0.05 && t < T.chat - 0.1 ? 1 : 0} w={0.9} />
           {/* polling: preguntas sin parar */}
           {poll
             ? [...Array(16)].map((_, i) => {
                 const t0 = T.pregunta + i * 0.17;
                 const k = (t - t0) / 0.7;
                 if (k < 0 || k > 1) return null;
-                return <Packet key={i} pos={along([-0.8, 0.6 - (i % 4) * 0.28, 0.3], [0.95, 0.6 - (i % 4) * 0.28, 0.3], k)} col={C_HTTP} tex={tx.ask} s={0.55} w={1.1} o={1 - io(t, T.pues, 0.3)} />;
+                return <Packet key={i} pos={along([-0.8, 0.6 - (i % 4) * 0.28, 0.9], [0.95, 0.6 - (i % 4) * 0.28, 0.9], k)} col={C_HTTP} tex={tx.ask} s={0.55} w={1.1} o={1 - io(t, T.pues, 0.3)} />;
               })
             : null}
           {/* WebSocket: túnel abierto y mensajes que llegan solos */}
@@ -740,9 +797,10 @@ const World: React.FC = () => {
       {grpc > 0.01 ? (
         <group scale={grpc}>
           {SV.map((p, i) => (
-            <group key={i} position={p} rotation={[0.1, Math.sin(t * 0.8 + i) * 0.2, 0]}>
-              <Box size={[1.25, 0.85, 0.7]} col="#14532D" r={0.1} emissive={C_GRPC} ei={0.1 + lit * 0.15} />
-              <Face tex={[tx.auth, tx.pagos, tx.pedidos][i]} w={1.15} h={0.29} pos={[0, 0, 0.36]} />
+            <group key={i} position={p} rotation={[0, Math.sin(t * 0.5 + i) * 0.15 - 0.2, 0]}>
+              <GLB scene={m.rack} size={1.0} position={[0, 0.12, 0]} />
+              <Sprite map={glow} pos={[0, 0.1, -0.5]} scale={[1.6, 1.6]} o={0.15 + lit * 0.45} add color={C_GRPC} />
+              <Face tex={[tx.auth, tx.pagos, tx.pedidos][i]} w={1.15} h={0.29} pos={[0, -0.52, 0.4]} />
             </group>
           ))}
           {[
@@ -785,24 +843,13 @@ const World: React.FC = () => {
       {mq > 0.01 ? (
         <group scale={mq}>
           {/* broker */}
-          <group position={BRK} rotation={[0.25, t * 0.5, 0]}>
-            <mesh>
-              <cylinderGeometry args={[0.62, 0.62, 0.42, 6]} />
-              <meshStandardMaterial color={C_MQTT} emissive={C_MQTT} emissiveIntensity={0.25 + (t > T.broker ? 0.35 : 0)} roughness={0.45} />
-            </mesh>
-          </group>
+          <GLB scene={m.router} size={1.3} position={BRK} rotation={[0.25, 0.3 + Math.sin(t * 0.6) * 0.2, 0]} />
+          <Sprite map={glow} pos={[BRK[0], BRK[1], -0.6]} scale={[2.4, 2.4]} o={0.25 + (t > T.broker ? 0.4 : 0)} add color={C_MQTT} />
           <Sprite map={tx.broker} pos={[0, -0.72, 0.6]} scale={[1.3, 0.32]} o={out(t, T.broker - 0.1, 0.3)} />
           {/* sensores: termómetro con pila baja */}
           {SEN.map((p, i) => (
             <group key={i} position={p} scale={back(t, T.sensores + i * 0.12, 0.4) * 0.8}>
-              <mesh position={[0, 0.12, 0]}>
-                <cylinderGeometry args={[0.09, 0.09, 0.55, 16]} />
-                <meshStandardMaterial color="#F1F5F9" roughness={0.4} />
-              </mesh>
-              <mesh position={[0, -0.22, 0]}>
-                <sphereGeometry args={[0.16, 20, 20]} />
-                <meshStandardMaterial color={RED} emissive={RED} emissiveIntensity={0.3} />
-              </mesh>
+              <GLB scene={m.sensor} size={0.85} rotation={[0.9, 0.3, 0]} />
               {/* pila */}
               <group position={[0.36, 0.05, 0]} scale={out(t, T.bateria, 0.3)}>
                 <Box size={[0.2, 0.36, 0.12]} col="#334155" r={0.03} />
@@ -828,22 +875,8 @@ const World: React.FC = () => {
             : null}
           {/* broker → suscriptores */}
           {SUB.map((p, i) => (
-            <group key={i} position={p} scale={back(t, T.broker + i * 0.1, 0.4) * 0.85} rotation={[0, -0.3, 0]}>
-              {i === 0 ? (
-                <>
-                  <Box size={[0.42, 0.78, 0.07]} col="#0F172A" r={0.07} />
-                  <Box size={[0.36, 0.66, 0.01]} pos={[0, 0, 0.04]} col="#1E3A5F" r={0.02} emissive="#1E3A5F" ei={0.5} />
-                </>
-              ) : i === 1 ? (
-                <>
-                  <Box size={[0.9, 0.6, 0.06]} col="#0F172A" r={0.05} />
-                  {[0, 1, 2, 3].map((k) => (
-                    <Box key={k} size={[0.12, 0.12 + 0.1 * k + 0.06 * Math.sin(t * 3 + k), 0.02]} pos={[-0.27 + k * 0.18, -0.15 + (0.06 + 0.05 * k) * 0.5, 0.04]} col={C_MQTT} r={0.01} emissive={C_MQTT} ei={0.5} />
-                  ))}
-                </>
-              ) : (
-                <Laptop pos={[0, 0.2, 0]} s={0.55} />
-              )}
+            <group key={i} position={p} scale={out(t, T.broker + i * 0.1, 0.4) * 0.85} rotation={[0, -0.4, 0]}>
+              <GLB scene={[m.movil, m.monitor, m.laptop][i]} size={[0.75, 0.9, 0.85][i]} />
             </group>
           ))}
           {t > T.reparte - 0.1
@@ -906,7 +939,7 @@ const Presenter: React.FC = () => {
   const W = Math.ceil(1000 * s);
   const H = Math.ceil(1150 * s);
   const vis = t < MASCOT_IN ? 0 : back(t, MASCOT_IN, 0.5);
-  const hops = [T.elegiras, T.pues, T.mejor, T.manda];
+  const hops: number[] = [];
   const hop = hops.reduce((acc, h) => (t > h && t < h + 0.45 ? Math.sin(((t - h) / 0.45) * Math.PI) * 36 : acc), 0);
   const look: [number, number] = gestAt(t) === "point" ? [0.2, -0.9] : [0.1, -0.2];
   useLayoutEffect(() => {
@@ -993,9 +1026,9 @@ const Backdrop: React.FC = () => {
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(ellipse 80% 45% at ${30 + a / 6}% 36%, rgba(56,189,248,0.22) 0%, rgba(0,0,0,0) 70%),
-          radial-gradient(ellipse 70% 40% at ${72 - a / 8}% 62%, rgba(167,139,250,0.20) 0%, rgba(0,0,0,0) 70%),
-          linear-gradient(180deg, #0A1A24 0%, #0D2230 50%, #081620 100%)`,
+        background: `radial-gradient(ellipse 80% 45% at ${30 + a / 6}% 36%, rgba(255,140,90,0.14) 0%, rgba(0,0,0,0) 70%),
+          radial-gradient(ellipse 70% 40% at ${72 - a / 8}% 62%, rgba(120,90,70,0.16) 0%, rgba(0,0,0,0) 70%),
+          linear-gradient(180deg, #120F0E 0%, #1A1513 50%, #141110 100%)`,
       }}
     />
   );
@@ -1018,13 +1051,14 @@ const Grain: React.FC = () => {
 export const ProtocolosReel: React.FC<{ mix?: boolean }> = ({ mix = true }) => {
   const { t } = useT();
   const fonts = useFonts();
+  const models = useModels();
   const fade = clamp01((t - (DURATION - 0.45)) / 0.45);
   return (
     <AbsoluteFill style={{ background: "#0A1A24", overflow: "hidden" }}>
       <Backdrop />
-      {fonts ? (
+      {fonts && models ? (
         <ThreeCanvas width={1080} height={1920} gl={{ antialias: true, alpha: true }} camera={{ position: [0, 0, 11], fov: 40 }} style={{ position: "absolute", left: 0, top: -110 }}>
-          <World />
+          <World m={models} />
         </ThreeCanvas>
       ) : null}
       <Grain />

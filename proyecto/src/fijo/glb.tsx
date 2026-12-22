@@ -48,6 +48,7 @@ export const GLB: React.FC<{
   const obj = useMemo(() => {
     if (!scene) return null;
     const c = scene.clone(true);
+    c.updateMatrixWorld(true);
     const box = new THREE.Box3().setFromObject(c);
     const s = new THREE.Vector3();
     const ctr = new THREE.Vector3();
