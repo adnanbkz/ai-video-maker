@@ -82,6 +82,7 @@ const KEY: Record<string, string> = {
   "28.000": GREEN,
   choques: RED,
   catorce: BLUE,
+  "14": BLUE,
   "38": GREEN,
   preciso: GREEN,
   ves: ORANGE,
@@ -600,26 +601,26 @@ const verdictTex = (rows: { k: string; v: string; col: string; on: number }[]) =
 // =====================================================================================
 type Shot = { at: number; pos: [number, number, number]; look: [number, number, number]; d?: number };
 const SHOTS: Shot[] = [
-  { at: 0, pos: [0, 1.2, 9.6], look: [0, 1.0, 0] },
-  { at: 0.1, pos: [0.1, 1.15, 9.0], look: [0, 1.0, 0], d: 3.0 },
+  { at: 0, pos: [0, 1.2, 10.4], look: [0, 1.0, 0] },
+  { at: 0.1, pos: [0.1, 1.15, 9.9], look: [0, 1.0, 0], d: 3.0 },
   { at: T.descargo - 0.2, pos: [0, 1.6, 8.8], look: [0, 1.35, 0], d: 0.8 },
   { at: T.no, pos: [0, 1.3, 7.9], look: [0, 1.1, 0], d: 0.6 },
   { at: T.pero, pos: [0.3, 1.6, 8.6], look: [0, 1.1, 0], d: 1.0 },
   { at: T.cinco, pos: [-0.1, 1.7, 8.3], look: [0, 1.2, 0], d: 1.2 },
-  { at: T.reto - 0.25, pos: [0, 1.15, 8.7], look: [0, 1.05, 0], d: 0.7 },
+  { at: T.reto - 0.25, pos: [0, 1.15, 9.7], look: [0, 1.05, 0], d: 0.7 },
   { at: T.sala, pos: [0, 1.6, 8.6], look: [0, 1.5, 0], d: 0.8 },
   { at: T.choques, pos: [0.3, 1.8, 7.8], look: [0.15, 1.7, 0], d: 0.9 },
   { at: T.termino - 0.2, pos: [0, 1.5, 8.4], look: [0, 1.4, 0], d: 0.7 },
   { at: T.noche, pos: [-0.3, 1.5, 8.0], look: [0, 1.4, 0], d: 1.4 },
-  { at: T.vale - 0.1, pos: [0, 1.15, 8.7], look: [0, 1.05, 0], d: 0.7 },
+  { at: T.vale - 0.1, pos: [0, 1.15, 9.7], look: [0, 1.05, 0], d: 0.7 },
   { at: T.lanzo, pos: [0, 1.4, 8.4], look: [0, 1.3, 0], d: 0.8 },
-  { at: T.preciso - 0.3, pos: [-0.4, 1.4, 7.4], look: [-0.6, 1.3, 0], d: 0.9 },
-  { at: T.entonces, pos: [0, 1.15, 8.7], look: [0, 1.05, 0], d: 0.7 },
+  { at: T.preciso - 0.3, pos: [0, 1.4, 8.3], look: [-0.1, 1.3, 0], d: 0.9 },
+  { at: T.entonces, pos: [0, 1.15, 9.7], look: [0, 1.05, 0], d: 0.7 },
   { at: T.ves, pos: [0.2, 1.5, 8.0], look: [0, 1.4, 0], d: 0.9 },
   { at: T.deepseek4, pos: [-0.2, 1.4, 7.8], look: [0, 1.35, 0], d: 1.0 },
   { at: T.osea - 0.2, pos: [0, 1.4, 8.4], look: [0, 1.3, 0], d: 0.8 },
   { at: T.acabado2, pos: [0.25, 1.4, 7.8], look: [0, 1.3, 0], d: 1.2 },
-  { at: T.sigueme - 0.2, pos: [0, 1.2, 9.4], look: [0, 1.0, 0], d: 1.4 },
+  { at: T.sigueme - 0.2, pos: [0, 1.2, 10.2], look: [0, 1.0, 0], d: 1.4 },
 ];
 const CamRig: React.FC = () => {
   const { t } = useT();
@@ -790,11 +791,11 @@ const World: React.FC = () => {
 
       {/* --- despiece: SSD → memoria → GPU --- */}
       <group scale={0.72}>
-        <Exploded t={t} k={explode} pos={[-1.25, 0, 0]} flow={flow} />
+        <Exploded t={t} k={explode} pos={[-0.6, 0, 0]} flow={flow} />
       </group>
-      <Sprite map={tx.labGPU} pos={[0.78, 1.6, 0.6]} scale={[lab.w, lab.h]} o={explode * out(t, T.pero + 0.6, 0.3)} />
-      <Sprite map={tx.labRAM} pos={[0.78, 0.82, 0.6]} scale={[lab.w, lab.h]} o={explode * out(t, T.pero + 0.8, 0.3)} />
-      <Sprite map={tx.labSSD} pos={[0.78, 0.04, 0.6]} scale={[lab.w, lab.h]} o={explode * out(t, T.ssd, 0.3)} />
+      <Sprite map={tx.labGPU} pos={[1.05, 1.6, 0.6]} scale={[lab.w, lab.h]} o={explode * out(t, T.pero + 0.6, 0.3)} />
+      <Sprite map={tx.labRAM} pos={[1.05, 0.82, 0.6]} scale={[lab.w, lab.h]} o={explode * out(t, T.pero + 0.8, 0.3)} />
+      <Sprite map={tx.labSSD} pos={[1.05, 0.04, 0.6]} scale={[lab.w, lab.h]} o={explode * out(t, T.ssd, 0.3)} />
       <Sprite map={tx.tok} pos={[0, 2.5, 0.4]} scale={[1.8 * back(t, T.cinco, 0.4), 0.35 * back(t, T.cinco, 0.4)]} o={explode * out(t, T.cinco, 0.25)} />
 
       {/* --- el reto: la Tierra con 28.000 objetos --- */}
@@ -827,7 +828,7 @@ const World: React.FC = () => {
       </group>
 
       {/* --- veredicto --- */}
-      <Card tex={verd} w={3.1} h={1.92} pos={[0, 1.35, 0]} s={0.7 + 0.3 * back(t, T.osea - 0.1, 0.45)} o={verdO} />
+      <Card tex={verd} w={2.8} h={1.73} pos={[0, 1.35, 0]} s={0.7 + 0.3 * back(t, T.osea - 0.1, 0.45)} o={verdO} />
     </>
   );
 };
