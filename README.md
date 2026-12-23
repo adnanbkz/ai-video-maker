@@ -30,7 +30,8 @@ Cada una tiene su `README.md`. Lee solo la del paso en el que estés.
 7. **Todo se ancla a la transcripción real**, nunca a los tiempos del guion. El fotograma 0 es el gancho.
 8. **Sonido:** solo la música que Adnan da o aprueba (ahora "I Can Do Anything", bajita en todos) + SFX del banco.
 9. **Audio aprobado antes de renderizar**, salvo "hazlo de una" / "no me pidas okey".
-10. **Final:** ~1 s después de su última palabra, con un fundido corto. Sin perfil ni móvil de "Sígueme".
+10. **Final:** termina diciendo "Sígueme en noticiasde.ia para no perderte más información útil" (2026-12-23), y ~1 s
+    después de su última palabra, con un fundido corto. Se dice, pero sin enseñar el perfil ni un móvil de "Sígueme".
 11. **3D bonito, nunca cajas.** Fotogramas de prueba antes del render largo.
 12. **Que no se note hecho con IA** y **revisar fotograma a fotograma** ([lista](estilos/comun/README.md)).
 13. **Entrega solo en Google Drive**, a máxima calidad. Descripción y tags, en el chat.

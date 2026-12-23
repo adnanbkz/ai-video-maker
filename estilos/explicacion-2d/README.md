@@ -19,5 +19,5 @@ de Instagram `Dg8BcyCuJ5u`, nunca su guion. **Para** problema y solución, pasos
 | Color | Papel, negro y rojo. Nada más |
 | Subtítulos | No hay: el título de cada escena es el texto. Aquí sí valen las mayúsculas |
 | Gancho | Imagen partida en diagonal con línea blanca + bloque negro con una palabra tachada y una frase enorme en rojo |
-| Final | Fondo negro con "COMENTA" + palabra en caja roja, solo si hay CTA hablado |
+| Final | Fondo negro con "COMENTA" + palabra en caja roja, solo si el guion pide comentar una palabra |
 | Personaje | Ninguno (2026-12-23) |
