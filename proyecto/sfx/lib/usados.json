@@ -201,6 +201,9 @@
 "click/halo-hard_01.wav": [
 "pc"
 ],
+"click/halo-hard_02.wav": [
+"tracek"
+],
 "click/halo-hard_05.wav": [
 "pc"
 ],
@@ -236,6 +239,9 @@
 ],
 "click/hi75-knob_01.wav": [
 "trace"
+],
+"click/hi75-knob_03.wav": [
+"tracek"
 ],
 "click/hi75-knob_04.wav": [
 "museglimmer"
@@ -284,6 +290,9 @@
 ],
 "click/ps5-snappy_03.wav": [
 "explore"
+],
+"click/ps5-snappy_04.wav": [
+"tracek"
 ],
 "click/ps5-snappy_06.wav": [
 "claude_oauth"
@@ -589,7 +598,8 @@
 "fone",
 "gta6",
 "t3code",
-"gemma"
+"gemma",
+"tracek"
 ],
 "error/error_008.wav": [
 "osi",
@@ -637,7 +647,8 @@
 "osi",
 "xcode",
 "mal",
-"explore"
+"explore",
+"tracek"
 ],
 "error/error_016.wav": [
 "fone",
@@ -2049,7 +2060,8 @@
 ],
 "success/success_015.wav": [
 "switch",
-"cheat-engine"
+"cheat-engine",
+"tracek"
 ],
 "success/success_016.wav": [
 "xcode",
@@ -2106,7 +2118,8 @@
 ],
 "success/success_028.wav": [
 "xcode",
-"negocios"
+"negocios",
+"tracek"
 ],
 "success/success_029.wav": [
 "todo-a-rust",
@@ -2156,7 +2169,8 @@
 "gemma",
 "sonnet56",
 "pc",
-"ytcarpetas"
+"ytcarpetas",
+"tracek"
 ],
 "swipe/swipe_003.wav": [
 "quick",
@@ -2231,7 +2245,8 @@
 "ram-baja-2028",
 "sonnet56",
 "carpetas",
-"nombre-procesador"
+"nombre-procesador",
+"tracek"
 ],
 "swipe/swipe_009.wav": [
 "fone",
@@ -2243,7 +2258,8 @@
 "claude-apple-watch",
 "sonnet56",
 "nombre-procesador",
-"universalbrain"
+"universalbrain",
+"tracek"
 ],
 "swipe/swipe_010.wav": [
 "bubble",
@@ -2280,7 +2296,8 @@
 "claude_oauth",
 "determinista",
 "nombre-procesador",
-"cpp3d"
+"cpp3d",
+"tracek"
 ],
 "swipe/swipe_013.wav": [
 "bubble",
@@ -2353,7 +2370,8 @@
 "rtx",
 "carpetas",
 "nanobanana",
-"universalbrain"
+"universalbrain",
+"tracek"
 ],
 "swipe/swipe_019.wav": [
 "fone",
@@ -2365,7 +2383,8 @@
 "claude_oauth",
 "sonnet56",
 "nanobanana",
-"cpp3d"
+"cpp3d",
+"tracek"
 ],
 "swipe/swipe_020.wav": [
 "osi",
@@ -2439,7 +2458,8 @@
 "gp"
 ],
 "tap/tap_009.wav": [
-"chmod"
+"chmod",
+"tracek"
 ],
 "tap/tap_010.wav": [
 "xcode",
@@ -2672,7 +2692,8 @@
 "gtaleak"
 ],
 "tap/tap_070.wav": [
-"fzero"
+"fzero",
+"tracek"
 ],
 "tap/tap_071.wav": [
 "roblox",
@@ -2687,7 +2708,8 @@
 "claude_oauth"
 ],
 "tap/tap_074.wav": [
-"rmrf"
+"rmrf",
+"tracek"
 ],
 "tap/tap_075.wav": [
 "xcode",
@@ -2839,10 +2861,12 @@
 "claude_oauth"
 ],
 "tap/tap_113.wav": [
-"rmrf"
+"rmrf",
+"tracek"
 ],
 "tap/tap_114.wav": [
-"roblox"
+"roblox",
+"tracek"
 ],
 "tap/tap_115.wav": [
 "quick",
@@ -2896,7 +2920,8 @@
 "claude-apps"
 ],
 "tap/tap_128.wav": [
-"ram"
+"ram",
+"tracek"
 ],
 "tap/tap_129.wav": [
 "fable",
@@ -2966,6 +2991,9 @@
 "toggle/camera-latch_02.wav": [
 "nombre-procesador"
 ],
+"toggle/camera-latch_05.wav": [
+"tracek"
+],
 "toggle/guitar-toggle-off_04.wav": [
 "carpetas"
 ],
@@ -2993,6 +3021,9 @@
 "toggle/popper-dice_04.wav": [
 "nombre-procesador"
 ],
+"toggle/popper-empty_02.wav": [
+"tracek"
+],
 "toggle/popper-empty_04.wav": [
 "ram-baja-2028"
 ],
@@ -3004,6 +3035,9 @@
 ],
 "toggle/ps5-double_06.wav": [
 "nombre-procesador"
+],
+"toggle/ps5-double_07.wav": [
+"tracek"
 ],
 "toggle/ps5-dull_06.wav": [
 "nombre-procesador"
@@ -3017,6 +3051,9 @@
 "toggle/sd-distorted_05.wav": [
 "pc"
 ],
+"toggle/sd-metallic_04.wav": [
+"tracek"
+],
 "toggle/sd-metallic_06.wav": [
 "nombre-procesador"
 ],
@@ -3029,6 +3066,9 @@
 "toggle/sd-resonant_04.wav": [
 "carpetas"
 ],
+"toggle/sd-squelchy_05.wav": [
+"tracek"
+],
 "toggle/synth-on_03.wav": [
 "explore"
 ],
@@ -3037,6 +3077,9 @@
 ],
 "toggle/tonal-on_03.wav": [
 "nombre-procesador"
+],
+"toggle/treadmill-flinty_01.wav": [
+"tracek"
 ],
 "typing/typing_001.wav": [
 "osi",
@@ -3173,7 +3216,8 @@
 "roblox",
 "chmod",
 "ram-baja-2028",
-"pc"
+"pc",
+"tracek"
 ],
 "typing/typing_s07.wav": [
 "fone",
@@ -3279,7 +3323,8 @@
 "mal",
 "ianr",
 "claude_oauth",
-"cpp3d"
+"cpp3d",
+"tracek"
 ],
 "whoosh/whoosh_012.wav": [
 "fable",
@@ -3489,7 +3534,8 @@
 "hackeo",
 "claude-apps",
 "claude_oauth",
-"explore"
+"explore",
+"tracek"
 ],
 "whoosh/whoosh_s02.wav": [
 "todo-a-rust",
@@ -3497,7 +3543,8 @@
 "hackeo",
 "nemotron",
 "karpathy",
-"nombre-procesador"
+"nombre-procesador",
+"tracek"
 ],
 "whoosh/whoosh_s03.wav": [
 "switch",
@@ -3585,7 +3632,8 @@
 "g61",
 "nemotron",
 "claude_oauth",
-"nombre-procesador"
+"nombre-procesador",
+"tracek"
 ],
 "whoosh/whoosh_s14.wav": [
 "fone",
