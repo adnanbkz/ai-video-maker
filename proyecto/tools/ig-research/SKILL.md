@@ -56,7 +56,7 @@ Instagram no está conectado y no se puede scrapear directamente. Entonces:
 Escribe `informe.md` en la carpeta de la ejecución con:
 1. **Top 5 temas para hacer ya**: título del reel, por qué puede petar, hook de los primeros 2 segundos y fuente con enlace.
 2. **Hooks que funcionan** (Modo A): fórmula replicable, frase de apertura y métricas de cada outlier.
-3. **Formatos en tendencia** este mes y cómo encajan con el estilo 2D + mascota del canal.
+3. **Formatos en tendencia** este mes y cómo encajan con el estilo elegido (speedy o kodekloud), siempre sin mascota.
 4. **Hashtags y palabras clave** más repetidos.
 5. **Qué evitar**: temas ya quemados en el nicho.
 

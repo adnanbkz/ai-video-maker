@@ -9,7 +9,7 @@ import {
 
 export type Beat = (word: string, nth?: number) => number;
 export type SceneArgs = { t: number; lt: number; dur: number; b: Beat };
-export type Scene = { draw: (ctx: Ctx, a: SceneArgs) => void; mascot?: "left" | "right"; gesture?: string };
+export type Scene = { draw: (ctx: Ctx, a: SceneArgs) => void };
 
 const FY = 760; // suelo
 const watch = (t: number) => ({ lean: 0.12, armB: [0.6, 0.9], armF: [1.2 + Math.sin(t * 2) * 0.08, 0.45], legB: [1.45, -1.5], legF: [1.55, -1.55] } as any);
@@ -343,7 +343,6 @@ export const SCENES: Scene[] = [
   },
   // 1 · No es broma. El test fallaba, la build estaba en rojo... quitar el test. Build en verde, todos contentos.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.04 });
@@ -361,7 +360,6 @@ export const SCENES: Scene[] = [
   },
   // 2 · Kent Beck ... un método que publicó en los noventa ... dejó en un cajón.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.05, cx: 900 });
@@ -391,8 +389,6 @@ export const SCENES: Scene[] = [
   },
   // 3 · Se llama Extreme Programming, o XP ... doce prácticas ... al revés. Esa te la guardo para el final.
   {
-    mascot: "right",
-    gesture: "point",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.03 });
@@ -415,10 +411,9 @@ export const SCENES: Scene[] = [
     },
   },
   // 4 · Primero, el problema.
-  { mascot: "left", draw: (ctx, a) => titleCard(ctx, a, "1", "El problema") },
+  { draw: (ctx, a) => titleCard(ctx, a, "1", "El problema") },
   // 5 · Abres Claude Code, Codex o Cursor ... una semana ... una tarde.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.06, cx: 1000 });
@@ -444,7 +439,6 @@ export const SCENES: Scene[] = [
   },
   // 6 · Beck compara al agente con un genio de la lámpara ... atajos ... ningún test en rojo.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.05 });
@@ -474,8 +468,6 @@ export const SCENES: Scene[] = [
   },
   // 7 · la factura: +154 % pull requests, +91 % revisión (Faros AI, 2025)
   {
-    mascot: "left",
-    gesture: "point",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx);
@@ -496,7 +488,6 @@ export const SCENES: Scene[] = [
   },
   // 8 · torre de folios de miles de líneas ... Dave Farley ... no escala ... línea trescientas aprobando sin mirar.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.06, cx: 900, cy: 500 });
@@ -527,8 +518,6 @@ export const SCENES: Scene[] = [
   },
   // 9 · Escribir código sale casi regalado. Comprobar que está bien cuesta lo mismo.
   {
-    mascot: "left",
-    gesture: "shrug",
     draw: (ctx, a) => {
       const { lt, dur, b } = a;
       studio(ctx, "#eef1e8");
@@ -591,8 +580,6 @@ export const SCENES: Scene[] = [
   },
   // 10 · Vale, ¿y qué pinta aquí un libro de los noventa?
   {
-    mascot: "left",
-    gesture: "shrug",
     draw: (ctx, a) => {
       const { lt, dur, t } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.08, cx: 1000, cy: 480 });
@@ -605,7 +592,6 @@ export const SCENES: Scene[] = [
   },
   // 11 · si ya sabemos que funcionan, ¿y si las subimos al máximo? Como el volumen de un amplificador, hasta el diez.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx, "#ece7df");
@@ -638,7 +624,6 @@ export const SCENES: Scene[] = [
   },
   // 12 · revisar todo el rato: dos personas un teclado · test antes · juntar muchas veces al día
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx);
@@ -675,7 +660,6 @@ export const SCENES: Scene[] = [
   },
   // 13 · doce prácticas ... Beck las publica en 1999, Extreme Programming Explained.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.04 });
@@ -692,7 +676,6 @@ export const SCENES: Scene[] = [
   },
   // 14 · ¿Y qué pasó? Que ganó Scrum.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.06, cx: 900 });
@@ -704,7 +687,6 @@ export const SCENES: Scene[] = [
   },
   // 15 · Scrum: reuniones, sprints, pósits; no impone práctica técnica. XP pedía disciplina; dos ingenieros un teclado: ningún jefe lo firmaba.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.03 });
@@ -735,7 +717,6 @@ export const SCENES: Scene[] = [
   },
   // 16 · Fowler, 2009: flaccid Scrum. Todas las reuniones, sin disciplina técnica; el código se estropea como una nevera que nadie limpia.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.05, cx: 860 });
@@ -755,8 +736,6 @@ export const SCENES: Scene[] = [
   },
   // 17 · Ahora mete agentes en un equipo así. El mismo desorden, pero a toda velocidad.
   {
-    mascot: "left",
-    gesture: "shrug",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.04 });
@@ -776,7 +755,6 @@ export const SCENES: Scene[] = [
   },
   // 18 · lo que hacía caro XP era teclear. Y teclear ya no te toca a ti.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.05 });
@@ -799,10 +777,9 @@ export const SCENES: Scene[] = [
     },
   },
   // 19 · Primer hábito: el test va antes que el código.
-  { mascot: "left", draw: (ctx, a) => titleCard(ctx, a, "Hábito 1", "el test va primero") },
+  { draw: (ctx, a) => titleCard(ctx, a, "Hábito 1", "el test va primero") },
   // 20 · pereza en los noventa ... con un agente el test es el encargo. Prompt vago = hueco para inventar. Test en rojo = listón a altura exacta.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx, "#e9efe9");
@@ -870,8 +847,6 @@ export const SCENES: Scene[] = [
   },
   // 21 · estudios académicos de 2024: tests + enunciado => el código acierta más.
   {
-    mascot: "left",
-    gesture: "point",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx);
@@ -901,7 +876,6 @@ export const SCENES: Scene[] = [
   },
   // 22 · dos normas: un test pequeño cada vez; prohibido que el agente borre o reescriba un test. Lo que se toca es el código.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.04 });
@@ -935,10 +909,9 @@ export const SCENES: Scene[] = [
     },
   },
   // 23 · Segundo hábito
-  { mascot: "left", draw: (ctx, a) => titleCard(ctx, a, "Hábito 2", "integrar a menudo") },
+  { draw: (ctx, a) => titleCard(ctx, a, "Hábito 2", "integrar a menudo") },
   // 24 · Nada de ramas de tres semanas que vuelven convertidas en monstruo ... rasguño ... una PR pequeña se lee en lo que dura un café.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx, "#eef0f3");
@@ -967,7 +940,6 @@ export const SCENES: Scene[] = [
   },
   // 25 · Tercer hábito ... dos personas con un solo teclado ... el segundo asiento lo ocupa el agente.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.05, cx: 1000 });
@@ -996,7 +968,6 @@ export const SCENES: Scene[] = [
   },
   // 26 · coche de rally: él conduce, tú copiloto con el mapa.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.03 });
@@ -1049,7 +1020,6 @@ export const SCENES: Scene[] = [
   },
   // 27 · augmented coding vs vibe coding
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx);
@@ -1075,8 +1045,6 @@ export const SCENES: Scene[] = [
   },
   // 28 · ¿Entonces un método de los noventa lo arregla todo? Pues no. Tiene dos agujeros.
   {
-    mascot: "right",
-    gesture: "shrug",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.06 });
@@ -1105,7 +1073,6 @@ export const SCENES: Scene[] = [
   },
   // 29 · agujero 1: pasa los tests en segundos pero no sabe qué necesita el usuario; todo en verde y nadie lo pidió.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.04 });
@@ -1124,7 +1091,6 @@ export const SCENES: Scene[] = [
   },
   // 30 · agujero 2: un test solo comprueba lo que pediste; el agente se pone su propio examen; se cuelan mala arquitectura y fallos de seguridad.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.05 });
@@ -1167,8 +1133,6 @@ export const SCENES: Scene[] = [
   },
   // 31 · Y ahora sí, la práctica que te debía. La que funciona al revés.
   {
-    mascot: "left",
-    gesture: "point",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.1 });
@@ -1181,7 +1145,6 @@ export const SCENES: Scene[] = [
   },
   // 32 · Ritmo sostenible: en los noventa, semana de 40 horas. A su hora, a casa.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.04 });
@@ -1200,7 +1163,6 @@ export const SCENES: Scene[] = [
   },
   // 33 · el agente no se cansa ... montaña de pull requests ... el que acaba agotado eres tú.
   {
-    mascot: "left",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.05 });
@@ -1217,7 +1179,6 @@ export const SCENES: Scene[] = [
   },
   // 34 · ritmo sostenible = frenar a la máquina, limitar el trabajo abierto. Antes protegía al que escribía; ahora al que revisa.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx, "#edf0ea");
@@ -1268,7 +1229,6 @@ export const SCENES: Scene[] = [
   },
   // 35 · XP no se quedó en un cajón por ser mala idea... la disciplina separa ir rápido de estrellarse rápido.
   {
-    mascot: "right",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.03 });
@@ -1307,8 +1267,6 @@ export const SCENES: Scene[] = [
   },
   // 36 · ¿dejarías que un agente escribiera sus propios tests, o eso lo haces tú sí o sí? Te leo en los comentarios.
   {
-    mascot: "right",
-    gesture: "point",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       studio(ctx);
@@ -1330,8 +1288,6 @@ export const SCENES: Scene[] = [
   },
   // 37 · suscríbete a noticiasde.ia
   {
-    mascot: "right",
-    gesture: "wave",
     draw: (ctx, a) => {
       const { lt, dur, t, b } = a;
       cam(ctx, lt, dur, { z0: 1.0, z1: 1.03 });

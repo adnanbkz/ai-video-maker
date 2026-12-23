@@ -5,7 +5,7 @@ guion. El 2026-12-14 Adnan lo confirmó por encima del sello visual ("speedy ent
 
 **Por defecto, la "prueba C":** gancho con una imagen generada del objeto (con etiquetas encima) que pasa a 3D, y el
 resto en 3D sobre azul petróleo (`#0A1A24`) con viñeta y grano. Código: `proyecto/src/speedy/SpeedyTest.tsx`
-(`World` variante C, `Captions`, `Presenter`); reel completo con voz: `proyecto/src/ag2/AG2Reel.tsx`.
+(`World` variante C, `Captions`); reel completo con voz: `proyecto/src/ag2/AG2Reel.tsx`.
 
 **Según el tema:** 3D para aparatos y hardware; esquema 2D vectorial para conceptos, procesos y datos (solo si no se
 puede contar en 3D); imagen o clip IA para el gancho cuando haya créditos. Se combinan en un mismo reel.
@@ -20,7 +20,7 @@ puede contar en 3D); imagen o clip IA para el gancho cuando haya créditos. Se c
 | Etiquetas | Finas: punto en la pieza + línea guía + texto blanco en mayúsculas monoespaciado. A un solo lado |
 | Transiciones | Morph y continuidad espacial (el objeto se transforma en el siguiente). Corte duro solo en comparativas |
 | Subtítulos | **Arriba** (y ≈ 290–380), palabra a palabra, blanco; las ya dichas en gris; la palabra clave en una **caja de selección tipo Figma** (borde de color, relleno suave, puntos en las esquinas). Sin emojis |
-| Mascota | **Abajo en el centro**, de cintura para arriba (desde y ≈ 1290), cambiando de gesto con cada idea |
+| Abajo | Desde y ≈ 1290 no va nada importante: ahí está la interfaz de Instagram. Sin mascota (2026-12-22) |
 | Mundo | Zona y ≈ 420–1280 |
 | Color | Fondo oscuro con viñeta y grano, nunca negro plano. Un acento por vídeo; verde, rojo o ámbar solo para estados |
 | Cifras | Grandes, en negrita, contando en vivo |
@@ -41,11 +41,6 @@ con capturas o clips dentro; también vale una Gotham generada o en 3D.
   contraseñas y correos, pixelados. Las capturas que manda Adnan van dentro del vídeo.
 - Logos en PNG transparente de calidad. Sin créditos de imágenes en el vídeo.
 - Si una descarga o generación falla, avisar. Si Adnan pide una foto concreta, sale esa.
-
-## La mascota
-
-Nudo turquesa de seis bucles con cara, máscara y capa de vigilante (nada de Batman/DC). Código `src/kit/mascota.ts`.
-Sale en todos los reels salvo en Historia. Nunca en el primer fotograma, nunca pixelada, deformada ni regenerada con IA.
 
 ## Que no se note hecho con IA
 

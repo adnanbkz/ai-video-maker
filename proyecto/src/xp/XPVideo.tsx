@@ -5,7 +5,6 @@ import "@fontsource/montserrat/700.css";
 import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/900.css";
 import { Ctx, grain as _g } from "../kit/core";
-import { mascot, GEST } from "../kit/mascota";
 import { W, H, P, clamp, ease, txt, measure } from "./lib";
 import { SCENES, Beat } from "./scenes";
 import timingJson from "./xp.timing.json";
@@ -74,31 +73,6 @@ const captions = (ctx: Ctx, t: number) => {
     const active = t >= c[k].start && t < (c[k + 1]?.start ?? end + 0.5);
     txt(ctx, w, x + widths[k] / 2, 975, size, { color: active ? "#FFD23F" : P.white, weight: 900, stroke: "#000", sw: 12 });
     x += widths[k] + gap;
-  });
-};
-
-// ---------- mascota en la esquina (sale explicando; no en los primeros fotogramas) ----------
-const speaking = (t: number) => TIMING.words.some((w) => t >= w.start && t <= w.end + 0.05);
-const drawMascot = (ctx: Ctx, t: number, i: number) => {
-  const m = SCENES[i].mascot;
-  if (!m) return;
-  const st = sceneStart(i);
-  const en = sceneEnd(i);
-  const a = Math.min(clamp((t - st - 0.2) / 0.35), clamp((en - t) / 0.3));
-  if (a <= 0) return;
-  const left = m === "left";
-  const g = (SCENES[i].gesture ?? "explain") as keyof typeof GEST;
-  const slide = (1 - ease(a)) * 220;
-  mascot(ctx, {
-    x: left ? 150 - slide : W - 150 + slide,
-    y: 915,
-    s: 0.3,
-    t,
-    dir: left ? 1 : -1,
-    talk: speaking(t) ? 0.5 + 0.5 * Math.sin(t * 19) : 0,
-    alpha: 1,
-    bob: true,
-    ...GEST[g](t),
   });
 };
 
@@ -172,7 +146,6 @@ export const XPVideo: React.FC<{ audio?: string | null; still?: number }> = ({ a
       ctx.drawImage(B.c, 0, 0);
       ctx.globalAlpha = 1;
     } else drawScene(ctx, i, t);
-    drawMascot(ctx, t, i);
     vignette(ctx);
     captions(ctx, t);
     const k = Math.min(clamp(t / 0.3), clamp((TIMING.duration - t) / 0.6));

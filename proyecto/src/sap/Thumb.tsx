@@ -5,7 +5,7 @@ import "@fontsource/montserrat/900.css";
 import "@fontsource/silkscreen/700.css";
 import "@fontsource/jetbrains-mono/700.css";
 import { Ctx, W, H } from "../kit/core";
-import { PAL, burst, headline, sparkle, sticker, thumbBg, thumbFinish, thumbMascot, floorShadow } from "../kit/thumb";
+import { PAL, burst, headline, sparkle, sticker, thumbBg, thumbFinish, floorShadow } from "../kit/thumb";
 import { loadSapImgs, SAP_IMGS } from "./SapReel";
 
 const card = (ctx: Ctx, im: HTMLImageElement | undefined, x: number, y: number, w: number, rot: number) => {
@@ -26,7 +26,6 @@ const drawThumb = (ctx: Ctx) => {
   card(ctx, SAP_IMGS.hq, 470, 1130, 780, -0.05);
   const s = SAP_IMGS.logo;
   if (s) { ctx.save(); ctx.translate(790, 900); ctx.rotate(0.1); ctx.shadowColor = "rgba(0,0,0,0.6)"; ctx.shadowBlur = 30; ctx.fillStyle = "#fff"; ctx.fillRect(-170, -100, 340, 200); ctx.drawImage(s, -150, -74, 300, 148); ctx.restore(); }
-  thumbMascot(ctx, { x: 880, y: 1770, s: 0.4, talk: 1, look: [-0.5, -0.8], armR: 0.15, armL: 1.25 });
   sparkle(ctx, 120, 1450, 30); sparkle(ctx, 980, 760, 24); sparkle(ctx, 200, 860, 20);
   sticker(ctx, 540, 320, "CÓDIGO MODIFICADO", { size: 52, bg: "#e23b4a", rot: -0.04 });
   headline(ctx, [

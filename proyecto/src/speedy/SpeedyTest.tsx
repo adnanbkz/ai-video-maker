@@ -2,7 +2,7 @@
 // A = 3D puro sobre negro (copia directa de @speedy_devv) · B = esquema 2D vectorial sobre negro · C = foto generada
 // con IA de gancho + 3D, con fondo de color de la marca (azul petróleo + grano) en vez de negro.
 // Comunes: subtítulos ARRIBA palabra a palabra con caja de selección (esquinas tipo Figma), etiquetas técnicas finas
-// con línea guía, mascota abajo en el centro de cintura para arriba cambiando de gesto, cámara que no para.
+// con línea guía, cámara que no para. Sin mascota (2026-12-22).
 // SIN VOZ: los tiempos de palabra son simulados (~3,3 palabras/s); el vídeo real se sincroniza con su grabación.
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { AbsoluteFill, Audio, Easing, Img, continueRender, delayRender, staticFile } from "remotion";
@@ -11,8 +11,6 @@ import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { Abs, MONO, SANS, clamp01, ease, norm, useSp, useT } from "../kit/motion";
-import { GEST, mascot } from "../kit/mascota";
-import { blinkAt } from "../kit/chars";
 import { useGLB, GLB } from "../fijo/glb";
 
 export type V = "A" | "B" | "C";
@@ -664,45 +662,8 @@ const PhotoHook: React.FC = () => {
 };
 
 // =====================================================================================
-// comunes: mascota presentadora, subtítulos, marca
+// comunes: subtítulos, marca
 // =====================================================================================
-type G = keyof typeof GEST;
-const GT: { at: number; g: G }[] = [
-  { at: 0, g: "explain" },
-  { at: S[1], g: "point" },
-  { at: S[1] + 1.6, g: "shrug" },
-  { at: S[2], g: "explain" },
-  { at: S[2] + 1.6, g: "cheer" },
-  { at: S[3], g: "shrug" },
-  { at: S[4], g: "point" },
-];
-const gestAt = (t: number): G => GT.reduce<G>((acc, x) => (t >= x.at - 0.1 ? x.g : acc), "explain");
-const talkAt = (t: number) => {
-  const w = WORDS.find((x) => t >= x.start && t < x.end);
-  return w ? 0.35 + 0.35 * Math.abs(Math.sin(t * 17)) : 0;
-};
-const MASCOT_IN = 0.9;
-const Presenter: React.FC = () => {
-  const cv = useRef<HTMLCanvasElement>(null);
-  const { t } = useT();
-  const sp = useSp();
-  const s = 0.6;
-  const W = Math.ceil(1000 * s);
-  const H = Math.ceil(1150 * s);
-  const vis = t < MASCOT_IN ? 0 : sp(MASCOT_IN, 170, 14);
-  const hops = [S[2] + 1.6, S[3]];
-  const hop = hops.reduce((acc, h) => (t > h && t < h + 0.45 ? Math.sin(((t - h) / 0.45) * Math.PI) * 36 : acc), 0);
-  const look: [number, number] = gestAt(t) === "point" ? [0.2, -0.9] : [0.1, -0.2];
-  useLayoutEffect(() => {
-    const c = cv.current?.getContext("2d");
-    if (!c) return;
-    c.clearRect(0, 0, W, H);
-    mascot(c, { x: W / 2, y: H - 20, s, t, talk: talkAt(t), blink: blinkAt(t, 2), aura: 0.3, look, viento: 0.6, ...GEST[gestAt(t)](t) });
-  });
-  const base = 1985 + (1 - vis) * 520;
-  return <canvas ref={cv} width={W} height={H} style={{ position: "absolute", left: 540 - W / 2, top: base - H - hop, opacity: vis > 0.001 ? 1 : 0 }} />;
-};
-
 const chunks = (() => {
   const out: Wd[][] = [];
   let cur: Wd[] = [];
@@ -822,7 +783,6 @@ export const SpeedyTest: React.FC<{ v: V }> = ({ v }) => {
       {v === "C" ? <Grain /> : null}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 24%, rgba(0,0,0,0) 66%, rgba(0,0,0,0.65) 100%)", pointerEvents: "none" }} />
       <Brand v={v} />
-      <Presenter />
       <Captions />
       {flash > 0 ? <AbsoluteFill style={{ background: `rgba(255,255,255,${flash * 0.1})`, pointerEvents: "none" }} /> : null}
       <Audio src={staticFile(`speedy/sfx_${v}.wav`)} />

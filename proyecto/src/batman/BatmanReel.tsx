@@ -7,7 +7,6 @@ import "@fontsource/silkscreen/700.css";
 import "@fontsource/jetbrains-mono/500.css";
 import "@fontsource/jetbrains-mono/700.css";
 import { Ctx, W, H, clamp, lerp, easeOut, rng, rr, glow, shake } from "../kit/core";
-import { mascot, GEST } from "../kit/mascota";
 import { BATMAN, ROBIN, BATGIRL, JOKER, drawSprite, Sprite } from "./sprites";
 import WORDS from "../words.json";
 
@@ -655,23 +654,6 @@ const draw = (ctx: Ctx, t: number, tt: TT) => {
       }
     }
     comment(ctx, block === 2 ? "// new = crear un objeto" : block === 3 ? "// cada objeto, sus propios datos" : "// clase = plano · objeto = heroe", fade(t, blockStart + 0.3));
-  }
-
-  // --- mascota pequeña explicando (entra después del gancho) ---
-  if (t >= tt.b2 - 0.2) {
-    const inP = easeOut(clamp((t - tt.b2 + 0.2) / 0.5));
-    const left = false;
-    const mx = left ? lerp(-150, 110, easeOut(fade(t, tt.b4, 0.5))) : lerp(1200, 1000, inP);
-    const active = words.some((w) => t >= w.s && t <= w.e + 0.05);
-    let g = GEST.explain(t);
-    if (block === 4 && t >= tt.sigueme) g = GEST.wave(t);
-    else if (block === 4 && t >= tt.concepto) g = GEST.cheer(t);
-    else if ([tt.nw, tt.joker, tt.error, tt.patrulla].some((x) => t >= x && t < x + 1.2)) g = GEST.point(t);
-    const outP = block === 3 ? 0 : 0;
-    ctx.save();
-    if (block === 4 && t < tt.b5 + 0.2) ctx.globalAlpha = clamp((t - tt.b5) / 0.2);
-    mascot(ctx, { x: block === 4 ? lerp(1200, 1000, easeOut(fade(t, tt.b5, 0.5))) : mx, y: GROUND + 8 - outP, s: 0.2, t, talk: active ? 0.45 + 0.4 * Math.abs(Math.sin(t * 13)) : 0, dir: left ? 1 : -1, aura: 0.35, ...g, viento: 0.9 });
-    ctx.restore();
   }
 
   // marca

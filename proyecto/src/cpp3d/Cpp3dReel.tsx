@@ -2,17 +2,15 @@
 //   0–5 s   clip de X (grabación de la web, primeros 5 s con su sonido): primer fotograma = la esfera de 630 vídeos entera
 //           en una banda oscura, y el propio zoom del clip la lleva a pantalla completa.
 //   5 s →   su voz con la web de fondo: grabación vertical propia (esfera → zoom a la pared de vídeos → corte al vídeo
-//           abierto en "este tipo de vídeos", la mariposa). Mascota con capa en el lateral (entra con la voz, nunca en el gancho).
+//           abierto en "este tipo de vídeos", la mariposa).
 //   CTA     "Comenta VIDEOS": barra de comentario nativa de IG (modo oscuro) arriba, entre la marca y el vídeo abierto.
 //   final   sin perfil (Adnan, 2026-12-12): 1 s con el comentario publicado y la mariposa, y fundido corto.
-// Zonas: marca y≈150 · comentario y 282–402 · vídeo abierto y 420–1211 · subtítulos y≈1432 (x 360–1060)
-//        · mascota abajo a la izquierda (x<375, dibujo desde y≈1235).
+// Zonas: marca y≈150 · comentario y 282–402 · vídeo abierto y 420–1211 · subtítulos y≈1432 (centrados)
 import React from "react";
 import { AbsoluteFill, Audio, OffthreadVideo, Sequence, staticFile } from "remotion";
 import timingJson from "../cpp3d.timing.json";
-import envJson from "../cpp3d.env.json";
 import { Timing, Word } from "../kit/motion";
-import { Abs, DW, GRAIN, MONO, MONT, SANS, SideMascot, Side, clamp01, ease, makeAnchor, norm, useT, G, Easing, YEL } from "../flipper2/engine";
+import { Abs, DW, GRAIN, MONO, MONT, SANS, clamp01, ease, makeAnchor, norm, useT, Easing, YEL } from "../flipper2/engine";
 
 const timing = timingJson as Timing;
 const FPS = 30;
@@ -45,19 +43,6 @@ const VOICE_END = lastWord.end;
 // última palabra, con el comentario "VIDEOS" publicado y la mariposa en pantalla
 export const DURATION = VOICE_END + 1.0;
 
-// mascota: boca con la voz (env en tiempo de voz → absoluto)
-const ENV = [...Array(Math.round(V0 * FPS)).fill(0), ...(envJson as number[])];
-const SIDES: { at: number; side: Side }[] = [{ at: 0, side: "L" }];
-const GESTS: { at: number; g: G }[] = [
-  { at: V0, g: "wave" },
-  { at: T.openai, g: "explain" },
-  { at: T.traigo, g: "point" },
-  { at: T.hacer, g: "explain" },
-  { at: T.comenta, g: "point" },
-  { at: T.link, g: "cheer" },
-];
-// solo un saltito (en "locura"): en "VIDEOS" la cabeza subiría hasta el panel del vídeo abierto
-const HOPS = [T.locura];
 
 // ---------- 1. clip de X (0–5 s) ----------
 // 3014×1714. Banda: escala 0.58 (se ve la esfera entera, x 0.19–0.81 del original). Pantalla completa: 1920/1714.
@@ -105,7 +90,7 @@ const XIntro: React.FC = () => {
 // Marcas de la toma (material/web_vertical_toma1.mp4): esfera limpia desde 1.75 · zoom 4.23 · paneo 9.14 · fin útil 11.84.
 // El vídeo abierto (material/web_modal_mariposa.mp4) va aparte: capturado fotograma a fotograma (6 s a 30 fps, sin
 // tirones), sin "Copy recipe" ni flechas/cerrar; panel en y 420–1211 (vídeo 420–1003, título ~1120–1175), justo entre
-// la barra de comentario (282–402) y la mascota (cabeza desde ~1235).
+// la barra de comentario (282–402) y los subtítulos.
 type Seg = { from: number; to: number; a: number; b: number; src: string; mask?: string };
 const clampRate = (r: number) => Math.min(2.4, Math.max(0.45, r));
 // la toma vertical lleva las barras de la web (arriba "All 630 · Filtros", abajo "Group by · Shuffle"): fundido que las
@@ -221,7 +206,7 @@ export const CTA_TIMES = () => {
   return { typeAt, tapAt, keys: KEYWORD.length, cps: 13 };
 };
 
-// ---------- subtítulos 1–3 palabras (zona de detalle, a la derecha de la mascota) ----------
+// ---------- subtítulos 1–3 palabras (centrados) ----------
 const KEYS = new Set(["openai", "astra", "locura", "repositorio", "videos", "link"].map(norm));
 const chunksOf = (words: Word[]) => {
   const out: Word[][] = [];
@@ -248,7 +233,7 @@ const Captions: React.FC = () => {
   if (i < 0) return null;
   const c = CHUNKS[i];
   return (
-    <Abs style={{ top: 1432, left: 360, width: DW, display: "flex", justifyContent: "center", gap: 18 }}>
+    <Abs style={{ top: 1432, left: 190, width: DW, display: "flex", justifyContent: "center", gap: 18 }}>
       {c.map((w, k) => {
         const said = t >= w.start - 0.03;
         const key = KEYS.has(norm(w.w));
@@ -273,7 +258,6 @@ export const Cpp3dReel: React.FC<{ mix?: string }> = ({ mix = "cpp3d" }) => {
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 60%, rgba(0,0,0,0.35))", pointerEvents: "none" }} />
       <Brand />
       <CommentCTA />
-      <SideMascot sides={SIDES} gests={GESTS} env={ENV} hops={HOPS} enterAt={V0 + 0.12} until={DURATION + 1} />
       <Captions />
       <AbsoluteFill style={{ backgroundImage: GRAIN, opacity: 0.08, mixBlendMode: "overlay", pointerEvents: "none" }} />
       {fade < 1 ? <AbsoluteFill style={{ background: `rgba(0,0,0,${1 - fade})` }} /> : null}

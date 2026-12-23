@@ -3,7 +3,7 @@ import { AbsoluteFill, continueRender, delayRender, staticFile } from "remotion"
 import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/900.css";
 import { Ctx, W, H } from "../kit/core";
-import { PAL, burst, headline, sparkle, sticker, thumbBg, thumbFinish, thumbMascot, floorShadow } from "../kit/thumb";
+import { PAL, burst, headline, sparkle, sticker, thumbBg, thumbFinish, floorShadow } from "../kit/thumb";
 
 const load = (f: string) => new Promise<HTMLImageElement>((res) => { const i = new Image(); i.onload = () => res(i); i.src = staticFile(`ramb/${f}`); });
 
@@ -30,7 +30,6 @@ export const RamThumb: React.FC = () => {
       card(ctx, ram, 520, 1080, 860, 484, -0.05);
       sticker(ctx, 300, 820, "549 $", { size: 84, bg: "#e23b4a", rot: -0.1 });
       sticker(ctx, 760, 1360, "¿−50 % EN 2028?", { size: 64, bg: "#1aa36b", rot: 0.06 });
-      thumbMascot(ctx, { x: 880, y: 1770, s: 0.4, talk: 1, look: [-0.5, -0.8], armR: 0.15, armL: 1.25 });
       sparkle(ctx, 120, 1450, 30); sparkle(ctx, 980, 700, 24); sparkle(ctx, 200, 1600, 20);
       headline(ctx, [
         { s: "LA RAM", size: 130, rot: -0.03 },

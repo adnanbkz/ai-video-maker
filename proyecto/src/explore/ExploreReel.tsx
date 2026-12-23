@@ -1,21 +1,18 @@
 // Reel "Explore, la nueva página de Claude" (2026-12-09), voz de Adnan.
 // Formato Explainer Reel Studio adaptado a la marca:
 //   arriba (y 200–860)  TARJETA de explicación con recortes del vídeo oficial de Anthropic, sincronizados con la voz
-//   detalle (y 900–1290) títulos, chips, sellos, en el lado contrario a la mascota
+//   detalle (y 900–1290) títulos, chips, sellos, centrados
 //   subtítulos (y 1330) palabra a palabra: lo no dicho en gris, lo dicho en crema, clave en turquesa
-//   mascota con capa en el lateral; entra después del gancho
 import React from "react";
 import { AbsoluteFill, Audio, OffthreadVideo, Sequence, staticFile } from "remotion";
 import timingJson from "../explore.timing.json";
-import envJson from "../explore.env.json";
 import { Timing, FollowPhone, Word } from "../kit/motion";
 import {
-  Abs, Cross, Check, DW, GRAIN, MONO, MONT, SANS, SideMascot, Side, Stamp, clamp01, ease, makeAnchor, norm,
-  useDetailX, usePalette, useSp, useT, G, Easing,
+  Abs, Cross, Check, DW, GRAIN, MONO, MONT, SANS, Stamp, clamp01, ease, makeAnchor, norm,
+  DX, usePalette, useSp, useT, Easing,
 } from "../flipper2/engine";
 
 const timing = timingJson as Timing;
-const ENV = envJson as number[];
 const A = makeAnchor(timing.words);
 export const DURATION = timing.duration + 1.4;
 const FPS = 30;
@@ -103,32 +100,6 @@ const SHOTS: Shot[] = [
   { from: T.antes, to: T.sigueme, a: 50.8, b: 53.0, label: "Make room for new ideas" },
 ];
 
-// lado de la mascota por bloque (la zona de detalle va al contrario)
-const SIDES: { at: number; side: Side }[] = [
-  { at: 0, side: "L" },
-  { at: T.tiene, side: "R" },
-  { at: T.malo, side: "L" },
-  { at: T.abres, side: "R" },
-  { at: T.luego, side: "L" },
-  { at: T.conclusion, side: "R" },
-];
-const GESTS: { at: number; g: G }[] = [
-  { at: T.llama, g: "wave" },
-  { at: T.beta, g: "explain" },
-  { at: T.tiene, g: "point" },
-  { at: T.myteam, g: "explain" },
-  { at: T.malo, g: "shrug" },
-  { at: T.desde, g: "point" },
-  { at: T.abres, g: "explain" },
-  { at: T.dices, g: "point" },
-  { at: T.luego, g: "explain" },
-  { at: T.activado, g: "cheer" },
-  { at: T.enterprise, g: "explain" },
-  { at: T.conclusion, g: "point" },
-  { at: T.antes, g: "cheer" },
-  { at: T.sigueme, g: "wave" },
-];
-const HOPS = [T.beta, T.pero, T.disponible, T.make, T.programar, T.show, T.activado, T.despues];
 const CUTS = SHOTS.map((s) => s.from).filter((x) => x > 0.1);
 const LABELS: { at: number; n: string; l: string }[] = [
   { at: 0, n: "01", l: "lo nuevo" },
@@ -302,13 +273,12 @@ const DH2 = 380;
 const Det: React.FC<{ from: number; to: number; children: React.ReactNode; enter?: "drop" | "zoom" | "up"; full?: boolean }> = ({ from, to, children, enter = "drop", full }) => {
   const { t } = useT();
   const sp = useSp();
-  const dx = useDetailX(SIDES);
   if (t < from - 0.02 || t >= to) return null;
   const pin = sp(from, 230, 14);
   const pout = ease(t, to - 0.16, 0.16, Easing.in(Easing.cubic));
   const tr = enter === "drop" ? `translateY(${(1 - pin) * -260}px)` : enter === "up" ? `translateY(${(1 - pin) * 300}px)` : `scale(${0.4 + 0.6 * pin}) rotate(${(1 - pin) * -6}deg)`;
   return (
-    <Abs style={{ left: full ? 40 : dx, top: DTOP2 + Math.sin(t * 1.5 + from) * 5, width: full ? 1000 : DW, height: DH2, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 18, opacity: clamp01(pin * 2) * (1 - pout), transform: `${tr} scale(${1 - pout * 0.3})` }}>
+    <Abs style={{ left: full ? 40 : DX, top: DTOP2 + Math.sin(t * 1.5 + from) * 5, width: full ? 1000 : DW, height: DH2, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 18, opacity: clamp01(pin * 2) * (1 - pout), transform: `${tr} scale(${1 - pout * 0.3})` }}>
       {children}
     </Abs>
   );
@@ -385,7 +355,7 @@ const DetailScenes: React.FC = () => {
   const row: React.CSSProperties = { display: "flex", gap: 18, alignItems: "center", justifyContent: "center" };
   return (
     <>
-      {/* 1. gancho: sin mascota, título grande */}
+      {/* 1. gancho: título grande */}
       <Det from={0.05} to={T.llama} enter="zoom" full>
         <Title at={0.05} a="NUEVO EN" b="CLAUDE" size={92} />
       </Det>
@@ -516,13 +486,12 @@ const chunksOf = (words: Word[]) => {
 };
 const Captions: React.FC = () => {
   const { t } = useT();
-  const dx = useDetailX(SIDES);
   const chunks = React.useMemo(() => chunksOf(timing.words), []);
   const i = chunks.findIndex((c, k) => t >= c[0].start - 0.05 && t < (chunks[k + 1]?.[0].start ?? c[c.length - 1].end + 0.8) - 0.05);
   if (i < 0 || t > END - 0.05) return null;
   const c = chunks[i];
   const centered = t < T.llama + 0.2;
-  const left = centered ? 40 : dx;
+  const left = centered ? 40 : DX;
   const width = centered ? 1000 : DW;
   const pop = ease(t, c[0].start - 0.05, 0.12);
   return (
@@ -564,8 +533,6 @@ export const ExploreReel: React.FC<{ mix?: string }> = ({ mix = "explore" }) => 
         <DetailScenes />
         <Outro />
       </AbsoluteFill>
-      {/* mascota con capa: entra después del gancho (nunca en los primeros fotogramas) */}
-      <SideMascot sides={SIDES} gests={GESTS} env={ENV} hops={HOPS} enterAt={T.llama + 0.15} until={DURATION + 1} />
       <Captions />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, transparent 58%, rgba(0,8,20,0.35))", pointerEvents: "none" }} />
       {fade < 1 ? <AbsoluteFill style={{ background: `rgba(0,0,0,${1 - fade})` }} /> : null}

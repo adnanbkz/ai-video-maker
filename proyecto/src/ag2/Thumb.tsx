@@ -3,7 +3,7 @@ import { AbsoluteFill, continueRender, delayRender } from "remotion";
 import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/900.css";
 import { Ctx } from "../kit/core";
-import { PAL, burst, floorShadow, headline, sparkle, sticker, thumbBg, thumbFinish, thumbMascot } from "../kit/thumb";
+import { PAL, burst, floorShadow, headline, sparkle, sticker, thumbBg, thumbFinish } from "../kit/thumb";
 
 const INK = "#12081a";
 const COLS = ["#3DDC97", "#4DA3FF", "#FFB547", "#B57BFF"];
@@ -81,7 +81,6 @@ export const AG2Thumb: React.FC = () => {
       burst(ctx, 600, 1180, PAL.ia.burst);
       floorShadow(ctx, 640, 1580, 700);
       helix(ctx, 660, 860, 720, 0.12);
-      thumbMascot(ctx, { x: 230, y: 1850, s: 0.44, talk: 1, look: [0.8, -0.6], armR: 0.2, armL: 1.3 });
       sparkle(ctx, 960, 980, 30);
       sparkle(ctx, 140, 1000, 24);
       sticker(ctx, 690, 1600, "AlphaGenome 2", { size: 58, bg: "#e23b4a", rot: -0.05 });

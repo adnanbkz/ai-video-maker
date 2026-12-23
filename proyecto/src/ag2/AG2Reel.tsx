@@ -2,20 +2,16 @@
 // FORMATO DE REFERENCIA (Adnan, reels de @speedy_devv Df7XLnBjv7C, DfzVd7dMpGl, Dfxq5lOJOvc, DfFfNi8MGkS):
 // ilustración 3D a pantalla completa sobre negro, cámara que no para, analogía (cuerpo = ciudad, célula = edificio),
 // etiquetas técnicas finas con línea guía, subtítulos ARRIBA palabra a palabra con la palabra clave en caja de
-// selección, y el presentador abajo en el centro gesticulando (aquí la mascota del canal).
+// selección. Sin presentador ni mascota (2026-12-22).
 import React, { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import { AbsoluteFill, Audio, Easing, continueRender, delayRender, staticFile } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { Abs, SANS, Timing, clamp01, ease, norm, useSp, useT, FollowPhone } from "../kit/motion";
-import { GEST, mascot } from "../kit/mascota";
-import { blinkAt } from "../kit/chars";
 import timingJson from "../ag2.timing.json";
-import envJson from "../ag2.env.json";
 
 const timing = timingJson as Timing;
-const ENV = envJson as number[];
 export const DURATION = timing.duration + 2.6;
 
 const A = (word: string, n = 0): number => {
@@ -612,7 +608,7 @@ const CamRig: React.FC = () => {
     const hits = [T.romperte, T.enciende, T.bestia, T.culpable, T.doble, T.quien];
     const h = hits.find((s) => t > s && t < s + 0.35);
     const sh = h !== undefined ? (1 - (t - h) / 0.35) * 0.06 : 0;
-    // el mundo sube un poco: la mitad de abajo es del presentador (mascota), como en la referencia
+    // el mundo sube un poco: la franja de abajo es para la interfaz de Instagram
     cam.position.set(c.p[0] + Math.sin(t * 0.6) * 0.06 + Math.sin(t * 83) * sh, c.p[1] + Math.cos(t * 0.8) * 0.05 + Math.cos(t * 71) * sh, c.p[2]);
     cam.lookAt(c.l[0], c.l[1] - 0.45, c.l[2]);
     const pc = cam as THREE.PerspectiveCamera;
@@ -1012,56 +1008,6 @@ const Train: React.FC<{ t: number; x: Texs }> = ({ t, x }) => {
   );
 };
 
-// ---------- presentador abajo en el centro (mascota), como en la referencia ----------
-type G = keyof typeof GEST;
-const GT: { at: number; g: G }[] = [
-  { at: 0, g: "explain" },
-  { at: T.para, g: "explain" },
-  { at: T.ciudad, g: "point" },
-  { at: T.libro, g: "explain" },
-  { at: T.ahora0, g: "point" },
-  { at: T.nada0, g: "shrug" },
-  { at: T.enciende, g: "point" },
-  { at: T.bestia, g: "cheer" },
-  { at: T.hasta0, g: "shrug" },
-  { at: T.alpha, g: "wave" },
-  { at: T.millon, g: "explain" },
-  { at: T.dices, g: "point" },
-  { at: T.ha, g: "explain" },
-  { at: T.probaron, g: "explain" },
-  { at: T.macrofagos, g: "point" },
-  { at: T.doble, g: "cheer" },
-  { at: T.ojo, g: "shrug" },
-  { at: T.noimporta, g: "explain" },
-  { at: T.quien, g: "point" },
-  { at: T.sigueme, g: "wave" },
-];
-const gestAt = (t: number): G => GT.reduce<G>((acc, x) => (t >= x.at - 0.1 ? x.g : acc), "explain");
-const talkAt = (t: number) => ENV[Math.floor(t * 30)] ?? 0;
-const MASCOT_IN = 1.0;
-const Presenter: React.FC = () => {
-  const cv = React.useRef<HTMLCanvasElement>(null);
-  const { t } = useT();
-  const sp = useSp();
-  const s = 0.62;
-  const W = Math.ceil(1000 * s);
-  const H = Math.ceil(1150 * s);
-  const vis = t < MASCOT_IN ? 0 : sp(MASCOT_IN, 170, 14);
-  const hops = [T.bestia, T.alpha, T.doble, T.quien];
-  const hop = hops.reduce((acc, h) => (t > h && t < h + 0.45 ? Math.sin(((t - h) / 0.45) * Math.PI) * 40 : acc), 0);
-  const look: [number, number] = gestAt(t) === "point" ? [0.2, -0.9] : [0.1, -0.2];
-  const outro = ease(t, T.sigueme - 0.2, 0.5);
-  useLayoutEffect(() => {
-    const c = cv.current?.getContext("2d");
-    if (!c) return;
-    c.clearRect(0, 0, W, H);
-    mascot(c, { x: W / 2, y: H - 20, s, t, talk: talkAt(t), blink: blinkAt(t, 2), aura: 0.35, look, viento: 0.6, ...GEST[gestAt(t)](t) });
-  });
-  // pies fuera de cuadro: se ve de cintura para arriba, como el presentador de la referencia
-  const base = 1975 + (1 - vis) * 520 + outro * 600;
-  return <canvas ref={cv} width={W} height={H} style={{ position: "absolute", left: 540 - W / 2, top: base - H - hop, opacity: vis > 0.001 ? 1 : 0 }} />;
-};
-
 // ---------- subtítulos ARRIBA, palabra a palabra, palabra clave en caja de selección ----------
 const KEY: Record<string, string> = {
   letra: RED, adn: BLUE, intestino: RED, ciudad: PURPLE, edificio: PURPLE, libro: BLUE, "3.000": AMBER, paginas: AMBER,
@@ -1182,12 +1128,11 @@ export const AG2Reel: React.FC = () => {
           <World x={texs} />
         </ThreeCanvas>
       ) : null}
-      {/* degradados para separar subtítulos (arriba) y presentador (abajo) */}
+      {/* degradados para que se lean los subtítulos (arriba) y la marca (abajo) */}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(5,7,11,0.85) 0%, rgba(5,7,11,0) 26%, rgba(5,7,11,0) 66%, rgba(5,7,11,0.7) 100%)", pointerEvents: "none" }} />
       {ctaDim > 0 ? <AbsoluteFill style={{ background: `rgba(5,7,11,${ctaDim * 0.75})` }} /> : null}
       {t > T.sigueme - 0.2 ? <FollowPhone tIn={T.sigueme} tTap={T.sigueme + 1.5} top={560} /> : null}
       <Brand />
-      <Presenter />
       <Captions />
       {flash > 0 ? <AbsoluteFill style={{ background: `rgba(255,255,255,${flash * 0.1})`, pointerEvents: "none" }} /> : null}
       {fadeOut < 1 ? <AbsoluteFill style={{ background: `rgba(0,0,0,${1 - fadeOut})` }} /> : null}

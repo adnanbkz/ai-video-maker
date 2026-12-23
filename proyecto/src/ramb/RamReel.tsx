@@ -1,18 +1,16 @@
 // Reel "La RAM bajará en 2028" (2026-12-07), voz de Adnan.
 // Estilo firewall con CAPTURAS REALES (Tom's Hardware, Notebookcheck, 3DMGame) con la frase marcada en la propia web.
-// Zonas: pantalla principal y 250–720 · detalle y 760–1290 · subtítulos ~1330 · mascota lateral.
+// Zonas: pantalla principal y 250–720 · detalle y 760–1290 · subtítulos ~1330.
 import React from "react";
 import { AbsoluteFill, Audio, Img, staticFile } from "remotion";
 import timingJson from "../ram-baja-2028.timing.json";
-import envJson from "../ram-baja-2028.env.json";
 import { Timing, FollowPhone } from "../kit/motion";
 import {
-  Abs, Captions, CommentBar, Cross, DW, DTOP, GRAIN, MONO, MONT, Poll, RED, GREEN, YEL, SANS, SideMascot, Side,
-  Stamp, clamp01, ease, makeAnchor, useDetailX, usePalette, useShow, useSp, useT, G,
+  Abs, Captions, CommentBar, Cross, DW, DTOP, GRAIN, MONO, MONT, Poll, RED, GREEN, YEL, SANS,
+  Stamp, clamp01, ease, makeAnchor, DX, usePalette, useShow, useSp, useT,
 } from "../flipper2/engine";
 
 const timing = timingJson as Timing;
-const ENV = envJson as number[];
 const A = makeAnchor(timing.words);
 export const DURATION = timing.duration + 0.6;
 const r = (f: string) => staticFile(`ramb/${f}`);
@@ -87,33 +85,6 @@ const END = timing.duration;
 const CUTS = [T.pregunta, T.micron, T.ahora, T.segun, T.jeff, POR, T.gente, T.nubes, T.y2028c - 0.2, T.clave - 0.4, LA_IA, T.ojo, T.asi, T.compras];
 const SHAKES = [T.seis, T.y2028a, T.mitad, T.clave, T.doble];
 
-const SIDES: { at: number; side: Side }[] = [
-  { at: 0, side: "L" },
-  { at: T.micron, side: "R" },
-  { at: T.segun, side: "L" },
-  { at: T.gente, side: "R" },
-  { at: LA_IA, side: "L" },
-  { at: T.asi, side: "R" },
-  { at: T.compras, side: "L" },
-];
-const GESTS: { at: number; g: G }[] = [
-  { at: 0, g: "wave" },
-  { at: T.octubre + 0.3, g: "point" },
-  { at: T.pregunta, g: "shrug" },
-  { at: T.micron, g: "explain" },
-  { at: T.ahora, g: "point" },
-  { at: T.segun + 0.4, g: "explain" },
-  { at: T.mitad, g: "cheer" },
-  { at: POR, g: "shrug" },
-  { at: T.gente + 0.3, g: "explain" },
-  { at: T.clave, g: "point" },
-  { at: T.ia + 0.5, g: "explain" },
-  { at: T.ojo, g: "point" },
-  { at: T.doble, g: "shrug" },
-  { at: T.compras, g: "explain" },
-  { at: T.sigueme, g: "wave" },
-];
-const HOPS = [T.seis, T.y2028a, T.mitad, T.clave, T.doble, T.sigueme];
 
 // ---------- fondo: verde placa base / ámbar, cambia por bloque ----------
 const PALS = [
@@ -207,14 +178,13 @@ const Browser: React.FC<{
   );
 };
 
-// ---------- tarjetas de detalle (al lado de la mascota) ----------
+// ---------- tarjetas de detalle (centradas) ----------
 const Det: React.FC<{ from: number; to: number; enter?: Enter; w?: number; h?: number; y?: number; children: React.ReactNode; bg?: string; rot?: number }> = ({ from, to, enter = "spring", w = DW, h, y = 0, children, bg = "#fff", rot = 0 }) => {
-  const dx = useDetailX(SIDES);
   const s = useShow(from, to, enter);
   const { t } = useT();
   if (!s.vis) return null;
   return (
-    <Abs style={{ left: dx + (DW - w) / 2, top: DTOP + y + Math.sin(t * 1.6 + from) * 6, width: w, height: h, opacity: s.op, transform: `${s.tr} rotate(${rot}deg)` }}>
+    <Abs style={{ left: DX + (DW - w) / 2, top: DTOP + y + Math.sin(t * 1.6 + from) * 6, width: w, height: h, opacity: s.op, transform: `${s.tr} rotate(${rot}deg)` }}>
       <div style={{ width: "100%", height: "100%", background: bg, borderRadius: 26, overflow: "hidden", boxShadow: "0 30px 70px rgba(0,0,0,0.45)", position: "relative" }}>{children}</div>
     </Abs>
   );
@@ -497,10 +467,8 @@ export const RamReel: React.FC<{ withAudio?: boolean }> = ({ withAudio = true })
         <Scenes />
         <Outro />
       </AbsoluteFill>
-      <SideMascot sides={SIDES} gests={GESTS} env={ENV} hops={HOPS} enterAt={T.octubre + 0.2} until={DURATION + 1} />
       <Captions
         words={timing.words}
-        sides={SIDES}
         hideAfter={END + 0.3}
         hookUntil={T.octubre + 0.3}
         accent={AMBER}

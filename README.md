@@ -23,14 +23,14 @@ con fecha, quitando la vieja. Nunca guardes tokens ni claves en el repo. Desde o
    de la noticia: guion 100 % propio.
 4. **Datos comprobados** en fuentes recientes. Lo no confirmado se dice como rumor.
 5. **Estilo speedy** (2026-12-13, confirmado el 2026-12-14 frente al sello visual): un objeto grande por escena (3D,
-   2D o imagen IA) con cámara que no para, subtítulos arriba con caja de selección y mascota abajo en el centro.
+   2D o imagen IA) con cámara que no para, subtítulos arriba con caja de selección.
    Ciberseguridad = mundo Gotham. → [estilo.md](estilo.md)
 6. **Ritmo de speedy:** algo cambia cada 1–2,5 s dentro de la misma escena, idea nueva cada ~3–4 s, y todo se puede leer.
 7. **Material real o generado con IA** (2026-12-13): lo que quede más visual. Las capturas reales que prueban un dato
    van enteras y legibles, con códigos, tokens y correos pixelados. Nada generado que finja ser una captura o foto real.
    Generar vídeo gasta créditos: decir el precio antes.
 8. **Que no se note hecho con IA** (lista en [estilo.md](estilo.md)).
-9. **El fotograma 0 es el gancho**; la mascota entra a ~0,9 s.
+9. **El fotograma 0 es el gancho.** Y **sin mascota**: el nudo turquesa no sale en ningún vídeo, portada ni web (2026-12-22).
 10. **Sonido:** solo la música que Adnan da o aprueba (ahora su canción "I Can Do Anything", bajita en todos los
     vídeos, 2026-12-09) + SFX del banco en cada movimiento. Nunca música elegida por nosotros.
 11. **Audio aprobado antes de renderizar** (salvo "hazlo de una" / "no me pidas okey").
@@ -87,7 +87,7 @@ En Drive, `My Drive/VIDEOS/AAAA-MM-DD_<tema>/`:
 En el chat: la descripción y los tags en un bloque de código, y de dónde salen las imágenes. Si el vídeo no se pudo
 subir, decir claramente que **no** está en Drive. Nombres siempre `AAAA-MM-DD_<tema>_<qué-es>.<ext>`.
 
-Recursos reutilizables (fotos, banners, mascota): carpeta `noticIAs Misc` en Drive y en `~/Documents/noticiasde.ia.videos/`.
+Recursos reutilizables (fotos, banners): carpeta `noticIAs Misc` en Drive y en `~/Documents/noticiasde.ia.videos/`.
 
 ## Publicación
 

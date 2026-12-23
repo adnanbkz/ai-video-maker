@@ -17,17 +17,17 @@ npx remotion render src/index.ts RamBaja out/prueba.mp4 --frames=0-89 --gl=angle
 
 | Carpeta | Qué es |
 |---|---|
-| `src/speedy/SpeedyTest.tsx` | **Base del estilo speedy**: `World` (variante C = estilo por defecto), `Captions` (caja de selección), `Presenter` (mascota abajo), etiquetas 3D, cámara |
-| `src/ag2/AG2Reel.tsx` | Reel completo en estilo speedy con voz, tiempos y mascota |
+| `src/speedy/SpeedyTest.tsx` | **Base del estilo speedy**: `World` (variante C = estilo por defecto), `Captions` (caja de selección), etiquetas 3D, cámara |
+| `src/ag2/AG2Reel.tsx` | Reel completo en estilo speedy con voz y tiempos |
 | `src/fijo/glb.tsx` | `useGLB` para cargar modelos `.glb` en Remotion |
-| `src/kit/` | Mascota 2D (`mascota.ts`) y 3D, `motion.tsx`, personajes |
+| `src/kit/` | `motion.tsx`, miniaturas (`thumb.ts`), personajes |
 | `src/cpp3d/`, `src/universalbrain/`, `src/explore/` | Últimos reels: 3D con assets reales, capturas grabadas, mezcla con música |
 | `src/sap/` + `batman/` + `github/` | Base del mundo Gotham (ciberseguridad) |
 | `src/ramb/` + `src/flipper2/` | Estilo anterior (capturas reales); `ramb` se usa para la prueba de humo |
 | `src/roc/`, `src/xp/` | Vídeos horizontales en curso |
 | `tools/` | Voz, transcripción, mezcla (`mix_plantilla.py`), banco de SFX, `portada/`, guía de `sculta/` |
 | `sfx/lib/` | ~1.000 efectos CC0 por categorías + `catalogo.json` |
-| `public/` | Material: `mascota/`, `logos/`, `music/` (su canción), `voice/`, `mix/`, uno por reel (no va a GitHub) |
+| `public/` | Material: `logos/`, `music/` (su canción), `voice/`, `mix/`, uno por reel (no va a GitHub) |
 
 `npx remotion studio` abre todas las composiciones. Cada reel tiene también su entrada `src/index_<tema>.ts`.
 
@@ -61,7 +61,6 @@ Transcribir el bruto y el limpio y comparar: no puede faltar ninguna palabra. Es
 M=$(ls -d ~/.cache/huggingface/hub/models--Systran--faster-whisper-small/snapshots/*)
 .venv/bin/python -I tools/transcribe_local.py "$M" public/voice/<tema>.wav voice_src/<tema>.words.json "palabras raras"
 python3 tools/from_transcript.py voice_src/<tema>.words.json public/voice/<tema>.wav src/<tema>.timing.json
-python3 tools/envelope.py public/voice/<tema>.wav src/<tema>.env.json      # boca de la mascota
 ```
 
 Corregir "aía" → IA y palabras partidas. Lo que manda es lo que dijo, no el guion. Si duda entre palabras cortas,

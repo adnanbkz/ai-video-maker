@@ -1,20 +1,18 @@
 // Reel "Meta quiere leerte la mente: Universal Brain Model" (2026-12-12), voz de Adnan.
 // Fuentes: web oficial de Meta FAIR (aidemos.atmeta.com/universal-brain) y README de github.com/facebookresearch/universal-brain.
-// Base: src/determinista (capturas reales con la frase marcada, mascota lateral). Ritmo tranquilo.
+// Base: src/determinista (capturas reales con la frase marcada). Ritmo tranquilo.
 // Sin final de perfil (regla 2026-12-12): acaba ~1 s después de la última palabra con un fundido corto.
 import React from "react";
 import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile } from "remotion";
 import timingJson from "../universalbrain.timing.json";
-import envJson from "../universalbrain.env.json";
 import { Timing, Word } from "../kit/motion";
 import { SZ, MK } from "./assets";
 import {
-  Abs, Captions, Cross, DW, DTOP, GRAIN, MONO, RED, YEL, SANS, SideMascot, Side,
-  clamp01, ease, makeAnchor, useDetailX, usePalette, useShow, useT, G, Easing,
+  Abs, Captions, Cross, DW, DTOP, GRAIN, MONO, RED, YEL, SANS,
+  clamp01, ease, makeAnchor, DX, usePalette, useShow, useT, Easing,
 } from "../flipper2/engine";
 
 const timing = timingJson as Timing;
-const ENV = envJson as number[];
 const A = makeAnchor(timing.words);
 const END = timing.duration;
 export const DURATION = END + 1.0;
@@ -81,39 +79,6 @@ const T = {
 };
 const CUTS = [T.hasta, T.esta, T.fijate, T.solo, T.esa, T.asi - 0.14, T.gran - 0.2, T.eso2, T.publicado, T.noTe, T.pero2, T.avance];
 
-// lado de la mascota por bloque (la zona de detalle va al contrario)
-const SIDES: { at: number; side: Side }[] = [
-  { at: 0, side: "L" },
-  { at: T.esta, side: "R" },
-  { at: T.solo, side: "L" },
-  { at: T.esa, side: "R" },
-  { at: T.gran - 0.2, side: "L" },
-  { at: T.publicado, side: "R" },
-  { at: T.pero2, side: "L" },
-];
-const GESTS: { at: number; g: G }[] = [
-  { at: T.y1, g: "wave" },
-  { at: T.hasta, g: "explain" },
-  { at: T.electro, g: "point" },
-  { at: T.esta, g: "explain" },
-  { at: T.cinco, g: "point" },
-  { at: T.fijate, g: "explain" },
-  { at: T.n71, g: "point" },
-  { at: T.vale, g: "shrug" },
-  { at: T.esa, g: "explain" },
-  { at: T.aprende, g: "point" },
-  { at: T.cinco2, g: "cheer" },
-  { at: T.gran, g: "explain" },
-  { at: T.grande, g: "point" },
-  { at: T.mismo, g: "explain" },
-  { at: T.eso2, g: "shrug" },
-  { at: T.version, g: "point" },
-  { at: T.noTe, g: "shrug" },
-  { at: T.pero2, g: "explain" },
-  { at: T.avance, g: "point" },
-  { at: T.sigueme, g: "wave" },
-];
-const HOPS = [T.n71, T.cinco2];
 
 // ---------- fondo oscuro con trazas de EEG muy tenues; cambia de tono por bloque (sin morados ni naranja) ----------
 const PALS = [
@@ -228,13 +193,12 @@ const Shot: React.FC<{
   );
 };
 
-// ---------- tarjeta de detalle (al lado de la mascota), plana ----------
+// ---------- tarjeta de detalle, plana ----------
 const Det: React.FC<{ from: number; to: number; enter?: Enter; w?: number; h?: number; y?: number; children: React.ReactNode; bg?: string }> = ({ from, to, enter = "spring", w = DW, h, y = 0, children, bg = "#000" }) => {
-  const dx = useDetailX(SIDES);
   const s = useShow(from, to, enter);
   if (!s.vis) return null;
   return (
-    <Abs style={{ left: dx + (DW - w) / 2, top: DTOP + y, width: w, height: h, opacity: s.op, transform: s.tr }}>
+    <Abs style={{ left: DX + (DW - w) / 2, top: DTOP + y, width: w, height: h, opacity: s.op, transform: s.tr }}>
       <div style={{ width: "100%", height: "100%", background: bg, borderRadius: 22, overflow: "hidden", position: "relative", border: "2px solid rgba(255,255,255,0.12)" }}>{children}</div>
     </Abs>
   );
@@ -499,10 +463,8 @@ export const UniversalBrainReel: React.FC<{ withAudio?: boolean }> = ({ withAudi
       <AbsoluteFill style={{ transform: cam }}>
         <Scenes />
       </AbsoluteFill>
-      <SideMascot sides={SIDES} gests={GESTS} env={ENV} hops={HOPS} enterAt={T.y1} until={DURATION + 1} />
       <Captions
         words={WORDS}
-        sides={SIDES}
         hideAfter={END + 0.2}
         hookUntil={T.y1}
         accent={YEL}

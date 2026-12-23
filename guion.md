@@ -98,7 +98,7 @@ Si Adnan pasa un reel de otro creador, es solo la fuente: el guion es 100 % prop
 - **Flipper** (noticia de producto, 120.000 views): producto famoso + lo que le falta → mito roto ("Muchos creen que…
   Pues no.") → cifras lado a lado hasta un multiplicador enorme → "Vale, ¿y para qué?" → contraste en una línea →
   fecha y precio → pregunta binaria.
-- **Historia:** en segunda persona, misteriosa, empieza en una escena cotidiana y revela el tema tarde. Sin mascota.
+- **Historia:** en segunda persona, misteriosa, empieza en una escena cotidiana y revela el tema tarde.
 
 Otros formatos: **Gotham hacker** (ciberseguridad), **¿Cómo narices funciona esto?** (Adnan a cámara en una toma,
 pocos cortes), **Algoritmo con animales** (sin voz, ~25 s, animales 3D que se ordenan mientras el código se ilumina),

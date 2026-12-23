@@ -31,7 +31,6 @@ html,body{background:#000}
 .marca b{color:#14D3D6}
 </style></head>
 <body><div id="c"></div>
-<script src="assets/mascota.js"></script>
 <script>
 const PAL={
   dusk:{a:"#1d0f33",b:"#5b2a7a",c:"#f08a4b",ray:"255,200,130"},
@@ -53,7 +52,6 @@ const LAY={
     split:{y:690,h:640,gap:24},
     grafica:{x:60,y:760,w:960,h:520},
     stk:{x:600,y:1560,size:84},
-    mascota:{x:985,y:1720,s:.22},
     marca:{x:0,y:1800,size:42}},
  h:{W:1280,H:720,
     texto:{x:560,y:40,size:96,st:12,sh:7},
@@ -63,7 +61,6 @@ const LAY={
     split:{y:300,h:370,gap:18,x0:520},
     grafica:{x:520,y:300,w:720,h:360},
     stk:{x:600,y:560,size:58},
-    mascota:{x:1215,y:715,s:.15},
     marca:{x:24,y:680,size:28}},
 };
 
@@ -170,8 +167,6 @@ function render(cfg){
     const im=document.createElement("img");im.src=g.src;b.appendChild(im);c.appendChild(b)});
   if(cfg.texto)texto(c,L,cfg.texto,cfg.texto.pos||{});
   if(cfg.pegatina){const S=L.stk,p=cfg.pegatina;c.appendChild(el("div","abs stk",{left:(p.x??S.x)+"px",top:(p.y??S.y)+"px",fontSize:(p.size??S.size)+"px",transform:`rotate(${p.rot??-6}deg)`},p.t))}
-  if(cfg.mascota!==false&&window.NIA){const M=L.mascota,cv=el("canvas","abs",{left:0,top:0});cv.width=L.W;cv.height=L.H;c.appendChild(cv);
-    const x=cv.getContext("2d");NIA.mascot(x,{x:M.x,y:M.y,s:M.s,t:.4,talk:1,blink:false,aura:.6,look:[-.6,-.3],...NIA.GEST.cheer(.15)})}
   const mk=el("div","abs marca",{left:L.marca.x+"px",top:L.marca.y+"px",fontSize:L.marca.size+"px",width:cfg.formato==="16x9"?"auto":L.W+"px",textAlign:cfg.formato==="16x9"?"left":"center"},"noticiasde<b>.ia</b>");
   c.appendChild(mk);
 }

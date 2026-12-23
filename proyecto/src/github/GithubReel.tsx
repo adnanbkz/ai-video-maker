@@ -8,7 +8,6 @@ import "@fontsource/jetbrains-mono/700.css";
 import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/900.css";
 import { Ctx, W, H, clamp, lerp, easeOut, easeInOut, rng, glow, shake } from "../kit/core";
-import { mascot, GEST } from "../kit/mascota";
 import { drawSprite, Sprite } from "../batman/sprites";
 import { drawSky, drawGround, pixelTitle, chip, batShape } from "../batman/BatmanReel";
 import WORDS from "../words.json";
@@ -865,19 +864,6 @@ const draw = (ctx: Ctx, t: number, tt: TT, frame: number) => {
   const progOn = t > tt.b2 - 0.2 && t < tt.b5 + 0.2 || t > tt.b5 + 0.2 && t < tt.atasco;
   if (progOn && t > tt.b2) hacker(ctx, 115, t, 0.75 * pop(t, tt.b2), { label: "programador" });
   if (t > tt.b3 && t < tt.b4) { robot(ctx, 245, GROUND, 9, t, pop(t, tt.agente)); }
-  // mascota a la derecha (entra después del gancho)
-  if (t >= tt.no1 - 0.2) {
-    const inP = easeOut(clamp((t - tt.no1 + 0.2) / 0.5));
-    const active = words.some((w) => t >= w.s && t <= w.e + 0.05);
-    let g = GEST.explain(t);
-    if (t >= tt.sigueme) g = GEST.wave(t);
-    else if (t >= tt.tu) g = GEST.cheer(t);
-    else if (t > tt.ya - 0.4 && t < tt.porque) g = GEST.shrug(t);
-    else if ([tt.progs, tt.commit, tt.b3, tt.treinta2, tt.rompe, tt.lento, tt.atasco].some((x) => t >= x && t < x + 1.1)) g = GEST.point(t);
-    const big = t > tt.tu ? easeOut(fade(t, tt.tu, 0.5)) : 0;
-    mascot(ctx, { x: lerp(1200, 985, inP) - big * 60, y: GROUND + 8, s: 0.2 + big * 0.07, t, talk: active ? 0.45 + 0.4 * Math.abs(Math.sin(t * 13)) : 0, dir: -1, aura: 0.35, ...g, viento: 0.9 });
-  }
-
   ctx.save();
   ctx.font = `700 24px ${PIX}`; ctx.textAlign = "right"; ctx.fillStyle = "rgba(255,255,255,0.8)";
   ctx.fillText("noticiasde.ia", 1022, 470);

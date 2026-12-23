@@ -1,11 +1,10 @@
 // Motor compartido de los dos reels "¿Para qué sirve de verdad el Flipper Zero / One?" (2026-11-08).
-// 2D (DOM + SVG + mascota en canvas), estilo "firewall": pantalla fija arriba que evoluciona, tarjetas de detalle
-// que se abren y se cierran cada 2–3 s en la zona contraria a la mascota, fondos que cambian por bloque.
+// 2D (DOM + SVG), sin mascota (2026-12-22), estilo "firewall": pantalla fija arriba que evoluciona, tarjetas de detalle
+// que se abren y se cierran cada 2–3 s en el centro, fondos que cambian por bloque.
 // Zonas fijas para que NADA se solape (regla 12):
 //   arriba  y 260–720  pantalla principal (TOP)
-//   detalle y 760–1290 ancho 700, a la derecha (x=360) si la mascota está a la izquierda y al revés (x=20)
+//   detalle y 760–1290 ancho 700, centrado (x=190)
 //   subtítulos y 1325–1425 sobre la zona de detalle
-//   mascota  y ~990–1620 en su lateral (x<330 o x>750)
 import "@fontsource/silkscreen/400.css";
 import "@fontsource/silkscreen/700.css";
 import "@fontsource/montserrat/800.css";
@@ -13,8 +12,6 @@ import "@fontsource/montserrat/900.css";
 import React, { useLayoutEffect, useRef } from "react";
 import { AbsoluteFill, Easing, Img, staticFile } from "remotion";
 import { Abs, SANS, MONO, Word, clamp01, ease, norm, useSp, useT, FollowPhone } from "../kit/motion";
-import { GEST, mascot } from "../kit/mascota";
-import { blinkAt } from "../kit/chars";
 
 export { Abs, SANS, MONO, clamp01, ease, norm, useSp, useT, Img, staticFile, Easing };
 export const PIX = "Silkscreen, monospace";
@@ -44,21 +41,10 @@ const __unused = (words: Word[]) => (word: string, n = 0): number => {
 };
 
 // ---------- geometría ----------
-export type Side = "L" | "R";
 export const DTOP = 760;
 export const DW = 700;
 export const DH = 530;
-export const detailXFor = (s: Side) => (s === "L" ? 360 : 20);
-export const useDetailX = (sides: { at: number; side: Side }[]) => {
-  const { t } = useT();
-  let x = detailXFor(sides[0].side);
-  sides.forEach((s, i) => {
-    if (i === 0) return;
-    const p = ease(t, s.at - 0.15, 0.4, Easing.inOut(Easing.cubic));
-    x = x + (detailXFor(s.side) - x) * p;
-  });
-  return x;
-};
+export const DX = (1080 - DW) / 2; // tarjetas y subtítulos, centrados
 
 // ---------- aparición / desaparición ----------
 export type Enter = "spring" | "zoom" | "left" | "right" | "up" | "drop";
@@ -97,18 +83,17 @@ export const Win: React.FC<{ skin: Skin; title?: string; w: number; h?: number; 
   </div>
 );
 
-// Tarjeta en la zona de detalle (se desplaza con la mascota)
+// Tarjeta en la zona de detalle
 export const Card: React.FC<{
-  from: number; to: number; sides: { at: number; side: Side }[]; skin: Skin; title?: string;
+  from: number; to: number; skin: Skin; title?: string;
   x?: number; y?: number; w?: number; h?: number; rot?: number; enter?: Enter; children?: React.ReactNode; bodyBg?: string;
-}> = ({ from, to, sides, skin, title, x = 0, y = 0, w = DW, h = DH, rot = 0, enter = "spring", children, bodyBg }) => {
+}> = ({ from, to, skin, title, x = 0, y = 0, w = DW, h = DH, rot = 0, enter = "spring", children, bodyBg }) => {
   const { t } = useT();
-  const dx = useDetailX(sides);
   const s = useShow(from, to, enter);
   if (!s.vis) return null;
   const float = Math.sin(t * 1.6 + from) * 6;
   return (
-    <Abs style={{ left: dx + x, top: DTOP + y + float, opacity: s.op, transform: `${s.tr} rotate(${rot + Math.sin(t * 1.1 + from) * 0.6}deg)`, transformOrigin: "50% 50%" }}>
+    <Abs style={{ left: DX + x, top: DTOP + y + float, opacity: s.op, transform: `${s.tr} rotate(${rot + Math.sin(t * 1.1 + from) * 0.6}deg)`, transformOrigin: "50% 50%" }}>
       <Win skin={skin} title={title} w={w} h={h} bodyBg={bodyBg}>
         {children}
       </Win>
@@ -241,44 +226,6 @@ export const Poll: React.FC<{ at: number; q: string; a: string; b: string; w?: n
   );
 };
 
-// ---------- mascota en los laterales (entra después del gancho: regla 0b) ----------
-export type G = keyof typeof GEST;
-export const SideMascot: React.FC<{ sides: { at: number; side: Side }[]; gests: { at: number; g: G }[]; env: number[]; hops: number[]; enterAt: number; until: number }> = ({ sides, gests, env, hops, enterAt, until }) => {
-  const cv = useRef<HTMLCanvasElement>(null);
-  const { t } = useT();
-  const sp = useSp();
-  const s = 0.52;
-  const W = Math.ceil(900 * s);
-  const H = Math.ceil(1150 * s);
-  const idx = sides.reduce((a, x, i) => (t >= x.at ? i : a), 0);
-  const cur = sides[idx];
-  const next = sides[idx + 1];
-  const pin = sp(Math.max(enterAt, cur.at + (idx === 0 ? 0 : 0.12)), 190, 13);
-  const pout = next ? ease(t, next.at - 0.2, 0.2, Easing.in(Easing.cubic)) : ease(t, until - 0.25, 0.25, Easing.in(Easing.cubic));
-  const vis = (t >= enterAt ? pin : 0) * (1 - pout);
-  const R = cur.side === "R";
-  const restX = R ? 1080 - 140 : 140;
-  const offX = R ? 1080 + 300 : -300;
-  const cx = offX + (restX - offX) * vis;
-  const base = 1612 + Math.sin(t * 3.1) * 7;
-  const hop = hops.reduce((a, h) => (t > h && t < h + 0.45 ? Math.sin(((t - h) / 0.45) * Math.PI) * 46 : a), 0);
-  const lean = (R ? -1 : 1) * (6 + Math.sin(t * 2.2) * 2.5);
-  const g = gests.reduce<G>((a, x) => (t >= x.at - 0.1 ? x.g : a), "explain");
-  useLayoutEffect(() => {
-    const c = cv.current?.getContext("2d");
-    if (!c) return;
-    c.clearRect(0, 0, W, H);
-    mascot(c, { x: W / 2, y: H - 60 * s, s, t, talk: env[Math.floor(t * 30)] ?? 0, blink: blinkAt(t, 3), aura: 0.5, look: [0.6, -0.4], ...GEST[g](t) });
-  });
-  if (vis <= 0.001) return null;
-  return (
-    <>
-      <div style={{ position: "absolute", left: cx - 150, top: base - 36, width: 300, height: 46, borderRadius: "50%", background: "radial-gradient(ellipse, rgba(0,10,20,0.5), transparent 70%)", opacity: vis }} />
-      <canvas ref={cv} width={W} height={H} style={{ position: "absolute", left: cx - W / 2, top: base - H + 10 - hop, transform: `rotate(${lean}deg) scaleX(${R ? -1 : 1})`, transformOrigin: "50% 100%" }} />
-    </>
-  );
-};
-
 // ---------- subtítulos estilo TikTok clásico (regla 13): 1–3 palabras, blanco con contorno, sin animación exagerada ----------
 export const makeChunks = (words: Word[]) => {
   const out: Word[][] = [];
@@ -298,17 +245,16 @@ export const makeChunks = (words: Word[]) => {
   if (cur.length) out.push(cur);
   return out;
 };
-export const Captions: React.FC<{ words: Word[]; keys: string[]; sides: { at: number; side: Side }[]; hideAfter: number; hookUntil: number; accent?: string }> = ({ words, keys, sides, hideAfter, hookUntil, accent = YEL }) => {
+export const Captions: React.FC<{ words: Word[]; keys: string[]; hideAfter: number; hookUntil: number; accent?: string }> = ({ words, keys, hideAfter, hookUntil, accent = YEL }) => {
   const { t } = useT();
-  const dx = useDetailX(sides);
   const chunks = React.useMemo(() => makeChunks(words), [words]);
   const KEY = React.useMemo(() => new Set(keys.map(norm)), [keys]);
   const i = chunks.findIndex((c, k) => t >= c[0].start - 0.05 && t < (chunks[k + 1]?.[0].start ?? c[c.length - 1].end + 0.6) - 0.05);
   if (i < 0 || t > hideAfter) return null;
   const c = chunks[i];
-  // antes de que entre la mascota los subtítulos van centrados
+  // en el gancho los subtítulos usan todo el ancho
   const centered = t < hookUntil;
-  const left = centered ? 40 : dx;
+  const left = centered ? 40 : DX;
   const width = centered ? 1000 : DW;
   return (
     <Abs style={{ top: 1330, left, width, display: "flex", justifyContent: "center", flexWrap: "nowrap", gap: 18 }}>

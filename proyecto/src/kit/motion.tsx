@@ -329,23 +329,23 @@ export const TitleWords: React.FC<{ items: { w: string; at: number; color?: stri
   </Abs>
 );
 
-// Avatar redondo; con `mascot` es la foto de perfil del canal (mascota sobre fondo pastel)
-export const Avatar: React.FC<{ size: number; mascot?: boolean; color?: string }> = ({ size, mascot, color = K.violet }) => (
+// Avatar redondo; con `canal` lleva el ".ia" de noticiasde.ia
+export const Avatar: React.FC<{ size: number; canal?: boolean; color?: string }> = ({ size, canal, color = K.violet }) => (
   <div
     style={{
       width: size,
       height: size,
       borderRadius: size / 2,
-      background: mascot ? "radial-gradient(circle at 40% 35%, #FFF4D8, #FFD9B8 70%)" : `linear-gradient(135deg, ${color}, ${K.teal})`,
+      background: canal ? "radial-gradient(circle at 40% 35%, #FFF4D8, #FFD9B8 70%)" : `linear-gradient(135deg, ${color}, ${K.teal})`,
       overflow: "hidden",
       flexShrink: 0,
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
-      boxShadow: mascot ? `0 0 0 ${size * 0.05}px ${K.bg}, 0 0 0 ${size * 0.09}px ${K.teal}` : undefined,
+      boxShadow: canal ? `0 0 0 ${size * 0.05}px ${K.bg}, 0 0 0 ${size * 0.09}px ${K.teal}` : undefined,
     }}
   >
-    {mascot ? <Img src={staticFile("mascota/mascota_transparente.png")} style={{ width: size * 1.05, height: size * 1.05, marginTop: size * 0.12 }} /> : null}
+    {canal ? <span style={{ fontFamily: SANS, fontWeight: 900, fontSize: size * 0.42, letterSpacing: -size * 0.02, color: K.bg }}>.ia</span> : null}
   </div>
 );
 
@@ -360,7 +360,7 @@ export const FollowPhone: React.FC<{ tIn: number; tTap: number; top?: number }> 
     <Abs style={{ top, left: 540 - 300, transform: `translateY(${(1 - pPhone) * 500}px) scale(0.94)`, transformOrigin: "top center" }}>
       <div style={{ width: 600, height: 1000, borderRadius: 80, background: "#0D0F14", border: "14px solid #22262F", boxShadow: `0 60px 160px rgba(0,0,0,0.7), 0 0 100px ${K.teal}22`, padding: "70px 40px", boxSizing: "border-box" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 34 }}>
-          <Avatar size={170} mascot />
+          <Avatar size={170} canal />
           <div style={{ display: "flex", gap: 30, fontFamily: SANS, color: K.text, textAlign: "center" }}>
             {[
               ["Reels", "IA"],

@@ -1,11 +1,10 @@
 import { C, Ctx, W, H, glow, layer, rng, rr, text, vGrad } from "./core";
 import { building } from "./props";
-import { mascot, Mascot } from "./mascota";
 
 // ---------- Miniaturas coloridas (Adnan, 2026-10-27) ----------
 // Vuelta al look de los primeros reels (atardecer morado/ámbar, rayos, ciudad cálida, títulos con brillo),
-// pero más gráfico: objeto protagonista grande con volumen, rayos de cómic, pegatinas y la mascota reaccionando.
-// Uso: ver src/ps5/Thumb.tsx. Orden: thumbBg → burst → (objeto protagonista) → mascota → títulos → pegatinas → thumbFinish.
+// pero más gráfico: objeto protagonista grande con volumen, rayos de cómic, y pegatinas. Sin mascota (2026-12-22).
+// Uso: ver src/ps5/Thumb.tsx. Orden: thumbBg → burst → (objeto protagonista) → títulos → pegatinas → thumbFinish.
 
 export type ThumbPalette = { top: string; mid: string; low: string; burst: string };
 export const PAL: Record<string, ThumbPalette> = {
@@ -209,13 +208,6 @@ export const curvyArrow = (ctx: Ctx, a: [number, number], b: [number, number], b
   ctx.shadowBlur = 30;
   draw(color, lw);
   ctx.restore();
-};
-
-// Mascota protagonista con sombra en el suelo
-export const thumbMascot = (ctx: Ctx, m: Omit<Mascot, "t"> & { t?: number }) => {
-  const s = m.s ?? 0.45;
-  floorShadow(ctx, m.x, m.y + 6, 260 * s);
-  mascot(ctx, { t: 0.6, blink: false, bob: false, aura: 0.9, ...m });
 };
 
 // Marca + viñeta + grano suave

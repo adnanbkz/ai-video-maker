@@ -9,7 +9,6 @@ import "@fontsource/jetbrains-mono/700.css";
 import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/900.css";
 import { Ctx, W, H, clamp, lerp, easeOut, easeInOut, rng, glow, shake } from "../kit/core";
-import { mascot, GEST } from "../kit/mascota";
 import { drawSky, drawGround, pixelTitle, chip, rain, questionBlock, blueprint } from "../batman/BatmanReel";
 import { box, robot, sparks } from "../github/GithubReel";
 import WORDS from "./sap_words.json";
@@ -650,7 +649,7 @@ const commentBar = (ctx: Ctx, x: number, y: number, s: number, t: number, t0: nu
   if (Math.floor(t * 3) % 2 === 0 && shown) { const w = ctx.measureText(shown).width; ctx.fillRect(-370 + w + 4, -20, 4, 40); }
   ctx.restore();
 };
-// móvil final con el perfil (avatar = mascota)
+// móvil final con el perfil (avatar con el nombre del canal)
 const followPhone = (ctx: Ctx, x: number, y: number, s: number, t: number, pressed: boolean) => {
   if (s <= 0) return;
   ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
@@ -661,7 +660,7 @@ const followPhone = (ctx: Ctx, x: number, y: number, s: number, t: number, press
   rr(ctx, -60, -386, 120, 26, 13); ctx.fillStyle = "#000"; ctx.fill();
   ctx.save(); ctx.beginPath(); ctx.arc(-120, -240, 78, 0, Math.PI * 2); ctx.clip();
   const g = ctx.createLinearGradient(-200, -320, -40, -160); g.addColorStop(0, "#ffd9ec"); g.addColorStop(1, "#cfe8ff"); ctx.fillStyle = g; ctx.fillRect(-200, -320, 160, 160);
-  mascot(ctx, { x: -120, y: -150, s: 0.1, t, dir: 1, aura: 0, bob: false, ...GEST.wave(t) });
+  ctx.font = `800 64px ${SANS}`; ctx.fillStyle = "#2b3358"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(".ia", -124, -240);
   ctx.restore();
   ctx.lineWidth = 5; ctx.strokeStyle = "#d62976"; ctx.beginPath(); ctx.arc(-120, -240, 84, 0, Math.PI * 2); ctx.stroke();
   ctx.font = `800 34px ${SANS}`; ctx.fillStyle = "#fff"; ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillText("noticiasde.ia", -18, -268);
@@ -1043,25 +1042,6 @@ const draw = (ctx: Ctx, t: number, frame: number) => {
     const pt = words[words.length - 1].s + 0.35;
     followPhone(ctx, 540, 920, pop(t, B.cta, 0.55) * 0.9, t, t > pt);
     if (t > pt - 0.6) { const q = easeInOut(clamp((t - pt + 0.6) / 0.5)); cursorArrow(ctx, lerp(860, 560, q), lerp(1250, 850, q), kf, t > pt && t < pt + 0.15); }
-  }
-
-  // ===== mascota =====
-  const m0 = S(11);
-  if (t >= m0 - 0.3 && t < B.cta) {
-    const inP = easeOut(clamp((t - m0 + 0.3) / 0.6));
-    const blocks = [B.b2, S(58), B.b3, S(106), B.b4, S(137), B.b5, S(180)];
-    const kb = blocks.filter((b) => t >= b).length;
-    const isLeft = (q: number) => q % 2 === 1;
-    const lastB = Math.max(-9, ...blocks.filter((b) => t >= b));
-    const sw = easeInOut(clamp((t - lastB) / 0.45));
-    const xT = (l: boolean) => (l ? 95 : 985);
-    const xNow = kb === 0 ? lerp(1200, 985, inP) : lerp(xT(isLeft(kb - 1)), xT(isLeft(kb)), sw);
-    const active = words.some((w) => t >= w.s && t <= w.e + 0.05);
-    let g = GEST.explain(t);
-    if ([S(34), S(58), S(86), S(95), S(117), S(183)].some((x) => t >= x && t < x + 1.0)) g = GEST.point(t);
-    else if ((t > B.b5 && t < S(158)) || (t > S(199) && t < B.cta)) g = GEST.shrug(t);
-    const dir = xNow < 540 ? 1 : -1;
-    mascot(ctx, { x: xNow, y: GROUND + 8, s: 0.2, t, talk: active ? 0.45 + 0.4 * Math.abs(Math.sin(t * 13)) : 0, dir, aura: 0.35, ...g, viento: 0.6 });
   }
 
   ctx.save();
