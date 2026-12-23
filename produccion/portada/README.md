@@ -5,6 +5,7 @@ mascota (2026-12-23), sin subtextos ni "noticiasde.ia". En formato Historia no d
 
 - **kodekloud:** la de su estilo, composición `KodekloudPortada`.
 - **speedy: por decidir** (2026-12-14). Pidió 5 propuestas en 3D para elegir; hasta entonces, preguntarle.
+- **sello y explicacion-2d: sin portada propia.** Preguntarle.
 
 Plantillas: `~/Documents/noticiasde.ia.videos/2026-12-08_carpetas-agentes/miniatura/sin-cara.html` (Helvetica condensada) y
 `proyecto/tools/portada/` (Montserrat con una palabra en caja), que saca los dos formatos desde un JSON (quitar la capa

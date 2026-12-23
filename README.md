@@ -9,7 +9,7 @@ Cada una tiene su `README.md`. Lee solo la del paso en el que estés.
 
 | Carpeta | Qué es | Cuándo |
 |---|---|---|
-| [estilos/](estilos/README.md) | speedy, kodekloud y lo común a ambos | Al elegir estilo y al montar |
+| [estilos/](estilos/README.md) | speedy, kodekloud, sello, explicacion-2d y lo común a todos | Al elegir estilo y al montar |
 | [guion/](guion/README.md) | Cómo se escribe el guion | Se le pasa entero al subagente Opus 5.5 |
 | [produccion/material/](produccion/material/README.md) | 3D, capturas, logos, imágenes IA | Al buscar material |
 | [produccion/portada/](produccion/portada/README.md) | Miniatura | Al acabar el vídeo |

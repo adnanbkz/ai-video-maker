@@ -17,7 +17,8 @@
 ## Que no se note hecho con IA
 
 Nada de: mascotas ni personajes de marca (2026-12-23), bordes de colores por todas partes, naranja con negro, pills,
-emojis, degradados morados, tarjetas flotando con sombra, glow neón, zoom en cada frase, subtítulos en mayúsculas,
+emojis, degradados morados, tarjetas flotando con sombra, glow neón, zoom en cada frase, subtítulos en mayúsculas
+(los titulares de explicacion-2d no cuentan),
 transiciones de PowerPoint, rebotes, flechas rojas, B-roll que no viene a cuento, texto que repite la voz o no da tiempo
 a leer, cortes a media palabra ni sonidos genéricos.
 
