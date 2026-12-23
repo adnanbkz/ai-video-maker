@@ -1,0 +1,887 @@
+{
+ "duration": 45.254807,
+ "words": [
+  {
+   "w": "¿La",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "mejor",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.488
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 0.488,
+   "end": 0.68
+  },
+  {
+   "w": "va",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.96
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.08
+  },
+  {
+   "w": "ser",
+   "line": 0,
+   "start": 1.08,
+   "end": 1.22
+  },
+  {
+   "w": "solo",
+   "line": 0,
+   "start": 1.22,
+   "end": 1.48
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 1.48,
+   "end": 1.66
+  },
+  {
+   "w": "unos",
+   "line": 0,
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "w": "pocos?",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.24
+  },
+  {
+   "w": "OpenAI",
+   "line": 1,
+   "start": 2.42,
+   "end": 2.9
+  },
+  {
+   "w": "ha",
+   "line": 1,
+   "start": 2.9,
+   "end": 3.2
+  },
+  {
+   "w": "sacado",
+   "line": 1,
+   "start": 3.2,
+   "end": 3.52
+  },
+  {
+   "w": "GPT",
+   "line": 1,
+   "start": 3.52,
+   "end": 4.06
+  },
+  {
+   "w": "Ada,",
+   "line": 1,
+   "start": 4.06,
+   "end": 4.32
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 4.62,
+   "end": 4.72
+  },
+  {
+   "w": "mejor",
+   "line": 1,
+   "start": 4.72,
+   "end": 4.98
+  },
+  {
+   "w": "modelo,",
+   "line": 1,
+   "start": 4.98,
+   "end": 5.28
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.48,
+   "end": 5.62
+  },
+  {
+   "w": "tú",
+   "line": 1,
+   "start": 5.62,
+   "end": 5.8
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 5.8,
+   "end": 6.08
+  },
+  {
+   "w": "puedes",
+   "line": 1,
+   "start": 6.08,
+   "end": 6.4
+  },
+  {
+   "w": "usarlo.",
+   "line": 1,
+   "start": 6.4,
+   "end": 6.84
+  },
+  {
+   "w": "Ha",
+   "line": 2,
+   "start": 6.96,
+   "end": 7.04
+  },
+  {
+   "w": "resuelto",
+   "line": 2,
+   "start": 7.04,
+   "end": 7.38
+  },
+  {
+   "w": "25",
+   "line": 2,
+   "start": 7.38,
+   "end": 7.96
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 7.96,
+   "end": 8.22
+  },
+  {
+   "w": "68",
+   "line": 2,
+   "start": 8.22,
+   "end": 8.7
+  },
+  {
+   "w": "problemas",
+   "line": 2,
+   "start": 8.7,
+   "end": 9.08
+  },
+  {
+   "w": "matemáticos",
+   "line": 2,
+   "start": 9.08,
+   "end": 9.7
+  },
+  {
+   "w": "abiertos.",
+   "line": 2,
+   "start": 9.7,
+   "end": 10.22
+  },
+  {
+   "w": "El",
+   "line": 3,
+   "start": 10.38,
+   "end": 10.52
+  },
+  {
+   "w": "record",
+   "line": 3,
+   "start": 10.52,
+   "end": 10.8
+  },
+  {
+   "w": "era",
+   "line": 3,
+   "start": 10.8,
+   "end": 11.1
+  },
+  {
+   "w": "7,",
+   "line": 3,
+   "start": 11.1,
+   "end": 11.46
+  },
+  {
+   "w": "pero",
+   "line": 3,
+   "start": 11.62,
+   "end": 11.78
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 11.78,
+   "end": 12.0
+  },
+  {
+   "w": "está",
+   "line": 3,
+   "start": 12.0,
+   "end": 12.26
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 12.26,
+   "end": 12.44
+  },
+  {
+   "w": "ChatGPT.",
+   "line": 3,
+   "start": 12.44,
+   "end": 13.02
+  },
+  {
+   "w": "Va",
+   "line": 4,
+   "start": 13.18,
+   "end": 13.3
+  },
+  {
+   "w": "por",
+   "line": 4,
+   "start": 13.3,
+   "end": 13.44
+  },
+  {
+   "w": "invitación.",
+   "line": 4,
+   "start": 13.44,
+   "end": 13.9
+  },
+  {
+   "w": "Y",
+   "line": 5,
+   "start": 14.14,
+   "end": 14.26
+  },
+  {
+   "w": "OpenAI",
+   "line": 5,
+   "start": 14.26,
+   "end": 14.7
+  },
+  {
+   "w": "elige",
+   "line": 5,
+   "start": 14.7,
+   "end": 15.18
+  },
+  {
+   "w": "quién",
+   "line": 5,
+   "start": 15.18,
+   "end": 15.42
+  },
+  {
+   "w": "entra.",
+   "line": 5,
+   "start": 15.42,
+   "end": 15.74
+  },
+  {
+   "w": "Epic",
+   "line": 6,
+   "start": 15.9,
+   "end": 16.1
+  },
+  {
+   "w": "Games,",
+   "line": 6,
+   "start": 16.1,
+   "end": 16.5
+  },
+  {
+   "w": "AMD,",
+   "line": 6,
+   "start": 16.8,
+   "end": 17.06
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 17.48,
+   "end": 17.56
+  },
+  {
+   "w": "Gobierno",
+   "line": 6,
+   "start": 17.56,
+   "end": 17.82
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 17.82,
+   "end": 18.04
+  },
+  {
+   "w": "Estados",
+   "line": 6,
+   "start": 18.04,
+   "end": 18.2
+  },
+  {
+   "w": "Unidos…",
+   "line": 6,
+   "start": 18.2,
+   "end": 18.94
+  },
+  {
+   "w": "vale,",
+   "line": 6,
+   "start": 18.94,
+   "end": 19.16
+  },
+  {
+   "w": "pues",
+   "line": 6,
+   "start": 19.36,
+   "end": 19.52
+  },
+  {
+   "w": "pagas",
+   "line": 6,
+   "start": 19.52,
+   "end": 19.96
+  },
+  {
+   "w": "más,",
+   "line": 6,
+   "start": 19.96,
+   "end": 20.14
+  },
+  {
+   "w": "¿no?",
+   "line": 6,
+   "start": 20.3,
+   "end": 20.38
+  },
+  {
+   "w": "Pues",
+   "line": 7,
+   "start": 20.56,
+   "end": 20.72
+  },
+  {
+   "w": "no.",
+   "line": 7,
+   "start": 20.72,
+   "end": 20.88
+  },
+  {
+   "w": "Ni",
+   "line": 8,
+   "start": 21.08,
+   "end": 21.2
+  },
+  {
+   "w": "subiendo",
+   "line": 8,
+   "start": 21.2,
+   "end": 21.52
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 21.52,
+   "end": 21.66
+  },
+  {
+   "w": "plan,",
+   "line": 8,
+   "start": 21.66,
+   "end": 21.86
+  },
+  {
+   "w": "ni",
+   "line": 8,
+   "start": 22.08,
+   "end": 22.16
+  },
+  {
+   "w": "comprando",
+   "line": 8,
+   "start": 22.16,
+   "end": 22.54
+  },
+  {
+   "w": "créditos.",
+   "line": 8,
+   "start": 22.54,
+   "end": 23.0
+  },
+  {
+   "w": "Y",
+   "line": 9,
+   "start": 23.26,
+   "end": 23.34
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 23.34,
+   "end": 23.44
+  },
+  {
+   "w": "son",
+   "line": 9,
+   "start": 23.44,
+   "end": 23.56
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 23.56,
+   "end": 23.68
+  },
+  {
+   "w": "únicos.",
+   "line": 9,
+   "start": 23.68,
+   "end": 23.98
+  },
+  {
+   "w": "Anthropic",
+   "line": 10,
+   "start": 24.24,
+   "end": 24.64
+  },
+  {
+   "w": "avisa.",
+   "line": 10,
+   "start": 24.64,
+   "end": 25.12
+  },
+  {
+   "w": "El",
+   "line": 11,
+   "start": 25.32,
+   "end": 25.44
+  },
+  {
+   "w": "próximo",
+   "line": 11,
+   "start": 25.44,
+   "end": 25.72
+  },
+  {
+   "w": "Claude",
+   "line": 11,
+   "start": 25.72,
+   "end": 26.18
+  },
+  {
+   "w": "Opus",
+   "line": 11,
+   "start": 26.18,
+   "end": 26.56
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 26.56,
+   "end": 26.86
+  },
+  {
+   "w": "te",
+   "line": 11,
+   "start": 26.86,
+   "end": 26.98
+  },
+  {
+   "w": "ayudará",
+   "line": 11,
+   "start": 26.98,
+   "end": 27.34
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 27.34,
+   "end": 27.44
+  },
+  {
+   "w": "entrenar",
+   "line": 11,
+   "start": 27.44,
+   "end": 27.78
+  },
+  {
+   "w": "tu",
+   "line": 11,
+   "start": 27.78,
+   "end": 27.9
+  },
+  {
+   "w": "propia",
+   "line": 11,
+   "start": 27.9,
+   "end": 28.14
+  },
+  {
+   "w": "IA,",
+   "line": 11,
+   "start": 28.14,
+   "end": 28.46
+  },
+  {
+   "w": "ni",
+   "line": 11,
+   "start": 28.58,
+   "end": 28.8
+  },
+  {
+   "w": "una",
+   "line": 11,
+   "start": 28.8,
+   "end": 28.98
+  },
+  {
+   "w": "pequeñita.",
+   "line": 11,
+   "start": 28.98,
+   "end": 29.5
+  },
+  {
+   "w": "Pero",
+   "line": 12,
+   "start": 29.68,
+   "end": 29.76
+  },
+  {
+   "w": "dentro",
+   "line": 12,
+   "start": 29.76,
+   "end": 30.0
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 30.0,
+   "end": 30.16
+  },
+  {
+   "w": "Anthropic,",
+   "line": 12,
+   "start": 30.16,
+   "end": 30.56
+  },
+  {
+   "w": "Claude",
+   "line": 12,
+   "start": 30.78,
+   "end": 31.02
+  },
+  {
+   "w": "sí",
+   "line": 12,
+   "start": 31.02,
+   "end": 31.24
+  },
+  {
+   "w": "lo",
+   "line": 12,
+   "start": 31.24,
+   "end": 31.4
+  },
+  {
+   "w": "hace.",
+   "line": 12,
+   "start": 31.4,
+   "end": 31.62
+  },
+  {
+   "w": "Ellos",
+   "line": 13,
+   "start": 31.74,
+   "end": 32.0
+  },
+  {
+   "w": "dicen",
+   "line": 13,
+   "start": 32.0,
+   "end": 32.26
+  },
+  {
+   "w": "que",
+   "line": 13,
+   "start": 32.26,
+   "end": 32.44
+  },
+  {
+   "w": "es",
+   "line": 13,
+   "start": 32.44,
+   "end": 32.56
+  },
+  {
+   "w": "por",
+   "line": 13,
+   "start": 32.56,
+   "end": 32.68
+  },
+  {
+   "w": "seguridad",
+   "line": 13,
+   "start": 32.68,
+   "end": 33.1
+  },
+  {
+   "w": "y",
+   "line": 13,
+   "start": 33.1,
+   "end": 33.42
+  },
+  {
+   "w": "algo",
+   "line": 13,
+   "start": 33.42,
+   "end": 33.62
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 33.62,
+   "end": 33.74
+  },
+  {
+   "w": "razón",
+   "line": 13,
+   "start": 33.74,
+   "end": 33.96
+  },
+  {
+   "w": "tienen.",
+   "line": 13,
+   "start": 33.96,
+   "end": 34.3
+  },
+  {
+   "w": "Aun",
+   "line": 14,
+   "start": 34.5,
+   "end": 34.62
+  },
+  {
+   "w": "así,",
+   "line": 14,
+   "start": 34.62,
+   "end": 34.9
+  },
+  {
+   "w": "lo",
+   "line": 14,
+   "start": 35.14,
+   "end": 35.22
+  },
+  {
+   "w": "mejor",
+   "line": 14,
+   "start": 35.22,
+   "end": 35.46
+  },
+  {
+   "w": "se",
+   "line": 14,
+   "start": 35.46,
+   "end": 35.64
+  },
+  {
+   "w": "lo",
+   "line": 14,
+   "start": 35.64,
+   "end": 35.72
+  },
+  {
+   "w": "quedan",
+   "line": 14,
+   "start": 35.72,
+   "end": 35.98
+  },
+  {
+   "w": "ellos",
+   "line": 14,
+   "start": 35.98,
+   "end": 36.14
+  },
+  {
+   "w": "y",
+   "line": 14,
+   "start": 36.14,
+   "end": 36.42
+  },
+  {
+   "w": "sus",
+   "line": 14,
+   "start": 36.42,
+   "end": 36.56
+  },
+  {
+   "w": "socios.",
+   "line": 14,
+   "start": 36.56,
+   "end": 37.06
+  },
+  {
+   "w": "Así",
+   "line": 15,
+   "start": 37.12,
+   "end": 37.32
+  },
+  {
+   "w": "que",
+   "line": 15,
+   "start": 37.32,
+   "end": 37.48
+  },
+  {
+   "w": "sí,",
+   "line": 15,
+   "start": 37.48,
+   "end": 37.64
+  },
+  {
+   "w": "la",
+   "line": 15,
+   "start": 37.86,
+   "end": 37.94
+  },
+  {
+   "w": "mejor",
+   "line": 15,
+   "start": 37.94,
+   "end": 38.228
+  },
+  {
+   "w": "IA",
+   "line": 15,
+   "start": 38.228,
+   "end": 38.42
+  },
+  {
+   "w": "ya",
+   "line": 15,
+   "start": 38.42,
+   "end": 38.76
+  },
+  {
+   "w": "es",
+   "line": 15,
+   "start": 38.76,
+   "end": 38.96
+  },
+  {
+   "w": "de",
+   "line": 15,
+   "start": 38.96,
+   "end": 39.06
+  },
+  {
+   "w": "unos",
+   "line": 15,
+   "start": 39.06,
+   "end": 39.22
+  },
+  {
+   "w": "pocos.",
+   "line": 15,
+   "start": 39.22,
+   "end": 39.68
+  },
+  {
+   "w": "¿Seguridad",
+   "line": 16,
+   "start": 39.92,
+   "end": 40.36
+  },
+  {
+   "w": "o",
+   "line": 16,
+   "start": 40.36,
+   "end": 40.64
+  },
+  {
+   "w": "excusa?",
+   "line": 16,
+   "start": 40.64,
+   "end": 41.18
+  },
+  {
+   "w": "Te",
+   "line": 17,
+   "start": 41.26,
+   "end": 41.34
+  },
+  {
+   "w": "leo.",
+   "line": 17,
+   "start": 41.34,
+   "end": 41.58
+  },
+  {
+   "w": "Sígueme",
+   "line": 18,
+   "start": 41.68,
+   "end": 42.0
+  },
+  {
+   "w": "en",
+   "line": 18,
+   "start": 42.0,
+   "end": 42.1
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 18,
+   "start": 42.1,
+   "end": 43.16
+  },
+  {
+   "w": "para",
+   "line": 18,
+   "start": 43.16,
+   "end": 43.48
+  },
+  {
+   "w": "no",
+   "line": 18,
+   "start": 43.48,
+   "end": 43.58
+  },
+  {
+   "w": "perderte",
+   "line": 18,
+   "start": 43.58,
+   "end": 44.0
+  },
+  {
+   "w": "más",
+   "line": 18,
+   "start": 44.0,
+   "end": 44.22
+  },
+  {
+   "w": "información",
+   "line": 18,
+   "start": 44.22,
+   "end": 44.64
+  },
+  {
+   "w": "útil.",
+   "line": 18,
+   "start": 44.64,
+   "end": 45.0
+  }
+ ]
+}
