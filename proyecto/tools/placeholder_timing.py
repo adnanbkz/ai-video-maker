@@ -1,5 +1,5 @@
 """Tiempos provisionales a partir del guion, para montar escenas antes de tener la voz.
-Uso: python3 tools/placeholder_timing.py guiones/<tema>.md src/<tema>.timing.json
+Uso: python3 tools/placeholder_timing.py guiones/<tema>.md src/reels/<tema>/timing.json
 Lee solo la sección "## Guion" (sin los rótulos **[...]**). ~2,7 palabras/s, pausas en comas y puntos.
 Marca "placeholder": true para que el vídeo no cargue la mezcla de audio.
 """
