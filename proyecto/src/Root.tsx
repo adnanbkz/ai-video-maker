@@ -1,19 +1,21 @@
 // Todas las composiciones que quedan en el proyecto (para `npx remotion studio`).
-// Cada reel tiene además su propio punto de entrada: src/index_<tema>.ts.
+// Cada reel tiene además su propio punto de entrada: src/reels/<tema>/index.ts.
 import React from "react";
-import { RemotionRoot as Speedy } from "./RootSpeedy";
-import { RemotionRoot as Ag2 } from "./RootAg2";
-import { Root as Ramb } from "./RootRamb";
-import { Root as Sap } from "./RootSap";
-import { Root as Cpp3d } from "./RootCpp3d";
-import { Root as UniversalBrain } from "./RootUniversalBrain";
-import { Root as Explore } from "./RootExplore";
-import { Root as Roc } from "./RootRoc";
-import { XPRoot } from "./xp/Root";
+import { RemotionRoot as Speedy } from "./estilos/speedy/Root";
+import { RemotionRoot as Kodekloud } from "./estilos/kodekloud/Root";
+import { RemotionRoot as Ag2 } from "./reels/ag2/Root";
+import { Root as Ramb } from "./reels/ramb/Root";
+import { Root as Sap } from "./reels/sap/Root";
+import { Root as Cpp3d } from "./reels/cpp3d/Root";
+import { Root as UniversalBrain } from "./reels/universalbrain/Root";
+import { Root as Explore } from "./reels/explore/Root";
+import { Root as Roc } from "./reels/roc/Root";
+import { XPRoot } from "./reels/xp/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
     <Speedy />
+    <Kodekloud />
     <Ag2 />
     <Ramb />
     <Sap />

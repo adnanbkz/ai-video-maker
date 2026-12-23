@@ -1,6 +1,6 @@
 """Alinea el guion con el audio sin ASR: detecta silencios con ffmpeg y reparte
-las palabras por sílabas dentro del tiempo con voz. Escribe src/<tema>.timing.json.
-Uso: python3 tools/align.py guiones/php2shell.md public/voice/php2shell.wav src/php2shell.timing.json [frase=segundo ...]
+las palabras por sílabas dentro del tiempo con voz. Escribe src/reels/<tema>/timing.json.
+Uso: python3 tools/align.py guiones/php2shell.md public/voice/php2shell.wav src/reels/php2shell/timing.json [frase=segundo ...]
 Opcional: "7=41.51" fuerza que la frase 7 (numeración del guion) empiece en ese segundo, si el
 reparto automático la coloca en la pausa equivocada.
 """

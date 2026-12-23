@@ -1,4 +1,4 @@
-// Final "Sígueme" con el perfil REAL de Instagram de Adnan (desde 2026-12-07, sustituye a FollowPhone de la mascota).
+// Final "Sígueme" con el perfil REAL de Instagram de Adnan (desde 2026-12-07).
 // Piezas sacadas de su captura del perfil: public/perfil/ (avatar.png, bio.png, post_00..12.png).
 // Se ve como lo vería un seguidor: botón "Seguir" que se pulsa y pasa a "Siguiendo". Sin rebotes ni glow.
 import "@fontsource/inter/500.css";

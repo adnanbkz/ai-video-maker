@@ -1,6 +1,6 @@
 """Convierte la transcripción con tiempos por palabra (ElevenLabs Scribe, words.json)
-en src/<tema>.timing.json, con el mismo formato que tools/align.py.
-Uso: python3 tools/from_transcript.py voice_src/<tema>.words.json public/voice/<tema>.wav src/<tema>.timing.json
+en src/reels/<tema>/timing.json, con el mismo formato que tools/align.py.
+Uso: python3 tools/from_transcript.py voice_src/<tema>.words.json public/voice/<tema>.wav src/reels/<tema>/timing.json
 """
 import json, re, subprocess, sys
 

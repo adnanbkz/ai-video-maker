@@ -18,7 +18,7 @@ npx sculta eval --strict --scene \
 ```
 - SIEMPRE `--scene` si hay varias piezas (sin él solo exporta la última).
 - Mirar el `.png` (4 vistas) antes de meterlo en el vídeo.
-- El `.glb` se carga en Remotion como cualquier GLB: `src/fijo/glb.tsx` (`useGLB` fuera del `<ThreeCanvas>`), render
+- El `.glb` se carga en Remotion como cualquier GLB: `src/kit/glb.tsx` (`useGLB` fuera del `<ThreeCanvas>`), render
   3D sin `--gl=angle`.
 
 ## En el Mac de Adnan (Blender)

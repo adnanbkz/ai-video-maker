@@ -1,6 +1,6 @@
 """Banco de efectos variados para las mezclas (sustituye a leer siempre public/sfx/<nombre>.wav).
 
-Uso en tools/mix_<tema>.py:
+Uso en tools/reels/mix_<tema>.py:
     from sfx_banco import Banco
     banco = Banco("<tema>")            # una vez por reel
     x = banco.get("whoosh")            # cada llamada da una variante distinta de la categoría

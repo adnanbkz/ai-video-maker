@@ -9,6 +9,6 @@ proyecto/public/music/
 # Material pesado de cada reel: no va a GitHub (solo el de la plantilla ramb)
 proyecto/public/*
 !proyecto/public/logos/
-!proyecto/public/mascota/
 !proyecto/public/ramb/
 !proyecto/public/perfil/
+!proyecto/public/README.md
