@@ -82,7 +82,7 @@ La página no hace zoom ni gira, pero nunca está muerta:
 4. **X = Y.** Imagen con su equivalencia: "TOKEN = TROZO DE PALABRA". Una idea técnica por escena.
 5. **Los pasos.** 3 numerados, el último en rojo. Cada uno empieza por un verbo.
 6. **La cifra.** Página casi vacía con el número a 400 px o más.
-7. **Final.** Fondo negro, "COMENTA" y la palabra en caja roja. Si no hay CTA hablado, acaba en la cifra o en el último
+7. **Final.** Fondo negro, "COMENTA" y la palabra en caja roja. Si el guion no pide comentar, acaba en la cifra o en el último
    titular.
 
 ## 9. Imágenes
