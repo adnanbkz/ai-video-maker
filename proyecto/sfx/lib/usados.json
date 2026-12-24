@@ -156,6 +156,9 @@
 "click/asus-kbd-hard_01.wav": [
 "pc"
 ],
+"click/asus-kbd-hard_05.wav": [
+"p5js-arte"
+],
 "click/asus-kbd-medium_05.wav": [
 "pc"
 ],
@@ -174,8 +177,14 @@
 "click/asus-mouse_01.wav": [
 "freehand"
 ],
+"click/asus-mouse_04.wav": [
+"p5js-arte"
+],
 "click/carson-microflip_01.wav": [
 "claude_oauth"
+],
+"click/carson-microflip_03.wav": [
+"p5js-arte"
 ],
 "click/ergo-mx_02.wav": [
 "claude_oauth"
@@ -192,6 +201,12 @@
 "click/halo-shift_03.wav": [
 "pc"
 ],
+"click/halo-shift_04.wav": [
+"p5js-arte"
+],
+"click/halo-shift_07.wav": [
+"p5js-arte"
+],
 "click/halo-soft_01.wav": [
 "claude_oauth"
 ],
@@ -207,6 +222,9 @@
 "click/halo-space_03.wav": [
 "pc"
 ],
+"click/halo-space_04.wav": [
+"p5js-arte"
+],
 "click/halo-space_05.wav": [
 "explore"
 ],
@@ -218,6 +236,9 @@
 ],
 "click/hi75-hard_05.wav": [
 "nanobanana"
+],
+"click/hi75-medium_04.wav": [
+"p5js-arte"
 ],
 "click/hi75-medium_05.wav": [
 "pc"
@@ -249,6 +270,12 @@
 "click/hi75-space_06.wav": [
 "pc"
 ],
+"click/kvm-switch_01.wav": [
+"p5js-arte"
+],
+"click/kvm-switch_03.wav": [
+"p5js-arte"
+],
 "click/kvm-switch_04.wav": [
 "pc"
 ],
@@ -264,6 +291,9 @@
 "click/ps5-snappy_06.wav": [
 "claude_oauth"
 ],
+"click/raddy-high_03.wav": [
+"p5js-arte"
+],
 "click/raddy-low_02.wav": [
 "pc"
 ],
@@ -273,6 +303,9 @@
 "click/rival-3-middle_01.wav": [
 "claude_oauth"
 ],
+"click/rival-3-middle_03.wav": [
+"p5js-arte"
+],
 "click/rival-3_02.wav": [
 "carpetas"
 ],
@@ -281,6 +314,9 @@
 ],
 "click/sd-clicky_01.wav": [
 "nanobanana"
+],
+"click/sd-standard_05.wav": [
+"p5js-arte"
 ],
 "click/uhk-medium_02.wav": [
 "explore"
@@ -332,7 +368,8 @@
 ],
 "ding/ding_008.wav": [
 "quick",
-"enter"
+"enter",
+"p5js-arte"
 ],
 "ding/ding_009.wav": [
 "xcode",
@@ -391,7 +428,8 @@
 ],
 "ding/ding_021.wav": [
 "switch",
-"top5db"
+"top5db",
+"p5js-arte"
 ],
 "ding/ding_022.wav": [
 "fable",
@@ -419,7 +457,8 @@
 ],
 "ding/ding_027.wav": [
 "switch",
-"negocios"
+"negocios",
+"p5js-arte"
 ],
 "ding/ding_028.wav": [
 "xcode",
@@ -537,7 +576,8 @@
 "error/error_004.wav": [
 "switch",
 "chmod",
-"claude-apps"
+"claude-apps",
+"p5js-arte"
 ],
 "error/error_005.wav": [
 "osi",
@@ -560,7 +600,8 @@
 "error/error_008.wav": [
 "osi",
 "ram",
-"g61"
+"g61",
+"p5js-arte"
 ],
 "error/error_009.wav": [
 "fone",
@@ -620,7 +661,8 @@
 "fone",
 "todo-a-rust",
 "gtaleak",
-"explore"
+"explore",
+"p5js-arte"
 ],
 "error/error_019.wav": [
 "fable",
@@ -691,7 +733,8 @@
 ],
 "glitch/glitch_s02.wav": [
 "huggingbay",
-"enter"
+"enter",
+"p5js-arte"
 ],
 "glitch/glitch_s03.wav": [
 "todo-a-rust",
@@ -710,11 +753,13 @@
 ],
 "glitch/glitch_s06.wav": [
 "top5db",
-"nsa"
+"nsa",
+"p5js-arte"
 ],
 "glitch/glitch_s07.wav": [
 "fone",
-"negocios"
+"negocios",
+"p5js-arte"
 ],
 "glitch/glitch_s08.wav": [
 "switch",
@@ -1259,7 +1304,8 @@
 "t3code",
 "rtx",
 "sonnet56",
-"freehand"
+"freehand",
+"p5js-arte"
 ],
 "pop/pop_003.wav": [
 "fone",
@@ -1345,7 +1391,8 @@
 "claude-apps",
 "claude_oauth",
 "sonnet56",
-"explore"
+"explore",
+"p5js-arte"
 ],
 "pop/pop_009.wav": [
 "switch",
@@ -1418,7 +1465,8 @@
 "ag2",
 "claude_oauth",
 "claude-apple-watch",
-"nombre-procesador"
+"nombre-procesador",
+"p5js-arte"
 ],
 "pop/pop_014.wav": [
 "fone",
@@ -1491,7 +1539,8 @@
 "openworks",
 "rtx",
 "sonnet56",
-"nombre-procesador"
+"nombre-procesador",
+"p5js-arte"
 ],
 "pop/pop_019.wav": [
 "fzero",
@@ -1519,7 +1568,8 @@
 "nemotron",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"p5js-arte"
 ],
 "pop/pop_021.wav": [
 "fzero",
@@ -1607,7 +1657,8 @@
 "rtx",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"p5js-arte"
 ],
 "riser/riser_001.wav": [
 "todo-a-rust",
@@ -1937,7 +1988,8 @@
 ],
 "success/success_002.wav": [
 "fone",
-"claude_oauth"
+"claude_oauth",
+"p5js-arte"
 ],
 "success/success_003.wav": [
 "pentest",
@@ -1953,7 +2005,8 @@
 ],
 "success/success_006.wav": [
 "xcode",
-"rtx"
+"rtx",
+"p5js-arte"
 ],
 "success/success_007.wav": [
 "xcode",
@@ -1993,7 +2046,8 @@
 ],
 "success/success_015.wav": [
 "switch",
-"cheat-engine"
+"cheat-engine",
+"p5js-arte"
 ],
 "success/success_016.wav": [
 "xcode",
@@ -2134,7 +2188,8 @@
 "claude-apple-watch",
 "carpetas",
 "nombre-procesador",
-"ytcarpetas"
+"ytcarpetas",
+"p5js-arte"
 ],
 "swipe/swipe_006.wav": [
 "switch",
@@ -2146,7 +2201,8 @@
 "gemma",
 "karpathy",
 "freehand",
-"ytcarpetas"
+"ytcarpetas",
+"p5js-arte"
 ],
 "swipe/swipe_007.wav": [
 "fone",
@@ -2219,7 +2275,8 @@
 "claude_oauth",
 "determinista",
 "nombre-procesador",
-"cpp3d"
+"cpp3d",
+"p5js-arte"
 ],
 "swipe/swipe_013.wav": [
 "bubble",
@@ -2231,7 +2288,8 @@
 "claude-apple-watch",
 "sonnet56",
 "freehand",
-"cpp3d"
+"cpp3d",
+"p5js-arte"
 ],
 "swipe/swipe_014.wav": [
 "fone",
@@ -2291,7 +2349,8 @@
 "rtx",
 "carpetas",
 "nanobanana",
-"universalbrain"
+"universalbrain",
+"p5js-arte"
 ],
 "swipe/swipe_019.wav": [
 "fone",
@@ -2434,7 +2493,8 @@
 "ag2"
 ],
 "tap/tap_025.wav": [
-"chmod"
+"chmod",
+"p5js-arte"
 ],
 "tap/tap_026.wav": [
 "pentest"
@@ -2459,7 +2519,8 @@
 "cpp3d"
 ],
 "tap/tap_032.wav": [
-"oficina"
+"oficina",
+"p5js-arte"
 ],
 "tap/tap_033.wav": [
 "rmrf",
@@ -2574,7 +2635,8 @@
 "freehand"
 ],
 "tap/tap_062.wav": [
-"fone"
+"fone",
+"p5js-arte"
 ],
 "tap/tap_063.wav": [
 "bubble",
@@ -2603,7 +2665,8 @@
 "gtaleak"
 ],
 "tap/tap_070.wav": [
-"fzero"
+"fzero",
+"p5js-arte"
 ],
 "tap/tap_071.wav": [
 "roblox",
@@ -2632,7 +2695,8 @@
 "rtx"
 ],
 "tap/tap_078.wav": [
-"rmrf"
+"rmrf",
+"p5js-arte"
 ],
 "tap/tap_079.wav": [
 "huggingbay",
@@ -2647,7 +2711,8 @@
 "cpp3d"
 ],
 "tap/tap_082.wav": [
-"bubble"
+"bubble",
+"p5js-arte"
 ],
 "tap/tap_083.wav": [
 "oficina",
@@ -2698,7 +2763,8 @@
 "nanobanana"
 ],
 "tap/tap_095.wav": [
-"inversa"
+"inversa",
+"p5js-arte"
 ],
 "tap/tap_096.wav": [
 "fone",
@@ -2790,7 +2856,8 @@
 "claude_oauth"
 ],
 "tap/tap_119.wav": [
-"gta6"
+"gta6",
+"p5js-arte"
 ],
 "tap/tap_120.wav": [
 "xcode",
@@ -2825,7 +2892,8 @@
 "claude-apps"
 ],
 "tap/tap_128.wav": [
-"ram"
+"ram",
+"p5js-arte"
 ],
 "tap/tap_129.wav": [
 "fable",
@@ -2901,6 +2969,12 @@
 "toggle/guitar-toggle-on_01.wav": [
 "nombre-procesador"
 ],
+"toggle/iidx_03.wav": [
+"p5js-arte"
+],
+"toggle/led-blacklight_03.wav": [
+"p5js-arte"
+],
 "toggle/lock-closed_01.wav": [
 "nombre-procesador"
 ],
@@ -2921,6 +2995,9 @@
 ],
 "toggle/popper-dice_04.wav": [
 "nombre-procesador"
+],
+"toggle/popper-dice_05.wav": [
+"p5js-arte"
 ],
 "toggle/popper-empty_04.wav": [
 "ram-baja-2028"
@@ -2972,7 +3049,8 @@
 "pentest",
 "xcode",
 "negocios",
-"claude-apps"
+"claude-apps",
+"p5js-arte"
 ],
 "typing/typing_002.wav": [
 "fone",
@@ -3019,7 +3097,8 @@
 "xcode",
 "huggingbay",
 "inversa",
-"t3code"
+"t3code",
+"p5js-arte"
 ],
 "typing/typing_008.wav": [
 "osi",
@@ -3098,7 +3177,8 @@
 "todo-a-rust",
 "roblox",
 "rmrf",
-"nemotron"
+"nemotron",
+"p5js-arte"
 ],
 "typing/typing_s08.wav": [
 "quick",
@@ -3185,7 +3265,8 @@
 "xcode",
 "inversa",
 "openworks",
-"claude_oauth"
+"claude_oauth",
+"p5js-arte"
 ],
 "whoosh/whoosh_011.wav": [
 "todo-a-rust",
@@ -3193,7 +3274,8 @@
 "mal",
 "ianr",
 "claude_oauth",
-"cpp3d"
+"cpp3d",
+"p5js-arte"
 ],
 "whoosh/whoosh_012.wav": [
 "fable",
@@ -3232,7 +3314,8 @@
 "roblox",
 "gaming",
 "claude-apps",
-"freehand"
+"freehand",
+"p5js-arte"
 ],
 "whoosh/whoosh_017.wav": [
 "fone",
@@ -3240,14 +3323,16 @@
 "inversa",
 "t3code",
 "claude-apple-watch",
-"explore"
+"explore",
+"p5js-arte"
 ],
 "whoosh/whoosh_018.wav": [
 "osi",
 "huggingbay",
 "chmod",
 "openworks",
-"freehand"
+"freehand",
+"p5js-arte"
 ],
 "whoosh/whoosh_019.wav": [
 "pentest",
@@ -3287,7 +3372,8 @@
 "tortugas",
 "ag2",
 "rtx",
-"cpp3d"
+"cpp3d",
+"p5js-arte"
 ],
 "whoosh/whoosh_024.wav": [
 "fone",
@@ -3366,7 +3452,8 @@
 "xcode",
 "mal",
 "nemotron",
-"nanobanana"
+"nanobanana",
+"p5js-arte"
 ],
 "whoosh/whoosh_034.wav": [
 "fone",
@@ -3381,7 +3468,8 @@
 "ram",
 "g61",
 "cali",
-"claude_oauth"
+"claude_oauth",
+"p5js-arte"
 ],
 "whoosh/whoosh_036.wav": [
 "fable",
@@ -3437,7 +3525,8 @@
 "inversa",
 "cali",
 "nanobanana",
-"cpp3d"
+"cpp3d",
+"p5js-arte"
 ],
 "whoosh/whoosh_s07.wav": [
 "fone",
@@ -3453,7 +3542,8 @@
 "negocios",
 "ag2",
 "claude_oauth",
-"cpp3d"
+"cpp3d",
+"p5js-arte"
 ],
 "whoosh/whoosh_s09.wav": [
 "fable",
@@ -3476,7 +3566,8 @@
 "top5db",
 "chmod",
 "cali",
-"karpathy"
+"karpathy",
+"p5js-arte"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",
@@ -3516,7 +3607,8 @@
 "rmrf",
 "mal",
 "karpathy",
-"cpp3d"
+"cpp3d",
+"p5js-arte"
 ],
 "whoosh/whoosh_s17.wav": [
 "fone",
