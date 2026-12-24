@@ -177,6 +177,12 @@
 "click/asus-mouse_01.wav": [
 "freehand"
 ],
+"click/asus-mouse_05.wav": [
+"modelopc"
+],
+"click/asus-mouse_06.wav": [
+"modelopc"
+],
 "click/carson-microflip_01.wav": [
 "claude_oauth"
 ],
@@ -194,6 +200,9 @@
 ],
 "click/halo-shift_03.wav": [
 "pc"
+],
+"click/halo-shift_04.wav": [
+"modelopc"
 ],
 "click/halo-soft_01.wav": [
 "claude_oauth"
@@ -221,6 +230,9 @@
 ],
 "click/hi75-hard_05.wav": [
 "nanobanana"
+],
+"click/hi75-knob_01.wav": [
+"modelopc"
 ],
 "click/hi75-medium_05.wav": [
 "pc"
@@ -290,6 +302,9 @@
 ],
 "click/sd-clicky_01.wav": [
 "nanobanana"
+],
+"click/sd-standard_01.wav": [
+"modelopc"
 ],
 "click/uhk-medium_02.wav": [
 "explore"
@@ -583,13 +598,15 @@
 "fone",
 "fable",
 "gaming",
-"claude_oauth"
+"claude_oauth",
+"modelopc"
 ],
 "error/error_011.wav": [
 "pentest",
 "chmod",
 "enter",
-"claude-apple-watch"
+"claude-apple-watch",
+"modelopc"
 ],
 "error/error_012.wav": [
 "osi",
@@ -2025,7 +2042,8 @@
 ],
 "success/success_020.wav": [
 "fone",
-"rmrf"
+"rmrf",
+"modelopc"
 ],
 "success/success_021.wav": [
 "fable",
@@ -2147,7 +2165,8 @@
 "claude-apple-watch",
 "carpetas",
 "nombre-procesador",
-"ytcarpetas"
+"ytcarpetas",
+"modelopc"
 ],
 "swipe/swipe_006.wav": [
 "switch",
@@ -2196,7 +2215,8 @@
 "claude-apple-watch",
 "sonnet56",
 "nombre-procesador",
-"universalbrain"
+"universalbrain",
+"modelopc"
 ],
 "swipe/swipe_010.wav": [
 "bubble",
@@ -2294,7 +2314,8 @@
 "gemma",
 "sonnet56",
 "nombre-procesador",
-"carpetas"
+"carpetas",
+"modelopc"
 ],
 "swipe/swipe_018.wav": [
 "fzero",
@@ -2454,7 +2475,8 @@
 "ag2"
 ],
 "tap/tap_025.wav": [
-"chmod"
+"chmod",
+"modelopc"
 ],
 "tap/tap_026.wav": [
 "pentest"
@@ -2596,7 +2618,8 @@
 "freehand"
 ],
 "tap/tap_062.wav": [
-"fone"
+"fone",
+"modelopc"
 ],
 "tap/tap_063.wav": [
 "bubble",
@@ -2610,7 +2633,8 @@
 "fzero"
 ],
 "tap/tap_066.wav": [
-"fone"
+"fone",
+"modelopc"
 ],
 "tap/tap_067.wav": [
 "inversa",
@@ -2643,7 +2667,8 @@
 "rmrf"
 ],
 "tap/tap_075.wav": [
-"xcode"
+"xcode",
+"modelopc"
 ],
 "tap/tap_076.wav": [
 "todo-a-rust",
@@ -2755,7 +2780,8 @@
 "cali"
 ],
 "tap/tap_104.wav": [
-"fable"
+"fable",
+"modelopc"
 ],
 "tap/tap_105.wav": [
 "todo-a-rust",
@@ -2793,7 +2819,8 @@
 "rmrf"
 ],
 "tap/tap_114.wav": [
-"roblox"
+"roblox",
+"modelopc"
 ],
 "tap/tap_115.wav": [
 "quick",
@@ -2918,6 +2945,9 @@
 "toggle/camera-latch_02.wav": [
 "nombre-procesador"
 ],
+"toggle/camera-latch_04.wav": [
+"modelopc"
+],
 "toggle/guitar-toggle-off_04.wav": [
 "carpetas"
 ],
@@ -2929,6 +2959,12 @@
 ],
 "toggle/lock-closed_01.wav": [
 "nombre-procesador"
+],
+"toggle/lock-closed_03.wav": [
+"modelopc"
+],
+"toggle/lock-open_05.wav": [
+"modelopc"
 ],
 "toggle/low-thumps_01.wav": [
 "carpetas"
@@ -2998,6 +3034,9 @@
 ],
 "toggle/synth-on_06.wav": [
 "carpetas"
+],
+"toggle/synth-on_07.wav": [
+"modelopc"
 ],
 "toggle/synth-on_08.wav": [
 "elitista"
@@ -3078,7 +3117,8 @@
 "oficina",
 "roblox",
 "t3code",
-"freehand"
+"freehand",
+"modelopc"
 ],
 "typing/typing_010.wav": [
 "fzero",
@@ -3126,7 +3166,8 @@
 "oficina",
 "gaming",
 "t3code",
-"ram-baja-2028"
+"ram-baja-2028",
+"modelopc"
 ],
 "typing/typing_s06.wav": [
 "fone",
@@ -3141,7 +3182,8 @@
 "todo-a-rust",
 "roblox",
 "rmrf",
-"nemotron"
+"nemotron",
+"modelopc"
 ],
 "typing/typing_s08.wav": [
 "quick",
@@ -3228,7 +3270,8 @@
 "xcode",
 "inversa",
 "openworks",
-"claude_oauth"
+"claude_oauth",
+"modelopc"
 ],
 "whoosh/whoosh_011.wav": [
 "todo-a-rust",
@@ -3411,7 +3454,8 @@
 "xcode",
 "mal",
 "nemotron",
-"nanobanana"
+"nanobanana",
+"modelopc"
 ],
 "whoosh/whoosh_034.wav": [
 "fone",
@@ -3522,7 +3566,8 @@
 "top5db",
 "chmod",
 "cali",
-"karpathy"
+"karpathy",
+"modelopc"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",
