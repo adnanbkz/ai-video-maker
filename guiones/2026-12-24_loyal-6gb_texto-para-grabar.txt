@@ -1,0 +1,8 @@
+Este modelo pesaba 54 gigas. Ahora pesa 6, y cabe en tu gráfica de 8.
+Es Qwen 3.8, de Alibaba, con veintisiete mil millones de parámetros. Lo ha comprimido LoyalAI.
+¿El truco? Casi todos sus números son menos uno, cero o uno.
+Vale, ¿y no se vuelve tonto? Según sus propias pruebas, no: empata o gana al original en seis de seis benchmarks. Pero falta que alguien de fuera lo compruebe.
+¿Y para qué? Para pasarle contratos o nóminas sin que salgan de tu ordenador.
+La pega: en Ollama no va tal cual. Lo bajas, le aplicas su parche a llama.cpp y lo arrancas con todo en la GPU.
+Si tienes un amigo con una gráfica de 8 gigas, mándaselo.
+Sígueme en noticiasde.ia para no perderte más información útil.
