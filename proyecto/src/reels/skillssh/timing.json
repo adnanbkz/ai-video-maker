@@ -1,0 +1,761 @@
+{
+ "duration": 38.050998,
+ "words": [
+  {
+   "w": "La",
+   "line": 0,
+   "start": 0.073,
+   "end": 0.145
+  },
+  {
+   "w": "primera",
+   "line": 0,
+   "start": 0.255,
+   "end": 0.436
+  },
+  {
+   "w": "skill",
+   "line": 0,
+   "start": 0.509,
+   "end": 0.8
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.836,
+   "end": 0.873
+  },
+  {
+   "w": "React",
+   "line": 0,
+   "start": 0.945,
+   "end": 1.236
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.273,
+   "end": 1.309
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 1.382,
+   "end": 1.455
+  },
+  {
+   "w": "salía",
+   "line": 0,
+   "start": 1.564,
+   "end": 1.818
+  },
+  {
+   "w": "llevaba",
+   "line": 0,
+   "start": 2.036,
+   "end": 2.4
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 2.436,
+   "end": 2.473
+  },
+  {
+   "w": "virus.",
+   "line": 0,
+   "start": 2.545,
+   "end": 3.018
+  },
+  {
+   "w": "Si",
+   "line": 1,
+   "start": 3.145,
+   "end": 3.218
+  },
+  {
+   "w": "usas",
+   "line": 1,
+   "start": 3.291,
+   "end": 3.509
+  },
+  {
+   "w": "Claude",
+   "line": 1,
+   "start": 3.582,
+   "end": 3.8
+  },
+  {
+   "w": "Code",
+   "line": 1,
+   "start": 3.945,
+   "end": 4.091
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "start": 4.139,
+   "end": 4.188
+  },
+  {
+   "w": "Cursor,",
+   "line": 1,
+   "start": 4.236,
+   "end": 4.764
+  },
+  {
+   "w": "puede",
+   "line": 1,
+   "start": 4.8,
+   "end": 4.982
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 5.018,
+   "end": 5.055
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 5.127,
+   "end": 5.164
+  },
+  {
+   "w": "tengas.",
+   "line": 1,
+   "start": 5.2,
+   "end": 5.691
+  },
+  {
+   "w": "En",
+   "line": 2,
+   "start": 5.773,
+   "end": 5.845
+  },
+  {
+   "w": "skills.sh,",
+   "line": 2,
+   "start": 6.027,
+   "end": 7.155
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 7.191,
+   "end": 7.227
+  },
+  {
+   "w": "directorio",
+   "line": 2,
+   "start": 7.3,
+   "end": 7.664
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 7.7,
+   "end": 7.736
+  },
+  {
+   "w": "Vercel,",
+   "line": 2,
+   "start": 7.809,
+   "end": 8.264
+  },
+  {
+   "w": "colaron",
+   "line": 2,
+   "start": 8.336,
+   "end": 8.627
+  },
+  {
+   "w": "diez",
+   "line": 2,
+   "start": 8.7,
+   "end": 8.918
+  },
+  {
+   "w": "mil",
+   "line": 2,
+   "start": 8.991,
+   "end": 9.136
+  },
+  {
+   "w": "falsas.",
+   "line": 2,
+   "start": 9.209,
+   "end": 9.764
+  },
+  {
+   "w": "Copiaban",
+   "line": 3,
+   "start": 9.773,
+   "end": 10.136
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 10.173,
+   "end": 10.209
+  },
+  {
+   "w": "nombre",
+   "line": 3,
+   "start": 10.282,
+   "end": 10.5
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.536,
+   "end": 10.573
+  },
+  {
+   "w": "las",
+   "line": 3,
+   "start": 10.645,
+   "end": 10.718
+  },
+  {
+   "w": "buenas",
+   "line": 3,
+   "start": 10.791,
+   "end": 11.082
+  },
+  {
+   "w": "e",
+   "line": 3,
+   "start": 11.155,
+   "end": 11.227
+  },
+  {
+   "w": "inflaban",
+   "line": 3,
+   "start": 11.3,
+   "end": 11.591
+  },
+  {
+   "w": "las",
+   "line": 3,
+   "start": 11.664,
+   "end": 11.736
+  },
+  {
+   "w": "instalaciones",
+   "line": 3,
+   "start": 11.809,
+   "end": 12.391
+  },
+  {
+   "w": "hasta",
+   "line": 3,
+   "start": 12.464,
+   "end": 12.609
+  },
+  {
+   "w": "salir",
+   "line": 3,
+   "start": 12.682,
+   "end": 12.9
+  },
+  {
+   "w": "arriba.",
+   "line": 3,
+   "start": 12.973,
+   "end": 13.345
+  },
+  {
+   "w": "Muchas",
+   "line": 4,
+   "start": 13.638,
+   "end": 13.827
+  },
+  {
+   "w": "llevaban",
+   "line": 4,
+   "start": 13.864,
+   "end": 14.191
+  },
+  {
+   "w": "sello",
+   "line": 4,
+   "start": 14.264,
+   "end": 14.482
+  },
+  {
+   "w": "verde",
+   "line": 4,
+   "start": 14.555,
+   "end": 14.7
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 14.773,
+   "end": 14.845
+  },
+  {
+   "w": "segura.",
+   "line": 4,
+   "start": 14.955,
+   "end": 15.345
+  },
+  {
+   "w": "Pero",
+   "line": 5,
+   "start": 15.504,
+   "end": 15.545
+  },
+  {
+   "w": "al",
+   "line": 5,
+   "start": 15.582,
+   "end": 15.618
+  },
+  {
+   "w": "instalarla,",
+   "line": 5,
+   "start": 15.691,
+   "end": 16.345
+  },
+  {
+   "w": "le",
+   "line": 5,
+   "start": 16.382,
+   "end": 16.418
+  },
+  {
+   "w": "ordena",
+   "line": 5,
+   "start": 16.491,
+   "end": 16.782
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 16.806,
+   "end": 16.83
+  },
+  {
+   "w": "tu",
+   "line": 5,
+   "start": 16.855,
+   "end": 16.927
+  },
+  {
+   "w": "agente",
+   "line": 5,
+   "start": 17.0,
+   "end": 17.291
+  },
+  {
+   "w": "ejecutar",
+   "line": 5,
+   "start": 17.364,
+   "end": 17.727
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 17.764,
+   "end": 17.8
+  },
+  {
+   "w": "script",
+   "line": 5,
+   "start": 17.873,
+   "end": 18.236
+  },
+  {
+   "w": "sin",
+   "line": 5,
+   "start": 18.309,
+   "end": 18.455
+  },
+  {
+   "w": "preguntarte.",
+   "line": 5,
+   "start": 18.527,
+   "end": 19.118
+  },
+  {
+   "w": "En",
+   "line": 6,
+   "start": 19.209,
+   "end": 19.282
+  },
+  {
+   "w": "Windows",
+   "line": 6,
+   "start": 19.355,
+   "end": 19.718
+  },
+  {
+   "w": "te",
+   "line": 6,
+   "start": 19.755,
+   "end": 19.791
+  },
+  {
+   "w": "roba",
+   "line": 6,
+   "start": 19.864,
+   "end": 20.009
+  },
+  {
+   "w": "contraseñas,",
+   "line": 6,
+   "start": 20.082,
+   "end": 20.882
+  },
+  {
+   "w": "cripto",
+   "line": 6,
+   "start": 21.027,
+   "end": 21.318
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 21.391,
+   "end": 21.464
+  },
+  {
+   "w": "cookies",
+   "line": 6,
+   "start": 21.536,
+   "end": 21.827
+  },
+  {
+   "w": "del",
+   "line": 6,
+   "start": 21.864,
+   "end": 21.9
+  },
+  {
+   "w": "navegador.",
+   "line": 6,
+   "start": 21.973,
+   "end": 22.427
+  },
+  {
+   "w": "Cambiar",
+   "line": 7,
+   "start": 22.455,
+   "end": 22.745
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 22.782,
+   "end": 22.818
+  },
+  {
+   "w": "contraseña",
+   "line": 7,
+   "start": 22.927,
+   "end": 23.327
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 23.4,
+   "end": 23.473
+  },
+  {
+   "w": "basta,",
+   "line": 7,
+   "start": 23.545,
+   "end": 24.045
+  },
+  {
+   "w": "ya",
+   "line": 7,
+   "start": 24.118,
+   "end": 24.264
+  },
+  {
+   "w": "tienen",
+   "line": 7,
+   "start": 24.3,
+   "end": 24.555
+  },
+  {
+   "w": "tu",
+   "line": 7,
+   "start": 24.591,
+   "end": 24.627
+  },
+  {
+   "w": "sesión.",
+   "line": 7,
+   "start": 24.736,
+   "end": 25.064
+  },
+  {
+   "w": "Mira",
+   "line": 8,
+   "start": 25.215,
+   "end": 25.3
+  },
+  {
+   "w": "tu",
+   "line": 8,
+   "start": 25.373,
+   "end": 25.445
+  },
+  {
+   "w": "carpeta",
+   "line": 8,
+   "start": 25.518,
+   "end": 25.809
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 25.845,
+   "end": 25.882
+  },
+  {
+   "w": "skills",
+   "line": 8,
+   "start": 25.955,
+   "end": 26.318
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 26.391,
+   "end": 26.464
+  },
+  {
+   "w": "borra",
+   "line": 8,
+   "start": 26.536,
+   "end": 26.755
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 26.791,
+   "end": 26.827
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 26.9,
+   "end": 26.973
+  },
+  {
+   "w": "venga",
+   "line": 8,
+   "start": 27.045,
+   "end": 27.191
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 27.264,
+   "end": 27.336
+  },
+  {
+   "w": "surge.sh",
+   "line": 8,
+   "start": 27.409,
+   "end": 28.573
+  },
+  {
+   "w": "o",
+   "line": 8,
+   "start": 28.718,
+   "end": 28.791
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 28.827,
+   "end": 28.864
+  },
+  {
+   "w": "repos",
+   "line": 8,
+   "start": 28.936,
+   "end": 29.3
+  },
+  {
+   "w": "acabados",
+   "line": 8,
+   "start": 29.373,
+   "end": 29.736
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 29.773,
+   "end": 29.809
+  },
+  {
+   "w": "kit.",
+   "line": 8,
+   "start": 29.882,
+   "end": 30.209
+  },
+  {
+   "w": "Si",
+   "line": 9,
+   "start": 30.309,
+   "end": 30.345
+  },
+  {
+   "w": "tienes",
+   "line": 9,
+   "start": 30.382,
+   "end": 30.6
+  },
+  {
+   "w": "un",
+   "line": 9,
+   "start": 30.673,
+   "end": 30.709
+  },
+  {
+   "w": "amigo",
+   "line": 9,
+   "start": 30.745,
+   "end": 30.964
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 31.036,
+   "end": 31.109
+  },
+  {
+   "w": "usa",
+   "line": 9,
+   "start": 31.218,
+   "end": 31.327
+  },
+  {
+   "w": "Cursor",
+   "line": 9,
+   "start": 31.4,
+   "end": 31.764
+  },
+  {
+   "w": "o",
+   "line": 9,
+   "start": 31.8,
+   "end": 31.836
+  },
+  {
+   "w": "Claude",
+   "line": 9,
+   "start": 31.909,
+   "end": 32.127
+  },
+  {
+   "w": "Code,",
+   "line": 9,
+   "start": 32.236,
+   "end": 32.564
+  },
+  {
+   "w": "mándaselo",
+   "line": 9,
+   "start": 32.6,
+   "end": 33.073
+  },
+  {
+   "w": "antes",
+   "line": 9,
+   "start": 33.182,
+   "end": 33.291
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 33.327,
+   "end": 33.364
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 33.436,
+   "end": 33.509
+  },
+  {
+   "w": "instale",
+   "line": 9,
+   "start": 33.582,
+   "end": 33.8
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 33.836,
+   "end": 33.873
+  },
+  {
+   "w": "primera.",
+   "line": 9,
+   "start": 33.945,
+   "end": 34.327
+  },
+  {
+   "w": "Sígueme",
+   "line": 10,
+   "start": 34.409,
+   "end": 34.7
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 34.773,
+   "end": 34.845
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 10,
+   "start": 34.918,
+   "end": 36.082
+  },
+  {
+   "w": "para",
+   "line": 10,
+   "start": 36.155,
+   "end": 36.227
+  },
+  {
+   "w": "no",
+   "line": 10,
+   "start": 36.3,
+   "end": 36.373
+  },
+  {
+   "w": "perderte",
+   "line": 10,
+   "start": 36.445,
+   "end": 36.809
+  },
+  {
+   "w": "más",
+   "line": 10,
+   "start": 36.882,
+   "end": 37.027
+  },
+  {
+   "w": "información",
+   "line": 10,
+   "start": 37.173,
+   "end": 37.536
+  },
+  {
+   "w": "útil.",
+   "line": 10,
+   "start": 37.609,
+   "end": 38.118
+  }
+ ]
+}
