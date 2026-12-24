@@ -1,0 +1,725 @@
+{
+ "duration": 35.303107,
+ "words": [
+  {
+   "w": "¿Por",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "w": "ChatGPT",
+   "line": 0,
+   "start": 0.32,
+   "end": 1.04
+  },
+  {
+   "w": "olvida",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.4
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.56
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.64
+  },
+  {
+   "w": "le",
+   "line": 0,
+   "start": 1.64,
+   "end": 1.76
+  },
+  {
+   "w": "dijiste",
+   "line": 0,
+   "start": 1.76,
+   "end": 2.14
+  },
+  {
+   "w": "hace",
+   "line": 0,
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 2.32,
+   "end": 2.52
+  },
+  {
+   "w": "hora?",
+   "line": 0,
+   "start": 2.52,
+   "end": 2.74
+  },
+  {
+   "w": "En",
+   "line": 1,
+   "start": 2.92,
+   "end": 3.04
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 3.04,
+   "end": 3.14
+  },
+  {
+   "w": "mismo",
+   "line": 1,
+   "start": 3.14,
+   "end": 3.36
+  },
+  {
+   "w": "chat.",
+   "line": 1,
+   "start": 3.36,
+   "end": 3.62
+  },
+  {
+   "w": "Lucía",
+   "line": 2,
+   "start": 3.92,
+   "end": 4.18
+  },
+  {
+   "w": "lleva",
+   "line": 2,
+   "start": 4.18,
+   "end": 4.42
+  },
+  {
+   "w": "dos",
+   "line": 2,
+   "start": 4.42,
+   "end": 4.74
+  },
+  {
+   "w": "horas",
+   "line": 2,
+   "start": 4.74,
+   "end": 4.98
+  },
+  {
+   "w": "preparando",
+   "line": 2,
+   "start": 4.98,
+   "end": 5.46
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 5.46,
+   "end": 5.58
+  },
+  {
+   "w": "noche",
+   "line": 2,
+   "start": 5.58,
+   "end": 5.76
+  },
+  {
+   "w": "buena",
+   "line": 2,
+   "start": 5.76,
+   "end": 6.04
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 6.04,
+   "end": 6.24
+  },
+  {
+   "w": "ChatGPT.",
+   "line": 2,
+   "start": 6.24,
+   "end": 6.96
+  },
+  {
+   "w": "A",
+   "line": 3,
+   "start": 7.08,
+   "end": 7.16
+  },
+  {
+   "w": "mitad",
+   "line": 3,
+   "start": 7.16,
+   "end": 7.32
+  },
+  {
+   "w": "le",
+   "line": 3,
+   "start": 7.32,
+   "end": 7.58
+  },
+  {
+   "w": "avisó,",
+   "line": 3,
+   "start": 7.58,
+   "end": 7.94
+  },
+  {
+   "w": "mi",
+   "line": 3,
+   "start": 8.12,
+   "end": 8.22
+  },
+  {
+   "w": "padre",
+   "line": 3,
+   "start": 8.22,
+   "end": 8.42
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 8.42,
+   "end": 8.62
+  },
+  {
+   "w": "alérgico",
+   "line": 3,
+   "start": 8.62,
+   "end": 8.96
+  },
+  {
+   "w": "al",
+   "line": 3,
+   "start": 8.96,
+   "end": 9.12
+  },
+  {
+   "w": "marisco.",
+   "line": 3,
+   "start": 9.12,
+   "end": 9.48
+  },
+  {
+   "w": "Y",
+   "line": 4,
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "w": "ahora,",
+   "line": 4,
+   "start": 9.84,
+   "end": 10.1
+  },
+  {
+   "w": "langostinos.",
+   "line": 4,
+   "start": 10.44,
+   "end": 11.02
+  },
+  {
+   "w": "La",
+   "line": 5,
+   "start": 11.4,
+   "end": 11.56
+  },
+  {
+   "w": "IA",
+   "line": 5,
+   "start": 11.56,
+   "end": 11.76
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 11.76,
+   "end": 12.0
+  },
+  {
+   "w": "tiene",
+   "line": 5,
+   "start": 12.0,
+   "end": 12.24
+  },
+  {
+   "w": "memoria.",
+   "line": 5,
+   "start": 12.24,
+   "end": 12.68
+  },
+  {
+   "w": "Con",
+   "line": 6,
+   "start": 12.94,
+   "end": 13.08
+  },
+  {
+   "w": "cada",
+   "line": 6,
+   "start": 13.08,
+   "end": 13.24
+  },
+  {
+   "w": "mensaje",
+   "line": 6,
+   "start": 13.24,
+   "end": 13.66
+  },
+  {
+   "w": "relee",
+   "line": 6,
+   "start": 13.66,
+   "end": 14.1
+  },
+  {
+   "w": "todo",
+   "line": 6,
+   "start": 14.1,
+   "end": 14.36
+  },
+  {
+   "w": "desde",
+   "line": 6,
+   "start": 14.36,
+   "end": 14.62
+  },
+  {
+   "w": "cero.",
+   "line": 6,
+   "start": 14.62,
+   "end": 15.0
+  },
+  {
+   "w": "Esa",
+   "line": 7,
+   "start": 15.18,
+   "end": 15.46
+  },
+  {
+   "w": "es",
+   "line": 7,
+   "start": 15.46,
+   "end": 15.58
+  },
+  {
+   "w": "su",
+   "line": 7,
+   "start": 15.58,
+   "end": 15.7
+  },
+  {
+   "w": "ventana",
+   "line": 7,
+   "start": 15.7,
+   "end": 16.0
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 16.0,
+   "end": 16.14
+  },
+  {
+   "w": "contexto.",
+   "line": 7,
+   "start": 16.14,
+   "end": 16.48
+  },
+  {
+   "w": "Una",
+   "line": 8,
+   "start": 16.76,
+   "end": 16.9
+  },
+  {
+   "w": "más",
+   "line": 8,
+   "start": 16.9,
+   "end": 17.08
+  },
+  {
+   "w": "grande?",
+   "line": 8,
+   "start": 17.08,
+   "end": 17.3
+  },
+  {
+   "w": "Pues",
+   "line": 9,
+   "start": 17.54,
+   "end": 17.7
+  },
+  {
+   "w": "no.",
+   "line": 9,
+   "start": 17.7,
+   "end": 17.84
+  },
+  {
+   "w": "Según",
+   "line": 10,
+   "start": 18.06,
+   "end": 18.28
+  },
+  {
+   "w": "un",
+   "line": 10,
+   "start": 18.28,
+   "end": 18.4
+  },
+  {
+   "w": "estudio",
+   "line": 10,
+   "start": 18.4,
+   "end": 18.66
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 18.66,
+   "end": 18.84
+  },
+  {
+   "w": "Stanford,",
+   "line": 10,
+   "start": 18.84,
+   "end": 19.2
+  },
+  {
+   "w": "lo",
+   "line": 10,
+   "start": 19.56,
+   "end": 19.62
+  },
+  {
+   "w": "del",
+   "line": 10,
+   "start": 19.62,
+   "end": 19.74
+  },
+  {
+   "w": "medio",
+   "line": 10,
+   "start": 19.74,
+   "end": 19.98
+  },
+  {
+   "w": "se",
+   "line": 10,
+   "start": 19.98,
+   "end": 20.2
+  },
+  {
+   "w": "le",
+   "line": 10,
+   "start": 20.2,
+   "end": 20.3
+  },
+  {
+   "w": "escapa.",
+   "line": 10,
+   "start": 20.3,
+   "end": 20.7
+  },
+  {
+   "w": "Como",
+   "line": 11,
+   "start": 20.82,
+   "end": 21.02
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 21.02,
+   "end": 21.18
+  },
+  {
+   "w": "alergia.",
+   "line": 11,
+   "start": 21.18,
+   "end": 21.56
+  },
+  {
+   "w": "El",
+   "line": 12,
+   "start": 21.74,
+   "end": 21.88
+  },
+  {
+   "w": "truco.",
+   "line": 12,
+   "start": 21.88,
+   "end": 22.18
+  },
+  {
+   "w": "Lo",
+   "line": 13,
+   "start": 22.44,
+   "end": 22.48
+  },
+  {
+   "w": "importante,",
+   "line": 13,
+   "start": 22.48,
+   "end": 22.92
+  },
+  {
+   "w": "al",
+   "line": 13,
+   "start": 23.24,
+   "end": 23.42
+  },
+  {
+   "w": "final",
+   "line": 13,
+   "start": 23.42,
+   "end": 23.72
+  },
+  {
+   "w": "del",
+   "line": 13,
+   "start": 23.72,
+   "end": 23.9
+  },
+  {
+   "w": "mensaje.",
+   "line": 13,
+   "start": 23.9,
+   "end": 24.3
+  },
+  {
+   "w": "Si",
+   "line": 14,
+   "start": 24.52,
+   "end": 24.66
+  },
+  {
+   "w": "el",
+   "line": 14,
+   "start": 24.66,
+   "end": 24.76
+  },
+  {
+   "w": "chat",
+   "line": 14,
+   "start": 24.76,
+   "end": 24.94
+  },
+  {
+   "w": "se",
+   "line": 14,
+   "start": 24.94,
+   "end": 25.1
+  },
+  {
+   "w": "alarga,",
+   "line": 14,
+   "start": 25.1,
+   "end": 25.4
+  },
+  {
+   "w": "pide",
+   "line": 14,
+   "start": 25.6,
+   "end": 25.8
+  },
+  {
+   "w": "un",
+   "line": 14,
+   "start": 25.8,
+   "end": 25.96
+  },
+  {
+   "w": "resumen",
+   "line": 14,
+   "start": 25.96,
+   "end": 26.28
+  },
+  {
+   "w": "y",
+   "line": 14,
+   "start": 26.28,
+   "end": 26.58
+  },
+  {
+   "w": "abre",
+   "line": 14,
+   "start": 26.58,
+   "end": 26.76
+  },
+  {
+   "w": "otro.",
+   "line": 14,
+   "start": 26.76,
+   "end": 27.02
+  },
+  {
+   "w": "Pero",
+   "line": 15,
+   "start": 27.2,
+   "end": 27.4
+  },
+  {
+   "w": "lo",
+   "line": 15,
+   "start": 27.4,
+   "end": 27.54
+  },
+  {
+   "w": "que",
+   "line": 15,
+   "start": 27.54,
+   "end": 27.66
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 27.66,
+   "end": 27.76
+  },
+  {
+   "w": "resumas,",
+   "line": 15,
+   "start": 27.76,
+   "end": 28.2
+  },
+  {
+   "w": "se",
+   "line": 15,
+   "start": 28.36,
+   "end": 28.56
+  },
+  {
+   "w": "pierde.",
+   "line": 15,
+   "start": 28.56,
+   "end": 28.92
+  },
+  {
+   "w": "Mándaselo",
+   "line": 16,
+   "start": 28.92,
+   "end": 29.56
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 29.56,
+   "end": 29.7
+  },
+  {
+   "w": "quien",
+   "line": 16,
+   "start": 29.7,
+   "end": 29.82
+  },
+  {
+   "w": "lleve",
+   "line": 16,
+   "start": 29.82,
+   "end": 30.12
+  },
+  {
+   "w": "horas",
+   "line": 16,
+   "start": 30.12,
+   "end": 30.32
+  },
+  {
+   "w": "en",
+   "line": 16,
+   "start": 30.32,
+   "end": 30.5
+  },
+  {
+   "w": "el",
+   "line": 16,
+   "start": 30.5,
+   "end": 30.6
+  },
+  {
+   "w": "mismo",
+   "line": 16,
+   "start": 30.6,
+   "end": 30.8
+  },
+  {
+   "w": "chat.",
+   "line": 16,
+   "start": 30.8,
+   "end": 31.08
+  },
+  {
+   "w": "Sígueme",
+   "line": 17,
+   "start": 31.28,
+   "end": 31.62
+  },
+  {
+   "w": "en",
+   "line": 17,
+   "start": 31.62,
+   "end": 31.74
+  },
+  {
+   "w": "noticiasde",
+   "line": 17,
+   "start": 31.74,
+   "end": 32.36
+  },
+  {
+   "w": ".ía",
+   "line": 17,
+   "start": 32.36,
+   "end": 32.98
+  },
+  {
+   "w": "para",
+   "line": 17,
+   "start": 32.98,
+   "end": 33.34
+  },
+  {
+   "w": "no",
+   "line": 17,
+   "start": 33.34,
+   "end": 33.46
+  },
+  {
+   "w": "perderte",
+   "line": 17,
+   "start": 33.46,
+   "end": 33.92
+  },
+  {
+   "w": "más",
+   "line": 17,
+   "start": 33.92,
+   "end": 34.14
+  },
+  {
+   "w": "información",
+   "line": 17,
+   "start": 34.14,
+   "end": 34.58
+  },
+  {
+   "w": "útil.",
+   "line": 17,
+   "start": 34.58,
+   "end": 35.0
+  }
+ ]
+}
