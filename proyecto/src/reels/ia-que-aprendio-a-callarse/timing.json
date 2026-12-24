@@ -1,0 +1,719 @@
+{
+ "duration": 31.085488,
+ "words": [
+  {
+   "w": "Castigaron",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.74,
+   "end": 0.88
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "w": "por",
+   "line": 0,
+   "start": 1.04,
+   "end": 1.24
+  },
+  {
+   "w": "pensar",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.7
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 1.7,
+   "end": 1.94
+  },
+  {
+   "w": "hacer",
+   "line": 0,
+   "start": 1.94,
+   "end": 2.12
+  },
+  {
+   "w": "trampas.",
+   "line": 0,
+   "start": 2.12,
+   "end": 2.58
+  },
+  {
+   "w": "Salió",
+   "line": 1,
+   "start": 2.68,
+   "end": 2.9
+  },
+  {
+   "w": "regular,",
+   "line": 1,
+   "start": 2.9,
+   "end": 3.26
+  },
+  {
+   "w": "muchas",
+   "line": 1,
+   "start": 3.54,
+   "end": 3.74
+  },
+  {
+   "w": "IA",
+   "line": 1,
+   "start": 3.74,
+   "end": 4.18
+  },
+  {
+   "w": "escriben",
+   "line": 1,
+   "start": 4.18,
+   "end": 4.56
+  },
+  {
+   "w": "sus",
+   "line": 1,
+   "start": 4.56,
+   "end": 4.74
+  },
+  {
+   "w": "pasos",
+   "line": 1,
+   "start": 4.74,
+   "end": 5.02
+  },
+  {
+   "w": "antes",
+   "line": 1,
+   "start": 5.02,
+   "end": 5.24
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 5.24,
+   "end": 5.4
+  },
+  {
+   "w": "contestar",
+   "line": 1,
+   "start": 5.4,
+   "end": 5.76
+  },
+  {
+   "w": "como",
+   "line": 1,
+   "start": 5.76,
+   "end": 5.98
+  },
+  {
+   "w": "quien",
+   "line": 1,
+   "start": 5.98,
+   "end": 6.16
+  },
+  {
+   "w": "piensa",
+   "line": 1,
+   "start": 6.16,
+   "end": 6.4
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 6.4,
+   "end": 6.54
+  },
+  {
+   "w": "voz",
+   "line": 1,
+   "start": 6.54,
+   "end": 6.66
+  },
+  {
+   "w": "alta.",
+   "line": 1,
+   "start": 6.66,
+   "end": 6.9
+  },
+  {
+   "w": "Piensa",
+   "line": 2,
+   "start": 7.16,
+   "end": 7.26
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 7.26,
+   "end": 7.38
+  },
+  {
+   "w": "Hugo,",
+   "line": 2,
+   "start": 7.38,
+   "end": 7.54
+  },
+  {
+   "w": "nueve",
+   "line": 2,
+   "start": 7.72,
+   "end": 7.92
+  },
+  {
+   "w": "años,",
+   "line": 2,
+   "start": 7.92,
+   "end": 8.18
+  },
+  {
+   "w": "diez",
+   "line": 2,
+   "start": 8.36,
+   "end": 8.48
+  },
+  {
+   "w": "cuentas",
+   "line": 2,
+   "start": 8.48,
+   "end": 8.8
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 8.8,
+   "end": 8.94
+  },
+  {
+   "w": "deberes",
+   "line": 2,
+   "start": 8.94,
+   "end": 9.24
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 9.24,
+   "end": 9.34
+  },
+  {
+   "w": "una",
+   "line": 2,
+   "start": 9.34,
+   "end": 9.5
+  },
+  {
+   "w": "calculadora",
+   "line": 2,
+   "start": 9.5,
+   "end": 9.9
+  },
+  {
+   "w": "escondida.",
+   "line": 2,
+   "start": 9.9,
+   "end": 10.34
+  },
+  {
+   "w": "Si",
+   "line": 3,
+   "start": 10.5,
+   "end": 10.58
+  },
+  {
+   "w": "murmura,",
+   "line": 3,
+   "start": 10.58,
+   "end": 10.96
+  },
+  {
+   "w": "voy",
+   "line": 3,
+   "start": 11.16,
+   "end": 11.3
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 11.3,
+   "end": 11.44
+  },
+  {
+   "w": "copiar,",
+   "line": 3,
+   "start": 11.44,
+   "end": 11.84
+  },
+  {
+   "w": "le",
+   "line": 3,
+   "start": 11.98,
+   "end": 12.12
+  },
+  {
+   "w": "pillas.",
+   "line": 3,
+   "start": 12.12,
+   "end": 12.62
+  },
+  {
+   "w": "Pero,",
+   "line": 4,
+   "start": 12.68,
+   "end": 12.98
+  },
+  {
+   "w": "si",
+   "line": 4,
+   "start": 13.14,
+   "end": 13.26
+  },
+  {
+   "w": "le",
+   "line": 4,
+   "start": 13.26,
+   "end": 13.4
+  },
+  {
+   "w": "castigas",
+   "line": 4,
+   "start": 13.4,
+   "end": 13.72
+  },
+  {
+   "w": "por",
+   "line": 4,
+   "start": 13.72,
+   "end": 13.9
+  },
+  {
+   "w": "murmurar,",
+   "line": 4,
+   "start": 13.9,
+   "end": 14.36
+  },
+  {
+   "w": "copiarán",
+   "line": 4,
+   "start": 14.62,
+   "end": 14.82
+  },
+  {
+   "w": "silencio.",
+   "line": 4,
+   "start": 14.82,
+   "end": 15.24
+  },
+  {
+   "w": "OpenAI",
+   "line": 5,
+   "start": 15.42,
+   "end": 15.78
+  },
+  {
+   "w": "contó",
+   "line": 5,
+   "start": 15.78,
+   "end": 16.02
+  },
+  {
+   "w": "algo",
+   "line": 5,
+   "start": 16.02,
+   "end": 16.18
+  },
+  {
+   "w": "muy",
+   "line": 5,
+   "start": 16.18,
+   "end": 16.4
+  },
+  {
+   "w": "parecido",
+   "line": 5,
+   "start": 16.4,
+   "end": 16.6
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 16.6,
+   "end": 16.66
+  },
+  {
+   "w": "marzo",
+   "line": 5,
+   "start": 16.66,
+   "end": 16.9
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 16.9,
+   "end": 17.1
+  },
+  {
+   "w": "2025.",
+   "line": 5,
+   "start": 17.1,
+   "end": 17.68
+  },
+  {
+   "w": "Penalizó",
+   "line": 6,
+   "start": 17.9,
+   "end": 18.24
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 18.24,
+   "end": 18.32
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 18.32,
+   "end": 18.44
+  },
+  {
+   "w": "modelo",
+   "line": 6,
+   "start": 18.44,
+   "end": 18.64
+  },
+  {
+   "w": "cuando",
+   "line": 6,
+   "start": 18.64,
+   "end": 18.98
+  },
+  {
+   "w": "escribía",
+   "line": 6,
+   "start": 18.98,
+   "end": 19.36
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 19.36,
+   "end": 19.46
+  },
+  {
+   "w": "iba",
+   "line": 6,
+   "start": 19.46,
+   "end": 19.58
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 19.58,
+   "end": 19.64
+  },
+  {
+   "w": "hacer",
+   "line": 6,
+   "start": 19.64,
+   "end": 19.8
+  },
+  {
+   "w": "trampa.",
+   "line": 6,
+   "start": 19.8,
+   "end": 20.06
+  },
+  {
+   "w": "Las",
+   "line": 7,
+   "start": 20.2,
+   "end": 20.38
+  },
+  {
+   "w": "trampas",
+   "line": 7,
+   "start": 20.38,
+   "end": 20.6
+  },
+  {
+   "w": "siguieron,",
+   "line": 7,
+   "start": 20.6,
+   "end": 21.02
+  },
+  {
+   "w": "solo",
+   "line": 7,
+   "start": 21.14,
+   "end": 21.26
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 21.26,
+   "end": 21.42
+  },
+  {
+   "w": "dejó",
+   "line": 7,
+   "start": 21.42,
+   "end": 21.6
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 21.6,
+   "end": 21.8
+  },
+  {
+   "w": "decirlas.",
+   "line": 7,
+   "start": 21.8,
+   "end": 22.12
+  },
+  {
+   "w": "Por",
+   "line": 8,
+   "start": 22.18,
+   "end": 22.32
+  },
+  {
+   "w": "eso",
+   "line": 8,
+   "start": 22.32,
+   "end": 22.46
+  },
+  {
+   "w": "recomiendan",
+   "line": 8,
+   "start": 22.46,
+   "end": 22.9
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "start": 22.9,
+   "end": 23.04
+  },
+  {
+   "w": "castigar",
+   "line": 8,
+   "start": 23.04,
+   "end": 23.4
+  },
+  {
+   "w": "sus",
+   "line": 8,
+   "start": 23.4,
+   "end": 23.54
+  },
+  {
+   "w": "pensamientos.",
+   "line": 8,
+   "start": 23.54,
+   "end": 24.04
+  },
+  {
+   "w": "Son",
+   "line": 9,
+   "start": 24.26,
+   "end": 24.32
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 24.32,
+   "end": 24.46
+  },
+  {
+   "w": "ventana",
+   "line": 9,
+   "start": 24.46,
+   "end": 24.7
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 24.7,
+   "end": 24.9
+  },
+  {
+   "w": "vigilarlo.",
+   "line": 9,
+   "start": 24.9,
+   "end": 25.36
+  },
+  {
+   "w": "¿Tú",
+   "line": 10,
+   "start": 25.46,
+   "end": 25.58
+  },
+  {
+   "w": "te",
+   "line": 10,
+   "start": 25.58,
+   "end": 25.76
+  },
+  {
+   "w": "fías",
+   "line": 10,
+   "start": 25.76,
+   "end": 25.88
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 25.88,
+   "end": 26.0
+  },
+  {
+   "w": "una",
+   "line": 10,
+   "start": 26.0,
+   "end": 26.12
+  },
+  {
+   "w": "IA",
+   "line": 10,
+   "start": 26.12,
+   "end": 26.34
+  },
+  {
+   "w": "porque",
+   "line": 10,
+   "start": 26.34,
+   "end": 26.66
+  },
+  {
+   "w": "te",
+   "line": 10,
+   "start": 26.66,
+   "end": 26.92
+  },
+  {
+   "w": "explique",
+   "line": 10,
+   "start": 26.92,
+   "end": 27.08
+  },
+  {
+   "w": "sus",
+   "line": 10,
+   "start": 27.08,
+   "end": 27.24
+  },
+  {
+   "w": "pasos?",
+   "line": 10,
+   "start": 27.24,
+   "end": 27.6
+  },
+  {
+   "w": "Sí",
+   "line": 11,
+   "start": 27.7,
+   "end": 27.88
+  },
+  {
+   "w": "o",
+   "line": 11,
+   "start": 27.88,
+   "end": 27.94
+  },
+  {
+   "w": "no.",
+   "line": 11,
+   "start": 27.94,
+   "end": 28.1
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 28.1,
+   "end": 28.58
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 28.58,
+   "end": 28.64
+  },
+  {
+   "w": "Noticias",
+   "line": 12,
+   "start": 28.64,
+   "end": 28.92
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 28.92,
+   "end": 29.04
+  },
+  {
+   "w": "Punta",
+   "line": 12,
+   "start": 29.04,
+   "end": 29.26
+  },
+  {
+   "w": "Ea",
+   "line": 12,
+   "start": 29.26,
+   "end": 29.38
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 29.38,
+   "end": 29.62
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 29.62,
+   "end": 29.74
+  },
+  {
+   "w": "perderte",
+   "line": 12,
+   "start": 29.74,
+   "end": 30.06
+  },
+  {
+   "w": "más",
+   "line": 12,
+   "start": 30.06,
+   "end": 30.28
+  },
+  {
+   "w": "información",
+   "line": 12,
+   "start": 30.28,
+   "end": 30.68
+  },
+  {
+   "w": "útil.",
+   "line": 12,
+   "start": 30.68,
+   "end": 30.92
+  }
+ ]
+}

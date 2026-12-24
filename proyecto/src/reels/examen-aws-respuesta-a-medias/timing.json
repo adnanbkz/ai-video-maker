@@ -1,0 +1,767 @@
+{
+ "duration": 31.60068,
+ "words": [
+  {
+   "w": "Te",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "voy",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.24
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.24,
+   "end": 0.34
+  },
+  {
+   "w": "hacer",
+   "line": 0,
+   "start": 0.34,
+   "end": 0.42
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.42,
+   "end": 0.62
+  },
+  {
+   "w": "pregunta",
+   "line": 0,
+   "start": 0.62,
+   "end": 0.88
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.02
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.16
+  },
+  {
+   "w": "examen",
+   "line": 0,
+   "start": 1.16,
+   "end": 1.42
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.54
+  },
+  {
+   "w": "UWS",
+   "line": 0,
+   "start": 1.54,
+   "end": 1.96
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 1.96,
+   "end": 2.3
+  },
+  {
+   "w": "tienes",
+   "line": 0,
+   "start": 2.3,
+   "end": 2.5
+  },
+  {
+   "w": "tres",
+   "line": 0,
+   "start": 2.5,
+   "end": 2.66
+  },
+  {
+   "w": "opciones.",
+   "line": 0,
+   "start": 2.66,
+   "end": 3.06
+  },
+  {
+   "w": "La",
+   "line": 1,
+   "start": 3.26,
+   "end": 3.26
+  },
+  {
+   "w": "agencia",
+   "line": 1,
+   "start": 3.26,
+   "end": 3.52
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.52,
+   "end": 3.66
+  },
+  {
+   "w": "viajes",
+   "line": 1,
+   "start": 3.66,
+   "end": 3.86
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.86,
+   "end": 4.0
+  },
+  {
+   "w": "Teresa",
+   "line": 1,
+   "start": 4.0,
+   "end": 4.24
+  },
+  {
+   "w": "usa",
+   "line": 1,
+   "start": 4.24,
+   "end": 4.5
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 4.5,
+   "end": 4.7
+  },
+  {
+   "w": "IA",
+   "line": 1,
+   "start": 4.7,
+   "end": 4.84
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 4.84,
+   "end": 5.0
+  },
+  {
+   "w": "consulta",
+   "line": 1,
+   "start": 5.0,
+   "end": 5.28
+  },
+  {
+   "w": "dos",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.42
+  },
+  {
+   "w": "mil",
+   "line": 1,
+   "start": 5.42,
+   "end": 5.54
+  },
+  {
+   "w": "fichas",
+   "line": 1,
+   "start": 5.54,
+   "end": 5.82
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 5.82,
+   "end": 5.92
+  },
+  {
+   "w": "hoteles.",
+   "line": 1,
+   "start": 5.92,
+   "end": 6.16
+  },
+  {
+   "w": "Si",
+   "line": 2,
+   "start": 6.28,
+   "end": 6.44
+  },
+  {
+   "w": "pregunta",
+   "line": 2,
+   "start": 6.44,
+   "end": 6.74
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 6.74,
+   "end": 6.94
+  },
+  {
+   "w": "qué",
+   "line": 2,
+   "start": 6.94,
+   "end": 7.0
+  },
+  {
+   "w": "hora",
+   "line": 2,
+   "start": 7.0,
+   "end": 7.18
+  },
+  {
+   "w": "cierra",
+   "line": 2,
+   "start": 7.18,
+   "end": 7.36
+  },
+  {
+   "w": "una",
+   "line": 2,
+   "start": 7.36,
+   "end": 7.56
+  },
+  {
+   "w": "piscina,",
+   "line": 2,
+   "start": 7.56,
+   "end": 7.98
+  },
+  {
+   "w": "acierta.",
+   "line": 2,
+   "start": 8.18,
+   "end": 8.44
+  },
+  {
+   "w": "Si",
+   "line": 3,
+   "start": 8.66,
+   "end": 8.72
+  },
+  {
+   "w": "le",
+   "line": 3,
+   "start": 8.72,
+   "end": 8.9
+  },
+  {
+   "w": "pide",
+   "line": 3,
+   "start": 8.9,
+   "end": 9.0
+  },
+  {
+   "w": "comprar",
+   "line": 3,
+   "start": 9.0,
+   "end": 9.32
+  },
+  {
+   "w": "tres",
+   "line": 3,
+   "start": 9.32,
+   "end": 9.56
+  },
+  {
+   "w": "hoteles",
+   "line": 3,
+   "start": 9.56,
+   "end": 9.86
+  },
+  {
+   "w": "para",
+   "line": 3,
+   "start": 9.86,
+   "end": 10.06
+  },
+  {
+   "w": "cinco",
+   "line": 3,
+   "start": 10.06,
+   "end": 10.26
+  },
+  {
+   "w": "noches",
+   "line": 3,
+   "start": 10.26,
+   "end": 10.54
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 10.54,
+   "end": 10.68
+  },
+  {
+   "w": "desayuno,",
+   "line": 3,
+   "start": 10.68,
+   "end": 11.06
+  },
+  {
+   "w": "contesta",
+   "line": 3,
+   "start": 11.18,
+   "end": 11.42
+  },
+  {
+   "w": "medias.",
+   "line": 3,
+   "start": 11.42,
+   "end": 11.76
+  },
+  {
+   "w": "¿Qué",
+   "line": 4,
+   "start": 11.86,
+   "end": 11.94
+  },
+  {
+   "w": "haces?",
+   "line": 4,
+   "start": 11.94,
+   "end": 12.26
+  },
+  {
+   "w": "A.",
+   "line": 5,
+   "start": 12.64,
+   "end": 12.64
+  },
+  {
+   "w": "Meter",
+   "line": 6,
+   "start": 12.64,
+   "end": 12.98
+  },
+  {
+   "w": "más",
+   "line": 6,
+   "start": 12.98,
+   "end": 13.14
+  },
+  {
+   "w": "fichas.",
+   "line": 6,
+   "start": 13.14,
+   "end": 13.52
+  },
+  {
+   "w": "B.",
+   "line": 7,
+   "start": 13.6,
+   "end": 13.9
+  },
+  {
+   "w": "Entrenar",
+   "line": 8,
+   "start": 14.04,
+   "end": 14.44
+  },
+  {
+   "w": "otra",
+   "line": 8,
+   "start": 14.44,
+   "end": 14.68
+  },
+  {
+   "w": "IA",
+   "line": 8,
+   "start": 14.68,
+   "end": 14.86
+  },
+  {
+   "w": "desde",
+   "line": 8,
+   "start": 14.86,
+   "end": 15.06
+  },
+  {
+   "w": "cero.",
+   "line": 8,
+   "start": 15.06,
+   "end": 15.3
+  },
+  {
+   "w": "O",
+   "line": 9,
+   "start": 15.46,
+   "end": 15.62
+  },
+  {
+   "w": "C.",
+   "line": 9,
+   "start": 15.62,
+   "end": 15.76
+  },
+  {
+   "w": "Pedirle",
+   "line": 10,
+   "start": 15.88,
+   "end": 16.16
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 16.16,
+   "end": 16.28
+  },
+  {
+   "w": "razone",
+   "line": 10,
+   "start": 16.28,
+   "end": 16.5
+  },
+  {
+   "w": "paso",
+   "line": 10,
+   "start": 16.5,
+   "end": 16.74
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 16.74,
+   "end": 16.82
+  },
+  {
+   "w": "paso.",
+   "line": 10,
+   "start": 16.82,
+   "end": 17.02
+  },
+  {
+   "w": "Piénsalo.",
+   "line": 11,
+   "start": 17.16,
+   "end": 17.48
+  },
+  {
+   "w": "Es",
+   "line": 12,
+   "start": 17.82,
+   "end": 17.92
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 17.92,
+   "end": 18.1
+  },
+  {
+   "w": "C.",
+   "line": 12,
+   "start": 18.1,
+   "end": 18.26
+  },
+  {
+   "w": "Las",
+   "line": 13,
+   "start": 18.4,
+   "end": 18.58
+  },
+  {
+   "w": "fichas",
+   "line": 13,
+   "start": 18.58,
+   "end": 18.9
+  },
+  {
+   "w": "las",
+   "line": 13,
+   "start": 18.9,
+   "end": 19.1
+  },
+  {
+   "w": "encuentra.",
+   "line": 13,
+   "start": 19.1,
+   "end": 19.46
+  },
+  {
+   "w": "Donde",
+   "line": 14,
+   "start": 19.64,
+   "end": 19.82
+  },
+  {
+   "w": "se",
+   "line": 14,
+   "start": 19.82,
+   "end": 20.02
+  },
+  {
+   "w": "pierde",
+   "line": 14,
+   "start": 20.02,
+   "end": 20.22
+  },
+  {
+   "w": "es",
+   "line": 14,
+   "start": 20.22,
+   "end": 20.32
+  },
+  {
+   "w": "al",
+   "line": 14,
+   "start": 20.32,
+   "end": 20.44
+  },
+  {
+   "w": "juntarlas.",
+   "line": 14,
+   "start": 20.44,
+   "end": 20.88
+  },
+  {
+   "w": "Con",
+   "line": 15,
+   "start": 20.96,
+   "end": 21.12
+  },
+  {
+   "w": "pasos",
+   "line": 15,
+   "start": 21.12,
+   "end": 21.44
+  },
+  {
+   "w": "mira",
+   "line": 15,
+   "start": 21.44,
+   "end": 21.6
+  },
+  {
+   "w": "cada",
+   "line": 15,
+   "start": 21.6,
+   "end": 21.8
+  },
+  {
+   "w": "precio,",
+   "line": 15,
+   "start": 21.8,
+   "end": 22.08
+  },
+  {
+   "w": "suma",
+   "line": 15,
+   "start": 22.26,
+   "end": 22.36
+  },
+  {
+   "w": "los",
+   "line": 15,
+   "start": 22.36,
+   "end": 22.48
+  },
+  {
+   "w": "desayunos",
+   "line": 15,
+   "start": 22.48,
+   "end": 22.94
+  },
+  {
+   "w": "y",
+   "line": 15,
+   "start": 22.94,
+   "end": 23.06
+  },
+  {
+   "w": "solo",
+   "line": 15,
+   "start": 23.06,
+   "end": 23.2
+  },
+  {
+   "w": "entonces",
+   "line": 15,
+   "start": 23.2,
+   "end": 23.52
+  },
+  {
+   "w": "compara.",
+   "line": 15,
+   "start": 23.52,
+   "end": 23.84
+  },
+  {
+   "w": "Eso",
+   "line": 16,
+   "start": 24.0,
+   "end": 24.16
+  },
+  {
+   "w": "lo",
+   "line": 16,
+   "start": 24.16,
+   "end": 24.32
+  },
+  {
+   "w": "llaman",
+   "line": 16,
+   "start": 24.32,
+   "end": 24.6
+  },
+  {
+   "w": "Chin",
+   "line": 16,
+   "start": 24.6,
+   "end": 24.84
+  },
+  {
+   "w": "of",
+   "line": 16,
+   "start": 24.84,
+   "end": 25.02
+  },
+  {
+   "w": "Thought,",
+   "line": 16,
+   "start": 25.02,
+   "end": 25.22
+  },
+  {
+   "w": "cadena",
+   "line": 16,
+   "start": 25.42,
+   "end": 25.6
+  },
+  {
+   "w": "de",
+   "line": 16,
+   "start": 25.6,
+   "end": 25.74
+  },
+  {
+   "w": "razonamiento.",
+   "line": 16,
+   "start": 25.74,
+   "end": 26.2
+  },
+  {
+   "w": "Si",
+   "line": 17,
+   "start": 26.2,
+   "end": 26.52
+  },
+  {
+   "w": "alguien",
+   "line": 17,
+   "start": 26.52,
+   "end": 26.76
+  },
+  {
+   "w": "de",
+   "line": 17,
+   "start": 26.76,
+   "end": 26.86
+  },
+  {
+   "w": "tu",
+   "line": 17,
+   "start": 26.86,
+   "end": 26.98
+  },
+  {
+   "w": "equipo",
+   "line": 17,
+   "start": 26.98,
+   "end": 27.14
+  },
+  {
+   "w": "prepara",
+   "line": 17,
+   "start": 27.14,
+   "end": 27.5
+  },
+  {
+   "w": "el",
+   "line": 17,
+   "start": 27.5,
+   "end": 27.6
+  },
+  {
+   "w": "examen,",
+   "line": 17,
+   "start": 27.6,
+   "end": 27.98
+  },
+  {
+   "w": "mándaselo.",
+   "line": 17,
+   "start": 28.16,
+   "end": 28.44
+  },
+  {
+   "w": "Sígueme",
+   "line": 18,
+   "start": 28.68,
+   "end": 28.88
+  },
+  {
+   "w": "en",
+   "line": 18,
+   "start": 28.88,
+   "end": 28.98
+  },
+  {
+   "w": "noticias",
+   "line": 18,
+   "start": 28.98,
+   "end": 29.26
+  },
+  {
+   "w": ".ya",
+   "line": 18,
+   "start": 29.26,
+   "end": 29.66
+  },
+  {
+   "w": "para",
+   "line": 18,
+   "start": 29.66,
+   "end": 29.9
+  },
+  {
+   "w": "no",
+   "line": 18,
+   "start": 29.9,
+   "end": 30.04
+  },
+  {
+   "w": "perderte",
+   "line": 18,
+   "start": 30.04,
+   "end": 30.34
+  },
+  {
+   "w": "más",
+   "line": 18,
+   "start": 30.34,
+   "end": 30.52
+  },
+  {
+   "w": "información",
+   "line": 18,
+   "start": 30.52,
+   "end": 30.98
+  },
+  {
+   "w": "útil.",
+   "line": 18,
+   "start": 30.98,
+   "end": 31.26
+  }
+ ]
+}
