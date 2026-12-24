@@ -27,8 +27,8 @@
 | 23 | Qué es la criptografía poscuántica | 03-12-2026 | 162.203 | [ver](https://www.youtube.com/shorts/NsJiMrUOUc8) | vídeo hecho, falta tu OK |
 | 24 | Cómo entiende una foto una IA multimodal | 02-12-2026 | 18.703 | [ver](https://www.youtube.com/shorts/6oLWVaLkTuQ) | vídeo hecho, falta tu OK |
 | 25 | CDN pull frente a CDN push | 01-12-2026 | 15.064 | [ver](https://www.youtube.com/shorts/TNKhwvR-hxg) | vídeo hecho, falta tu OK |
-| 26 | Por qué Anthropic pasó de Python a Rust | 30-11-2026 | 70.146 | [ver](https://www.youtube.com/shorts/sklpdYxZjdY) | voz aprobada, falta el vídeo |
-| 27 | Destilación: cómo aprenden las IA pequeñas | 29-11-2026 | 33.495 | [ver](https://www.youtube.com/shorts/TYXNTeDen8k) | voz aprobada, falta el vídeo |
-| 28 | Por qué la caché gana a la base de datos | 27-11-2026 | 84.675 | [ver](https://www.youtube.com/shorts/0Ofxm7p2aYc) | voz aprobada, falta el vídeo |
-| 29 | Cómo sigue Uber a tu conductor en directo | 26-11-2026 | 40.701 | [ver](https://www.youtube.com/shorts/Jl74fI6gjhI) | voz aprobada, falta el vídeo |
-| 30 | Por qué Docker ha cambiado tanto | 25-11-2026 | 41.900 | [ver](https://www.youtube.com/shorts/PQhAAZO6D4M) | voz aprobada, falta el vídeo |
+| 26 | Por qué Anthropic pasó de Python a Rust | 30-11-2026 | 70.146 | [ver](https://www.youtube.com/shorts/sklpdYxZjdY) | vídeo hecho, falta tu OK |
+| 27 | Destilación: cómo aprenden las IA pequeñas | 29-11-2026 | 33.495 | [ver](https://www.youtube.com/shorts/TYXNTeDen8k) | vídeo hecho, falta tu OK |
+| 28 | Por qué la caché gana a la base de datos | 27-11-2026 | 84.675 | [ver](https://www.youtube.com/shorts/0Ofxm7p2aYc) | vídeo hecho, falta tu OK |
+| 29 | Cómo sigue Uber a tu conductor en directo | 26-11-2026 | 40.701 | [ver](https://www.youtube.com/shorts/Jl74fI6gjhI) | vídeo hecho, falta tu OK |
+| 30 | Por qué Docker ha cambiado tanto | 25-11-2026 | 41.900 | [ver](https://www.youtube.com/shorts/PQhAAZO6D4M) | vídeo hecho, falta tu OK |

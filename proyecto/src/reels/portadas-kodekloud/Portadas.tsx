@@ -350,6 +350,77 @@ const Primero: React.FC = () => (
   </Portada>
 );
 
+const Rust: React.FC = () => (
+  <Portada etiqueta="Claude por dentro" lineas={[["Anthropic cambia", 98], ["Python por Rust", 106, C.cian], ["¿Por qué?", 128]]}>
+    <Tarjeta x={78} y={880} w={924} h={610} titulo="Procesador por petición" />
+    <div style={{ position: "absolute", left: 118, top: 985, width: 844, height: 130, borderRadius: 8, background: C.rosa }} />
+    <Texto x={150} y={1050} size={72} tipo="dato" color="#0A0A0A">Python</Texto>
+    <div style={{ position: "absolute", left: 118, top: 1145, width: 844 * 0.3, height: 130, borderRadius: 8, background: C.cian }} />
+    <Texto x={150} y={1210} size={72} tipo="dato" color="#0A0A0A">Rust</Texto>
+    <Texto x={962} y={1290} size={150} tipo="dato" color={C.cian} ancla="der">−70 %</Texto>
+    <Texto x={118} y={1430} size={52} color={C.gris}>según Anthropic</Texto>
+  </Portada>
+);
+
+const Clase: React.FC = () => (
+  <Portada etiqueta="IA en tu móvil" lineas={[["Una IA grande", 112, C.violeta], ["enseña a una", 104], ["pequeña", 128, C.cian]]}>
+    {Array.from({ length: 70 }, (_, i) => <div key={i} style={{ position: "absolute", left: 78 + (i % 10) * 57, top: 905 + Math.floor(i / 10) * 57, width: 49, height: 49, borderRadius: 7, background: C.violeta }} />)}
+    <Texto x={360} y={1400} size={100} tipo="dato" ancla="centro">140 GB</Texto>
+    <div style={{ position: "absolute", left: 710, top: 890, width: 290, height: 590, borderRadius: 44, border: `6px solid ${C.blanco}`, background: "#141414", boxSizing: "border-box" }} />
+    <div style={{ position: "absolute", left: 815, top: 920, width: 80, height: 8, borderRadius: 4, background: C.gris }} />
+    <div style={{ position: "absolute", left: 785, top: 1070, width: 140, height: 140, borderRadius: 26, border: `7px solid ${C.cian}`, boxSizing: "border-box" }} />
+    {[[0, 62], [1, 26], [2, 14]].map(([i, w]) => <div key={i} style={{ position: "absolute", left: 813, top: 1102 + i * 28, width: w, height: 18, borderRadius: 4, background: C.cian }} />)}
+    <Texto x={855} y={1290} size={70} color={C.cian} ancla="centro">cabe</Texto>
+  </Portada>
+);
+
+const PizarraWeb: React.FC = () => (
+  <Portada etiqueta="¿Tu web va lenta?" lineas={[["La pizarra", 126, C.cian], ["que salva", 104], ["tu web", 128]]}>
+    <div style={{ position: "absolute", left: 98, top: 890, width: 884, height: 540, border: `14px solid ${C.cian}`, borderRadius: 14, background: "#10191b", boxSizing: "border-box" }} />
+    <div style={{ position: "absolute", left: 200, top: 1430, width: 680, height: 20, borderRadius: 6, background: C.cian }} />
+    <div style={{ position: "absolute", left: 270, top: 1416, width: 70, height: 14, borderRadius: 5, background: C.blanco }} />
+    <Texto x={150} y={975} size={64} color={C.gris}>Menú de hoy</Texto>
+    <Texto x={540} y={1130} size={150} ancla="centro">lentejas</Texto>
+    <Texto x={540} y={1310} size={70} tipo="dato" color={C.cian} ancla="centro">200 lo leen</Texto>
+  </Portada>
+);
+
+const Uber: React.FC = () => (
+  <Portada etiqueta="Lo que ves en el mapa" lineas={[["El coche de Uber", 98], ["no se mueve", 108], ["así", 138, C.violeta]]}>
+    <svg width={924} height={610} viewBox="0 0 924 610" style={{ position: "absolute", left: 78, top: 880 }}>
+      <defs><clipPath id="mapa"><rect width={924} height={610} rx={18} /></clipPath></defs>
+      <g clipPath="url(#mapa)">
+        <rect width={924} height={610} fill="#1c1c21" />
+        <path d="M150 -20V630M-20 190H944M700 190V630" stroke="#41414a" strokeWidth={96} fill="none" />
+        {[[250, 280, 160, 130], [430, 280, 170, 130], [250, 430, 350, 160], [250, 20, 200, 90], [480, 20, 180, 90], [800, 290, 110, 280], [690, 20, 200, 90]].map(([x, y, w, h], i) => <rect key={i} x={x} y={y} width={w} height={h} rx={8} fill="#2d2d33" />)}
+        <path d="M150 530V190H620" stroke={C.violeta} strokeWidth={20} fill="none" strokeLinejoin="round" />
+        {[[150, 530], [150, 360], [150, 190], [320, 190], [490, 190], [830, 190]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={24} fill={C.cian} stroke="#0A0A0A" strokeWidth={6} />)}
+        <g transform="translate(655 190)">
+          <rect x={-84} y={-42} width={168} height={84} rx={26} fill={C.blanco} />
+          <path d="M-46 -30H-22V30H-46ZM18 -32H48V32H18Z" fill="#0A0A0A" /><path d="M-14 -34H10M-14 34H10" stroke="#0A0A0A" strokeWidth={8} />
+        </g>
+      </g>
+    </svg>
+  </Portada>
+);
+
+const Caseta: React.FC = () => (
+  <Portada etiqueta="IA que programa sola" lineas={[["¿Dejarías a la IA", 98], ["sola toda", 112], ["la noche?", 128, C.verde]]}>
+    <Tarjeta x={78} y={1070} w={400} h={300} />
+    <Texto x={278} y={1190} size={58} ancla="centro">tus</Texto>
+    <Texto x={278} y={1265} size={58} ancla="centro">archivos</Texto>
+    <svg width={924} height={620} viewBox="0 0 924 620" style={{ position: "absolute", left: 78, top: 870, overflow: "visible" }} strokeLinejoin="round">
+      <path d="M-14 502H414L380 570H20Z" fill="#222" stroke={C.gris} strokeWidth={5} />
+      <path d="M130 40a66 66 0 1 0 70 96a56 56 0 0 1 -70 -96Z" fill={C.blanco} />
+      <path d="M510 210L707 30L904 210Z" fill="#1b2a20" stroke={C.verde} strokeWidth={9} />
+      <rect x={545} y={210} width={324} height={290} fill="#121212" stroke={C.verde} strokeWidth={9} />
+      <rect x={510} y={500} width={394} height={110} fill="#1b2a20" stroke={C.verde} strokeWidth={9} />
+    </svg>
+    <div style={{ position: "absolute", left: 680, top: 1135, width: 210, height: 170, borderRadius: 26, border: `7px solid ${C.blanco}`, boxSizing: "border-box" }} />
+    <Texto x={785} y={1222} size={104} ancla="centro">IA</Texto>
+  </Portada>
+);
+
 export const PORTADAS: Record<string, React.FC> = {
   "ingeniero-en-tu-oficina": Ingeniero,
   "ia-que-aprendio-a-callarse": Callada,
@@ -376,4 +447,9 @@ export const PORTADAS: Record<string, React.FC> = {
   "criptografia-poscuantica": Secreto,
   "foto-196-cuadraditos": Foto,
   "cdn-pull-push": Primero,
+  "anthropic-python-rust": Rust,
+  "destilacion-cafe-con": Clase,
+  "pizarra-cache": PizarraWeb,
+  "uber-coche-inventado": Uber,
+  "ia-en-una-caseta": Caseta,
 };

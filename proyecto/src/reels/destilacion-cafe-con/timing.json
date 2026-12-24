@@ -1,0 +1,755 @@
+{
+ "duration": 31.292721,
+ "words": [
+  {
+   "w": "Una",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "hella",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.4
+  },
+  {
+   "w": "grande",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.68
+  },
+  {
+   "w": "enseña",
+   "line": 0,
+   "start": 0.68,
+   "end": 1.1
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.26
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 1.26,
+   "end": 1.36
+  },
+  {
+   "w": "pequeña.",
+   "line": 0,
+   "start": 1.36,
+   "end": 1.68
+  },
+  {
+   "w": "Esta",
+   "line": 1,
+   "start": 1.94,
+   "end": 2.04
+  },
+  {
+   "w": "hella",
+   "line": 1,
+   "start": 2.04,
+   "end": 2.36
+  },
+  {
+   "w": "pide",
+   "line": 1,
+   "start": 2.36,
+   "end": 2.76
+  },
+  {
+   "w": "140",
+   "line": 1,
+   "start": 2.76,
+   "end": 3.28
+  },
+  {
+   "w": "GB",
+   "line": 1,
+   "start": 3.28,
+   "end": 3.52
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.52,
+   "end": 3.7
+  },
+  {
+   "w": "memoria.",
+   "line": 1,
+   "start": 3.7,
+   "end": 3.98
+  },
+  {
+   "w": "Tu",
+   "line": 2,
+   "start": 4.08,
+   "end": 4.22
+  },
+  {
+   "w": "móvil",
+   "line": 2,
+   "start": 4.22,
+   "end": 4.44
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 4.44,
+   "end": 4.6
+  },
+  {
+   "w": "llega.",
+   "line": 2,
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "w": "Son",
+   "line": 3,
+   "start": 4.98,
+   "end": 5.16
+  },
+  {
+   "w": "70",
+   "line": 3,
+   "start": 5.16,
+   "end": 5.48
+  },
+  {
+   "w": "mil",
+   "line": 3,
+   "start": 5.48,
+   "end": 5.66
+  },
+  {
+   "w": "millones",
+   "line": 3,
+   "start": 5.66,
+   "end": 5.82
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 5.82,
+   "end": 5.98
+  },
+  {
+   "w": "números,",
+   "line": 3,
+   "start": 5.98,
+   "end": 6.24
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 6.38,
+   "end": 6.54
+  },
+  {
+   "w": "2",
+   "line": 3,
+   "start": 6.54,
+   "end": 6.72
+  },
+  {
+   "w": "bytes",
+   "line": 3,
+   "start": 6.72,
+   "end": 6.92
+  },
+  {
+   "w": "cada",
+   "line": 3,
+   "start": 6.92,
+   "end": 7.16
+  },
+  {
+   "w": "uno.",
+   "line": 3,
+   "start": 7.16,
+   "end": 7.34
+  },
+  {
+   "w": "Si",
+   "line": 4,
+   "start": 7.46,
+   "end": 7.56
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 7.56,
+   "end": 7.74
+  },
+  {
+   "w": "recortas",
+   "line": 4,
+   "start": 7.74,
+   "end": 8.0
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 8.0,
+   "end": 8.1
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 8.1,
+   "end": 8.24
+  },
+  {
+   "w": "loco,",
+   "line": 4,
+   "start": 8.24,
+   "end": 8.44
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 8.56,
+   "end": 8.64
+  },
+  {
+   "w": "estropeas.",
+   "line": 4,
+   "start": 8.64,
+   "end": 9.06
+  },
+  {
+   "w": "Mejor",
+   "line": 5,
+   "start": 9.26,
+   "end": 9.6
+  },
+  {
+   "w": "ponerla",
+   "line": 5,
+   "start": 9.6,
+   "end": 9.94
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 9.94,
+   "end": 9.96
+  },
+  {
+   "w": "dar",
+   "line": 5,
+   "start": 9.96,
+   "end": 10.14
+  },
+  {
+   "w": "clase.",
+   "line": 5,
+   "start": 10.14,
+   "end": 10.38
+  },
+  {
+   "w": "Manuela,",
+   "line": 6,
+   "start": 10.7,
+   "end": 10.96
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 10.96,
+   "end": 11.1
+  },
+  {
+   "w": "grande,",
+   "line": 6,
+   "start": 11.1,
+   "end": 11.4
+  },
+  {
+   "w": "dice,",
+   "line": 6,
+   "start": 11.68,
+   "end": 11.8
+  },
+  {
+   "w": "completa",
+   "line": 6,
+   "start": 12.04,
+   "end": 12.18
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 12.18,
+   "end": 12.38
+  },
+  {
+   "w": "frase,",
+   "line": 6,
+   "start": 12.38,
+   "end": 12.62
+  },
+  {
+   "w": "café",
+   "line": 6,
+   "start": 13.18,
+   "end": 13.18
+  },
+  {
+   "w": "con.",
+   "line": 6,
+   "start": 13.18,
+   "end": 13.52
+  },
+  {
+   "w": "No",
+   "line": 7,
+   "start": 13.64,
+   "end": 13.78
+  },
+  {
+   "w": "dices",
+   "line": 7,
+   "start": 13.78,
+   "end": 14.0
+  },
+  {
+   "w": "solo",
+   "line": 7,
+   "start": 14.0,
+   "end": 14.18
+  },
+  {
+   "w": "leche.",
+   "line": 7,
+   "start": 14.18,
+   "end": 14.42
+  },
+  {
+   "w": "Reparte",
+   "line": 8,
+   "start": 14.68,
+   "end": 15.06
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 15.06,
+   "end": 15.26
+  },
+  {
+   "w": "80",
+   "line": 8,
+   "start": 15.26,
+   "end": 15.54
+  },
+  {
+   "w": "%",
+   "line": 8,
+   "start": 15.54,
+   "end": 15.96
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 15.96,
+   "end": 16.16
+  },
+  {
+   "w": "leche,",
+   "line": 8,
+   "start": 16.16,
+   "end": 16.38
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 16.56,
+   "end": 16.66
+  },
+  {
+   "w": "15",
+   "line": 8,
+   "start": 16.66,
+   "end": 16.94
+  },
+  {
+   "w": "%",
+   "line": 8,
+   "start": 16.94,
+   "end": 17.36
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 17.36,
+   "end": 17.52
+  },
+  {
+   "w": "hielo",
+   "line": 8,
+   "start": 17.52,
+   "end": 17.8
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 17.8,
+   "end": 17.88
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 17.88,
+   "end": 18.02
+  },
+  {
+   "w": "5",
+   "line": 8,
+   "start": 18.02,
+   "end": 18.14
+  },
+  {
+   "w": "%",
+   "line": 8,
+   "start": 18.14,
+   "end": 18.18
+  },
+  {
+   "w": "al",
+   "line": 8,
+   "start": 18.18,
+   "end": 18.28
+  },
+  {
+   "w": "resto.",
+   "line": 8,
+   "start": 18.28,
+   "end": 18.5
+  },
+  {
+   "w": "Iker,",
+   "line": 9,
+   "start": 18.74,
+   "end": 18.88
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 19.0,
+   "end": 19.14
+  },
+  {
+   "w": "pequeña,",
+   "line": 9,
+   "start": 19.14,
+   "end": 19.42
+  },
+  {
+   "w": "copia",
+   "line": 9,
+   "start": 19.64,
+   "end": 19.8
+  },
+  {
+   "w": "ese",
+   "line": 9,
+   "start": 19.8,
+   "end": 19.98
+  },
+  {
+   "w": "reparto.",
+   "line": 9,
+   "start": 19.98,
+   "end": 20.34
+  },
+  {
+   "w": "Dudas",
+   "line": 10,
+   "start": 20.46,
+   "end": 20.72
+  },
+  {
+   "w": "incluidas",
+   "line": 10,
+   "start": 20.72,
+   "end": 21.06
+  },
+  {
+   "w": "y",
+   "line": 10,
+   "start": 21.06,
+   "end": 21.3
+  },
+  {
+   "w": "aprende",
+   "line": 10,
+   "start": 21.3,
+   "end": 21.54
+  },
+  {
+   "w": "más",
+   "line": 10,
+   "start": 21.54,
+   "end": 21.74
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 21.74,
+   "end": 21.9
+  },
+  {
+   "w": "viendo",
+   "line": 10,
+   "start": 21.9,
+   "end": 22.12
+  },
+  {
+   "w": "solo",
+   "line": 10,
+   "start": 22.12,
+   "end": 22.34
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 22.34,
+   "end": 22.56
+  },
+  {
+   "w": "respuesta.",
+   "line": 10,
+   "start": 22.56,
+   "end": 22.84
+  },
+  {
+   "w": "Tras",
+   "line": 11,
+   "start": 23.0,
+   "end": 23.2
+  },
+  {
+   "w": "muchas",
+   "line": 11,
+   "start": 23.2,
+   "end": 23.42
+  },
+  {
+   "w": "frases,",
+   "line": 11,
+   "start": 23.42,
+   "end": 23.72
+  },
+  {
+   "w": "Iker",
+   "line": 11,
+   "start": 23.86,
+   "end": 24.08
+  },
+  {
+   "w": "trabaja",
+   "line": 11,
+   "start": 24.08,
+   "end": 24.46
+  },
+  {
+   "w": "solo",
+   "line": 11,
+   "start": 24.46,
+   "end": 24.58
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 24.58,
+   "end": 24.68
+  },
+  {
+   "w": "tu",
+   "line": 11,
+   "start": 24.68,
+   "end": 24.74
+  },
+  {
+   "w": "móvil.",
+   "line": 11,
+   "start": 24.74,
+   "end": 25.06
+  },
+  {
+   "w": "Se",
+   "line": 12,
+   "start": 25.14,
+   "end": 25.28
+  },
+  {
+   "w": "llama",
+   "line": 12,
+   "start": 25.28,
+   "end": 25.42
+  },
+  {
+   "w": "destilación.",
+   "line": 12,
+   "start": 25.42,
+   "end": 25.98
+  },
+  {
+   "w": "Sabe",
+   "line": 13,
+   "start": 26.14,
+   "end": 26.36
+  },
+  {
+   "w": "menos",
+   "line": 13,
+   "start": 26.36,
+   "end": 26.56
+  },
+  {
+   "w": "que",
+   "line": 13,
+   "start": 26.56,
+   "end": 26.7
+  },
+  {
+   "w": "Manuela,",
+   "line": 13,
+   "start": 26.7,
+   "end": 27.02
+  },
+  {
+   "w": "pero",
+   "line": 13,
+   "start": 27.08,
+   "end": 27.24
+  },
+  {
+   "w": "cabe.",
+   "line": 13,
+   "start": 27.24,
+   "end": 27.46
+  },
+  {
+   "w": "¿Pero",
+   "line": 14,
+   "start": 27.46,
+   "end": 27.74
+  },
+  {
+   "w": "prefieres",
+   "line": 14,
+   "start": 27.74,
+   "end": 27.96
+  },
+  {
+   "w": "una",
+   "line": 14,
+   "start": 27.96,
+   "end": 28.1
+  },
+  {
+   "w": "guía",
+   "line": 14,
+   "start": 28.1,
+   "end": 28.26
+  },
+  {
+   "w": "lista",
+   "line": 14,
+   "start": 28.26,
+   "end": 28.44
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 28.44,
+   "end": 28.54
+  },
+  {
+   "w": "la",
+   "line": 14,
+   "start": 28.54,
+   "end": 28.64
+  },
+  {
+   "w": "nube",
+   "line": 14,
+   "start": 28.64,
+   "end": 28.8
+  },
+  {
+   "w": "o",
+   "line": 14,
+   "start": 28.8,
+   "end": 29.06
+  },
+  {
+   "w": "una",
+   "line": 14,
+   "start": 29.06,
+   "end": 29.26
+  },
+  {
+   "w": "apañada",
+   "line": 14,
+   "start": 29.26,
+   "end": 29.48
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 29.48,
+   "end": 29.6
+  },
+  {
+   "w": "el",
+   "line": 14,
+   "start": 29.6,
+   "end": 29.7
+  },
+  {
+   "w": "bolsillo?",
+   "line": 14,
+   "start": 29.7,
+   "end": 30.02
+  },
+  {
+   "w": "Sígueme",
+   "line": 15,
+   "start": 30.24,
+   "end": 30.44
+  },
+  {
+   "w": "en",
+   "line": 15,
+   "start": 30.44,
+   "end": 30.5
+  },
+  {
+   "w": "noticias",
+   "line": 15,
+   "start": 30.5,
+   "end": 30.78
+  },
+  {
+   "w": "de",
+   "line": 15,
+   "start": 30.78,
+   "end": 30.88
+  },
+  {
+   "w": "puntoilla.",
+   "line": 15,
+   "start": 30.88,
+   "end": 31.16
+  }
+ ]
+}
