@@ -1,0 +1,671 @@
+{
+ "duration": 30.336916,
+ "words": [
+  {
+   "w": "99",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.54
+  },
+  {
+   "w": "aciertos",
+   "line": 0,
+   "start": 0.54,
+   "end": 0.86
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.86,
+   "end": 1.06
+  },
+  {
+   "w": "100",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.18
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 1.18,
+   "end": 1.46
+  },
+  {
+   "w": "esta",
+   "line": 0,
+   "start": 1.46,
+   "end": 1.66
+  },
+  {
+   "w": "IA",
+   "line": 0,
+   "start": 1.66,
+   "end": 1.78
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 1.78,
+   "end": 1.96
+  },
+  {
+   "w": "sirve.",
+   "line": 0,
+   "start": 1.96,
+   "end": 2.32
+  },
+  {
+   "w": "Visent",
+   "line": 1,
+   "start": 2.58,
+   "end": 2.82
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 2.82,
+   "end": 2.98
+  },
+  {
+   "w": "usa",
+   "line": 1,
+   "start": 2.98,
+   "end": 3.14
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 3.14,
+   "end": 3.28
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 3.28,
+   "end": 3.4
+  },
+  {
+   "w": "cooperativa",
+   "line": 1,
+   "start": 3.4,
+   "end": 3.82
+  },
+  {
+   "w": "para",
+   "line": 1,
+   "start": 3.82,
+   "end": 4.04
+  },
+  {
+   "w": "separar",
+   "line": 1,
+   "start": 4.04,
+   "end": 4.44
+  },
+  {
+   "w": "las",
+   "line": 1,
+   "start": 4.44,
+   "end": 4.6
+  },
+  {
+   "w": "naranjas",
+   "line": 1,
+   "start": 4.6,
+   "end": 4.96
+  },
+  {
+   "w": "malas",
+   "line": 1,
+   "start": 4.96,
+   "end": 5.28
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "w": "fotos.",
+   "line": 1,
+   "start": 5.44,
+   "end": 5.54
+  },
+  {
+   "w": "Los",
+   "line": 2,
+   "start": 5.64,
+   "end": 5.86
+  },
+  {
+   "w": "99",
+   "line": 2,
+   "start": 5.86,
+   "end": 6.34
+  },
+  {
+   "w": "son",
+   "line": 2,
+   "start": 6.34,
+   "end": 6.78
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 6.78,
+   "end": 7.06
+  },
+  {
+   "w": "las",
+   "line": 2,
+   "start": 7.06,
+   "end": 7.22
+  },
+  {
+   "w": "fotos",
+   "line": 2,
+   "start": 7.22,
+   "end": 7.48
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 7.48,
+   "end": 7.68
+  },
+  {
+   "w": "las",
+   "line": 2,
+   "start": 7.68,
+   "end": 7.8
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 7.8,
+   "end": 7.94
+  },
+  {
+   "w": "aprendió.",
+   "line": 2,
+   "start": 7.94,
+   "end": 8.3
+  },
+  {
+   "w": "Con",
+   "line": 3,
+   "start": 8.42,
+   "end": 8.56
+  },
+  {
+   "w": "fotos",
+   "line": 3,
+   "start": 8.56,
+   "end": 8.96
+  },
+  {
+   "w": "nuevas",
+   "line": 3,
+   "start": 8.96,
+   "end": 9.32
+  },
+  {
+   "w": "70.",
+   "line": 3,
+   "start": 9.32,
+   "end": 9.86
+  },
+  {
+   "w": "Examen",
+   "line": 4,
+   "start": 10.06,
+   "end": 10.34
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 10.34,
+   "end": 10.5
+  },
+  {
+   "w": "UWS.",
+   "line": 4,
+   "start": 10.5,
+   "end": 10.94
+  },
+  {
+   "w": "¿Cómo",
+   "line": 5,
+   "start": 11.16,
+   "end": 11.3
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 11.3,
+   "end": 11.46
+  },
+  {
+   "w": "arreglas?",
+   "line": 5,
+   "start": 11.46,
+   "end": 11.78
+  },
+  {
+   "w": "A.",
+   "line": 6,
+   "start": 11.92,
+   "end": 12.12
+  },
+  {
+   "w": "Más",
+   "line": 7,
+   "start": 12.28,
+   "end": 12.5
+  },
+  {
+   "w": "horas",
+   "line": 7,
+   "start": 12.5,
+   "end": 12.68
+  },
+  {
+   "w": "con",
+   "line": 7,
+   "start": 12.68,
+   "end": 12.84
+  },
+  {
+   "w": "las",
+   "line": 7,
+   "start": 12.84,
+   "end": 12.96
+  },
+  {
+   "w": "mismas",
+   "line": 7,
+   "start": 12.96,
+   "end": 13.22
+  },
+  {
+   "w": "fotos.",
+   "line": 7,
+   "start": 13.22,
+   "end": 13.5
+  },
+  {
+   "w": "B.",
+   "line": 8,
+   "start": 13.6,
+   "end": 13.9
+  },
+  {
+   "w": "Una",
+   "line": 9,
+   "start": 14.02,
+   "end": 14.2
+  },
+  {
+   "w": "IA",
+   "line": 9,
+   "start": 14.2,
+   "end": 14.48
+  },
+  {
+   "w": "todavía",
+   "line": 9,
+   "start": 14.48,
+   "end": 14.8
+  },
+  {
+   "w": "más",
+   "line": 9,
+   "start": 14.8,
+   "end": 15.06
+  },
+  {
+   "w": "grande.",
+   "line": 9,
+   "start": 15.06,
+   "end": 15.3
+  },
+  {
+   "w": "O",
+   "line": 10,
+   "start": 15.48,
+   "end": 15.66
+  },
+  {
+   "w": "C.",
+   "line": 10,
+   "start": 15.66,
+   "end": 15.84
+  },
+  {
+   "w": "Fotos",
+   "line": 11,
+   "start": 15.98,
+   "end": 16.32
+  },
+  {
+   "w": "más",
+   "line": 11,
+   "start": 16.32,
+   "end": 16.52
+  },
+  {
+   "w": "variadas",
+   "line": 11,
+   "start": 16.52,
+   "end": 16.92
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 16.92,
+   "end": 17.18
+  },
+  {
+   "w": "para",
+   "line": 11,
+   "start": 17.18,
+   "end": 17.32
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 17.32,
+   "end": 17.46
+  },
+  {
+   "w": "entrenamiento",
+   "line": 11,
+   "start": 17.46,
+   "end": 17.94
+  },
+  {
+   "w": "antes.",
+   "line": 11,
+   "start": 17.94,
+   "end": 18.24
+  },
+  {
+   "w": "La",
+   "line": 12,
+   "start": 18.4,
+   "end": 18.58
+  },
+  {
+   "w": "C.",
+   "line": 12,
+   "start": 18.58,
+   "end": 18.78
+  },
+  {
+   "w": "Las",
+   "line": 13,
+   "start": 18.9,
+   "end": 19.14
+  },
+  {
+   "w": "otras",
+   "line": 13,
+   "start": 19.14,
+   "end": 19.28
+  },
+  {
+   "w": "dos",
+   "line": 13,
+   "start": 19.28,
+   "end": 19.46
+  },
+  {
+   "w": "la",
+   "line": 13,
+   "start": 19.46,
+   "end": 19.64
+  },
+  {
+   "w": "empujan",
+   "line": 13,
+   "start": 19.64,
+   "end": 19.88
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 19.88,
+   "end": 19.98
+  },
+  {
+   "w": "memorizar",
+   "line": 13,
+   "start": 19.98,
+   "end": 20.34
+  },
+  {
+   "w": "más.",
+   "line": 13,
+   "start": 20.34,
+   "end": 20.58
+  },
+  {
+   "w": "Eso",
+   "line": 14,
+   "start": 20.74,
+   "end": 20.86
+  },
+  {
+   "w": "es",
+   "line": 14,
+   "start": 20.86,
+   "end": 21.04
+  },
+  {
+   "w": "el",
+   "line": 14,
+   "start": 21.04,
+   "end": 21.16
+  },
+  {
+   "w": "sobreajuste.",
+   "line": 14,
+   "start": 21.16,
+   "end": 21.66
+  },
+  {
+   "w": "Se",
+   "line": 15,
+   "start": 21.84,
+   "end": 22.0
+  },
+  {
+   "w": "sabe",
+   "line": 15,
+   "start": 22.0,
+   "end": 22.14
+  },
+  {
+   "w": "las",
+   "line": 15,
+   "start": 22.14,
+   "end": 22.32
+  },
+  {
+   "w": "respuestas,",
+   "line": 15,
+   "start": 22.32,
+   "end": 22.86
+  },
+  {
+   "w": "pero",
+   "line": 15,
+   "start": 22.92,
+   "end": 23.08
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 23.08,
+   "end": 23.22
+  },
+  {
+   "w": "ha",
+   "line": 15,
+   "start": 23.22,
+   "end": 23.3
+  },
+  {
+   "w": "entendido",
+   "line": 15,
+   "start": 23.3,
+   "end": 23.6
+  },
+  {
+   "w": "lo",
+   "line": 15,
+   "start": 23.6,
+   "end": 23.66
+  },
+  {
+   "w": "de",
+   "line": 15,
+   "start": 23.66,
+   "end": 23.82
+  },
+  {
+   "w": "las",
+   "line": 15,
+   "start": 23.82,
+   "end": 24.0
+  },
+  {
+   "w": "naranjas.",
+   "line": 15,
+   "start": 24.0,
+   "end": 24.4
+  },
+  {
+   "w": "Separa",
+   "line": 16,
+   "start": 24.58,
+   "end": 24.84
+  },
+  {
+   "w": "justo",
+   "line": 16,
+   "start": 24.84,
+   "end": 25.08
+  },
+  {
+   "w": "cuando",
+   "line": 16,
+   "start": 25.08,
+   "end": 25.28
+  },
+  {
+   "w": "empieza",
+   "line": 16,
+   "start": 25.28,
+   "end": 25.52
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 25.52,
+   "end": 25.6
+  },
+  {
+   "w": "empeorar",
+   "line": 16,
+   "start": 25.6,
+   "end": 25.88
+  },
+  {
+   "w": "con",
+   "line": 16,
+   "start": 25.88,
+   "end": 26.06
+  },
+  {
+   "w": "fotos",
+   "line": 16,
+   "start": 26.06,
+   "end": 26.28
+  },
+  {
+   "w": "nuevas.",
+   "line": 16,
+   "start": 26.28,
+   "end": 26.56
+  },
+  {
+   "w": "¿La",
+   "line": 17,
+   "start": 26.76,
+   "end": 26.92
+  },
+  {
+   "w": "has",
+   "line": 17,
+   "start": 26.92,
+   "end": 27.12
+  },
+  {
+   "w": "acertado?",
+   "line": 17,
+   "start": 27.12,
+   "end": 27.5
+  },
+  {
+   "w": "Sígueme",
+   "line": 18,
+   "start": 27.5,
+   "end": 28.08
+  },
+  {
+   "w": "en",
+   "line": 18,
+   "start": 28.08,
+   "end": 28.16
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 18,
+   "start": 28.16,
+   "end": 28.72
+  },
+  {
+   "w": "para",
+   "line": 18,
+   "start": 28.72,
+   "end": 28.94
+  },
+  {
+   "w": "no",
+   "line": 18,
+   "start": 28.94,
+   "end": 29.06
+  },
+  {
+   "w": "perderte",
+   "line": 18,
+   "start": 29.06,
+   "end": 29.36
+  },
+  {
+   "w": "más",
+   "line": 18,
+   "start": 29.36,
+   "end": 29.5
+  },
+  {
+   "w": "información.",
+   "line": 18,
+   "start": 29.5,
+   "end": 29.92
+  }
+ ]
+}

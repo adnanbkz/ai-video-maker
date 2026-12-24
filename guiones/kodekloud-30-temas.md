@@ -7,11 +7,11 @@
 | 3 | JWT frente a OAuth 2.0 | 22-12-2026 | 43.736 | [ver](https://www.youtube.com/shorts/YzG15NzalcA) | vídeo hecho, falta tu OK |
 | 4 | Qué trae Claude Opus 5.6 | 22-12-2026 | 39.085 | [ver](https://www.youtube.com/shorts/DXa1XJDTvUc) | vídeo hecho, falta tu OK |
 | 5 | Examen AWS AI. pregunta 3: razonar paso a paso | 21-12-2026 | 6.340 | [ver](https://www.youtube.com/shorts/DYU47iG-3-8) | vídeo hecho, falta tu OK |
-| 6 | Cómo funciona una bolsa por dentro | 21-12-2026 | 24.543 | [ver](https://www.youtube.com/shorts/XCSjLRgnJ30) | voz aprobada, falta el vídeo |
-| 7 | Por qué el autoescalado de Kubernetes falla con las IA | 20-12-2026 | 24.854 | [ver](https://www.youtube.com/shorts/Oe4nU8wAoK8) | voz aprobada, falta el vídeo |
-| 8 | Por qué las IA van lentas con GPU potentes | 19-12-2026 | 12.777 | [ver](https://www.youtube.com/shorts/3p50Y08q80Q) | voz aprobada, falta el vídeo |
-| 9 | BFS frente a DFS: mismos nodos. distinto orden | 16-12-2026 | 13.139 | [ver](https://www.youtube.com/shorts/d8CcwOODVk8) | voz aprobada, falta el vídeo |
-| 10 | Examen AWS AI. pregunta 2: sobreajuste | 15-12-2026 | 6.254 | [ver](https://www.youtube.com/shorts/bB2QVdoQoLU) | voz aprobada, falta el vídeo |
+| 6 | Cómo funciona una bolsa por dentro | 21-12-2026 | 24.543 | [ver](https://www.youtube.com/shorts/XCSjLRgnJ30) | vídeo hecho, falta tu OK |
+| 7 | Por qué el autoescalado de Kubernetes falla con las IA | 20-12-2026 | 24.854 | [ver](https://www.youtube.com/shorts/Oe4nU8wAoK8) | vídeo hecho, falta tu OK |
+| 8 | Por qué las IA van lentas con GPU potentes | 19-12-2026 | 12.777 | [ver](https://www.youtube.com/shorts/3p50Y08q80Q) | vídeo hecho, falta tu OK |
+| 9 | BFS frente a DFS: mismos nodos. distinto orden | 16-12-2026 | 13.139 | [ver](https://www.youtube.com/shorts/d8CcwOODVk8) | vídeo hecho, falta tu OK |
+| 10 | Examen AWS AI. pregunta 2: sobreajuste | 15-12-2026 | 6.254 | [ver](https://www.youtube.com/shorts/bB2QVdoQoLU) | vídeo hecho, falta tu OK |
 | 11 | Cómo se reparte una IA enorme entre varias GPU | 14-12-2026 | 31.437 | [ver](https://www.youtube.com/shorts/7w_S6bERWCw) | voz aprobada, falta el vídeo |
 | 12 | Cómo recuperar 10 millones de usuarios borrados | 11-12-2026 | 79.966 | [ver](https://www.youtube.com/shorts/cb5SlJOBBOQ) | voz aprobada, falta el vídeo |
 | 13 | Por qué un árbol de búsqueda debe estar equilibrado | 10-12-2026 | 8.318 | [ver](https://www.youtube.com/shorts/bLaMOKfkxG0) | voz aprobada, falta el vídeo |

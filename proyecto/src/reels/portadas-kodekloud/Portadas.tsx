@@ -1,7 +1,7 @@
 // Portadas de los reels del lote de 30 (2026-12-24). Mismo molde que KodekloudPortada:
 // etiqueta de papel, pregunta grande y el dibujo del vídeo sin destripar el final.
 import React from "react";
-import { C, Escribe, EtiquetaPapel, Fila, Fondo, Persona, Seleccion, Tarjeta, Texto, aRitmo, useFuentes } from "../../estilos/kodekloud/kit";
+import { C, Escribe, EtiquetaPapel, Fila, Fondo, Medidor, Persona, Seleccion, Tarjeta, Texto, aRitmo, useFuentes } from "../../estilos/kodekloud/kit";
 
 type L = [texto: string, size: number, color?: string];
 const Portada: React.FC<{ etiqueta: string; lineas: L[]; children: React.ReactNode }> = ({ etiqueta, lineas, children }) => {
@@ -81,10 +81,81 @@ const Examen: React.FC = () => (
   </Portada>
 );
 
+const Bolsa: React.FC = () => (
+  <Portada etiqueta="La bolsa por dentro" lineas={[["Dos pagan lo mismo", 84], ["¿Quién gana?", 128, C.ambar]]}>
+    <Tarjeta x={78} y={860} w={924} h={620} titulo="Una acción a la venta" />
+    {[["Pablo", "20 €"], ["Carmen", "21 €"], ["Sonia", "21 €"]].map(([n, v], i) => (
+      <Fila key={n} x={108} y={970 + i * 162} w={864} h={136} izq={<span style={{ fontSize: 54 }}>{n}</span>} der={<span style={{ fontSize: 60 }}>{v}</span>} colorDer={i ? C.ambar : C.blanco} />
+    ))}
+    <Seleccion x={108} y={1132} w={864} h={298} />
+  </Portada>
+);
+
+const Pizzeria: React.FC = () => (
+  <Portada etiqueta="Servidores con IA" lineas={[["Tu servidor,", 104], ["descansado", 118, C.verde], ["¿Y tus clientes?", 104]]}>
+    <Tarjeta x={78} y={870} w={924} h={210} titulo="Uso del servidor" />
+    <Medidor x={108} y={972} w={640} valor={0.1} n={20} h={64} color={C.verde} />
+    <Texto x={972} y={1004} size={74} tipo="dato" color={C.verde} ancla="der">8 %</Texto>
+    <Tarjeta x={78} y={1110} w={924} h={380} titulo="Clientes esperando" />
+    <Texto x={972} y={1150} size={74} tipo="dato" color={C.rojo} ancla="der">1:00</Texto>
+    {Array.from({ length: 12 }, (_, i) => <Persona key={i} x={178 + (i % 6) * 145} y={1215 + Math.floor(i / 6) * 130} size={110} color={C.rojo} />)}
+  </Portada>
+);
+
+const Becario: React.FC = () => (
+  <Portada etiqueta="Por qué la IA va lenta" lineas={[["Para una palabra", 98], ["mueve 60 GB", 134, C.rojo]]}>
+    <Persona x={250} y={760} nombre="Dani" size={170} />
+    <Persona x={830} y={760} nombre="Elena" size={170} color={C.blanco} />
+    <Tarjeta x={78} y={1060} w={924} h={430} titulo="Dani propone" color={C.violeta} />
+    {["más vale", "pájaro", "en jaula"].map((w, i) => (
+      <Fila key={w} x={108} y={1160 + i * 104} w={864} h={88} izq={<span style={{ fontSize: 52, color: i === 2 ? C.rojo : C.blanco }}>{w}</span>} />
+    ))}
+    <Seleccion x={108} y={1368} w={864} h={88} color={C.rojo} />
+  </Portada>
+);
+
+const Llaves: React.FC = () => (
+  <Portada etiqueta="Así busca un ordenador" lineas={[["¿Cómo buscas", 100], ["las llaves?", 136, C.ambar]]}>
+    <svg width={420} height={170} viewBox="0 0 420 170" style={{ position: "absolute", left: 330, top: 730 }} fill="none" stroke={C.ambar} strokeWidth={20} strokeLinecap="round" strokeLinejoin="round">
+      <circle cx={85} cy={85} r={60} /><path d="M145 85H395V135M325 85V125" />
+    </svg>
+    {["Cocina", "Salón", "Dormitorio"].map((n, i) => (
+      <React.Fragment key={n}>
+        <Tarjeta x={78 + i * 314} y={960} w={296} h={530} titulo={n} />
+        {[0, 1].map((k) => (
+          <React.Fragment key={k}>
+            <Tarjeta x={104 + i * 314} y={1060 + k * 210} w={244} h={190} nivel={2} />
+            <Texto x={226 + i * 314} y={1155 + k * 210} size={96} color={C.gris} ancla="centro">?</Texto>
+          </React.Fragment>
+        ))}
+      </React.Fragment>
+    ))}
+  </Portada>
+);
+
+const Naranjas: React.FC = () => (
+  <Portada etiqueta="Examen de AWS" lineas={[["99 de 100", 136, C.verde], ["y esta IA", 100], ["no sirve", 124, C.rojo]]}>
+    {[["Fotos de siempre", 78, 1, "99", C.verde], ["Fotos nuevas", 554, 100, "?", C.rojo]].map(([n, x, k, v, color]) => (
+      <React.Fragment key={n as string}>
+        <Tarjeta x={x as number} y={880} w={448} h={610} titulo={n as string} />
+        <div style={{ position: "absolute", left: (x as number) + 44, top: 965, width: 360, display: "grid", gridTemplateColumns: "repeat(10, 1fr)", gap: 9 }}>
+          {Array.from({ length: 100 }, (_, i) => <div key={i} style={{ aspectRatio: "1", borderRadius: 99, background: k === 100 ? C.linea : i === 67 ? C.rojo : C.verde }} />)}
+        </div>
+        <Texto x={(x as number) + 224} y={1415} size={110} tipo="dato" color={color as string} ancla="centro">{v}</Texto>
+      </React.Fragment>
+    ))}
+  </Portada>
+);
+
 export const PORTADAS: Record<string, React.FC> = {
   "ingeniero-en-tu-oficina": Ingeniero,
   "ia-que-aprendio-a-callarse": Callada,
   "oauth-y-jwt": Pase,
   "opus-5-6-mismo-precio": Precio,
   "examen-aws-respuesta-a-medias": Examen,
+  "bolsa-tres-compradores": Bolsa,
+  "pizzeria-servidor-lento": Pizzeria,
+  "becario-de-la-ia": Becario,
+  "buscar-las-llaves": Llaves,
+  "examen-aws-naranjas": Naranjas,
 };

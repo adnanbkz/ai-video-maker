@@ -1,0 +1,5 @@
+[["habitaciones",0,0,"tap",0.06],["cajon",0,0,"tap",0.06],["sara",0,0,"tap",0.07],["cocina",0,0,"tap",0.06],["salon",0,0,"tap",0.06],["dormitorio",0,0,"tap",0.06],["dos",0,0,"tap",0.06],
+["vistazo",0,0,"tap",0.07],["tres",0,-0.05,"tap",0.07],["habitaciones",1,0.25,"tap",0.07],["cajones",1,0,"tap",0.05],["estan",0,0,"whoosh",0.05],["cama",0,0,"pop",0.07],["tercera",0,0,"success",0.06],
+["o",1,-0.05,"whoosh",0.06],["cada",1,0,"tap",0.07],["con",1,0,"tap",0.07],["cajones",2,0,"tap",0.07],["pasar",0,0,"tap",0.07],["cama",1,0,"pop",0.07],["septima",0,0,"tap",0.07],
+["en",2,0,"whoosh",0.05],["cajon",2,0,"pop",0.07],["dos",1,0,"success",0.06],["otra",1,-0.35,"tap",0.05],["otra",1,-0.05,"tap",0.05],["cuatro",0,0,"tap",0.07],
+["ordenadores",0,-0.1,"whoosh",0.05],["anchura",0,0,"tap",0.06],["profundidad",0,0,"tap",0.06],["ninguna",0,0,"tap",0.07],["siempre",0,0,"tap",0.07],["sigueme",0,0.2,"tap",0.06]]
