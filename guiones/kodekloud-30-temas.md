@@ -17,11 +17,11 @@
 | 13 | Por qué un árbol de búsqueda debe estar equilibrado | 10-12-2026 | 8.318 | [ver](https://www.youtube.com/shorts/bLaMOKfkxG0) | vídeo hecho, falta tu OK |
 | 14 | YouTube te pone el vídeo borroso a propósito | 10-12-2026 | 6.839 | [ver](https://www.youtube.com/shorts/Uw_JatSCv6o) | vídeo hecho, falta tu OK |
 | 15 | Tabla hash frente a árbol: cuál encuentra antes | 09-12-2026 | 135.114 | [ver](https://www.youtube.com/shorts/wEdfOSFl-ek) | vídeo hecho, falta tu OK |
-| 16 | Examen AWS AI. pregunta 1: documentos médicos | 09-12-2026 | 5.184 | [ver](https://www.youtube.com/shorts/W1F39xb8zgk) | voz aprobada, falta el vídeo |
-| 17 | ¿Tree o trie? La diferencia real | 08-12-2026 | 76.989 | [ver](https://www.youtube.com/shorts/IW8n5kHvTgU) | voz aprobada, falta el vídeo |
-| 18 | Cómo sabe WhatsApp que te están escribiendo | 07-12-2026 | 182.312 | [ver](https://www.youtube.com/shorts/mTIDtdR4ap4) | piloto hecho con voz de IA; falta grabar |
-| 19 | Qué es la singularidad de la IA | 05-12-2026 | 75.726 | [ver](https://www.youtube.com/shorts/b9HViRtosWQ) | voz aprobada, falta el vídeo |
-| 20 | Si hay HTTPS. ¿para qué cifrar el wifi? | 05-12-2026 | 16.682 | [ver](https://www.youtube.com/shorts/xUe00XywuWA) | voz aprobada, falta el vídeo |
+| 16 | Examen AWS AI. pregunta 1: documentos médicos | 09-12-2026 | 5.184 | [ver](https://www.youtube.com/shorts/W1F39xb8zgk) | vídeo hecho, falta tu OK |
+| 17 | ¿Tree o trie? La diferencia real | 08-12-2026 | 76.989 | [ver](https://www.youtube.com/shorts/IW8n5kHvTgU) | vídeo hecho, falta tu OK |
+| 18 | Cómo sabe WhatsApp que te están escribiendo | 07-12-2026 | 182.312 | [ver](https://www.youtube.com/shorts/mTIDtdR4ap4) | vídeo hecho, falta tu OK |
+| 19 | Qué es la singularidad de la IA | 05-12-2026 | 75.726 | [ver](https://www.youtube.com/shorts/b9HViRtosWQ) | vídeo hecho, falta tu OK |
+| 20 | Si hay HTTPS. ¿para qué cifrar el wifi? | 05-12-2026 | 16.682 | [ver](https://www.youtube.com/shorts/xUe00XywuWA) | vídeo hecho, falta tu OK |
 | 21 | Por qué Amazon regala una IA de un billón de parámetros | 04-12-2026 | 30.834 | [ver](https://www.youtube.com/shorts/WXajIPC414E) | voz aprobada, falta el vídeo |
 | 22 | ¿Amenaza la IA al cifrado? | 04-12-2026 | 27.006 | [ver](https://www.youtube.com/shorts/axWCgPoKxzw) | voz aprobada, falta el vídeo |
 | 23 | Qué es la criptografía poscuántica | 03-12-2026 | 162.203 | [ver](https://www.youtube.com/shorts/NsJiMrUOUc8) | voz aprobada, falta el vídeo |

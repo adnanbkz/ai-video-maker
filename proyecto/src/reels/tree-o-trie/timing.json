@@ -1,0 +1,785 @@
+{
+ "duration": 31.160045,
+ "words": [
+  {
+   "w": "¿Cómo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "w": "adivina",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.46
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 0.46,
+   "end": 0.58
+  },
+  {
+   "w": "móvil",
+   "line": 0,
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 0.74,
+   "end": 0.88
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.06
+  },
+  {
+   "w": "escribes?",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.32
+  },
+  {
+   "w": "Escribes",
+   "line": 1,
+   "start": 1.48,
+   "end": 1.84
+  },
+  {
+   "w": "tres",
+   "line": 1,
+   "start": 1.84,
+   "end": 2.06
+  },
+  {
+   "w": "letras",
+   "line": 1,
+   "start": 2.06,
+   "end": 2.3
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 2.3,
+   "end": 2.42
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 2.42,
+   "end": 2.52
+  },
+  {
+   "w": "móvil",
+   "line": 1,
+   "start": 2.52,
+   "end": 2.7
+  },
+  {
+   "w": "ya",
+   "line": 1,
+   "start": 2.7,
+   "end": 2.86
+  },
+  {
+   "w": "sabe",
+   "line": 1,
+   "start": 2.86,
+   "end": 2.96
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 2.96,
+   "end": 3.16
+  },
+  {
+   "w": "dónde",
+   "line": 1,
+   "start": 3.16,
+   "end": 3.32
+  },
+  {
+   "w": "vas.",
+   "line": 1,
+   "start": 3.32,
+   "end": 3.54
+  },
+  {
+   "w": "Mateo",
+   "line": 2,
+   "start": 3.76,
+   "end": 3.94
+  },
+  {
+   "w": "pone",
+   "line": 2,
+   "start": 3.94,
+   "end": 4.14
+  },
+  {
+   "w": "cam",
+   "line": 2,
+   "start": 4.14,
+   "end": 4.42
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 4.42,
+   "end": 4.64
+  },
+  {
+   "w": "ahí",
+   "line": 2,
+   "start": 4.64,
+   "end": 4.76
+  },
+  {
+   "w": "le",
+   "line": 2,
+   "start": 4.76,
+   "end": 4.84
+  },
+  {
+   "w": "sale",
+   "line": 2,
+   "start": 4.84,
+   "end": 4.96
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 4.96,
+   "end": 5.1
+  },
+  {
+   "w": "camión",
+   "line": 2,
+   "start": 5.1,
+   "end": 5.36
+  },
+  {
+   "w": "camisay",
+   "line": 2,
+   "start": 5.36,
+   "end": 5.82
+  },
+  {
+   "w": "camino.",
+   "line": 2,
+   "start": 5.82,
+   "end": 6.1
+  },
+  {
+   "w": "Podría",
+   "line": 3,
+   "start": 6.24,
+   "end": 6.48
+  },
+  {
+   "w": "comparar",
+   "line": 3,
+   "start": 6.48,
+   "end": 7.1
+  },
+  {
+   "w": "esas",
+   "line": 3,
+   "start": 7.1,
+   "end": 7.3
+  },
+  {
+   "w": "letras",
+   "line": 3,
+   "start": 7.3,
+   "end": 7.64
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 7.64,
+   "end": 7.84
+  },
+  {
+   "w": "todo",
+   "line": 3,
+   "start": 7.84,
+   "end": 7.92
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 7.92,
+   "end": 8.04
+  },
+  {
+   "w": "diccionario,",
+   "line": 3,
+   "start": 8.04,
+   "end": 8.44
+  },
+  {
+   "w": "palabra",
+   "line": 3,
+   "start": 8.64,
+   "end": 8.84
+  },
+  {
+   "w": "por",
+   "line": 3,
+   "start": 8.84,
+   "end": 9.0
+  },
+  {
+   "w": "palabra.",
+   "line": 3,
+   "start": 9.0,
+   "end": 9.3
+  },
+  {
+   "w": "Hay",
+   "line": 4,
+   "start": 9.44,
+   "end": 9.58
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 9.58,
+   "end": 9.72
+  },
+  {
+   "w": "atajo",
+   "line": 4,
+   "start": 9.72,
+   "end": 9.88
+  },
+  {
+   "w": "mejor.",
+   "line": 4,
+   "start": 9.88,
+   "end": 10.18
+  },
+  {
+   "w": "Guardar",
+   "line": 5,
+   "start": 10.28,
+   "end": 10.6
+  },
+  {
+   "w": "las",
+   "line": 5,
+   "start": 10.6,
+   "end": 10.82
+  },
+  {
+   "w": "palabras",
+   "line": 5,
+   "start": 10.82,
+   "end": 11.06
+  },
+  {
+   "w": "como",
+   "line": 5,
+   "start": 11.06,
+   "end": 11.24
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 11.24,
+   "end": 11.38
+  },
+  {
+   "w": "camino",
+   "line": 5,
+   "start": 11.38,
+   "end": 11.56
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 11.56,
+   "end": 11.74
+  },
+  {
+   "w": "letras.",
+   "line": 5,
+   "start": 11.74,
+   "end": 12.0
+  },
+  {
+   "w": "La",
+   "line": 6,
+   "start": 12.16,
+   "end": 12.36
+  },
+  {
+   "w": "C",
+   "line": 6,
+   "start": 12.36,
+   "end": 12.68
+  },
+  {
+   "w": "lleva",
+   "line": 6,
+   "start": 12.68,
+   "end": 12.96
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 12.96,
+   "end": 13.32
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 13.32,
+   "end": 13.44
+  },
+  {
+   "w": "A,",
+   "line": 6,
+   "start": 13.44,
+   "end": 13.58
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 13.72,
+   "end": 13.86
+  },
+  {
+   "w": "A",
+   "line": 6,
+   "start": 13.86,
+   "end": 14.22
+  },
+  {
+   "w": "lleva",
+   "line": 6,
+   "start": 14.22,
+   "end": 14.46
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 14.46,
+   "end": 14.56
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 14.56,
+   "end": 14.7
+  },
+  {
+   "w": "M",
+   "line": 6,
+   "start": 14.7,
+   "end": 14.82
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 14.82,
+   "end": 15.0
+  },
+  {
+   "w": "desde",
+   "line": 6,
+   "start": 15.0,
+   "end": 15.22
+  },
+  {
+   "w": "ahí",
+   "line": 6,
+   "start": 15.22,
+   "end": 15.58
+  },
+  {
+   "w": "solo",
+   "line": 6,
+   "start": 15.58,
+   "end": 15.78
+  },
+  {
+   "w": "sigues",
+   "line": 6,
+   "start": 15.78,
+   "end": 16.02
+  },
+  {
+   "w": "las",
+   "line": 6,
+   "start": 16.02,
+   "end": 16.2
+  },
+  {
+   "w": "salidas",
+   "line": 6,
+   "start": 16.2,
+   "end": 16.4
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 16.4,
+   "end": 16.62
+  },
+  {
+   "w": "existen.",
+   "line": 6,
+   "start": 16.62,
+   "end": 16.94
+  },
+  {
+   "w": "Se",
+   "line": 7,
+   "start": 17.0,
+   "end": 17.14
+  },
+  {
+   "w": "llama",
+   "line": 7,
+   "start": 17.14,
+   "end": 17.32
+  },
+  {
+   "w": "trié",
+   "line": 7,
+   "start": 17.32,
+   "end": 17.66
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 17.66,
+   "end": 17.84
+  },
+  {
+   "w": "las",
+   "line": 7,
+   "start": 17.84,
+   "end": 18.06
+  },
+  {
+   "w": "palabras",
+   "line": 7,
+   "start": 18.06,
+   "end": 18.38
+  },
+  {
+   "w": "comparten",
+   "line": 7,
+   "start": 18.38,
+   "end": 18.82
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 18.82,
+   "end": 19.1
+  },
+  {
+   "w": "principio.",
+   "line": 7,
+   "start": 19.1,
+   "end": 19.48
+  },
+  {
+   "w": "Esas",
+   "line": 8,
+   "start": 19.68,
+   "end": 19.9
+  },
+  {
+   "w": "tres",
+   "line": 8,
+   "start": 19.9,
+   "end": 20.22
+  },
+  {
+   "w": "suman",
+   "line": 8,
+   "start": 20.22,
+   "end": 20.5
+  },
+  {
+   "w": "18",
+   "line": 8,
+   "start": 20.5,
+   "end": 20.78
+  },
+  {
+   "w": "letras,",
+   "line": 8,
+   "start": 20.78,
+   "end": 21.12
+  },
+  {
+   "w": "pero",
+   "line": 8,
+   "start": 21.16,
+   "end": 21.34
+  },
+  {
+   "w": "caben",
+   "line": 8,
+   "start": 21.34,
+   "end": 21.54
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 21.54,
+   "end": 21.64
+  },
+  {
+   "w": "10",
+   "line": 8,
+   "start": 21.64,
+   "end": 21.76
+  },
+  {
+   "w": "casillas.",
+   "line": 8,
+   "start": 21.76,
+   "end": 22.08
+  },
+  {
+   "w": "La",
+   "line": 9,
+   "start": 22.26,
+   "end": 22.44
+  },
+  {
+   "w": "pega",
+   "line": 9,
+   "start": 22.44,
+   "end": 22.62
+  },
+  {
+   "w": "es",
+   "line": 9,
+   "start": 22.62,
+   "end": 22.88
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 22.88,
+   "end": 22.96
+  },
+  {
+   "w": "cada",
+   "line": 9,
+   "start": 22.96,
+   "end": 23.18
+  },
+  {
+   "w": "casilla",
+   "line": 9,
+   "start": 23.18,
+   "end": 23.5
+  },
+  {
+   "w": "también",
+   "line": 9,
+   "start": 23.5,
+   "end": 23.74
+  },
+  {
+   "w": "recuerda",
+   "line": 9,
+   "start": 23.74,
+   "end": 24.16
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 24.16,
+   "end": 24.28
+  },
+  {
+   "w": "dónde",
+   "line": 9,
+   "start": 24.28,
+   "end": 24.38
+  },
+  {
+   "w": "se",
+   "line": 9,
+   "start": 24.38,
+   "end": 24.56
+  },
+  {
+   "w": "puede",
+   "line": 9,
+   "start": 24.56,
+   "end": 24.68
+  },
+  {
+   "w": "ir",
+   "line": 9,
+   "start": 24.68,
+   "end": 24.8
+  },
+  {
+   "w": "después",
+   "line": 9,
+   "start": 24.8,
+   "end": 25.16
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 25.16,
+   "end": 25.36
+  },
+  {
+   "w": "eso",
+   "line": 9,
+   "start": 25.36,
+   "end": 25.64
+  },
+  {
+   "w": "ocupa",
+   "line": 9,
+   "start": 25.64,
+   "end": 25.88
+  },
+  {
+   "w": "memoria.",
+   "line": 9,
+   "start": 25.88,
+   "end": 26.26
+  },
+  {
+   "w": "Tú",
+   "line": 10,
+   "start": 26.34,
+   "end": 26.52
+  },
+  {
+   "w": "aceptas",
+   "line": 10,
+   "start": 26.52,
+   "end": 26.78
+  },
+  {
+   "w": "las",
+   "line": 10,
+   "start": 26.78,
+   "end": 26.92
+  },
+  {
+   "w": "sugerencias",
+   "line": 10,
+   "start": 26.92,
+   "end": 27.32
+  },
+  {
+   "w": "o",
+   "line": 10,
+   "start": 27.32,
+   "end": 27.48
+  },
+  {
+   "w": "las",
+   "line": 10,
+   "start": 27.48,
+   "end": 27.6
+  },
+  {
+   "w": "tienes",
+   "line": 10,
+   "start": 27.6,
+   "end": 27.74
+  },
+  {
+   "w": "quitadas.",
+   "line": 10,
+   "start": 27.74,
+   "end": 28.16
+  },
+  {
+   "w": "Sígueme",
+   "line": 11,
+   "start": 28.32,
+   "end": 28.56
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 28.56,
+   "end": 28.68
+  },
+  {
+   "w": "Noticias",
+   "line": 11,
+   "start": 28.68,
+   "end": 28.88
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 28.88,
+   "end": 29.02
+  },
+  {
+   "w": "Punta",
+   "line": 11,
+   "start": 29.02,
+   "end": 29.18
+  },
+  {
+   "w": "para",
+   "line": 11,
+   "start": 29.18,
+   "end": 29.52
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 29.52,
+   "end": 29.7
+  },
+  {
+   "w": "perderte",
+   "line": 11,
+   "start": 29.7,
+   "end": 29.98
+  },
+  {
+   "w": "más",
+   "line": 11,
+   "start": 29.98,
+   "end": 30.16
+  },
+  {
+   "w": "información",
+   "line": 11,
+   "start": 30.16,
+   "end": 30.5
+  },
+  {
+   "w": "como",
+   "line": 11,
+   "start": 30.5,
+   "end": 30.7
+  },
+  {
+   "w": "esta.",
+   "line": 11,
+   "start": 30.7,
+   "end": 30.86
+  }
+ ]
+}

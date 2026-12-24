@@ -203,6 +203,66 @@ const Estante: React.FC = () => (
   </Portada>
 );
 
+const Papeles: React.FC = () => (
+  <Portada etiqueta="Examen de AWS" lineas={[["1.000 papeles", 122, C.ambar], ["al día", 104], ["¿Qué eliges?", 112]]}>
+    {[["1", "Un modelo propio"], ["2", "Textract + Comprehend"], ["3", "Amazon Polly"]].map(([l, s], i) => (
+      <React.Fragment key={l}>
+        <Tarjeta x={78} y={890 + i * 206} w={924} h={184} />
+        <Texto x={165} y={982 + i * 206} size={104} color={C.ambar} ancla="centro">{l}</Texto>
+        <Texto x={250} y={982 + i * 206} size={54}>{s}</Texto>
+      </React.Fragment>
+    ))}
+  </Portada>
+);
+
+const Teclado: React.FC = () => (
+  <Portada etiqueta="Tu teclado por dentro" lineas={[["Escribes «cam»", 104], ["¿Cómo", 104], ["lo adivina?", 138, C.verde]]}>
+    <Tarjeta x={78} y={870} w={924} h={250} />
+    <Texto x={540} y={995} size={170} tipo="dato" color={C.cian} ancla="centro">cam|</Texto>
+    {["camión", "camisa", "camino"].map((w, i) => (
+      <React.Fragment key={w}>
+        <Tarjeta x={78 + i * 314} y={1160} w={296} h={150} nivel={2} />
+        <Texto x={226 + i * 314} y={1235} size={62} tipo="dato" color={C.verde} ancla="centro">{w}</Texto>
+      </React.Fragment>
+    ))}
+    <Seleccion x={78} y={1160} w={924} h={150} color={C.verde} />
+  </Portada>
+);
+
+const Whatsapp: React.FC = () => (
+  <Portada etiqueta="WhatsApp por dentro" lineas={[["Ana escribe…", 108, C.verde], ["¿y si lo borra?", 108], ["¿Lo ves?", 128, C.rojo]]}>
+    <Tarjeta x={78} y={890} w={924} h={600} titulo="Tu móvil" icono="movil" />
+    <Tarjeta x={108} y={1000} w={864} h={210} nivel={2} />
+    <Texto x={150} y={1105} size={80} color={C.violeta}>Ana</Texto>
+    <Texto x={345} y={1108} size={74} tipo="dato" color={C.verde}>escribiendo...</Texto>
+    <Tarjeta x={108} y={1240} w={864} h={210} nivel={2} />
+    <Texto x={150} y={1345} size={66} tipo="dato">lo que borra</Texto>
+    <Texto x={930} y={1345} size={120} tipo="dato" color={C.rojo} ancla="der">?</Texto>
+  </Portada>
+);
+
+const Singular: React.FC = () => (
+  <Portada etiqueta="IA que trabaja sola" lineas={[["De 1 hora", 104], ["a 27 horas", 134, C.cian], ["¿Singularidad?", 104]]}>
+    <div style={{ position: "absolute", left: 160, top: 1440, width: 300, height: 17, borderRadius: 4, background: C.cian }} />
+    <Texto x={310} y={1385} size={74} tipo="dato" color={C.cian} ancla="centro">1 h</Texto>
+    {Array.from({ length: 27 }, (_, i) => <div key={i} style={{ position: "absolute", left: 620, top: 1440 - i * 20.5, width: 300, height: 17, borderRadius: 4, background: C.cian }} />)}
+    <Seleccion x={606} y={894} w={328} h={576} color={C.cian} />
+  </Portada>
+);
+
+const Wifi: React.FC = () => (
+  <Portada etiqueta="Tu wifi y tu banco" lineas={[["El candado", 126, C.cian], ["no lo tapa", 104], ["todo", 138, C.rojo]]}>
+    <Tarjeta x={78} y={890} w={924} h={250} />
+    <svg width={90} height={110} viewBox="0 0 90 110" style={{ position: "absolute", left: 124, top: 950 }} fill="none" stroke={C.cian} strokeWidth={11} strokeLinecap="round" strokeLinejoin="round">
+      <rect x={10} y={48} width={70} height={54} rx={9} /><path d="M24 48V30a21 21 0 0 1 42 0v18" />
+    </svg>
+    <Texto x={260} y={1015} size={82} tipo="dato" color={C.rojo}>banco.ejemplo</Texto>
+    <Seleccion x={78} y={890} w={924} h={250} color={C.rojo} />
+    <Tarjeta x={78} y={1190} w={924} h={300} titulo="Lo que ve el vecino" />
+    <Fila x={108} y={1300} w={864} h={144} izq={<span style={{ fontSize: 58 }}>tu banco</span>} der={<span style={{ fontSize: 76 }}>¿?</span>} colorDer={C.rojo} />
+  </Portada>
+);
+
 export const PORTADAS: Record<string, React.FC> = {
   "ingeniero-en-tu-oficina": Ingeniero,
   "ia-que-aprendio-a-callarse": Callada,
@@ -219,4 +279,9 @@ export const PORTADAS: Record<string, React.FC> = {
   "veinte-preguntas-arbol": Veinte,
   "youtube-borroso": Borroso,
   "estante-ochenta-y-dos": Estante,
+  "examen-aws-mil-papeles": Papeles,
+  "tree-o-trie": Teclado,
+  "whatsapp-escribiendo": Whatsapp,
+  "singularidad-ia": Singular,
+  "https-y-wifi": Wifi,
 };
