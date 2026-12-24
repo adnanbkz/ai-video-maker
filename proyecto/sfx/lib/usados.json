@@ -90,7 +90,8 @@
 "camera/camera_001.wav": [
 "switch",
 "top5db",
-"tortugas"
+"tortugas",
+"echo-dot-claude"
 ],
 "camera/camera_002.wav": [
 "pentest",
@@ -174,6 +175,9 @@
 "click/asus-mouse_01.wav": [
 "freehand"
 ],
+"click/asus-mouse_07.wav": [
+"echo-dot-claude"
+],
 "click/carson-microflip_01.wav": [
 "claude_oauth"
 ],
@@ -185,6 +189,9 @@
 ],
 "click/halo-hard_01.wav": [
 "pc"
+],
+"click/halo-hard_03.wav": [
+"echo-dot-claude"
 ],
 "click/halo-hard_05.wav": [
 "pc"
@@ -218,6 +225,9 @@
 ],
 "click/hi75-hard_05.wav": [
 "nanobanana"
+],
+"click/hi75-medium_01.wav": [
+"echo-dot-claude"
 ],
 "click/hi75-medium_05.wav": [
 "pc"
@@ -282,6 +292,9 @@
 "click/sd-clicky_01.wav": [
 "nanobanana"
 ],
+"click/sd-clicky_03.wav": [
+"echo-dot-claude"
+],
 "click/uhk-medium_02.wav": [
 "explore"
 ],
@@ -332,7 +345,8 @@
 ],
 "ding/ding_008.wav": [
 "quick",
-"enter"
+"enter",
+"echo-dot-claude"
 ],
 "ding/ding_009.wav": [
 "xcode",
@@ -387,7 +401,8 @@
 ],
 "ding/ding_020.wav": [
 "osi",
-"quick"
+"quick",
+"echo-dot-claude"
 ],
 "ding/ding_021.wav": [
 "switch",
@@ -537,7 +552,8 @@
 "error/error_004.wav": [
 "switch",
 "chmod",
-"claude-apps"
+"claude-apps",
+"echo-dot-claude"
 ],
 "error/error_005.wav": [
 "osi",
@@ -560,7 +576,8 @@
 "error/error_008.wav": [
 "osi",
 "ram",
-"g61"
+"g61",
+"echo-dot-claude"
 ],
 "error/error_009.wav": [
 "fone",
@@ -578,7 +595,8 @@
 "pentest",
 "chmod",
 "enter",
-"claude-apple-watch"
+"claude-apple-watch",
+"echo-dot-claude"
 ],
 "error/error_012.wav": [
 "osi",
@@ -614,7 +632,8 @@
 "fone",
 "xcode",
 "negocios",
-"rtx"
+"rtx",
+"echo-dot-claude"
 ],
 "error/error_018.wav": [
 "fone",
@@ -1418,7 +1437,8 @@
 "ag2",
 "claude_oauth",
 "claude-apple-watch",
-"nombre-procesador"
+"nombre-procesador",
+"echo-dot-claude"
 ],
 "pop/pop_014.wav": [
 "fone",
@@ -2017,7 +2037,8 @@
 ],
 "success/success_021.wav": [
 "fable",
-"chmod"
+"chmod",
+"echo-dot-claude"
 ],
 "success/success_022.wav": [
 "switch",
@@ -2086,7 +2107,8 @@
 "claude_oauth",
 "karpathy",
 "nanobanana",
-"ytcarpetas"
+"ytcarpetas",
+"echo-dot-claude"
 ],
 "swipe/swipe_002.wav": [
 "fone",
@@ -2303,7 +2325,8 @@
 "claude_oauth",
 "sonnet56",
 "nanobanana",
-"cpp3d"
+"cpp3d",
+"echo-dot-claude"
 ],
 "swipe/swipe_020.wav": [
 "osi",
@@ -2396,7 +2419,8 @@
 "fable"
 ],
 "tap/tap_015.wav": [
-"rmrf"
+"rmrf",
+"echo-dot-claude"
 ],
 "tap/tap_016.wav": [
 "fzero"
@@ -2437,7 +2461,8 @@
 "chmod"
 ],
 "tap/tap_026.wav": [
-"pentest"
+"pentest",
+"echo-dot-claude"
 ],
 "tap/tap_027.wav": [
 "rmrf"
@@ -2588,7 +2613,8 @@
 "fzero"
 ],
 "tap/tap_066.wav": [
-"fone"
+"fone",
+"echo-dot-claude"
 ],
 "tap/tap_067.wav": [
 "inversa",
@@ -2621,7 +2647,8 @@
 "rmrf"
 ],
 "tap/tap_075.wav": [
-"xcode"
+"xcode",
+"echo-dot-claude"
 ],
 "tap/tap_076.wav": [
 "todo-a-rust",
@@ -2698,7 +2725,8 @@
 "nanobanana"
 ],
 "tap/tap_095.wav": [
-"inversa"
+"inversa",
+"echo-dot-claude"
 ],
 "tap/tap_096.wav": [
 "fone",
@@ -2733,7 +2761,8 @@
 "cali"
 ],
 "tap/tap_104.wav": [
-"fable"
+"fable",
+"echo-dot-claude"
 ],
 "tap/tap_105.wav": [
 "todo-a-rust",
@@ -2900,6 +2929,9 @@
 ],
 "toggle/guitar-toggle-on_01.wav": [
 "nombre-procesador"
+],
+"toggle/heated-blanket_03.wav": [
+"echo-dot-claude"
 ],
 "toggle/lock-closed_01.wav": [
 "nombre-procesador"
@@ -3185,7 +3217,8 @@
 "xcode",
 "inversa",
 "openworks",
-"claude_oauth"
+"claude_oauth",
+"echo-dot-claude"
 ],
 "whoosh/whoosh_011.wav": [
 "todo-a-rust",
@@ -3232,7 +3265,8 @@
 "roblox",
 "gaming",
 "claude-apps",
-"freehand"
+"freehand",
+"echo-dot-claude"
 ],
 "whoosh/whoosh_017.wav": [
 "fone",
@@ -3247,7 +3281,8 @@
 "huggingbay",
 "chmod",
 "openworks",
-"freehand"
+"freehand",
+"echo-dot-claude"
 ],
 "whoosh/whoosh_019.wav": [
 "pentest",
@@ -3366,7 +3401,8 @@
 "xcode",
 "mal",
 "nemotron",
-"nanobanana"
+"nanobanana",
+"echo-dot-claude"
 ],
 "whoosh/whoosh_034.wav": [
 "fone",
@@ -3381,7 +3417,8 @@
 "ram",
 "g61",
 "cali",
-"claude_oauth"
+"claude_oauth",
+"echo-dot-claude"
 ],
 "whoosh/whoosh_036.wav": [
 "fable",
@@ -3476,7 +3513,8 @@
 "top5db",
 "chmod",
 "cali",
-"karpathy"
+"karpathy",
+"echo-dot-claude"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",

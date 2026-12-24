@@ -59,7 +59,8 @@
   "PATH": "path",
   "DO": "du",
   "NOT": "not",
-  "TRACK": "track"
+  "TRACK": "track",
+  "PC": "pe ce"
  },
  "palabras": {
   "GitHub": "GitHub",
@@ -272,7 +273,8 @@
   "Arduino",
   "Mac",
   "Instagram",
-  "proveedor"
+  "proveedor",
+  "skill"
  ],
  "verificado": {
   "_nota": "Términos escuchados y confirmados (fecha, modelo). Verificados con Marcos hasta el 2026-11-24; desde entonces la voz es Emilio (ZCh4e9eZSUf41K4cmCEL): escuchar con atención las primeras tomas por si pronuncia distinto. Lo que no está aquí es una respelling sin probar: escuchar la toma con atención.",
