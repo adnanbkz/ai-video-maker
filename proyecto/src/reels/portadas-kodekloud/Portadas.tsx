@@ -3,6 +3,7 @@
 import React from "react";
 import { C, Escribe, EtiquetaPapel, Fila, Fondo, Medidor, Persona, Seleccion, Tarjeta, Texto, aRitmo, useFuentes } from "../../estilos/kodekloud/kit";
 import { Paisaje } from "../youtube-borroso/YoutubeBorroso";
+import { Defs as Ficus } from "../foto-196-cuadraditos/FotoCuadraditos";
 
 type L = [texto: string, size: number, color?: string];
 const Portada: React.FC<{ etiqueta: string; lineas: L[]; children: React.ReactNode }> = ({ etiqueta, lineas, children }) => {
@@ -263,6 +264,92 @@ const Wifi: React.FC = () => (
   </Portada>
 );
 
+const Ergo: React.FC = () => (
+  <Portada etiqueta="Amazon Ergo" lineas={[["Amazon suelta", 108], ["su IA gratis", 122, C.cian], ["¿Por qué?", 128, C.ambar]]}>
+    <Tarjeta x={78} y={880} w={924} h={610} titulo="Ergo" />
+    <Texto x={540} y={1010} size={56} ancla="centro" color={C.gris}>más de</Texto>
+    <Texto x={540} y={1110} size={92} tipo="dato" ancla="centro">1.000.000.000.000</Texto>
+    <Texto x={540} y={1210} size={64} ancla="centro" color={C.cian}>de parámetros</Texto>
+    <Tarjeta x={300} y={1300} w={480} h={150} nivel={2} />
+    <Texto x={540} y={1375} size={96} tipo="dato" ancla="centro" color={C.ambar}>0 €</Texto>
+  </Portada>
+);
+
+const Cerrojo: React.FC<{ x: number; color: string; abierto?: boolean; children: React.ReactNode }> = ({ x, color, abierto, children }) => (
+  <>
+    <svg width={440} height={300} viewBox="0 0 440 300" style={{ position: "absolute", left: x, top: 890 }} fill="none" stroke={color} strokeWidth={36} strokeLinecap="butt">
+      <path d={abierto ? "M110 190V142a110 110 0 0 1 220 0V300" : "M110 300V172a110 110 0 0 1 220 0V300"} />
+    </svg>
+    <Tarjeta x={x} y={1190} w={440} h={300} borde={color} />
+    {children}
+  </>
+);
+
+const Rsa: React.FC = () => (
+  <Portada etiqueta="IA y cifrado" lineas={[["Una IA ayudó", 104], ["a abrir esto", 118, C.rojo], ["¿Y tu banco?", 118]]}>
+    <Cerrojo x={78} color={C.rojo} abierto>
+      <Texto x={298} y={1300} size={130} tipo="dato" ancla="centro" color={C.rojo}>260</Texto>
+      <Texto x={298} y={1410} size={60} ancla="centro">cifras</Texto>
+    </Cerrojo>
+    <Cerrojo x={562} color={C.blanco}>
+      <Texto x={782} y={1300} size={150} tipo="dato" ancla="centro">?</Texto>
+      <Texto x={782} y={1410} size={60} ancla="centro">tu banco</Texto>
+    </Cerrojo>
+  </Portada>
+);
+
+const Sobre: React.FC<{ x: number; color: string; abierto?: boolean }> = ({ x, color, abierto }) => (
+  <svg width={440} height={420} viewBox="0 0 440 420" style={{ position: "absolute", left: x, top: 880, overflow: "visible" }} fill="none" stroke={color} strokeWidth={12} strokeLinejoin="round" strokeLinecap="round">
+    {abierto ? (
+      <>
+        <rect x={70} y={6} width={300} height={260} rx={12} fill={C.blanco} stroke="none" />
+        <path d="M110 60H250M110 110H330M110 160H310" stroke="#3a3a3a" strokeWidth={16} />
+        <path d="M10 160L220 300L430 160V410H10Z" fill="#1b1b1b" />
+      </>
+    ) : (
+      <>
+        <rect x={10} y={120} width={420} height={290} rx={14} fill="#1b1b1b" />
+        <path d="M14 128L220 280L426 128" />
+        <rect x={165} y={272} width={110} height={88} rx={12} fill="#0b0b0b" /><path d="M187 272V244a33 33 0 0 1 66 0V272" />
+      </>
+    )}
+  </svg>
+);
+
+const Secreto: React.FC = () => (
+  <Portada etiqueta="Ordenador cuántico" lineas={[["Te lo roban hoy", 100], ["y lo leen", 112, C.rojo], ["dentro de años", 104, C.rojo]]}>
+    <Sobre x={78} color={C.blanco} />
+    <Sobre x={562} color={C.rojo} abierto />
+    <div style={{ position: "absolute", left: 78, top: 1372, width: 924, height: 8, background: C.gris }} />
+    <Texto x={298} y={1440} size={72} ancla="centro">hoy</Texto>
+    <Texto x={782} y={1440} size={72} ancla="centro" color={C.rojo}>¿cuándo?</Texto>
+  </Portada>
+);
+
+const Foto: React.FC = () => (
+  <Portada etiqueta="IA multimodal" lineas={[["Así mira", 112], ["tu foto", 128, C.cian], ["una IA", 112]]}>
+    <Ficus />
+    <svg width={630} height={630} viewBox="0 0 14 14" style={{ position: "absolute", left: 225, top: 865 }}>
+      <use href="#ficus" />
+      {Array.from({ length: 15 }, (_, i) => <path key={i} d={`M${i} 0V14M0 ${i}H14`} stroke={C.cian} strokeWidth={0.07} />)}
+    </svg>
+  </Portada>
+);
+
+const Primero: React.FC = () => (
+  <Portada etiqueta="¿Tu web va lenta?" lineas={[["El primer", 112], ["cliente siempre", 104], ["espera", 138, C.rojo]]}>
+    {[C.rojo, C.verde, C.verde].map((c, i) => (
+      <React.Fragment key={i}>
+        <Tarjeta x={78 + i * 314} y={880} w={296} h={610} />
+        <Persona x={226 + i * 314} y={1010} size={170} color={c} />
+        <Texto x={226 + i * 314} y={1240} size={130} tipo="dato" color={c} ancla="centro">{i ? "ya" : "3 s"}</Texto>
+        <Texto x={226 + i * 314} y={1400} size={56} color={c} ancla="centro">{["primero", "segundo", "tercero"][i]}</Texto>
+      </React.Fragment>
+    ))}
+    <Seleccion x={78} y={880} w={296} h={610} color={C.rojo} />
+  </Portada>
+);
+
 export const PORTADAS: Record<string, React.FC> = {
   "ingeniero-en-tu-oficina": Ingeniero,
   "ia-que-aprendio-a-callarse": Callada,
@@ -284,4 +371,9 @@ export const PORTADAS: Record<string, React.FC> = {
   "whatsapp-escribiendo": Whatsapp,
   "singularidad-ia": Singular,
   "https-y-wifi": Wifi,
+  "amazon-ergo-billon": Ergo,
+  "candado-rsa-260": Rsa,
+  "criptografia-poscuantica": Secreto,
+  "foto-196-cuadraditos": Foto,
+  "cdn-pull-push": Primero,
 };
