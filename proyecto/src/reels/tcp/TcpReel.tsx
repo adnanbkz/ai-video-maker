@@ -242,7 +242,7 @@ export const TcpReel: React.FC = () => {
 
   const fade = 1 - ease(t, FIN + 0.9, 0.4);
   // Arriba: navegador y servidor. Se apagan en el resumen
-  const arribaApagada = t > S.resumen ? 1 : 0;
+  const arribaApagada = 0;
 
   // ---------- 1. Gancho ----------
   // Dos etiquetas TCP y HTTP con huecos "1" y "2": no se sabe cuál va antes
@@ -327,8 +327,10 @@ export const TcpReel: React.FC = () => {
         <Marca />
 
         {/* Siempre: navegador y servidor */}
+        <div style={{ position: "absolute", inset: 0, opacity: 1 - ease(t, S.resumen - 0.2, 0.2) }}>
         <Navegador apagada={arribaApagada} https={A("Chrome normalmente elige")} url={A("escribes")} borde={t > tViaja + 0.5 && t < S.resumen ? C.verde : undefined} pagina={tViaja + 0.6} />
         <Servidor apagada={arribaApagada} ip={S.ip} ipOk={tIPok} puerto={A("el puerto")} borde={t > tLee && t < S.respuesta ? C.verde : undefined} />
+        </div>
 
         {/* 1. Gancho */}
         <Escribe y={250} size={72} out={finGancho} lineas={[[{ w: "¿TCP", at: -1, color: COL.TCP }, { w: "y", at: -1 }, { w: "HTTP", at: -1, color: COL.HTTP }]].concat([palabras("¿en qué orden?", A("y en qué orden"), 0.2)])} />
@@ -397,6 +399,7 @@ export const TcpReel: React.FC = () => {
           three-way handshake
         </Texto>
 
+        <Titulo texto="¿Qué hemos conseguido?" at={S.fiable} out={A("Una conexión fiable.") - 0.1} />
         {/* 5. Conexión fiable */}
         <Titulo texto="= conexión fiable" at={A("Una conexión fiable.")} out={S.problema - 0.1} color={{ fiable: C.verde }} />
         <Etiqueta x={BX} y={yTubo} capa="TCP" at={S.fiable + 0.3} out={S.tls + 0.4} />
