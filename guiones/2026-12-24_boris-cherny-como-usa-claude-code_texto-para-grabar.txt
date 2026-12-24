@@ -1,0 +1,14 @@
+El tío que creó Claude Code acaba de contar cómo lo usa hoy. Se llama Boris Cherny, trabaja en Anthropic, y ya no lo usa como hace un año. Son doce trucos, y el último es el que casi todos hacemos mal.
+Uno: casi no toca la terminal. El noventa y cinco por ciento lo hace en Projects, en la app de escritorio, y Claude reparte el trabajo entre subagentes.
+Dos: todo corre en la nube. Cierra el portátil y Claude sigue trabajando horas, incluso días.
+Tres: modo auto para todo. Un segundo Claude decide qué comandos se pueden ejecutar, y se acabó darle a sí, sí, sí.
+Cuatro, el que sigue igual que hace un año: dale a Claude una forma de comprobar su trabajo. Él lo guarda en una skill que se llama verify.
+Cinco: rutinas. Cada semana, Claude borra código muerto y busca fallos sin que nadie se lo pida.
+Seis: no le dictes los pasos. Pídeselo como a un compañero: arregla los tests que fallan, y hazlo cada semana.
+Siete: le conecta sus herramientas por MCP. GitHub, Slack, Datadog. Así ve lo mismo que él.
+Ocho: deja por escrito en el repo sus principios de producto, de diseño y de seguridad.
+Nueve: en Anthropic, la mayoría de revisiones de código ya las hace Claude.
+Diez: lo pone a optimizar. Baja el tiempo de CI a menos de cinco minutos, y sigue ajustándolo.
+Once: le pide vídeos y artifacts que le expliquen el código, como en una pizarra.
+Y doce, el que casi todos hacemos mal: pídele cosas que te parezcan demasiado difíciles. No le pidas arreglar un test. Que los arregle todos y los mantenga así. Y si hoy no puede, prueba otra vez en un mes.
+¿Cuál de los doce vas a probar primero? Sígueme en noticiasde.ia para no perderte más información útil.
