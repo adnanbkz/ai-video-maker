@@ -1,0 +1,21 @@
+¿Cómo puede una carpeta de 1 GB quedarse en un ZIP de 400 megas? Y cuando lo descomprimes, vuelve entera. Entonces, ¿dónde se han ido esos 600 megas?
+
+Vamos a verlo con una sola palabra: banana. Tu ordenador guarda normalmente cada letra en 8 bits, así que 6 letras ocupan 48 bits.
+
+Pero fíjate: la A sale tres veces, la N dos, y la B solo una. La A se repite un montón y aun así gastamos 8 bits enteros cada vez que aparece.
+
+¿Y si la A fuera solo un 0, la B un 1 0 y la N un 1 1? Escribimos banana otra vez: la B es 1 0, la A es 0, la N es 1 1, y así hasta el final. Todo junto, la palabra ocupa 9 bits en vez de 48. Y no hemos borrado nada: solo hemos encontrado una forma más corta de escribir lo mismo.
+
+Ahora te preguntarás: ¿y quién decide qué código lleva cada letra? Aquí entra algo que se llama codificación Huffman.
+
+Primero contamos las letras: la B sale una vez, la N dos y la A tres. Huffman empieza por las dos que menos aparecen, aquí la B y la N, y las junta bajo un mismo punto. Entre las dos suman 3, así que encima ponemos un 3. Ahora tenemos dos grupos: la A con 3, y el grupo de la B y la N, también con 3. Los unimos bajo un punto nuevo, arriba del todo, y ponemos un 6, porque 3 más 3 son 6. Ya está el árbol: la A a un lado, y la B y la N compartiendo el otro.
+
+Ahora cada rama izquierda vale 0 y cada rama derecha vale 1. Para llegar a la A desde arriba giras una vez a la izquierda, así que la A es 0. Para la B, derecha y luego izquierda: 1 0. Para la N, derecha y otra vez derecha: 1 1.
+
+Fíjate en lo que acaba de pasar: la A necesita un solo bit, y la B y la N, dos. Huffman le da el código más corto a la letra que más se repite, y así se ahorra espacio en el disco.
+
+Pero, ¿cómo lee el descompresor esos 9 bits para sacar banana otra vez? Empieza por un 1. Un 1 solo no es ninguna letra, así que lee el siguiente: un 0. 1 0 es la B. El siguiente bit es un 0, y 0 es la A. Luego viene 1 1, la N, y así hasta recuperar banana. Por eso el ZIP guarda también la tabla de códigos dentro del archivo: para saber leer los bits al descomprimir. Y en la vida real lo combina con otro truco que busca trozos repetidos del archivo.
+
+Y un último detalle: ningún código puede ser el principio de otro. Si 1 1 0 fuera la F, ninguna otra letra podría ser 1 1 0 0, porque al leer los tres primeros bits el descompresor diría "esto es una F" y se liaría.
+
+Si te ha servido, sígueme en noticiasde.ia para no perderte más información útil.
