@@ -59,7 +59,8 @@
   "PATH": "path",
   "DO": "du",
   "NOT": "not",
-  "TRACK": "track"
+  "TRACK": "track",
+  "FIDO": "fáidou"
  },
  "palabras": {
   "GitHub": "GitHub",
@@ -222,7 +223,9 @@
   "worktree": "worktree",
   "worktrees": "worktrees",
   "Worktrees": "Worktrees",
-  "Threads": "Threads"
+  "Threads": "Threads",
+  "YubiKey": "Yubikey",
+  "BOOTSEL": "bútsel"
  },
  "ok": [
   "IA",

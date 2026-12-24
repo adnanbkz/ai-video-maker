@@ -1,0 +1,14 @@
+Te roban la contraseña de Google y aun así no entran.
+Basta una placa de cinco dólares.
+Pero ojo, hay dos y una tiene trampa.
+Una YubiKey, la llave USB que tocas para entrar, cuesta decenas de euros.
+Con el firmware Pico FIDO, una Raspberry Pi Pico hace lo mismo.
+Pulsas BOOTSEL al conectarla y arrastras un archivo.
+Ya es tu llave.
+La añades en Google o GitHub y, para entrar, la tocas.
+Vale, pero ¿cuál compras?
+Si te roban la de cuatro dólares, pueden sacarle las claves.
+La Pico dos las guarda en una memoria que nadie puede leer.
+Un dólar más.
+Mándaselo a quien usa la misma contraseña para todo.
+Sígueme en noticiasde.ia para no perderte más información útil.
