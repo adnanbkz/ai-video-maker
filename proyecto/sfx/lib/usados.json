@@ -35,7 +35,8 @@
 "inversa"
 ],
 "boom/boom_003.wav": [
-"fable"
+"fable",
+"grok"
 ],
 "boom/boom_004.wav": [
 "todo-a-rust",
@@ -46,7 +47,8 @@
 "cali"
 ],
 "boom/boom_006.wav": [
-"huggingbay"
+"huggingbay",
+"grok"
 ],
 "boom/boom_007.wav": [
 "top5db",
@@ -85,10 +87,12 @@
 "t3code"
 ],
 "boom/boom_016.wav": [
-"pentest"
+"pentest",
+"grok"
 ],
 "boom/boom_017.wav": [
-"switch"
+"switch",
+"grok"
 ],
 "camera/camera_001.wav": [
 "switch",
@@ -799,7 +803,8 @@
 "claude_oauth"
 ],
 "impact/impact_009.wav": [
-"cali"
+"cali",
+"grok"
 ],
 "impact/impact_010.wav": [
 "gtaleak"
@@ -832,7 +837,8 @@
 "top5db"
 ],
 "impact/impact_020.wav": [
-"todo-a-rust"
+"todo-a-rust",
+"grok"
 ],
 "impact/impact_021.wav": [
 "ag2"
@@ -856,7 +862,8 @@
 "pc"
 ],
 "impact/impact_028.wav": [
-"openworks"
+"openworks",
+"grok"
 ],
 "impact/impact_029.wav": [
 "fone"
@@ -865,7 +872,8 @@
 "fable"
 ],
 "impact/impact_031.wav": [
-"skillssh"
+"skillssh",
+"grok"
 ],
 "impact/impact_032.wav": [
 "nombre-procesador"
@@ -983,7 +991,8 @@
 "roblox"
 ],
 "impact/impact_070.wav": [
-"todo-a-rust"
+"todo-a-rust",
+"grok"
 ],
 "impact/impact_071.wav": [
 "skillssh"
@@ -1001,7 +1010,8 @@
 "nombre-procesador"
 ],
 "impact/impact_076.wav": [
-"hackeo"
+"hackeo",
+"grok"
 ],
 "impact/impact_077.wav": [
 "pc"
@@ -1028,7 +1038,8 @@
 "fable"
 ],
 "impact/impact_085.wav": [
-"fone"
+"fone",
+"grok"
 ],
 "impact/impact_086.wav": [
 "roblox"
@@ -1052,7 +1063,8 @@
 "xcode"
 ],
 "impact/impact_093.wav": [
-"switch"
+"switch",
+"grok"
 ],
 "impact/impact_094.wav": [
 "negocios"
@@ -1079,7 +1091,8 @@
 "claude-apps"
 ],
 "impact/impact_102.wav": [
-"pc"
+"pc",
+"grok"
 ],
 "impact/impact_103.wav": [
 "ianr"
@@ -1118,7 +1131,8 @@
 "roblox"
 ],
 "impact/impact_115.wav": [
-"skillssh"
+"skillssh",
+"grok"
 ],
 "impact/impact_116.wav": [
 "xcode"
@@ -1133,7 +1147,8 @@
 "claude-apps"
 ],
 "impact/impact_120.wav": [
-"fone"
+"fone",
+"grok"
 ],
 "impact/impact_121.wav": [
 "t3code"
@@ -1183,7 +1198,8 @@
 "inversa"
 ],
 "impact/impact_136.wav": [
-"pc"
+"pc",
+"grok"
 ],
 "impact/impact_137.wav": [
 "negocios"
@@ -1466,7 +1482,8 @@
 "t3code",
 "gemma",
 "sonnet56",
-"explore"
+"explore",
+"grok"
 ],
 "pop/pop_013.wav": [
 "fone",
@@ -1613,7 +1630,8 @@
 "t3code",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"grok"
 ],
 "pop/pop_023.wav": [
 "fone",
@@ -1841,14 +1859,16 @@
 "gta6",
 "g61",
 "ag2",
-"explore"
+"explore",
+"grok"
 ],
 "stamp/stamp_008.wav": [
 "fone",
 "xcode",
 "hackeo",
 "cheat-engine",
-"claude_oauth"
+"claude_oauth",
+"grok"
 ],
 "stamp/stamp_009.wav": [
 "fable",
@@ -1892,7 +1912,8 @@
 "rmrf",
 "tortugas",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"grok"
 ],
 "stamp/stamp_015.wav": [
 "switch",
@@ -1921,7 +1942,8 @@
 "ram",
 "nsa",
 "t3code",
-"explore"
+"explore",
+"grok"
 ],
 "stamp/stamp_019.wav": [
 "pentest",
@@ -1942,7 +1964,8 @@
 "todo-a-rust",
 "ianr",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"grok"
 ],
 "stamp/stamp_022.wav": [
 "fable",
@@ -1972,7 +1995,8 @@
 "todo-a-rust",
 "gtaleak",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"grok"
 ],
 "stamp/stamp_026.wav": [
 "osi",
@@ -1993,7 +2017,8 @@
 "inversa",
 "gp",
 "openworks",
-"explore"
+"explore",
+"grok"
 ],
 "stamp/stamp_029.wav": [
 "switch",
@@ -2007,7 +2032,8 @@
 "ram",
 "hackeo",
 "ag2",
-"explore"
+"explore",
+"grok"
 ],
 "success/success_001.wav": [
 "fzero",
@@ -2177,7 +2203,8 @@
 "gemma",
 "sonnet56",
 "pc",
-"ytcarpetas"
+"ytcarpetas",
+"grok"
 ],
 "swipe/swipe_003.wav": [
 "quick",
@@ -2216,7 +2243,8 @@
 "carpetas",
 "nombre-procesador",
 "ytcarpetas",
-"skillssh"
+"skillssh",
+"grok"
 ],
 "swipe/swipe_006.wav": [
 "switch",
@@ -2268,7 +2296,8 @@
 "sonnet56",
 "nombre-procesador",
 "universalbrain",
-"skillssh"
+"skillssh",
+"grok"
 ],
 "swipe/swipe_010.wav": [
 "bubble",
@@ -2293,7 +2322,8 @@
 "claude_oauth",
 "sonnet56",
 "nanobanana",
-"pc"
+"pc",
+"grok"
 ],
 "swipe/swipe_012.wav": [
 "switch",
@@ -2319,7 +2349,8 @@
 "sonnet56",
 "freehand",
 "cpp3d",
-"skillssh"
+"skillssh",
+"grok"
 ],
 "swipe/swipe_014.wav": [
 "fone",
@@ -2331,7 +2362,8 @@
 "gemma",
 "sonnet56",
 "nombre-procesador",
-"pc"
+"pc",
+"grok"
 ],
 "swipe/swipe_015.wav": [
 "bubble",
@@ -2344,7 +2376,8 @@
 "sonnet56",
 "pc",
 "ytcarpetas",
-"skillssh"
+"skillssh",
+"grok"
 ],
 "swipe/swipe_016.wav": [
 "fone",
@@ -2395,7 +2428,8 @@
 "claude_oauth",
 "sonnet56",
 "nanobanana",
-"cpp3d"
+"cpp3d",
+"grok"
 ],
 "swipe/swipe_020.wav": [
 "osi",
@@ -2408,7 +2442,8 @@
 "sonnet56",
 "freehand",
 "cpp3d",
-"universalbrain"
+"universalbrain",
+"grok"
 ],
 "swipe/swipe_021.wav": [
 "bubble",
@@ -2421,7 +2456,8 @@
 "sonnet56",
 "pc",
 "ytcarpetas",
-"universalbrain"
+"universalbrain",
+"grok"
 ],
 "swipe/swipe_022.wav": [
 "fzero",
@@ -2434,7 +2470,8 @@
 "sonnet56",
 "pc",
 "carpetas",
-"skillssh"
+"skillssh",
+"grok"
 ],
 "tap/tap_001.wav": [
 "rmrf",
@@ -2481,21 +2518,24 @@
 "skillssh"
 ],
 "tap/tap_012.wav": [
-"bubble"
+"bubble",
+"grok"
 ],
 "tap/tap_013.wav": [
 "todo-a-rust",
 "skillssh"
 ],
 "tap/tap_014.wav": [
-"fable"
+"fable",
+"grok"
 ],
 "tap/tap_015.wav": [
 "rmrf",
 "skillssh"
 ],
 "tap/tap_016.wav": [
-"fzero"
+"fzero",
+"grok"
 ],
 "tap/tap_017.wav": [
 "xcode",
@@ -2538,7 +2578,8 @@
 "skillssh"
 ],
 "tap/tap_027.wav": [
-"rmrf"
+"rmrf",
+"grok"
 ],
 "tap/tap_028.wav": [
 "fone",
@@ -2589,10 +2630,12 @@
 "claude_oauth"
 ],
 "tap/tap_040.wav": [
-"fone"
+"fone",
+"grok"
 ],
 "tap/tap_041.wav": [
-"top5db"
+"top5db",
+"grok"
 ],
 "tap/tap_042.wav": [
 "pentest",
@@ -2635,7 +2678,8 @@
 "universalbrain"
 ],
 "tap/tap_052.wav": [
-"fone"
+"fone",
+"grok"
 ],
 "tap/tap_053.wav": [
 "ram",
@@ -2666,7 +2710,8 @@
 "pc"
 ],
 "tap/tap_060.wav": [
-"fable"
+"fable",
+"grok"
 ],
 "tap/tap_061.wav": [
 "oficina",
@@ -2805,7 +2850,8 @@
 "nanobanana"
 ],
 "tap/tap_095.wav": [
-"inversa"
+"inversa",
+"grok"
 ],
 "tap/tap_096.wav": [
 "fone",
@@ -2935,14 +2981,16 @@
 "claude-apps"
 ],
 "tap/tap_128.wav": [
-"ram"
+"ram",
+"grok"
 ],
 "tap/tap_129.wav": [
 "fable",
 "karpathy"
 ],
 "tap/tap_130.wav": [
-"roblox"
+"roblox",
+"grok"
 ],
 "tap/tap_131.wav": [
 "xcode",
@@ -2981,7 +3029,8 @@
 "cpp3d"
 ],
 "tap/tap_140.wav": [
-"switch"
+"switch",
+"grok"
 ],
 "tap/tap_141.wav": [
 "osi",
@@ -3493,7 +3542,8 @@
 "mal",
 "nemotron",
 "nanobanana",
-"skillssh"
+"skillssh",
+"grok"
 ],
 "whoosh/whoosh_034.wav": [
 "fone",
@@ -3605,7 +3655,8 @@
 "chmod",
 "cali",
 "karpathy",
-"skillssh"
+"skillssh",
+"grok"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",
