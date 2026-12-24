@@ -174,6 +174,9 @@
 "click/asus-kbd-space_02.wav": [
 "nombre-procesador"
 ],
+"click/asus-kbd-space_06.wav": [
+"boris2"
+],
 "click/asus-mouse_01.wav": [
 "freehand"
 ],
@@ -210,6 +213,9 @@
 "click/halo-soft_03.wav": [
 "ytcarpetas"
 ],
+"click/halo-soft_04.wav": [
+"boris2"
+],
 "click/halo-soft_05.wav": [
 "pc"
 ],
@@ -233,6 +239,9 @@
 ],
 "click/hi75-knob_01.wav": [
 "modelopc"
+],
+"click/hi75-medium_01.wav": [
+"boris2"
 ],
 "click/hi75-medium_05.wav": [
 "pc"
@@ -273,6 +282,9 @@
 "click/ps5-clicky_04.wav": [
 "elitista"
 ],
+"click/ps5-clicky_06.wav": [
+"boris2"
+],
 "click/ps5-clicky_07.wav": [
 "pc"
 ],
@@ -281,6 +293,9 @@
 ],
 "click/ps5-snappy_06.wav": [
 "claude_oauth"
+],
+"click/raddy-low_01.wav": [
+"boris2"
 ],
 "click/raddy-low_02.wav": [
 "pc"
@@ -302,6 +317,9 @@
 ],
 "click/sd-clicky_01.wav": [
 "nanobanana"
+],
+"click/sd-clicky_03.wav": [
+"boris2"
 ],
 "click/sd-standard_01.wav": [
 "modelopc"
@@ -1962,7 +1980,8 @@
 ],
 "success/success_001.wav": [
 "fzero",
-"nsa"
+"nsa",
+"boris2"
 ],
 "success/success_002.wav": [
 "fone",
@@ -2129,7 +2148,8 @@
 "gemma",
 "sonnet56",
 "pc",
-"ytcarpetas"
+"ytcarpetas",
+"boris2"
 ],
 "swipe/swipe_003.wav": [
 "quick",
@@ -2141,7 +2161,8 @@
 "claude_oauth",
 "determinista",
 "freehand",
-"pc"
+"pc",
+"boris2"
 ],
 "swipe/swipe_004.wav": [
 "bubble",
@@ -2203,7 +2224,8 @@
 "ram-baja-2028",
 "sonnet56",
 "carpetas",
-"nombre-procesador"
+"nombre-procesador",
+"boris2"
 ],
 "swipe/swipe_009.wav": [
 "fone",
@@ -2254,7 +2276,8 @@
 "claude_oauth",
 "determinista",
 "nombre-procesador",
-"cpp3d"
+"cpp3d",
+"boris2"
 ],
 "swipe/swipe_013.wav": [
 "bubble",
@@ -2278,7 +2301,8 @@
 "gemma",
 "sonnet56",
 "nombre-procesador",
-"pc"
+"pc",
+"boris2"
 ],
 "swipe/swipe_015.wav": [
 "bubble",
@@ -2327,7 +2351,8 @@
 "rtx",
 "carpetas",
 "nanobanana",
-"universalbrain"
+"universalbrain",
+"boris2"
 ],
 "swipe/swipe_019.wav": [
 "fone",
@@ -2479,7 +2504,8 @@
 "modelopc"
 ],
 "tap/tap_026.wav": [
-"pentest"
+"pentest",
+"boris2"
 ],
 "tap/tap_027.wav": [
 "rmrf"
@@ -2745,7 +2771,8 @@
 "nanobanana"
 ],
 "tap/tap_095.wav": [
-"inversa"
+"inversa",
+"boris2"
 ],
 "tap/tap_096.wav": [
 "fone",
@@ -2942,6 +2969,9 @@
 "bubble",
 "pc"
 ],
+"toggle/camera-latch_01.wav": [
+"boris2"
+],
 "toggle/camera-latch_02.wav": [
 "nombre-procesador"
 ],
@@ -2956,6 +2986,12 @@
 ],
 "toggle/iidx_01.wav": [
 "elitista"
+],
+"toggle/led-blacklight_02.wav": [
+"boris2"
+],
+"toggle/led-blacklight_03.wav": [
+"boris2"
 ],
 "toggle/lock-closed_01.wav": [
 "nombre-procesador"
@@ -3002,6 +3038,9 @@
 "toggle/ps5-dull_07.wav": [
 "pc"
 ],
+"toggle/ps5-paddle_03.wav": [
+"boris2"
+],
 "toggle/sd-distorted_04.wav": [
 "pc"
 ],
@@ -3010,6 +3049,9 @@
 ],
 "toggle/sd-metallic_01.wav": [
 "elitista"
+],
+"toggle/sd-metallic_05.wav": [
+"boris2"
 ],
 "toggle/sd-metallic_06.wav": [
 "nombre-procesador"
@@ -3040,6 +3082,9 @@
 ],
 "toggle/synth-on_08.wav": [
 "elitista"
+],
+"toggle/tonal-off_01.wav": [
+"boris2"
 ],
 "toggle/tonal-on_03.wav": [
 "nombre-procesador"
@@ -3575,7 +3620,8 @@
 "hackeo",
 "openworks",
 "ram-baja-2028",
-"carpetas"
+"carpetas",
+"boris2"
 ],
 "whoosh/whoosh_s13.wav": [
 "fone",
