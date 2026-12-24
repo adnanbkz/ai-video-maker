@@ -12,11 +12,11 @@
 | 8 | Por qué las IA van lentas con GPU potentes | 19-12-2026 | 12.777 | [ver](https://www.youtube.com/shorts/3p50Y08q80Q) | vídeo hecho, falta tu OK |
 | 9 | BFS frente a DFS: mismos nodos. distinto orden | 16-12-2026 | 13.139 | [ver](https://www.youtube.com/shorts/d8CcwOODVk8) | vídeo hecho, falta tu OK |
 | 10 | Examen AWS AI. pregunta 2: sobreajuste | 15-12-2026 | 6.254 | [ver](https://www.youtube.com/shorts/bB2QVdoQoLU) | vídeo hecho, falta tu OK |
-| 11 | Cómo se reparte una IA enorme entre varias GPU | 14-12-2026 | 31.437 | [ver](https://www.youtube.com/shorts/7w_S6bERWCw) | voz aprobada, falta el vídeo |
-| 12 | Cómo recuperar 10 millones de usuarios borrados | 11-12-2026 | 79.966 | [ver](https://www.youtube.com/shorts/cb5SlJOBBOQ) | voz aprobada, falta el vídeo |
-| 13 | Por qué un árbol de búsqueda debe estar equilibrado | 10-12-2026 | 8.318 | [ver](https://www.youtube.com/shorts/bLaMOKfkxG0) | voz aprobada, falta el vídeo |
-| 14 | YouTube te pone el vídeo borroso a propósito | 10-12-2026 | 6.839 | [ver](https://www.youtube.com/shorts/Uw_JatSCv6o) | voz aprobada, falta el vídeo |
-| 15 | Tabla hash frente a árbol: cuál encuentra antes | 09-12-2026 | 135.114 | [ver](https://www.youtube.com/shorts/wEdfOSFl-ek) | voz aprobada, falta el vídeo |
+| 11 | Cómo se reparte una IA enorme entre varias GPU | 14-12-2026 | 31.437 | [ver](https://www.youtube.com/shorts/7w_S6bERWCw) | vídeo hecho, falta tu OK |
+| 12 | Cómo recuperar 10 millones de usuarios borrados | 11-12-2026 | 79.966 | [ver](https://www.youtube.com/shorts/cb5SlJOBBOQ) | vídeo hecho, falta tu OK |
+| 13 | Por qué un árbol de búsqueda debe estar equilibrado | 10-12-2026 | 8.318 | [ver](https://www.youtube.com/shorts/bLaMOKfkxG0) | vídeo hecho, falta tu OK |
+| 14 | YouTube te pone el vídeo borroso a propósito | 10-12-2026 | 6.839 | [ver](https://www.youtube.com/shorts/Uw_JatSCv6o) | vídeo hecho, falta tu OK |
+| 15 | Tabla hash frente a árbol: cuál encuentra antes | 09-12-2026 | 135.114 | [ver](https://www.youtube.com/shorts/wEdfOSFl-ek) | vídeo hecho, falta tu OK |
 | 16 | Examen AWS AI. pregunta 1: documentos médicos | 09-12-2026 | 5.184 | [ver](https://www.youtube.com/shorts/W1F39xb8zgk) | voz aprobada, falta el vídeo |
 | 17 | ¿Tree o trie? La diferencia real | 08-12-2026 | 76.989 | [ver](https://www.youtube.com/shorts/IW8n5kHvTgU) | voz aprobada, falta el vídeo |
 | 18 | Cómo sabe WhatsApp que te están escribiendo | 07-12-2026 | 182.312 | [ver](https://www.youtube.com/shorts/mTIDtdR4ap4) | piloto hecho con voz de IA; falta grabar |

@@ -1,0 +1,743 @@
+{
+ "duration": 31.051111,
+ "words": [
+  {
+   "w": "Hay",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "IAS",
+   "line": 0,
+   "start": 0.3,
+   "end": 0.68
+  },
+  {
+   "w": "tan",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.88
+  },
+  {
+   "w": "grandes",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.24
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.42
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.6
+  },
+  {
+   "w": "caben",
+   "line": 0,
+   "start": 1.6,
+   "end": 1.78
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 1.78,
+   "end": 1.9
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 1.9,
+   "end": 2.04
+  },
+  {
+   "w": "tarjeta",
+   "line": 0,
+   "start": 2.04,
+   "end": 2.38
+  },
+  {
+   "w": "gráfica.",
+   "line": 0,
+   "start": 2.38,
+   "end": 2.88
+  },
+  {
+   "w": "Toca",
+   "line": 1,
+   "start": 2.96,
+   "end": 3.2
+  },
+  {
+   "w": "repartirlas,",
+   "line": 1,
+   "start": 3.2,
+   "end": 3.88
+  },
+  {
+   "w": "como",
+   "line": 1,
+   "start": 3.94,
+   "end": 4.12
+  },
+  {
+   "w": "Marina,",
+   "line": 1,
+   "start": 4.12,
+   "end": 4.44
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 4.6,
+   "end": 4.76
+  },
+  {
+   "w": "tiene",
+   "line": 1,
+   "start": 4.76,
+   "end": 4.96
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 4.96,
+   "end": 5.22
+  },
+  {
+   "w": "tarta",
+   "line": 1,
+   "start": 5.22,
+   "end": 5.46
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 5.46,
+   "end": 5.58
+  },
+  {
+   "w": "8",
+   "line": 1,
+   "start": 5.58,
+   "end": 5.76
+  },
+  {
+   "w": "capas",
+   "line": 1,
+   "start": 5.76,
+   "end": 6.06
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 6.06,
+   "end": 6.22
+  },
+  {
+   "w": "4",
+   "line": 1,
+   "start": 6.22,
+   "end": 6.44
+  },
+  {
+   "w": "pasteleros.",
+   "line": 1,
+   "start": 6.44,
+   "end": 6.96
+  },
+  {
+   "w": "Puede",
+   "line": 2,
+   "start": 7.12,
+   "end": 7.26
+  },
+  {
+   "w": "ponerlos",
+   "line": 2,
+   "start": 7.26,
+   "end": 7.68
+  },
+  {
+   "w": "todos",
+   "line": 2,
+   "start": 7.68,
+   "end": 7.8
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 7.8,
+   "end": 7.98
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 7.98,
+   "end": 8.04
+  },
+  {
+   "w": "misma",
+   "line": 2,
+   "start": 8.04,
+   "end": 8.28
+  },
+  {
+   "w": "capa,",
+   "line": 2,
+   "start": 8.28,
+   "end": 8.6
+  },
+  {
+   "w": "cada",
+   "line": 2,
+   "start": 8.8,
+   "end": 8.98
+  },
+  {
+   "w": "uno",
+   "line": 2,
+   "start": 8.98,
+   "end": 9.16
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 9.16,
+   "end": 9.28
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 9.28,
+   "end": 9.44
+  },
+  {
+   "w": "cuarto.",
+   "line": 2,
+   "start": 9.44,
+   "end": 9.68
+  },
+  {
+   "w": "Van",
+   "line": 3,
+   "start": 9.88,
+   "end": 10.02
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 10.02,
+   "end": 10.16
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 10.16,
+   "end": 10.26
+  },
+  {
+   "w": "vez,",
+   "line": 3,
+   "start": 10.26,
+   "end": 10.4
+  },
+  {
+   "w": "pero",
+   "line": 3,
+   "start": 10.52,
+   "end": 10.66
+  },
+  {
+   "w": "tienen",
+   "line": 3,
+   "start": 10.66,
+   "end": 10.86
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 10.86,
+   "end": 11.06
+  },
+  {
+   "w": "hablar",
+   "line": 3,
+   "start": 11.06,
+   "end": 11.38
+  },
+  {
+   "w": "sin",
+   "line": 3,
+   "start": 11.38,
+   "end": 11.72
+  },
+  {
+   "w": "parar",
+   "line": 3,
+   "start": 11.72,
+   "end": 12.0
+  },
+  {
+   "w": "para",
+   "line": 3,
+   "start": 12.0,
+   "end": 12.26
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 12.26,
+   "end": 12.34
+  },
+  {
+   "w": "las",
+   "line": 3,
+   "start": 12.34,
+   "end": 12.54
+  },
+  {
+   "w": "piezas",
+   "line": 3,
+   "start": 12.54,
+   "end": 12.8
+  },
+  {
+   "w": "encajen.",
+   "line": 3,
+   "start": 12.8,
+   "end": 13.22
+  },
+  {
+   "w": "O",
+   "line": 4,
+   "start": 13.38,
+   "end": 13.68
+  },
+  {
+   "w": "puede",
+   "line": 4,
+   "start": 13.68,
+   "end": 13.94
+  },
+  {
+   "w": "dar",
+   "line": 4,
+   "start": 13.94,
+   "end": 14.16
+  },
+  {
+   "w": "dos",
+   "line": 4,
+   "start": 14.16,
+   "end": 14.38
+  },
+  {
+   "w": "capas",
+   "line": 4,
+   "start": 14.38,
+   "end": 14.68
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 14.68,
+   "end": 14.88
+  },
+  {
+   "w": "cada",
+   "line": 4,
+   "start": 14.88,
+   "end": 15.02
+  },
+  {
+   "w": "uno",
+   "line": 4,
+   "start": 15.02,
+   "end": 15.2
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 15.2,
+   "end": 15.44
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 15.44,
+   "end": 15.56
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 15.56,
+   "end": 15.66
+  },
+  {
+   "w": "pasen",
+   "line": 4,
+   "start": 15.66,
+   "end": 15.84
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 15.84,
+   "end": 15.98
+  },
+  {
+   "w": "tarta",
+   "line": 4,
+   "start": 15.98,
+   "end": 16.14
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 16.14,
+   "end": 16.26
+  },
+  {
+   "w": "cadena.",
+   "line": 4,
+   "start": 16.26,
+   "end": 16.54
+  },
+  {
+   "w": "Hablan",
+   "line": 5,
+   "start": 16.82,
+   "end": 16.94
+  },
+  {
+   "w": "poco,",
+   "line": 5,
+   "start": 16.94,
+   "end": 17.24
+  },
+  {
+   "w": "pero",
+   "line": 5,
+   "start": 17.36,
+   "end": 17.54
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 17.54,
+   "end": 17.72
+  },
+  {
+   "w": "último",
+   "line": 5,
+   "start": 17.72,
+   "end": 17.98
+  },
+  {
+   "w": "está",
+   "line": 5,
+   "start": 17.98,
+   "end": 18.22
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 18.22,
+   "end": 18.44
+  },
+  {
+   "w": "brazos",
+   "line": 5,
+   "start": 18.44,
+   "end": 18.7
+  },
+  {
+   "w": "cruzados",
+   "line": 5,
+   "start": 18.7,
+   "end": 19.18
+  },
+  {
+   "w": "hasta",
+   "line": 5,
+   "start": 19.18,
+   "end": 19.4
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 19.4,
+   "end": 19.52
+  },
+  {
+   "w": "le",
+   "line": 5,
+   "start": 19.52,
+   "end": 19.68
+  },
+  {
+   "w": "llega",
+   "line": 5,
+   "start": 19.68,
+   "end": 19.84
+  },
+  {
+   "w": "algo.",
+   "line": 5,
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "w": "Lo",
+   "line": 6,
+   "start": 20.28,
+   "end": 20.46
+  },
+  {
+   "w": "primero",
+   "line": 6,
+   "start": 20.46,
+   "end": 20.74
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 20.74,
+   "end": 20.94
+  },
+  {
+   "w": "llama",
+   "line": 6,
+   "start": 20.94,
+   "end": 21.14
+  },
+  {
+   "w": "paralelismo",
+   "line": 6,
+   "start": 21.14,
+   "end": 21.82
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 21.82,
+   "end": 22.06
+  },
+  {
+   "w": "tensor,",
+   "line": 6,
+   "start": 22.06,
+   "end": 22.32
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 22.5,
+   "end": 22.62
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 22.62,
+   "end": 22.76
+  },
+  {
+   "w": "segundo",
+   "line": 6,
+   "start": 22.76,
+   "end": 23.08
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 23.08,
+   "end": 23.38
+  },
+  {
+   "w": "pipeline,",
+   "line": 6,
+   "start": 23.38,
+   "end": 23.72
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 23.96,
+   "end": 24.0
+  },
+  {
+   "w": "es",
+   "line": 6,
+   "start": 24.0,
+   "end": 24.16
+  },
+  {
+   "w": "una",
+   "line": 6,
+   "start": 24.16,
+   "end": 24.32
+  },
+  {
+   "w": "tubería.",
+   "line": 6,
+   "start": 24.32,
+   "end": 24.68
+  },
+  {
+   "w": "Los",
+   "line": 7,
+   "start": 24.82,
+   "end": 24.98
+  },
+  {
+   "w": "sistemas",
+   "line": 7,
+   "start": 24.98,
+   "end": 25.24
+  },
+  {
+   "w": "grandes",
+   "line": 7,
+   "start": 25.24,
+   "end": 25.56
+  },
+  {
+   "w": "suelen",
+   "line": 7,
+   "start": 25.56,
+   "end": 25.82
+  },
+  {
+   "w": "mezclar",
+   "line": 7,
+   "start": 25.82,
+   "end": 26.16
+  },
+  {
+   "w": "las",
+   "line": 7,
+   "start": 26.16,
+   "end": 26.34
+  },
+  {
+   "w": "dos.",
+   "line": 7,
+   "start": 26.34,
+   "end": 26.48
+  },
+  {
+   "w": "¿Tú",
+   "line": 8,
+   "start": 26.62,
+   "end": 26.8
+  },
+  {
+   "w": "cómo",
+   "line": 8,
+   "start": 26.8,
+   "end": 26.94
+  },
+  {
+   "w": "repartirías",
+   "line": 8,
+   "start": 26.94,
+   "end": 27.4
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 27.4,
+   "end": 27.6
+  },
+  {
+   "w": "tarta?",
+   "line": 8,
+   "start": 27.6,
+   "end": 27.82
+  },
+  {
+   "w": "Sígueme",
+   "line": 9,
+   "start": 27.82,
+   "end": 28.34
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 28.34,
+   "end": 28.44
+  },
+  {
+   "w": "Noticias",
+   "line": 9,
+   "start": 28.44,
+   "end": 28.68
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 28.68,
+   "end": 28.82
+  },
+  {
+   "w": "Punta",
+   "line": 9,
+   "start": 28.82,
+   "end": 29.0
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 29.0,
+   "end": 29.08
+  },
+  {
+   "w": "Ya",
+   "line": 9,
+   "start": 29.08,
+   "end": 29.14
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 29.14,
+   "end": 29.38
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 29.38,
+   "end": 29.52
+  },
+  {
+   "w": "perderte",
+   "line": 9,
+   "start": 29.52,
+   "end": 29.8
+  },
+  {
+   "w": "más",
+   "line": 9,
+   "start": 29.8,
+   "end": 29.96
+  },
+  {
+   "w": "información",
+   "line": 9,
+   "start": 29.96,
+   "end": 30.38
+  },
+  {
+   "w": "útil.",
+   "line": 9,
+   "start": 30.38,
+   "end": 30.6
+  }
+ ]
+}

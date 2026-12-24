@@ -2,6 +2,7 @@
 // etiqueta de papel, pregunta grande y el dibujo del vídeo sin destripar el final.
 import React from "react";
 import { C, Escribe, EtiquetaPapel, Fila, Fondo, Medidor, Persona, Seleccion, Tarjeta, Texto, aRitmo, useFuentes } from "../../estilos/kodekloud/kit";
+import { Paisaje } from "../youtube-borroso/YoutubeBorroso";
 
 type L = [texto: string, size: number, color?: string];
 const Portada: React.FC<{ etiqueta: string; lineas: L[]; children: React.ReactNode }> = ({ etiqueta, lineas, children }) => {
@@ -147,6 +148,61 @@ const Naranjas: React.FC = () => (
   </Portada>
 );
 
+const Tarta: React.FC = () => (
+  <Portada etiqueta="Cómo se reparte una IA" lineas={[["Esta IA", 118, C.violeta], ["no cabe", 138], ["en tu gráfica", 104]]}>
+    <Tarjeta x={78} y={1212} w={924} h={283} />
+    {Array.from({ length: 8 }, (_, i) => <div key={i} style={{ position: "absolute", left: 250, top: 880 + i * 56, width: 580, height: 48, borderRadius: 8, background: C.violeta }} />)}
+    <Seleccion x={232} y={862} w={616} h={344} color={C.violeta} />
+    <Texto x={540} y={1412} size={60} ancla="centro">tarjeta gráfica (GPU)</Texto>
+  </Portada>
+);
+
+const Borrado: React.FC = () => (
+  <Portada etiqueta="Copias de seguridad" lineas={[["Has borrado", 112], ["8.000 clientes", 124, C.rojo], ["¿Y ahora?", 104]]}>
+    <Tarjeta x={78} y={860} w={924} h={630} titulo="Base de datos" />
+    <Texto x={540} y={1020} size={190} tipo="dato" color={C.rojo} ancla="centro">0</Texto>
+    <Texto x={540} y={1140} size={50} color={C.gris} ancla="centro">clientes</Texto>
+    {Array.from({ length: 14 }, (_, i) => <Persona key={i} x={162 + (i % 7) * 126} y={1195 + Math.floor(i / 7) * 135} size={104} color={C.flecha} />)}
+  </Portada>
+);
+
+const Veinte: React.FC = () => (
+  <Portada etiqueta="Árboles de búsqueda" lineas={[["Piensa un número", 92], ["Lo saco en", 104], ["20 preguntas", 134, C.cian]]}>
+    <Tarjeta x={400} y={850} w={280} h={280} nivel={2} />
+    <Texto x={540} y={992} size={200} tipo="dato" ancla="centro">?</Texto>
+    <div style={{ position: "absolute", left: 78, top: 1210, width: 924, height: 170, display: "flex", gap: 6 }}>
+      {Array.from({ length: 60 }, (_, i) => <div key={i} style={{ flex: 1, borderRadius: 4, background: C.cian }} />)}
+    </div>
+    <Texto x={78} y={1440} size={54} tipo="dato" color={C.gris}>1</Texto>
+    <Texto x={1002} y={1440} size={54} tipo="dato" color={C.gris} ancla="der">1.000.000</Texto>
+  </Portada>
+);
+
+const Borroso: React.FC = () => (
+  <Portada etiqueta="YouTube por dentro" lineas={[["¿Por qué tu vídeo", 92], ["se pone", 104], ["borroso?", 144, C.verde]]}>
+    <Tarjeta x={78} y={860} w={924} h={630} />
+    <div style={{ position: "absolute", left: 102, top: 884, width: 876, height: 490, overflow: "hidden", borderRadius: 14 }}>
+      <Paisaje v={0.3} pix={1} />
+    </div>
+    <Texto x={112} y={1432} size={56}>▶</Texto>
+    <Tarjeta x={200} y={1425} w={760} h={14} nivel={2} />
+    <div style={{ position: "absolute", left: 200, top: 1425, width: 300, height: 14, borderRadius: 7, background: C.blanco }} />
+  </Portada>
+);
+
+const Estante: React.FC = () => (
+  <Portada etiqueta="Tablas hash" lineas={[["Entre 10 millones", 94], ["lo encuentra", 100], ["sin buscar", 134, C.verde]]}>
+    {Array.from({ length: 50 }, (_, i) => {
+      const n = i + 50, si = n === 82;
+      return (
+        <div key={n} style={{ position: "absolute", left: 78 + (i % 10) * 93, top: 860 + Math.floor(i / 10) * 126, width: 86, height: 116, borderRadius: 12, background: si ? C.verde : C.fila }}>
+          <Texto x={43} y={58} size={42} tipo="dato" color={si ? C.fondo : C.gris} ancla="centro">{n}</Texto>
+        </div>
+      );
+    })}
+  </Portada>
+);
+
 export const PORTADAS: Record<string, React.FC> = {
   "ingeniero-en-tu-oficina": Ingeniero,
   "ia-que-aprendio-a-callarse": Callada,
@@ -158,4 +214,9 @@ export const PORTADAS: Record<string, React.FC> = {
   "becario-de-la-ia": Becario,
   "buscar-las-llaves": Llaves,
   "examen-aws-naranjas": Naranjas,
+  "tarta-entre-pasteleros": Tarta,
+  "borrar-ocho-mil-clientes": Borrado,
+  "veinte-preguntas-arbol": Veinte,
+  "youtube-borroso": Borroso,
+  "estante-ochenta-y-dos": Estante,
 };

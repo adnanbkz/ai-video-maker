@@ -564,7 +564,8 @@
 "inversa",
 "t3code",
 "rtx",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"veinte-preguntas-arbol"
 ],
 "error/error_006.wav": [
 "fzero",
@@ -578,28 +579,32 @@
 "gta6",
 "t3code",
 "gemma",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"veinte-preguntas-arbol"
 ],
 "error/error_008.wav": [
 "osi",
 "ram",
 "g61",
 "whatsapp-escribiendo",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"borrar-ocho-mil-clientes"
 ],
 "error/error_009.wav": [
 "fone",
 "huggingbay",
 "chmod",
 "claude_oauth",
-"becario-de-la-ia"
+"becario-de-la-ia",
+"youtube-borroso"
 ],
 "error/error_010.wav": [
 "fone",
 "fable",
 "gaming",
 "claude_oauth",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"borrar-ocho-mil-clientes"
 ],
 "error/error_011.wav": [
 "pentest",
@@ -622,7 +627,8 @@
 "rmrf",
 "gaming",
 "universalbrain",
-"examen-aws-respuesta-a-medias"
+"examen-aws-respuesta-a-medias",
+"veinte-preguntas-arbol"
 ],
 "error/error_014.wav": [
 "osi",
@@ -636,7 +642,8 @@
 "xcode",
 "mal",
 "explore",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"youtube-borroso"
 ],
 "error/error_016.wav": [
 "fone",
@@ -650,14 +657,16 @@
 "xcode",
 "negocios",
 "rtx",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"veinte-preguntas-arbol"
 ],
 "error/error_018.wav": [
 "fone",
 "todo-a-rust",
 "gtaleak",
 "explore",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"veinte-preguntas-arbol"
 ],
 "error/error_019.wav": [
 "fable",
@@ -688,7 +697,8 @@
 "rmrf",
 "cheat-engine",
 "explore",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"veinte-preguntas-arbol"
 ],
 "glitch/glitch_001.wav": [
 "osi",
@@ -1322,7 +1332,8 @@
 "gemma",
 "ram-baja-2028",
 "carpetas",
-"examen-aws-respuesta-a-medias"
+"examen-aws-respuesta-a-medias",
+"estante-ochenta-y-dos"
 ],
 "pop/pop_004.wav": [
 "osi",
@@ -1369,7 +1380,8 @@
 "gemma",
 "ram-baja-2028",
 "nombre-procesador",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"borrar-ocho-mil-clientes"
 ],
 "pop/pop_007.wav": [
 "fzero",
@@ -1401,7 +1413,8 @@
 "sonnet56",
 "explore",
 "whatsapp-escribiendo",
-"bolsa-tres-compradores"
+"bolsa-tres-compradores",
+"tarta-entre-pasteleros"
 ],
 "pop/pop_009.wav": [
 "switch",
@@ -1433,7 +1446,8 @@
 "claude-apple-watch",
 "explore",
 "cpp3d",
-"bolsa-tres-compradores"
+"bolsa-tres-compradores",
+"tarta-entre-pasteleros"
 ],
 "pop/pop_011.wav": [
 "bubble",
@@ -1449,7 +1463,8 @@
 "determinista",
 "explore",
 "cpp3d",
-"buscar-las-llaves"
+"buscar-las-llaves",
+"veinte-preguntas-arbol"
 ],
 "pop/pop_012.wav": [
 "fone",
@@ -1496,7 +1511,8 @@
 "claude_oauth",
 "claude-apple-watch",
 "pc",
-"cpp3d"
+"cpp3d",
+"youtube-borroso"
 ],
 "pop/pop_015.wav": [
 "fzero",
@@ -1527,7 +1543,8 @@
 "claude_oauth",
 "claude-apple-watch",
 "nanobanana",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"estante-ochenta-y-dos"
 ],
 "pop/pop_017.wav": [
 "switch",
@@ -1591,7 +1608,8 @@
 "sonnet56",
 "pc",
 "ia-que-aprendio-a-callarse",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"tarta-entre-pasteleros"
 ],
 "pop/pop_021.wav": [
 "fzero",
@@ -1622,7 +1640,9 @@
 "claude_oauth",
 "sonnet56",
 "pc",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"youtube-borroso",
+"veinte-preguntas-arbol"
 ],
 "pop/pop_023.wav": [
 "fone",
@@ -1637,7 +1657,8 @@
 "claude_oauth",
 "sonnet56",
 "nanobanana",
-"universalbrain"
+"universalbrain",
+"borrar-ocho-mil-clientes"
 ],
 "pop/pop_024.wav": [
 "bubble",
@@ -1685,7 +1706,8 @@
 "sonnet56",
 "pc",
 "whatsapp-escribiendo",
-"buscar-las-llaves"
+"buscar-las-llaves",
+"veinte-preguntas-arbol"
 ],
 "riser/riser_001.wav": [
 "todo-a-rust",
@@ -2014,7 +2036,8 @@
 "success/success_001.wav": [
 "fzero",
 "nsa",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"veinte-preguntas-arbol"
 ],
 "success/success_002.wav": [
 "fone",
@@ -2025,7 +2048,8 @@
 "success/success_003.wav": [
 "pentest",
 "top5db",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"veinte-preguntas-arbol"
 ],
 "success/success_004.wav": [
 "fable",
@@ -2042,7 +2066,8 @@
 "success/success_006.wav": [
 "xcode",
 "rtx",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"tarta-entre-pasteleros"
 ],
 "success/success_007.wav": [
 "xcode",
@@ -2057,12 +2082,14 @@
 "success/success_009.wav": [
 "quick",
 "t3code",
-"examen-aws-respuesta-a-medias"
+"examen-aws-respuesta-a-medias",
+"veinte-preguntas-arbol"
 ],
 "success/success_010.wav": [
 "pentest",
 "oficina",
-"examen-aws-respuesta-a-medias"
+"examen-aws-respuesta-a-medias",
+"youtube-borroso"
 ],
 "success/success_011.wav": [
 "fone",
@@ -2085,12 +2112,14 @@
 "success/success_014.wav": [
 "gta6",
 "claude_oauth",
-"explore"
+"explore",
+"estante-ochenta-y-dos"
 ],
 "success/success_015.wav": [
 "switch",
 "cheat-engine",
-"ia-que-aprendio-a-callarse"
+"ia-que-aprendio-a-callarse",
+"estante-ochenta-y-dos"
 ],
 "success/success_016.wav": [
 "xcode",
@@ -2107,27 +2136,32 @@
 "success/success_018.wav": [
 "fzero",
 "t3code",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"tarta-entre-pasteleros"
 ],
 "success/success_019.wav": [
 "osi",
 "inversa",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"youtube-borroso"
 ],
 "success/success_020.wav": [
 "fone",
 "rmrf",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"veinte-preguntas-arbol"
 ],
 "success/success_021.wav": [
 "fable",
 "chmod",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"borrar-ocho-mil-clientes"
 ],
 "success/success_022.wav": [
 "switch",
 "negocios",
-"explore"
+"explore",
+"estante-ochenta-y-dos"
 ],
 "success/success_023.wav": [
 "fone",
@@ -2144,7 +2178,8 @@
 "success/success_025.wav": [
 "osi",
 "cheat-engine",
-"claude_oauth"
+"claude_oauth",
+"tarta-entre-pasteleros"
 ],
 "success/success_026.wav": [
 "fable",
@@ -2476,7 +2511,8 @@
 ],
 "tap/tap_003.wav": [
 "rmrf",
-"cpp3d"
+"cpp3d",
+"tarta-entre-pasteleros"
 ],
 "tap/tap_004.wav": [
 "ram",
@@ -2484,7 +2520,8 @@
 ],
 "tap/tap_005.wav": [
 "roblox",
-"nombre-procesador"
+"nombre-procesador",
+"youtube-borroso"
 ],
 "tap/tap_006.wav": [
 "fable",
@@ -2497,7 +2534,8 @@
 ],
 "tap/tap_008.wav": [
 "xcode",
-"gp"
+"gp",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_009.wav": [
 "chmod",
@@ -2520,7 +2558,8 @@
 ],
 "tap/tap_013.wav": [
 "todo-a-rust",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"estante-ochenta-y-dos"
 ],
 "tap/tap_014.wav": [
 "fable",
@@ -2529,7 +2568,8 @@
 ],
 "tap/tap_015.wav": [
 "rmrf",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"youtube-borroso"
 ],
 "tap/tap_016.wav": [
 "fzero",
@@ -2537,7 +2577,8 @@
 ],
 "tap/tap_017.wav": [
 "xcode",
-"pc"
+"pc",
+"estante-ochenta-y-dos"
 ],
 "tap/tap_018.wav": [
 "quick",
@@ -2590,7 +2631,8 @@
 ],
 "tap/tap_028.wav": [
 "fone",
-"enter"
+"enter",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_029.wav": [
 "fable",
@@ -2604,11 +2646,13 @@
 ],
 "tap/tap_031.wav": [
 "ram",
-"cpp3d"
+"cpp3d",
+"tarta-entre-pasteleros"
 ],
 "tap/tap_032.wav": [
 "oficina",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_033.wav": [
 "rmrf",
@@ -2622,7 +2666,8 @@
 ],
 "tap/tap_035.wav": [
 "oficina",
-"freehand"
+"freehand",
+"tarta-entre-pasteleros"
 ],
 "tap/tap_036.wav": [
 "rmrf",
@@ -2646,7 +2691,8 @@
 ],
 "tap/tap_040.wav": [
 "fone",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_041.wav": [
 "top5db",
@@ -2665,7 +2711,8 @@
 ],
 "tap/tap_044.wav": [
 "fzero",
-"karpathy"
+"karpathy",
+"youtube-borroso"
 ],
 "tap/tap_045.wav": [
 "huggingbay",
@@ -2691,7 +2738,8 @@
 ],
 "tap/tap_050.wav": [
 "rmrf",
-"nanobanana"
+"nanobanana",
+"tarta-entre-pasteleros"
 ],
 "tap/tap_051.wav": [
 "fzero",
@@ -2710,23 +2758,28 @@
 ],
 "tap/tap_054.wav": [
 "fone",
-"negocios"
+"negocios",
+"borrar-ocho-mil-clientes"
 ],
 "tap/tap_055.wav": [
 "roblox",
-"pc"
+"pc",
+"youtube-borroso"
 ],
 "tap/tap_056.wav": [
 "inversa",
-"tortugas"
+"tortugas",
+"borrar-ocho-mil-clientes"
 ],
 "tap/tap_057.wav": [
 "xcode",
-"pc"
+"pc",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_058.wav": [
 "xcode",
-"claude_oauth"
+"claude_oauth",
+"borrar-ocho-mil-clientes"
 ],
 "tap/tap_059.wav": [
 "fone",
@@ -2749,7 +2802,8 @@
 ],
 "tap/tap_063.wav": [
 "bubble",
-"gaming"
+"gaming",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_064.wav": [
 "switch",
@@ -2772,7 +2826,8 @@
 ],
 "tap/tap_068.wav": [
 "fable",
-"gaming"
+"gaming",
+"estante-ochenta-y-dos"
 ],
 "tap/tap_069.wav": [
 "roblox",
@@ -2791,7 +2846,8 @@
 ],
 "tap/tap_072.wav": [
 "quick",
-"gp"
+"gp",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_073.wav": [
 "top5db",
@@ -2805,7 +2861,8 @@
 ],
 "tap/tap_075.wav": [
 "xcode",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"borrar-ocho-mil-clientes"
 ],
 "tap/tap_076.wav": [
 "todo-a-rust",
@@ -2829,7 +2886,8 @@
 ],
 "tap/tap_081.wav": [
 "ram",
-"cpp3d"
+"cpp3d",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_082.wav": [
 "bubble",
@@ -2838,15 +2896,18 @@
 ],
 "tap/tap_083.wav": [
 "oficina",
-"pc"
+"pc",
+"youtube-borroso"
 ],
 "tap/tap_084.wav": [
 "roblox",
-"rtx"
+"rtx",
+"estante-ochenta-y-dos"
 ],
 "tap/tap_085.wav": [
 "bubble",
-"ytcarpetas"
+"ytcarpetas",
+"estante-ochenta-y-dos"
 ],
 "tap/tap_086.wav": [
 "osi",
@@ -2891,7 +2952,8 @@
 ],
 "tap/tap_095.wav": [
 "inversa",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_096.wav": [
 "fone",
@@ -2905,11 +2967,13 @@
 ],
 "tap/tap_098.wav": [
 "quick",
-"explore"
+"explore",
+"tarta-entre-pasteleros"
 ],
 "tap/tap_099.wav": [
 "fone",
-"claude_oauth"
+"claude_oauth",
+"borrar-ocho-mil-clientes"
 ],
 "tap/tap_100.wav": [
 "fone",
@@ -2917,7 +2981,8 @@
 ],
 "tap/tap_101.wav": [
 "fable",
-"tortugas"
+"tortugas",
+"estante-ochenta-y-dos"
 ],
 "tap/tap_102.wav": [
 "pentest",
@@ -2944,7 +3009,8 @@
 ],
 "tap/tap_107.wav": [
 "fone",
-"determinista"
+"determinista",
+"youtube-borroso"
 ],
 "tap/tap_108.wav": [
 "inversa",
@@ -2957,7 +3023,8 @@
 ],
 "tap/tap_110.wav": [
 "chmod",
-"t3code"
+"t3code",
+"borrar-ocho-mil-clientes"
 ],
 "tap/tap_111.wav": [
 "xcode",
@@ -2985,7 +3052,8 @@
 ],
 "tap/tap_116.wav": [
 "xcode",
-"ag2"
+"ag2",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_117.wav": [
 "switch",
@@ -3018,7 +3086,8 @@
 ],
 "tap/tap_123.wav": [
 "chmod",
-"negocios"
+"negocios",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_124.wav": [
 "top5db",
@@ -3060,7 +3129,8 @@
 ],
 "tap/tap_132.wav": [
 "roblox",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"veinte-preguntas-arbol"
 ],
 "tap/tap_133.wav": [
 "fable",
@@ -3086,7 +3156,8 @@
 ],
 "tap/tap_138.wav": [
 "quick",
-"carpetas"
+"carpetas",
+"tarta-entre-pasteleros"
 ],
 "tap/tap_139.wav": [
 "inversa",
@@ -3353,7 +3424,8 @@
 "ag2",
 "claude-apple-watch",
 "explore",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_002.wav": [
 "switch",
@@ -3362,7 +3434,8 @@
 "ag2",
 "determinista",
 "freehand",
-"pizzeria-servidor-lento"
+"pizzeria-servidor-lento",
+"estante-ochenta-y-dos"
 ],
 "whoosh/whoosh_003.wav": [
 "fable",
@@ -3381,7 +3454,8 @@
 "caidas",
 "repos",
 "pc",
-"bolsa-tres-compradores"
+"bolsa-tres-compradores",
+"borrar-ocho-mil-clientes"
 ],
 "whoosh/whoosh_005.wav": [
 "switch",
@@ -3399,7 +3473,8 @@
 "ag2",
 "claude_oauth",
 "explore",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"estante-ochenta-y-dos"
 ],
 "whoosh/whoosh_007.wav": [
 "quick",
@@ -3408,7 +3483,8 @@
 "claude-apps",
 "gemma",
 "cpp3d",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"estante-ochenta-y-dos"
 ],
 "whoosh/whoosh_008.wav": [
 "fone",
@@ -3446,7 +3522,8 @@
 "ianr",
 "claude_oauth",
 "cpp3d",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_012.wav": [
 "fable",
@@ -3475,7 +3552,8 @@
 "t3code",
 "claude_oauth",
 "pc",
-"becario-de-la-ia"
+"becario-de-la-ia",
+"borrar-ocho-mil-clientes"
 ],
 "whoosh/whoosh_015.wav": [
 "fone",
@@ -3484,7 +3562,8 @@
 "t3code",
 "ram-baja-2028",
 "explore",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_016.wav": [
 "fzero",
@@ -3493,7 +3572,8 @@
 "claude-apps",
 "freehand",
 "whatsapp-escribiendo",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_017.wav": [
 "fone",
@@ -3512,7 +3592,8 @@
 "openworks",
 "freehand",
 "whatsapp-escribiendo",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"borrar-ocho-mil-clientes"
 ],
 "whoosh/whoosh_019.wav": [
 "pentest",
@@ -3521,7 +3602,8 @@
 "cheat-engine",
 "gemma",
 "explore",
-"examen-aws-respuesta-a-medias"
+"examen-aws-respuesta-a-medias",
+"tarta-entre-pasteleros"
 ],
 "whoosh/whoosh_020.wav": [
 "pentest",
@@ -3540,7 +3622,8 @@
 "ianr",
 "rtx",
 "cpp3d",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"tarta-entre-pasteleros"
 ],
 "whoosh/whoosh_022.wav": [
 "fone",
@@ -3549,7 +3632,8 @@
 "nemotron",
 "gemma",
 "pc",
-"becario-de-la-ia"
+"becario-de-la-ia",
+"tarta-entre-pasteleros"
 ],
 "whoosh/whoosh_023.wav": [
 "fone",
@@ -3558,7 +3642,8 @@
 "ag2",
 "rtx",
 "cpp3d",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"youtube-borroso"
 ],
 "whoosh/whoosh_024.wav": [
 "fone",
@@ -3585,7 +3670,8 @@
 "ag2",
 "claude_oauth",
 "universalbrain",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"youtube-borroso"
 ],
 "whoosh/whoosh_027.wav": [
 "pentest",
@@ -3594,7 +3680,8 @@
 "ag2",
 "ram-baja-2028",
 "freehand",
-"pizzeria-servidor-lento"
+"pizzeria-servidor-lento",
+"youtube-borroso"
 ],
 "whoosh/whoosh_028.wav": [
 "fone",
@@ -3603,7 +3690,8 @@
 "t3code",
 "carpetas",
 "universalbrain",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"tarta-entre-pasteleros"
 ],
 "whoosh/whoosh_029.wav": [
 "fzero",
@@ -3622,7 +3710,8 @@
 "claude-apps",
 "rtx",
 "pc",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"tarta-entre-pasteleros"
 ],
 "whoosh/whoosh_031.wav": [
 "todo-a-rust",
@@ -3641,7 +3730,8 @@
 "openworks",
 "rtx",
 "cpp3d",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"tarta-entre-pasteleros"
 ],
 "whoosh/whoosh_033.wav": [
 "osi",
@@ -3659,7 +3749,8 @@
 "cheat-engine",
 "determinista",
 "nombre-procesador",
-"pizzeria-servidor-lento"
+"pizzeria-servidor-lento",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_035.wav": [
 "fone",
@@ -3668,7 +3759,8 @@
 "cali",
 "claude_oauth",
 "whatsapp-escribiendo",
-"ia-que-aprendio-a-callarse"
+"ia-que-aprendio-a-callarse",
+"estante-ochenta-y-dos"
 ],
 "whoosh/whoosh_036.wav": [
 "fable",
@@ -3696,7 +3788,8 @@
 "nemotron",
 "karpathy",
 "nombre-procesador",
-"ia-que-aprendio-a-callarse"
+"ia-que-aprendio-a-callarse",
+"borrar-ocho-mil-clientes"
 ],
 "whoosh/whoosh_s03.wav": [
 "switch",
@@ -3715,7 +3808,8 @@
 "openworks",
 "nanobanana",
 "explore",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_s05.wav": [
 "fable",
@@ -3724,7 +3818,8 @@
 "ag2",
 "claude_oauth",
 "pc",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_s06.wav": [
 "fzero",
@@ -3743,7 +3838,8 @@
 "t3code",
 "carpetas",
 "explore",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"borrar-ocho-mil-clientes"
 ],
 "whoosh/whoosh_s08.wav": [
 "fone",
@@ -3761,7 +3857,8 @@
 "t3code",
 "carpetas",
 "cpp3d",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"estante-ochenta-y-dos"
 ],
 "whoosh/whoosh_s10.wav": [
 "osi",
@@ -3780,7 +3877,8 @@
 "cali",
 "karpathy",
 "whatsapp-escribiendo",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",
@@ -3789,7 +3887,8 @@
 "openworks",
 "ram-baja-2028",
 "carpetas",
-"becario-de-la-ia"
+"becario-de-la-ia",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_s13.wav": [
 "fone",
@@ -3807,7 +3906,8 @@
 "rtx",
 "claude_oauth",
 "cpp3d",
-"bolsa-tres-compradores"
+"bolsa-tres-compradores",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_s15.wav": [
 "fable",
@@ -3835,7 +3935,8 @@
 "nemotron",
 "freehand",
 "explore",
-"whatsapp-escribiendo"
+"whatsapp-escribiendo",
+"youtube-borroso"
 ],
 "whoosh/whoosh_s18.wav": [
 "fable",
@@ -3853,7 +3954,8 @@
 "ag2",
 "claude_oauth",
 "carpetas",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_s20.wav": [
 "osi",
@@ -3862,7 +3964,8 @@
 "ag2",
 "claude_oauth",
 "pc",
-"bolsa-tres-compradores"
+"bolsa-tres-compradores",
+"veinte-preguntas-arbol"
 ],
 "whoosh/whoosh_s21.wav": [
 "fable",
@@ -3871,7 +3974,8 @@
 "cheat-engine",
 "determinista",
 "pc",
-"oauth-y-jwt"
+"oauth-y-jwt",
+"estante-ochenta-y-dos"
 ],
 "whoosh/whoosh_s22.wav": [
 "fable",
@@ -3890,7 +3994,8 @@
 "cali",
 "carpetas",
 "universalbrain",
-"ingeniero-en-tu-oficina"
+"ingeniero-en-tu-oficina",
+"youtube-borroso"
 ],
 "whoosh/whoosh_s24.wav": [
 "switch",
@@ -3899,6 +4004,7 @@
 "cali",
 "claude-apple-watch",
 "pc",
-"opus-5-6-mismo-precio"
+"opus-5-6-mismo-precio",
+"youtube-borroso"
 ]
 }

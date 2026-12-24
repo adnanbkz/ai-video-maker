@@ -1,0 +1,701 @@
+{
+ "duration": 29.988141,
+ "words": [
+  {
+   "w": "¿Cómo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "encuentras",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.56
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "w": "paquete",
+   "line": 0,
+   "start": 0.72,
+   "end": 0.96
+  },
+  {
+   "w": "entre",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.16
+  },
+  {
+   "w": "10",
+   "line": 0,
+   "start": 1.16,
+   "end": 1.38
+  },
+  {
+   "w": "millones",
+   "line": 0,
+   "start": 1.38,
+   "end": 1.6
+  },
+  {
+   "w": "casi",
+   "line": 0,
+   "start": 1.6,
+   "end": 1.82
+  },
+  {
+   "w": "sin",
+   "line": 0,
+   "start": 1.82,
+   "end": 2.0
+  },
+  {
+   "w": "buscar?",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.32
+  },
+  {
+   "w": "A",
+   "line": 1,
+   "start": 2.5,
+   "end": 2.68
+  },
+  {
+   "w": "Pilar",
+   "line": 1,
+   "start": 2.68,
+   "end": 2.9
+  },
+  {
+   "w": "solo",
+   "line": 1,
+   "start": 2.9,
+   "end": 3.12
+  },
+  {
+   "w": "le",
+   "line": 1,
+   "start": 3.12,
+   "end": 3.3
+  },
+  {
+   "w": "piden",
+   "line": 1,
+   "start": 3.3,
+   "end": 3.42
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 3.42,
+   "end": 3.62
+  },
+  {
+   "w": "teléfono.",
+   "line": 1,
+   "start": 3.62,
+   "end": 4.04
+  },
+  {
+   "w": "Acaba",
+   "line": 2,
+   "start": 4.22,
+   "end": 4.42
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 4.42,
+   "end": 4.58
+  },
+  {
+   "w": "82",
+   "line": 2,
+   "start": 4.58,
+   "end": 4.92
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 4.92,
+   "end": 5.3
+  },
+  {
+   "w": "así",
+   "line": 2,
+   "start": 5.3,
+   "end": 5.48
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 5.48,
+   "end": 5.62
+  },
+  {
+   "w": "van",
+   "line": 2,
+   "start": 5.62,
+   "end": 5.72
+  },
+  {
+   "w": "directos",
+   "line": 2,
+   "start": 5.72,
+   "end": 6.16
+  },
+  {
+   "w": "al",
+   "line": 2,
+   "start": 6.16,
+   "end": 6.32
+  },
+  {
+   "w": "stand",
+   "line": 2,
+   "start": 6.32,
+   "end": 6.5
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 6.5,
+   "end": 6.62
+  },
+  {
+   "w": "82.",
+   "line": 2,
+   "start": 6.62,
+   "end": 7.0
+  },
+  {
+   "w": "Eso",
+   "line": 3,
+   "start": 7.24,
+   "end": 7.4
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 7.4,
+   "end": 7.54
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 7.54,
+   "end": 7.7
+  },
+  {
+   "w": "tabla",
+   "line": 3,
+   "start": 7.7,
+   "end": 7.96
+  },
+  {
+   "w": "hash.",
+   "line": 3,
+   "start": 7.96,
+   "end": 8.16
+  },
+  {
+   "w": "Una",
+   "line": 4,
+   "start": 8.3,
+   "end": 8.48
+  },
+  {
+   "w": "cuenta",
+   "line": 4,
+   "start": 8.48,
+   "end": 8.76
+  },
+  {
+   "w": "rápida",
+   "line": 4,
+   "start": 8.76,
+   "end": 9.2
+  },
+  {
+   "w": "te",
+   "line": 4,
+   "start": 9.2,
+   "end": 9.4
+  },
+  {
+   "w": "dice",
+   "line": 4,
+   "start": 9.4,
+   "end": 9.6
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 9.6,
+   "end": 9.84
+  },
+  {
+   "w": "qué",
+   "line": 4,
+   "start": 9.84,
+   "end": 9.92
+  },
+  {
+   "w": "hueco",
+   "line": 4,
+   "start": 9.92,
+   "end": 10.18
+  },
+  {
+   "w": "está",
+   "line": 4,
+   "start": 10.18,
+   "end": 10.38
+  },
+  {
+   "w": "cada",
+   "line": 4,
+   "start": 10.38,
+   "end": 10.62
+  },
+  {
+   "w": "cosa.",
+   "line": 4,
+   "start": 10.62,
+   "end": 10.88
+  },
+  {
+   "w": "Si",
+   "line": 5,
+   "start": 11.04,
+   "end": 11.18
+  },
+  {
+   "w": "dos",
+   "line": 5,
+   "start": 11.18,
+   "end": 11.38
+  },
+  {
+   "w": "paquetes",
+   "line": 5,
+   "start": 11.38,
+   "end": 11.82
+  },
+  {
+   "w": "caen",
+   "line": 5,
+   "start": 11.82,
+   "end": 12.16
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 12.16,
+   "end": 12.32
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 12.32,
+   "end": 12.42
+  },
+  {
+   "w": "mismo",
+   "line": 5,
+   "start": 12.42,
+   "end": 12.64
+  },
+  {
+   "w": "toca",
+   "line": 5,
+   "start": 12.64,
+   "end": 12.88
+  },
+  {
+   "w": "mirar",
+   "line": 5,
+   "start": 12.88,
+   "end": 13.22
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 13.22,
+   "end": 13.38
+  },
+  {
+   "w": "dos.",
+   "line": 5,
+   "start": 13.38,
+   "end": 13.58
+  },
+  {
+   "w": "La",
+   "line": 6,
+   "start": 13.72,
+   "end": 13.92
+  },
+  {
+   "w": "otra",
+   "line": 6,
+   "start": 13.92,
+   "end": 14.04
+  },
+  {
+   "w": "opción",
+   "line": 6,
+   "start": 14.04,
+   "end": 14.32
+  },
+  {
+   "w": "es",
+   "line": 6,
+   "start": 14.32,
+   "end": 14.48
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 14.48,
+   "end": 14.62
+  },
+  {
+   "w": "árbol.",
+   "line": 6,
+   "start": 14.62,
+   "end": 14.94
+  },
+  {
+   "w": "Nombres",
+   "line": 7,
+   "start": 15.06,
+   "end": 15.3
+  },
+  {
+   "w": "ordenados",
+   "line": 7,
+   "start": 15.3,
+   "end": 15.88
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 15.88,
+   "end": 16.22
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 16.22,
+   "end": 16.42
+  },
+  {
+   "w": "cada",
+   "line": 7,
+   "start": 16.42,
+   "end": 16.6
+  },
+  {
+   "w": "paso",
+   "line": 7,
+   "start": 16.6,
+   "end": 16.98
+  },
+  {
+   "w": "descartas",
+   "line": 7,
+   "start": 16.98,
+   "end": 17.74
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 17.74,
+   "end": 17.94
+  },
+  {
+   "w": "mitad.",
+   "line": 7,
+   "start": 17.94,
+   "end": 18.16
+  },
+  {
+   "w": "Con",
+   "line": 8,
+   "start": 18.3,
+   "end": 18.44
+  },
+  {
+   "w": "10",
+   "line": 8,
+   "start": 18.44,
+   "end": 18.64
+  },
+  {
+   "w": "millones",
+   "line": 8,
+   "start": 18.64,
+   "end": 19.04
+  },
+  {
+   "w": "unas",
+   "line": 8,
+   "start": 19.04,
+   "end": 19.42
+  },
+  {
+   "w": "24",
+   "line": 8,
+   "start": 19.42,
+   "end": 19.92
+  },
+  {
+   "w": "comparaciones",
+   "line": 8,
+   "start": 19.92,
+   "end": 20.52
+  },
+  {
+   "w": "frente",
+   "line": 8,
+   "start": 20.52,
+   "end": 20.78
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 20.78,
+   "end": 20.88
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 20.88,
+   "end": 21.02
+  },
+  {
+   "w": "salto.",
+   "line": 8,
+   "start": 21.02,
+   "end": 21.26
+  },
+  {
+   "w": "Entonces,",
+   "line": 9,
+   "start": 21.52,
+   "end": 21.92
+  },
+  {
+   "w": "¿para",
+   "line": 9,
+   "start": 22.06,
+   "end": 22.2
+  },
+  {
+   "w": "qué",
+   "line": 9,
+   "start": 22.2,
+   "end": 22.38
+  },
+  {
+   "w": "quieres",
+   "line": 9,
+   "start": 22.38,
+   "end": 22.58
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 22.58,
+   "end": 22.78
+  },
+  {
+   "w": "árbol?",
+   "line": 9,
+   "start": 22.78,
+   "end": 23.04
+  },
+  {
+   "w": "Para",
+   "line": 10,
+   "start": 23.14,
+   "end": 23.36
+  },
+  {
+   "w": "sacar",
+   "line": 10,
+   "start": 23.36,
+   "end": 23.68
+  },
+  {
+   "w": "todos",
+   "line": 10,
+   "start": 23.68,
+   "end": 23.84
+  },
+  {
+   "w": "los",
+   "line": 10,
+   "start": 23.84,
+   "end": 24.02
+  },
+  {
+   "w": "clientes",
+   "line": 10,
+   "start": 24.02,
+   "end": 24.26
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 24.26,
+   "end": 24.4
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 24.4,
+   "end": 24.62
+  },
+  {
+   "w": "A",
+   "line": 10,
+   "start": 24.62,
+   "end": 24.82
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 24.82,
+   "end": 24.9
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 24.9,
+   "end": 25.08
+  },
+  {
+   "w": "C",
+   "line": 10,
+   "start": 25.08,
+   "end": 25.3
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 25.3,
+   "end": 25.48
+  },
+  {
+   "w": "ahí",
+   "line": 10,
+   "start": 25.48,
+   "end": 25.62
+  },
+  {
+   "w": "van",
+   "line": 10,
+   "start": 25.62,
+   "end": 25.8
+  },
+  {
+   "w": "seguidos.",
+   "line": 10,
+   "start": 25.8,
+   "end": 26.26
+  },
+  {
+   "w": "¿Salto",
+   "line": 11,
+   "start": 26.52,
+   "end": 26.92
+  },
+  {
+   "w": "o",
+   "line": 11,
+   "start": 26.92,
+   "end": 27.0
+  },
+  {
+   "w": "árbol?",
+   "line": 11,
+   "start": 27.0,
+   "end": 27.4
+  },
+  {
+   "w": "¿Con",
+   "line": 12,
+   "start": 27.5,
+   "end": 27.66
+  },
+  {
+   "w": "cuál",
+   "line": 12,
+   "start": 27.66,
+   "end": 27.76
+  },
+  {
+   "w": "te",
+   "line": 12,
+   "start": 27.76,
+   "end": 27.96
+  },
+  {
+   "w": "quedas?",
+   "line": 12,
+   "start": 27.96,
+   "end": 28.26
+  },
+  {
+   "w": "Sígueme",
+   "line": 13,
+   "start": 28.26,
+   "end": 28.72
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 28.72,
+   "end": 28.86
+  },
+  {
+   "w": "noticias",
+   "line": 13,
+   "start": 28.86,
+   "end": 29.06
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 29.06,
+   "end": 29.2
+  },
+  {
+   "w": "punto",
+   "line": 13,
+   "start": 29.2,
+   "end": 29.4
+  },
+  {
+   "w": "y",
+   "line": 13,
+   "start": 29.4,
+   "end": 29.54
+  },
+  {
+   "w": "ya.",
+   "line": 13,
+   "start": 29.54,
+   "end": 29.58
+  }
+ ]
+}
