@@ -168,8 +168,14 @@
 "click/asus-kbd-soft_01.wav": [
 "nombre-procesador"
 ],
+"click/asus-kbd-soft_04.wav": [
+"roadmapcc"
+],
 "click/asus-kbd-soft_05.wav": [
 "determinista"
+],
+"click/asus-kbd-soft_08.wav": [
+"roadmapcc"
 ],
 "click/asus-kbd-space_02.wav": [
 "nombre-procesador"
@@ -188,6 +194,9 @@
 ],
 "click/carson-microflip_01.wav": [
 "claude_oauth"
+],
+"click/carson-microflip_04.wav": [
+"roadmapcc"
 ],
 "click/ergo-mx_02.wav": [
 "claude_oauth"
@@ -240,6 +249,9 @@
 "click/hi75-knob_01.wav": [
 "modelopc"
 ],
+"click/hi75-knob_06.wav": [
+"roadmapcc"
+],
 "click/hi75-medium_01.wav": [
 "boris2"
 ],
@@ -276,6 +288,9 @@
 "click/kvm-switch_04.wav": [
 "pc"
 ],
+"click/mx-master-3_02.wav": [
+"roadmapcc"
+],
 "click/ps5-clicky_02.wav": [
 "nombre-procesador"
 ],
@@ -308,6 +323,9 @@
 ],
 "click/rival-3_02.wav": [
 "carpetas"
+],
+"click/rival-3_04.wav": [
+"roadmapcc"
 ],
 "click/rival-3_06.wav": [
 "elitista"
@@ -679,7 +697,8 @@
 "fone",
 "rmrf",
 "t3code",
-"rtx"
+"rtx",
+"roadmapcc"
 ],
 "error/error_021.wav": [
 "fone",
@@ -2120,7 +2139,8 @@
 ],
 "success/success_033.wav": [
 "osi",
-"hackeo"
+"hackeo",
+"roadmapcc"
 ],
 "success/success_034.wav": [
 "fable",
@@ -2136,7 +2156,8 @@
 "claude_oauth",
 "karpathy",
 "nanobanana",
-"ytcarpetas"
+"ytcarpetas",
+"roadmapcc"
 ],
 "swipe/swipe_002.wav": [
 "fone",
@@ -2326,7 +2347,8 @@
 "gemma",
 "determinista",
 "pc",
-"carpetas"
+"carpetas",
+"roadmapcc"
 ],
 "swipe/swipe_017.wav": [
 "fzero",
@@ -2450,7 +2472,8 @@
 "oficina"
 ],
 "tap/tap_012.wav": [
-"bubble"
+"bubble",
+"roadmapcc"
 ],
 "tap/tap_013.wav": [
 "todo-a-rust",
@@ -2558,7 +2581,8 @@
 "claude_oauth"
 ],
 "tap/tap_040.wav": [
-"fone"
+"fone",
+"roadmapcc"
 ],
 "tap/tap_041.wav": [
 "top5db",
@@ -2605,7 +2629,8 @@
 "universalbrain"
 ],
 "tap/tap_052.wav": [
-"fone"
+"fone",
+"roadmapcc"
 ],
 "tap/tap_053.wav": [
 "ram",
@@ -2720,7 +2745,8 @@
 "cpp3d"
 ],
 "tap/tap_082.wav": [
-"bubble"
+"bubble",
+"roadmapcc"
 ],
 "tap/tap_083.wav": [
 "oficina",
@@ -2843,7 +2869,8 @@
 "claude_oauth"
 ],
 "tap/tap_113.wav": [
-"rmrf"
+"rmrf",
+"roadmapcc"
 ],
 "tap/tap_114.wav": [
 "roblox",
@@ -2901,7 +2928,8 @@
 "claude-apps"
 ],
 "tap/tap_128.wav": [
-"ram"
+"ram",
+"roadmapcc"
 ],
 "tap/tap_129.wav": [
 "fable",
@@ -2999,11 +3027,17 @@
 "toggle/lock-closed_03.wav": [
 "modelopc"
 ],
+"toggle/lock-open_03.wav": [
+"roadmapcc"
+],
 "toggle/lock-open_05.wav": [
 "modelopc"
 ],
 "toggle/low-thumps_01.wav": [
 "carpetas"
+],
+"toggle/low-thumps_02.wav": [
+"roadmapcc"
 ],
 "toggle/low-thumps_05.wav": [
 "explore"
@@ -3138,7 +3172,8 @@
 "xcode",
 "inversa",
 "ram-baja-2028",
-"determinista"
+"determinista",
+"roadmapcc"
 ],
 "typing/typing_007.wav": [
 "fone",
@@ -3154,7 +3189,8 @@
 "top5db",
 "openworks",
 "claude-apps",
-"explore"
+"explore",
+"roadmapcc"
 ],
 "typing/typing_009.wav": [
 "fone",
@@ -3171,7 +3207,8 @@
 "roblox",
 "cali",
 "gemma",
-"explore"
+"explore",
+"roadmapcc"
 ],
 "typing/typing_s01.wav": [
 "fone",
@@ -3179,7 +3216,8 @@
 "top5db",
 "roblox",
 "cheat-engine",
-"ram-baja-2028"
+"ram-baja-2028",
+"roadmapcc"
 ],
 "typing/typing_s02.wav": [
 "fzero",
@@ -3236,7 +3274,8 @@
 "roblox",
 "rmrf",
 "cheat-engine",
-"pc"
+"pc",
+"roadmapcc"
 ],
 "whoosh/whoosh_001.wav": [
 "fable",
@@ -3340,7 +3379,8 @@
 "negocios",
 "cheat-engine",
 "claude_oauth",
-"pc"
+"pc",
+"roadmapcc"
 ],
 "whoosh/whoosh_014.wav": [
 "fone",
