@@ -139,6 +139,7 @@ const Corners: React.FC<{ col: string }> = ({ col }) => (
 
 const Captions: React.FC = () => {
   const { t } = useT();
+  if (t >= T.porque - 0.05 && t < T.ofertas - 0.12) return null; // lo dice la tarjeta grande
   const i = chunks.findIndex((c, k) => t >= c[0].start - 0.04 && t < (chunks[k + 1]?.[0].start ?? c[c.length - 1].end + 0.6) - 0.04);
   if (i < 0) return null;
   const c = chunks[i];
@@ -178,9 +179,17 @@ const Captions: React.FC = () => {
 };
 
 // ------------------------------------------------------------------ etiquetas ancladas a la escena 3D
+// la cámara se va del hospital ~0,4 s antes del corte al archivo: ese tramo se ve vacío,
+// así que se estira el final del plano del hospital (cámara lenta) hasta el corte
+const plateIdx = (frame: number) => {
+  const a = 376, b = 401, end = 388; // índices 0-based de fotograma
+  if (frame >= a && frame <= b) return a + Math.round(((frame - a) * (end - a)) / (b - a));
+  return frame;
+};
+
 const anchorAt = (name: string, frame: number) => {
   const arr = anchors.anchors[name];
-  const p = arr[Math.max(0, Math.min(arr.length - 1, frame))];
+  const p = arr[Math.max(0, Math.min(arr.length - 1, plateIdx(frame)))];
   return { x: p[0], y: p[1], vis: p[2] === 1 };
 };
 
@@ -199,12 +208,13 @@ const Label: React.FC<{ a: string; txt: string; sub?: string; t0: number; t1: nu
   const { t, frame } = useT();
   if (t < t0 - 0.05 || t > t1 + 0.3) return null;
   const p = anchorAt(a, frame);
-  if (!p.vis || p.x < 60 || p.x > 1020 || p.y < 420 || p.y > 1500) return null;
+  if (!p.vis || p.x < 60 || p.x > 1020 || p.y < 380 || p.y > 1500) return null;
   // si el texto se saldría de pantalla, la etiqueta va al otro lado
   const wTxt = Math.max(txt.length, (sub ?? "").length) * 20 + 30;
   let side = side0;
   if (side === -1 && p.x - len - wTxt < 24) side = 1;
   else if (side === 1 && p.x + len + wTxt > 1056) side = -1;
+  if (p.y + dy < 420) return null;
   const out = 1 - outc(t, t1, 0.25);
   const kDot = outc(t, t0, 0.15) * out;
   const kLine = outc(t, t0 + 0.08, 0.2) * out;
@@ -328,10 +338,33 @@ const SalaryEnd: React.FC = () => {
   const k = outc(t, t0, 0.35);
   return (
     <Abs style={{ top: 1395, left: 0, width: 1080, textAlign: "center", opacity: k, transform: `translateY(${(1 - k) * 16}px)` }}>
-      <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 64, letterSpacing: -1.5, color: AMBER, textShadow: "0 4px 24px rgba(0,0,0,0.9)" }}>
+      <div style={{ display: "inline-block", padding: "14px 34px", background: "rgba(7,18,26,0.95)", border: "1.5px solid rgba(255,255,255,0.14)", borderRadius: 24, fontFamily: SANS, fontWeight: 900, fontSize: 64, letterSpacing: -1.5, color: AMBER }}>
         185.000 – 325.000 $ <span style={{ color: "#fff", fontSize: 40, fontWeight: 800 }}>/ año</span>
       </div>
     </Abs>
+  );
+};
+
+// "¿Por qué pagan tanto?" en grande: el plano de la gráfica arranca casi vacío
+const Question: React.FC = () => {
+  const { t } = useT();
+  const t0 = T.porque - 0.05, t1 = T.ofertas - 0.12;
+  if (t < t0 || t > t1 + 0.25) return null;
+  const out = 1 - outc(t, t1, 0.22);
+  const w1 = outc(t, T.porque - 0.05, 0.18);
+  const w2 = outc(t, A("pagan") - 0.05, 0.18);
+  const w3 = outc(t, A("tanto") - 0.05, 0.18);
+  const st = (k: number): React.CSSProperties => ({ display: "inline-block", opacity: k, transform: `translateY(${(1 - k) * 30}px) scale(${0.92 + 0.08 * k})` });
+  return (
+    <>
+      <AbsoluteFill style={{ background: "rgba(4,12,18,0.55)", opacity: out * w1 }} />
+      <Abs style={{ top: 640, left: 0, width: 1080, textAlign: "center", opacity: out, fontFamily: SANS, fontWeight: 900, letterSpacing: -3, lineHeight: 1.05, textShadow: "0 6px 30px rgba(0,0,0,0.85)" }}>
+        <div style={{ fontSize: 132, color: "#fff" }}><span style={st(w1)}>¿Por qué</span></div>
+        <div style={{ fontSize: 132, color: "#fff" }}>
+          <span style={st(w2)}>pagan</span> <span style={{ ...st(w3), color: AMBER }}>tanto?</span>
+        </div>
+      </Abs>
+    </>
   );
 };
 
@@ -354,7 +387,7 @@ const CUTS = [T.pero + 0.55, T.porque + 0.5, T.mandaselo];
 
 export const FDEReel: React.FC = () => {
   const { t, frame } = useT();
-  const f = Math.min(anchors.frames, frame + 1);
+  const f = Math.min(anchors.frames, plateIdx(frame) + 1);
   const flash = CUTS.reduce((acc, s) => Math.max(acc, 1 - Math.abs(t - s - 0.04) / 0.12), 0);
   const fade = clamp01((t - (T.fin + 0.75)) / 0.45);
   return (
@@ -365,10 +398,11 @@ export const FDEReel: React.FC = () => {
 
       <SalaryBox />
       <Salary />
+      <Question />
 
       {/* hospital y archivo */}
       <Label a="a_ia" txt="LA IA DE OPENAI" t0={T.imagina + 0.45} t1={T.hospital - 0.2} side={1} dy={-70} len={130} col={AMBER} />
-      <Label a="a_hospital" txt="EL CLIENTE" sub="UN HOSPITAL" t0={T.hospital} t1={T.pero + 0.35} side={1} dy={-60} len={140} />
+      <Label a="a_hospital" txt="EL CLIENTE" sub="UN HOSPITAL" t0={T.hospital} t1={T.pero + 0.35} side={1} dy={105} len={120} />
       <Label a="a_archivo" txt="HISTORIALES" sub="DE HACE 20 AÑOS" t0={T.historiales + 0.3} t1={T.ahi - 0.15} side={1} dy={-80} len={170} />
       <Label a="a_ia" txt="NO ENTIENDE NADA" t0={T.no} t1={T.ahi - 0.15} side={1} dy={-110} len={120} col={RED} />
       {/* el ingeniero */}
@@ -394,7 +428,7 @@ export const FDEReel: React.FC = () => {
 
       <SalaryEnd />
 
-      {t < T.openai || t > T.que + 0.3 ? (
+      {(t < T.openai || t > T.que + 0.3) && t < T.curro - 0.15 ? (
         <Abs style={{ left: 40, top: 1470, fontFamily: SANS, fontWeight: 500, fontSize: 22, color: "rgba(255,255,255,0.4)" }}>Ilustración</Abs>
       ) : null}
       <Captions />
