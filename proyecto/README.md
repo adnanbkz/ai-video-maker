@@ -67,7 +67,11 @@ python3 tools/reels/mix_<tema>.py                           # → public/mix/<te
 - Nunca partir de una mezcla antigua. `cue(t, "whoosh", 0.09)` da otra variante cada vez; `banco.guardar()` al final.
 - Un sonido por movimiento (cuál y cuándo, en la `direccion.md` del estilo). Con voz, volumen de 0,05 a 0,2.
 - **Cada clic en pantalla lleva su sonido** (`click` o `toggle`), el mismo aparato en todo el reel.
-- La canción de Adnan va ~26 dB por debajo de la voz. Resultado: -14 LUFS, pico ≤ -1,5 dB.
+- **Estilo hacker (Gotham), 2026-12-25:** siempre `public/music/matryoshka.mp3` ("Matryoshka (Extended)", drenchrome),
+  empezando en 0:00 y con **-20 dB de ganancia sobre la pista original** (como el volumen de TikTok que le gustó a Adnan;
+  la pista está a -9 LUFS, así que queda a ~-29 LUFS, unos 15 dB por debajo de la voz). Ver `tools/reels/mix_filee-conversor-local.py`.
+  El mp3 no va a GitHub (repo público, canción comercial): copia en la carpeta del proyecto `noticiasde-ia/public/music/`.
+- En el resto de estilos, la canción de Adnan va ~26 dB por debajo de la voz. Resultado: -14 LUFS, pico ≤ -1,5 dB.
 - Si el reel abre sin voz, el `loudnorm` sube ahí la música: ganancia fija + limitador (ver `tools/reels/mix_cpp3d.py`).
 - Remotion solo reproduce `public/mix/<tema>.wav` (si falta, el render falla con `EPIPE`).
 

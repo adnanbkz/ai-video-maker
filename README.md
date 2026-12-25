@@ -29,6 +29,7 @@ Cada una tiene su `README.md`. Lee solo la del paso en el que estés.
 6. **Material real o generado, sin engañar:** nada generado que finja ser una captura o foto real.
 7. **Todo se ancla a la transcripción real**, nunca a los tiempos del guion. El fotograma 0 es el gancho.
 8. **Sonido:** solo la música que Adnan da o aprueba (ahora "I Can Do Anything", bajita en todos) + SFX del banco.
+   **Estilo hacker (Gotham): siempre "Matryoshka (Extended)" de drenchrome**, a -20 dB, desde 0:00 (2026-12-25).
 9. **Audio aprobado antes de renderizar**, salvo "hazlo de una" / "no me pidas okey".
 10. **Final:** termina diciendo "Sígueme en noticiasde.ia para no perderte más información útil" (2026-12-23), y ~1 s
     después de su última palabra, con un fundido corto. Se dice, pero sin enseñar el perfil ni un móvil de "Sígueme".

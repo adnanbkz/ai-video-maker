@@ -1,0 +1,683 @@
+{
+ "duration": 34.990952,
+ "words": [
+  {
+   "w": "Tu",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "DNI",
+   "line": 0,
+   "start": 0.16,
+   "end": 0.84
+  },
+  {
+   "w": "acaba",
+   "line": 0,
+   "start": 0.84,
+   "end": 1.0
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.0,
+   "end": 1.24
+  },
+  {
+   "w": "viajar",
+   "line": 0,
+   "start": 1.24,
+   "end": 1.54
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 1.54,
+   "end": 1.62
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.62,
+   "end": 1.72
+  },
+  {
+   "w": "servidor",
+   "line": 0,
+   "start": 1.72,
+   "end": 2.1
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 2.1,
+   "end": 2.32
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "w": "conoces.",
+   "line": 0,
+   "start": 2.48,
+   "end": 2.96
+  },
+  {
+   "w": "Y",
+   "line": 1,
+   "start": 3.22,
+   "end": 3.3
+  },
+  {
+   "w": "solo",
+   "line": 1,
+   "start": 3.3,
+   "end": 3.44
+  },
+  {
+   "w": "querías",
+   "line": 1,
+   "start": 3.44,
+   "end": 3.76
+  },
+  {
+   "w": "pasarlo",
+   "line": 1,
+   "start": 3.76,
+   "end": 4.22
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.36
+  },
+  {
+   "w": "PDF.",
+   "line": 1,
+   "start": 4.36,
+   "end": 4.58
+  },
+  {
+   "w": "El",
+   "line": 2,
+   "start": 5.1,
+   "end": 5.2
+  },
+  {
+   "w": "FBI",
+   "line": 2,
+   "start": 5.2,
+   "end": 5.44
+  },
+  {
+   "w": "avisó",
+   "line": 2,
+   "start": 5.44,
+   "end": 6.08
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 6.08,
+   "end": 6.24
+  },
+  {
+   "w": "marzo.",
+   "line": 2,
+   "start": 6.24,
+   "end": 6.62
+  },
+  {
+   "w": "Algunas",
+   "line": 3,
+   "start": 6.74,
+   "end": 7.1
+  },
+  {
+   "w": "webs",
+   "line": 3,
+   "start": 7.1,
+   "end": 7.3
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 7.3,
+   "end": 7.44
+  },
+  {
+   "w": "convertir",
+   "line": 3,
+   "start": 7.44,
+   "end": 7.82
+  },
+  {
+   "w": "archivos",
+   "line": 3,
+   "start": 7.82,
+   "end": 8.22
+  },
+  {
+   "w": "son",
+   "line": 3,
+   "start": 8.22,
+   "end": 8.54
+  },
+  {
+   "w": "falsas.",
+   "line": 3,
+   "start": 8.54,
+   "end": 9.0
+  },
+  {
+   "w": "Te",
+   "line": 4,
+   "start": 9.24,
+   "end": 9.3
+  },
+  {
+   "w": "meten",
+   "line": 4,
+   "start": 9.3,
+   "end": 9.6
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 9.6,
+   "end": 9.64
+  },
+  {
+   "w": "programa",
+   "line": 4,
+   "start": 9.64,
+   "end": 9.92
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 9.92,
+   "end": 10.12
+  },
+  {
+   "w": "roba",
+   "line": 4,
+   "start": 10.12,
+   "end": 10.38
+  },
+  {
+   "w": "contraseñas",
+   "line": 4,
+   "start": 10.38,
+   "end": 10.98
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 10.98,
+   "end": 11.16
+  },
+  {
+   "w": "datos",
+   "line": 4,
+   "start": 11.16,
+   "end": 11.34
+  },
+  {
+   "w": "del",
+   "line": 4,
+   "start": 11.34,
+   "end": 11.54
+  },
+  {
+   "w": "banco.",
+   "line": 4,
+   "start": 11.54,
+   "end": 11.8
+  },
+  {
+   "w": "Así",
+   "line": 5,
+   "start": 12.0,
+   "end": 12.16
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 12.16,
+   "end": 12.34
+  },
+  {
+   "w": "usa",
+   "line": 5,
+   "start": 12.34,
+   "end": 12.54
+  },
+  {
+   "w": "esto,",
+   "line": 5,
+   "start": 12.54,
+   "end": 12.88
+  },
+  {
+   "w": "Filee.",
+   "line": 5,
+   "start": 13.1,
+   "end": 13.5
+  },
+  {
+   "w": "Es",
+   "line": 6,
+   "start": 13.62,
+   "end": 13.74
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 13.74,
+   "end": 13.84
+  },
+  {
+   "w": "código",
+   "line": 6,
+   "start": 13.84,
+   "end": 14.0
+  },
+  {
+   "w": "abierto",
+   "line": 6,
+   "start": 14.0,
+   "end": 14.4
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 14.4,
+   "end": 14.68
+  },
+  {
+   "w": "convierte",
+   "line": 6,
+   "start": 14.68,
+   "end": 15.04
+  },
+  {
+   "w": "dentro",
+   "line": 6,
+   "start": 15.04,
+   "end": 15.4
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 15.4,
+   "end": 15.58
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 15.58,
+   "end": 15.68
+  },
+  {
+   "w": "ordenador,",
+   "line": 6,
+   "start": 15.68,
+   "end": 16.12
+  },
+  {
+   "w": "hasta",
+   "line": 6,
+   "start": 16.24,
+   "end": 16.48
+  },
+  {
+   "w": "sin",
+   "line": 6,
+   "start": 16.48,
+   "end": 16.7
+  },
+  {
+   "w": "internet.",
+   "line": 6,
+   "start": 16.7,
+   "end": 17.06
+  },
+  {
+   "w": "Mantienes",
+   "line": 7,
+   "start": 17.34,
+   "end": 17.56
+  },
+  {
+   "w": "pulsado",
+   "line": 7,
+   "start": 17.56,
+   "end": 18.02
+  },
+  {
+   "w": "Control,",
+   "line": 7,
+   "start": 18.02,
+   "end": 18.46
+  },
+  {
+   "w": "arrastras",
+   "line": 7,
+   "start": 18.78,
+   "end": 19.18
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 19.18,
+   "end": 19.34
+  },
+  {
+   "w": "archivo",
+   "line": 7,
+   "start": 19.34,
+   "end": 19.68
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 19.68,
+   "end": 19.96
+  },
+  {
+   "w": "sale",
+   "line": 7,
+   "start": 19.96,
+   "end": 20.12
+  },
+  {
+   "w": "una",
+   "line": 7,
+   "start": 20.12,
+   "end": 20.32
+  },
+  {
+   "w": "rueda",
+   "line": 7,
+   "start": 20.32,
+   "end": 20.62
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 20.62,
+   "end": 20.74
+  },
+  {
+   "w": "formatos.",
+   "line": 7,
+   "start": 20.74,
+   "end": 21.28
+  },
+  {
+   "w": "Lo",
+   "line": 8,
+   "start": 21.46,
+   "end": 21.56
+  },
+  {
+   "w": "sueltas",
+   "line": 8,
+   "start": 21.56,
+   "end": 21.92
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 21.92,
+   "end": 22.06
+  },
+  {
+   "w": "Word.",
+   "line": 8,
+   "start": 22.06,
+   "end": 22.26
+  },
+  {
+   "w": "Listo.",
+   "line": 9,
+   "start": 22.46,
+   "end": 22.72
+  },
+  {
+   "w": "Pero",
+   "line": 10,
+   "start": 23.0,
+   "end": 23.14
+  },
+  {
+   "w": "fíjate",
+   "line": 10,
+   "start": 23.14,
+   "end": 23.48
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 23.48,
+   "end": 23.64
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 23.64,
+   "end": 23.74
+  },
+  {
+   "w": "botón",
+   "line": 10,
+   "start": 23.74,
+   "end": 24.0
+  },
+  {
+   "w": "Limpiar.",
+   "line": 10,
+   "start": 24.0,
+   "end": 24.4
+  },
+  {
+   "w": "Tapa",
+   "line": 11,
+   "start": 24.56,
+   "end": 24.72
+  },
+  {
+   "w": "correos,",
+   "line": 11,
+   "start": 24.72,
+   "end": 25.24
+  },
+  {
+   "w": "teléfonos",
+   "line": 11,
+   "start": 25.42,
+   "end": 25.92
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 25.92,
+   "end": 26.02
+  },
+  {
+   "w": "tarjetas",
+   "line": 11,
+   "start": 26.02,
+   "end": 26.48
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 26.48,
+   "end": 26.62
+  },
+  {
+   "w": "una",
+   "line": 11,
+   "start": 26.62,
+   "end": 26.76
+  },
+  {
+   "w": "foto.",
+   "line": 11,
+   "start": 26.76,
+   "end": 27.0
+  },
+  {
+   "w": "Y",
+   "line": 12,
+   "start": 27.22,
+   "end": 27.34
+  },
+  {
+   "w": "nada",
+   "line": 12,
+   "start": 27.34,
+   "end": 27.62
+  },
+  {
+   "w": "sale",
+   "line": 12,
+   "start": 27.62,
+   "end": 27.92
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 27.92,
+   "end": 28.06
+  },
+  {
+   "w": "tu",
+   "line": 12,
+   "start": 28.06,
+   "end": 28.18
+  },
+  {
+   "w": "ordenador.",
+   "line": 12,
+   "start": 28.18,
+   "end": 28.58
+  },
+  {
+   "w": "Mándaselo",
+   "line": 13,
+   "start": 28.58,
+   "end": 29.18
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 29.18,
+   "end": 29.3
+  },
+  {
+   "w": "quien",
+   "line": 13,
+   "start": 29.3,
+   "end": 29.38
+  },
+  {
+   "w": "sube",
+   "line": 13,
+   "start": 29.38,
+   "end": 29.68
+  },
+  {
+   "w": "el",
+   "line": 13,
+   "start": 29.68,
+   "end": 29.74
+  },
+  {
+   "w": "DNI",
+   "line": 13,
+   "start": 29.74,
+   "end": 30.22
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 30.22,
+   "end": 30.32
+  },
+  {
+   "w": "cualquier",
+   "line": 13,
+   "start": 30.32,
+   "end": 30.56
+  },
+  {
+   "w": "web.",
+   "line": 13,
+   "start": 30.56,
+   "end": 30.94
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 31.12,
+   "end": 31.44
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 31.44,
+   "end": 31.58
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 14,
+   "start": 31.58,
+   "end": 32.74
+  },
+  {
+   "w": "para",
+   "line": 14,
+   "start": 32.74,
+   "end": 33.08
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 33.08,
+   "end": 33.2
+  },
+  {
+   "w": "perderte",
+   "line": 14,
+   "start": 33.2,
+   "end": 33.64
+  },
+  {
+   "w": "más",
+   "line": 14,
+   "start": 33.64,
+   "end": 33.86
+  },
+  {
+   "w": "información",
+   "line": 14,
+   "start": 33.86,
+   "end": 34.34
+  },
+  {
+   "w": "útil.",
+   "line": 14,
+   "start": 34.34,
+   "end": 34.7
+  }
+ ]
+}
