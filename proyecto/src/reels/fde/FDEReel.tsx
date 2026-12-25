@@ -184,6 +184,7 @@ const Captions: React.FC = () => {
 const plateIdx = (frame: number) => {
   const a = 376, b = 401, end = 388; // índices 0-based de fotograma
   if (frame >= a && frame <= b) return a + Math.round(((frame - a) * (end - a)) / (b - a));
+  if (frame >= 706 && frame <= 711) return 705; // la cámara atraviesa a un médico justo antes del corte
   return frame;
 };
 
