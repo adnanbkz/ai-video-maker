@@ -7,6 +7,8 @@ en el audio recortado, así no hace falta volver a transcribir.
 Versión natural (OpenCode, 2026-10-26): tempo 1.0, maxpausa 0.38, deja 0.22.
 Sin suspiros (PS5, 2026-10-27): THRESH=-32 (umbral de silencio en dB, por defecto -38) para que las respiraciones
 cuenten como pausa y se recorten; CLEANGAP=1 deja cada hueco en silencio limpio (sin restos de respiración; no combinarlo con words_in/words_out).
+OJO con las voces grabadas flojas (lote de 30, 2026-12-25): a -38 dB todavía suenan finales de palabra, y con CLEANGAP=1 se
+los come (113 cortes raros en 30 vídeos). Primero mirar el fondo: si está a -75 dB, el umbral va cerca de -60 dB del bruto.
 """
 import os, re, subprocess, sys, wave
 import numpy as np

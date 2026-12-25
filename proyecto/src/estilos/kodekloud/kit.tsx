@@ -245,9 +245,52 @@ export const Sello: React.FC<Vida & { x: number; y: number; tipo: "ok" | "mal"; 
   );
 };
 
+// Cuenta atrás para las preguntas con opciones: un aro que se vacía cada segundo con la cifra dentro.
+// `at` = cuándo empieza (al acabar de decir las opciones); dura `n` segundos justos y se va antes de la respuesta
+export const CuentaAtras: React.FC<{ at: number; n?: number; x?: number; y?: number; r?: number; color?: string }> = ({ at, n = 3, x = 540, y = 350, r = 92, color = C.ambar }) => {
+  const { t } = useT();
+  const s = t - at;
+  if (s < -0.2 || s > n + 0.2) return null;
+  const i = Math.min(n - 1, Math.max(0, Math.floor(s)));
+  const f = clamp01(s - i);
+  const L = 2 * Math.PI * r;
+  return (
+    <div style={{ position: "absolute", left: x - r - 10, top: y - r - 10, width: 2 * r + 20, height: 2 * r + 20, opacity: vis(t, at - 0.2, at + n) }}>
+      <svg width={2 * r + 20} height={2 * r + 20} style={{ position: "absolute", transform: "rotate(-90deg)" }}>
+        <circle cx={r + 10} cy={r + 10} r={r} fill={C.caja} stroke={C.linea} strokeWidth={12} />
+        <circle cx={r + 10} cy={r + 10} r={r} fill="none" stroke={color} strokeWidth={12} strokeLinecap="butt" strokeDasharray={`${L * (1 - f)} ${L}`} />
+      </svg>
+      <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: MONO, fontWeight: 700, fontSize: r * 1.35, lineHeight: 1, color: C.blanco }}>{n - i}</div>
+    </div>
+  );
+};
+
 // ---------- portada ----------
 export const EtiquetaPapel: React.FC<{ y: number; children: React.ReactNode }> = ({ y, children }) => (
   <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", justifyContent: "center" }}>
     <div style={{ background: C.blanco, color: "#111", fontFamily: HAND, fontSize: 58, lineHeight: 1, padding: "20px 34px", borderRadius: 8, transform: "rotate(-2.500deg)" }}>{children}</div>
   </div>
 );
+
+// ---------- arranque ----------
+// Primera pantalla del reel: el tema en la etiqueta y de qué va en una o dos líneas, enteros desde el fotograma 0.
+// Nunca palabra a palabra: quien pasa el dedo decide con ese primer fotograma y sin sonido.
+export const Arranque: React.FC<{ tema: string; lineas: [string, string?][][]; out: number; y?: number }> = ({ tema, lineas, out, y = 136 }) => {
+  const { t } = useT();
+  const largo = Math.max(...lineas.map((l) => l.map((p) => p[0]).join(" ").length));
+  const size = Math.min(88, 930 / (largo * 0.555));
+  return (
+    <div style={{ position: "absolute", inset: 0, opacity: 1 - ease(t, out, 0.2) }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", justifyContent: "center" }}>
+        <div style={{ background: C.blanco, color: "#111", fontFamily: HAND, fontSize: 50, lineHeight: 1, padding: "16px 30px", borderRadius: 8, transform: "rotate(-2deg)" }}>{tema}</div>
+      </div>
+      <div style={{ position: "absolute", left: 30, top: y + 112, width: 1020, textAlign: "center", fontFamily: HAND, fontSize: size, lineHeight: 1.2, color: C.blanco }}>
+        {lineas.map((l, i) => (
+          <div key={i} style={{ whiteSpace: "nowrap" }}>
+            {l.map(([w, c], j) => <span key={j} style={{ color: c }}>{w}{j < l.length - 1 ? " " : ""}</span>)}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};

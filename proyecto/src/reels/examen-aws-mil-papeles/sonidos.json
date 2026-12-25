@@ -1,0 +1,6 @@
+[["mil",0,0,"tap",0.07],["rosa",0,-0.1,"whoosh",0.05],["rosa",0,0.1,"tap",0.06],["mil",1,0,"tap",0.06],["torcidas",0,0,"tap",0.06],["ayuntamiento",0,0,"tap",0.07],
+["necesita",0,-0.2,"whoosh",0.05],["nombre",0,0,"tap",0.06],["fecha",0,0,"tap",0.06],["importe",0,0,"tap",0.06],["tapar",0,0,"tap",0.07],["nadie",0,0,"tap",0.07],
+["examen",1,-0.15,"whoosh",0.06],["una",1,0,"tap",0.07],["dos",0,0,"tap",0.07],["tres",1,0,"tap",0.07],["elige",0,0,"pop",0.05],
+["cae",0,0,"error",0.08],["voz",0,-0.1,"tap",0.05],["tambien",0,0,"error",0.08],["queda",0,0,"success",0.06],["2",0,0.1,"whoosh",0.06],
+["lee",0,0,"whoosh",0.05],["saca",0,0.18,"tap",0.06],["campos",0,0.1,"tap",0.06],["comprehend",1,0,"tap",0.07],["datos",1,0,"tap",0.06],["taparlos",0,0,"pop",0.07],
+["dos",1,0.1,"success",0.07],["guardatelo",0,0.3,"tap",0.06],["sigueme",0,0,"tap",0.06],["perderte",0,0,"whoosh",0.05]]

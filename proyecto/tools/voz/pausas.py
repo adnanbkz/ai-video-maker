@@ -7,6 +7,7 @@ las respiraciones y colas flojas (todo lo que está > REL dB por debajo del nive
 check  -> FALLA (exit 1) si algún silencio interno supera el tope. mix_plantilla.py lo llama antes de mezclar, así
           que sin pasar el check no hay public/mix/<tema>.wav y Remotion no puede renderizar.
           python3 -I tools/voz/pausas.py check public/voice/<tema>.wav [--max 0.30] [--hook 4 --hook-max 0.22]
+          --contador <s>: hay una cuenta atrás a propósito que empieza en ese segundo; esa pausa no cuenta
 fix    -> deja cada silencio interno más largo que --keep en --keep s, cortando SOLO por el centro del silencio
           (nunca dentro de una palabra), con fundidos de 10 ms. No acelera. No toca la cola final.
           python3 -I tools/voz/pausas.py fix raw.wav public/voice/<tema>.wav [--keep 0.16] [--words in.json out.json]
@@ -58,6 +59,8 @@ def cmd_check(path):
     mx, hook, hmx, rel = arg("--max", 0.30), arg("--hook", 4.0), arg("--hook-max", 0.22), arg("--rel", 24.0)
     y = load(path)
     _, internos, dur, voz, thr = silencios(y, rel)
+    cont = arg("--contador", -1.0)
+    internos = [(a, b) for a, b in internos if not a <= cont <= b]
     malos = []
     for a, b in internos:
         cap = hmx if a < hook else mx

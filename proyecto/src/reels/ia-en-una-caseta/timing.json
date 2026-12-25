@@ -1,0 +1,755 @@
+{
+ "duration": 31.731361,
+ "words": [
+  {
+   "w": "Una",
+   "line": 0,
+   "start": 0.019,
+   "end": 0.259
+  },
+  {
+   "w": "caseta",
+   "line": 0,
+   "start": 0.279,
+   "end": 0.559
+  },
+  {
+   "w": "aparte",
+   "line": 0,
+   "start": 0.579,
+   "end": 0.859
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 0.879,
+   "end": 1.019
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 1.039,
+   "end": 1.119
+  },
+  {
+   "w": "hija.",
+   "line": 0,
+   "start": 1.139,
+   "end": 1.313
+  },
+  {
+   "w": "¿Dejarías",
+   "line": 1,
+   "start": 1.556,
+   "end": 1.856
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 1.876,
+   "end": 1.956
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 1.976,
+   "end": 2.056
+  },
+  {
+   "w": "hija",
+   "line": 1,
+   "start": 2.076,
+   "end": 2.216
+  },
+  {
+   "w": "sola",
+   "line": 1,
+   "start": 2.236,
+   "end": 2.376
+  },
+  {
+   "w": "con",
+   "line": 1,
+   "start": 2.396,
+   "end": 2.556
+  },
+  {
+   "w": "tu",
+   "line": 1,
+   "start": 2.576,
+   "end": 2.656
+  },
+  {
+   "w": "portátil",
+   "line": 1,
+   "start": 2.676,
+   "end": 2.996
+  },
+  {
+   "w": "cada",
+   "line": 1,
+   "start": 3.016,
+   "end": 3.216
+  },
+  {
+   "w": "noche?",
+   "line": 1,
+   "start": 3.236,
+   "end": 3.416
+  },
+  {
+   "w": "Victor",
+   "line": 2,
+   "start": 3.669,
+   "end": 3.949
+  },
+  {
+   "w": "quiere",
+   "line": 2,
+   "start": 3.969,
+   "end": 4.169
+  },
+  {
+   "w": "tenerla",
+   "line": 2,
+   "start": 4.189,
+   "end": 4.529
+  },
+  {
+   "w": "8",
+   "line": 2,
+   "start": 4.549,
+   "end": 4.709
+  },
+  {
+   "w": "horas",
+   "line": 2,
+   "start": 4.729,
+   "end": 4.889
+  },
+  {
+   "w": "programando.",
+   "line": 2,
+   "start": 4.909,
+   "end": 5.409
+  },
+  {
+   "w": "Lo",
+   "line": 3,
+   "start": 5.648,
+   "end": 5.808
+  },
+  {
+   "w": "normal",
+   "line": 3,
+   "start": 5.828,
+   "end": 6.108
+  },
+  {
+   "w": "sería",
+   "line": 3,
+   "start": 6.128,
+   "end": 6.388
+  },
+  {
+   "w": "encerrarla",
+   "line": 3,
+   "start": 6.408,
+   "end": 6.868
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 6.888,
+   "end": 7.028
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 7.048,
+   "end": 7.208
+  },
+  {
+   "w": "contenedor,",
+   "line": 3,
+   "start": 7.228,
+   "end": 7.648
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 7.961,
+   "end": 8.001
+  },
+  {
+   "w": "habitación",
+   "line": 3,
+   "start": 8.021,
+   "end": 8.341
+  },
+  {
+   "w": "aislada",
+   "line": 3,
+   "start": 8.361,
+   "end": 8.741
+  },
+  {
+   "w": "dentro",
+   "line": 3,
+   "start": 8.761,
+   "end": 8.981
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 9.001,
+   "end": 9.121
+  },
+  {
+   "w": "tu",
+   "line": 3,
+   "start": 9.141,
+   "end": 9.241
+  },
+  {
+   "w": "ordenador.",
+   "line": 3,
+   "start": 9.261,
+   "end": 9.581
+  },
+  {
+   "w": "Pero",
+   "line": 4,
+   "start": 9.869,
+   "end": 9.969
+  },
+  {
+   "w": "esa",
+   "line": 4,
+   "start": 9.989,
+   "end": 10.149
+  },
+  {
+   "w": "habitación",
+   "line": 4,
+   "start": 10.169,
+   "end": 10.589
+  },
+  {
+   "w": "comparte",
+   "line": 4,
+   "start": 10.609,
+   "end": 10.909
+  },
+  {
+   "w": "los",
+   "line": 4,
+   "start": 10.929,
+   "end": 11.089
+  },
+  {
+   "w": "cimientos",
+   "line": 4,
+   "start": 11.109,
+   "end": 11.349
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 11.369,
+   "end": 11.489
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 11.509,
+   "end": 11.609
+  },
+  {
+   "w": "casa",
+   "line": 4,
+   "start": 11.629,
+   "end": 11.809
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 11.829,
+   "end": 12.009
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 12.029,
+   "end": 12.089
+  },
+  {
+   "w": "veces",
+   "line": 4,
+   "start": 12.109,
+   "end": 12.329
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 12.349,
+   "end": 12.686
+  },
+  {
+   "w": "le",
+   "line": 4,
+   "start": 12.706,
+   "end": 12.786
+  },
+  {
+   "w": "deja",
+   "line": 4,
+   "start": 12.806,
+   "end": 13.006
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 13.026,
+   "end": 13.226
+  },
+  {
+   "w": "llave",
+   "line": 4,
+   "start": 13.246,
+   "end": 13.446
+  },
+  {
+   "w": "maestra",
+   "line": 4,
+   "start": 13.466,
+   "end": 13.766
+  },
+  {
+   "w": "para",
+   "line": 4,
+   "start": 13.786,
+   "end": 13.966
+  },
+  {
+   "w": "crear",
+   "line": 4,
+   "start": 13.986,
+   "end": 14.206
+  },
+  {
+   "w": "otras.",
+   "line": 4,
+   "start": 14.226,
+   "end": 14.486
+  },
+  {
+   "w": "Con",
+   "line": 5,
+   "start": 14.737,
+   "end": 14.857
+  },
+  {
+   "w": "ella",
+   "line": 5,
+   "start": 14.877,
+   "end": 15.037
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 15.057,
+   "end": 15.137
+  },
+  {
+   "w": "hija",
+   "line": 5,
+   "start": 15.157,
+   "end": 15.317
+  },
+  {
+   "w": "puede",
+   "line": 5,
+   "start": 15.337,
+   "end": 15.477
+  },
+  {
+   "w": "pedir",
+   "line": 5,
+   "start": 15.497,
+   "end": 15.677
+  },
+  {
+   "w": "una",
+   "line": 5,
+   "start": 15.697,
+   "end": 15.797
+  },
+  {
+   "w": "habitación",
+   "line": 5,
+   "start": 15.817,
+   "end": 16.117
+  },
+  {
+   "w": "nueva",
+   "line": 5,
+   "start": 16.137,
+   "end": 16.337
+  },
+  {
+   "w": "con",
+   "line": 5,
+   "start": 16.357,
+   "end": 16.517
+  },
+  {
+   "w": "tus",
+   "line": 5,
+   "start": 16.537,
+   "end": 16.637
+  },
+  {
+   "w": "archivos",
+   "line": 5,
+   "start": 16.657,
+   "end": 16.917
+  },
+  {
+   "w": "dentro.",
+   "line": 5,
+   "start": 16.937,
+   "end": 17.177
+  },
+  {
+   "w": "Docker",
+   "line": 6,
+   "start": 17.564,
+   "end": 17.724
+  },
+  {
+   "w": "propone",
+   "line": 6,
+   "start": 17.744,
+   "end": 18.124
+  },
+  {
+   "w": "sacarla",
+   "line": 6,
+   "start": 18.144,
+   "end": 18.384
+  },
+  {
+   "w": "al",
+   "line": 6,
+   "start": 18.404,
+   "end": 18.544
+  },
+  {
+   "w": "jardín.",
+   "line": 6,
+   "start": 18.564,
+   "end": 18.824
+  },
+  {
+   "w": "Cada",
+   "line": 7,
+   "start": 19.088,
+   "end": 19.208
+  },
+  {
+   "w": "agente",
+   "line": 7,
+   "start": 19.228,
+   "end": 19.468
+  },
+  {
+   "w": "va",
+   "line": 7,
+   "start": 19.488,
+   "end": 19.628
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 19.648,
+   "end": 19.708
+  },
+  {
+   "w": "una",
+   "line": 7,
+   "start": 19.728,
+   "end": 19.888
+  },
+  {
+   "w": "micro",
+   "line": 7,
+   "start": 19.908,
+   "end": 20.128
+  },
+  {
+   "w": "-VM,",
+   "line": 7,
+   "start": 20.148,
+   "end": 20.428
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 20.663,
+   "end": 20.743
+  },
+  {
+   "w": "ordenador",
+   "line": 7,
+   "start": 20.763,
+   "end": 21.083
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 21.103,
+   "end": 21.183
+  },
+  {
+   "w": "miniatura",
+   "line": 7,
+   "start": 21.203,
+   "end": 21.503
+  },
+  {
+   "w": "con",
+   "line": 7,
+   "start": 21.523,
+   "end": 21.643
+  },
+  {
+   "w": "sus",
+   "line": 7,
+   "start": 21.663,
+   "end": 21.843
+  },
+  {
+   "w": "propios",
+   "line": 7,
+   "start": 21.863,
+   "end": 22.063
+  },
+  {
+   "w": "cimientos",
+   "line": 7,
+   "start": 22.083,
+   "end": 22.343
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 22.363,
+   "end": 22.523
+  },
+  {
+   "w": "su",
+   "line": 7,
+   "start": 22.543,
+   "end": 22.603
+  },
+  {
+   "w": "propia",
+   "line": 7,
+   "start": 22.623,
+   "end": 22.823
+  },
+  {
+   "w": "llave.",
+   "line": 7,
+   "start": 22.843,
+   "end": 23.083
+  },
+  {
+   "w": "Si",
+   "line": 8,
+   "start": 23.34,
+   "end": 23.48
+  },
+  {
+   "w": "rompe",
+   "line": 8,
+   "start": 23.5,
+   "end": 23.66
+  },
+  {
+   "w": "algo,",
+   "line": 8,
+   "start": 23.68,
+   "end": 23.86
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 23.94,
+   "end": 24.0
+  },
+  {
+   "w": "rompe",
+   "line": 8,
+   "start": 24.02,
+   "end": 24.16
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 24.18,
+   "end": 24.28
+  },
+  {
+   "w": "su",
+   "line": 8,
+   "start": 24.3,
+   "end": 24.36
+  },
+  {
+   "w": "caseta.",
+   "line": 8,
+   "start": 24.38,
+   "end": 24.7
+  },
+  {
+   "w": "Se",
+   "line": 9,
+   "start": 24.976,
+   "end": 25.036
+  },
+  {
+   "w": "llama",
+   "line": 9,
+   "start": 25.056,
+   "end": 25.176
+  },
+  {
+   "w": "Docker",
+   "line": 9,
+   "start": 25.196,
+   "end": 25.416
+  },
+  {
+   "w": "sandboxes",
+   "line": 9,
+   "start": 25.436,
+   "end": 25.976
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 25.996,
+   "end": 26.056
+  },
+  {
+   "w": "todavía",
+   "line": 9,
+   "start": 26.076,
+   "end": 26.396
+  },
+  {
+   "w": "es",
+   "line": 9,
+   "start": 26.416,
+   "end": 26.656
+  },
+  {
+   "w": "experimental.",
+   "line": 9,
+   "start": 26.676,
+   "end": 27.096
+  },
+  {
+   "w": "¿Tú",
+   "line": 10,
+   "start": 27.392,
+   "end": 27.492
+  },
+  {
+   "w": "le",
+   "line": 10,
+   "start": 27.512,
+   "end": 27.652
+  },
+  {
+   "w": "dejarías",
+   "line": 10,
+   "start": 27.672,
+   "end": 28.092
+  },
+  {
+   "w": "sí",
+   "line": 10,
+   "start": 28.112,
+   "end": 28.312
+  },
+  {
+   "w": "o",
+   "line": 10,
+   "start": 28.332,
+   "end": 28.432
+  },
+  {
+   "w": "no?",
+   "line": 10,
+   "start": 28.452,
+   "end": 28.552
+  },
+  {
+   "w": "Sígueme",
+   "line": 11,
+   "start": 28.914,
+   "end": 29.154
+  },
+  {
+   "w": "Noticias",
+   "line": 11,
+   "start": 29.174,
+   "end": 29.474
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 29.494,
+   "end": 29.594
+  },
+  {
+   "w": "Puntella",
+   "line": 11,
+   "start": 29.614,
+   "end": 29.894
+  },
+  {
+   "w": "para",
+   "line": 11,
+   "start": 29.914,
+   "end": 30.134
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 30.154,
+   "end": 30.254
+  },
+  {
+   "w": "perderte",
+   "line": 11,
+   "start": 30.274,
+   "end": 30.534
+  },
+  {
+   "w": "más",
+   "line": 11,
+   "start": 30.554,
+   "end": 30.694
+  },
+  {
+   "w": "información.",
+   "line": 11,
+   "start": 30.714,
+   "end": 31.094
+  }
+ ]
+}

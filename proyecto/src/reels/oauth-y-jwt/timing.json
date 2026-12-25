@@ -1,0 +1,743 @@
+{
+ "duration": 32.944422,
+ "words": [
+  {
+   "w": "No",
+   "line": 0,
+   "start": 0.01,
+   "end": 0.178
+  },
+  {
+   "w": "le",
+   "line": 0,
+   "start": 0.198,
+   "end": 0.358
+  },
+  {
+   "w": "des",
+   "line": 0,
+   "start": 0.378,
+   "end": 0.458
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 0.478,
+   "end": 0.638
+  },
+  {
+   "w": "contraseña",
+   "line": 0,
+   "start": 0.658,
+   "end": 1.138
+  },
+  {
+   "w": "o",
+   "line": 0,
+   "start": 1.158,
+   "end": 1.278
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 1.298,
+   "end": 1.438
+  },
+  {
+   "w": "web",
+   "line": 0,
+   "start": 1.458,
+   "end": 1.598
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 1.618,
+   "end": 1.818
+  },
+  {
+   "w": "imprimir",
+   "line": 0,
+   "start": 1.838,
+   "end": 2.118
+  },
+  {
+   "w": "fotos.",
+   "line": 0,
+   "start": 2.138,
+   "end": 2.478
+  },
+  {
+   "w": "Lola",
+   "line": 1,
+   "start": 2.838,
+   "end": 2.998
+  },
+  {
+   "w": "quiere",
+   "line": 1,
+   "start": 3.018,
+   "end": 3.198
+  },
+  {
+   "w": "ventacopias",
+   "line": 1,
+   "start": 3.218,
+   "end": 3.758
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 3.778,
+   "end": 3.898
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 3.918,
+   "end": 4.038
+  },
+  {
+   "w": "imprenta",
+   "line": 1,
+   "start": 4.058,
+   "end": 4.338
+  },
+  {
+   "w": "le",
+   "line": 1,
+   "start": 4.358,
+   "end": 4.478
+  },
+  {
+   "w": "pide",
+   "line": 1,
+   "start": 4.498,
+   "end": 4.578
+  },
+  {
+   "w": "entrar",
+   "line": 1,
+   "start": 4.598,
+   "end": 4.818
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 4.838,
+   "end": 4.978
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 4.998,
+   "end": 5.078
+  },
+  {
+   "w": "cuenta.",
+   "line": 1,
+   "start": 5.098,
+   "end": 5.338
+  },
+  {
+   "w": "Si",
+   "line": 2,
+   "start": 5.62,
+   "end": 5.72
+  },
+  {
+   "w": "le",
+   "line": 2,
+   "start": 5.74,
+   "end": 5.86
+  },
+  {
+   "w": "da",
+   "line": 2,
+   "start": 5.88,
+   "end": 5.96
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 5.98,
+   "end": 6.1
+  },
+  {
+   "w": "clave,",
+   "line": 2,
+   "start": 6.12,
+   "end": 6.34
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 6.44,
+   "end": 6.5
+  },
+  {
+   "w": "ve",
+   "line": 2,
+   "start": 6.52,
+   "end": 6.58
+  },
+  {
+   "w": "todo.",
+   "line": 2,
+   "start": 6.6,
+   "end": 6.84
+  },
+  {
+   "w": "Para",
+   "line": 3,
+   "start": 7.113,
+   "end": 7.233
+  },
+  {
+   "w": "evitarlo",
+   "line": 3,
+   "start": 7.253,
+   "end": 7.693
+  },
+  {
+   "w": "existe",
+   "line": 3,
+   "start": 7.713,
+   "end": 8.013
+  },
+  {
+   "w": "OAuth,",
+   "line": 3,
+   "start": 8.033,
+   "end": 8.453
+  },
+  {
+   "w": "unas",
+   "line": 3,
+   "start": 8.749,
+   "end": 8.909
+  },
+  {
+   "w": "normas",
+   "line": 3,
+   "start": 8.929,
+   "end": 9.209
+  },
+  {
+   "w": "para",
+   "line": 3,
+   "start": 9.229,
+   "end": 9.409
+  },
+  {
+   "w": "prestar",
+   "line": 3,
+   "start": 9.429,
+   "end": 9.789
+  },
+  {
+   "w": "solo",
+   "line": 3,
+   "start": 9.809,
+   "end": 10.029
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 10.049,
+   "end": 10.209
+  },
+  {
+   "w": "parte",
+   "line": 3,
+   "start": 10.229,
+   "end": 10.409
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.429,
+   "end": 10.609
+  },
+  {
+   "w": "tu",
+   "line": 3,
+   "start": 10.629,
+   "end": 10.709
+  },
+  {
+   "w": "cuenta.",
+   "line": 3,
+   "start": 10.729,
+   "end": 10.949
+  },
+  {
+   "w": "Lola",
+   "line": 4,
+   "start": 11.431,
+   "end": 11.751
+  },
+  {
+   "w": "elige",
+   "line": 4,
+   "start": 11.771,
+   "end": 11.991
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 12.011,
+   "end": 12.171
+  },
+  {
+   "w": "álbum",
+   "line": 4,
+   "start": 12.191,
+   "end": 12.411
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 12.431,
+   "end": 12.758
+  },
+  {
+   "w": "su",
+   "line": 4,
+   "start": 12.778,
+   "end": 12.878
+  },
+  {
+   "w": "servicio",
+   "line": 4,
+   "start": 12.898,
+   "end": 13.178
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 13.198,
+   "end": 13.258
+  },
+  {
+   "w": "fotos",
+   "line": 4,
+   "start": 13.278,
+   "end": 13.498
+  },
+  {
+   "w": "le",
+   "line": 4,
+   "start": 13.518,
+   "end": 13.678
+  },
+  {
+   "w": "da",
+   "line": 4,
+   "start": 13.698,
+   "end": 13.778
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 13.798,
+   "end": 13.918
+  },
+  {
+   "w": "imprenta",
+   "line": 4,
+   "start": 13.938,
+   "end": 14.278
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 14.298,
+   "end": 14.458
+  },
+  {
+   "w": "pase",
+   "line": 4,
+   "start": 14.478,
+   "end": 14.618
+  },
+  {
+   "w": "para",
+   "line": 4,
+   "start": 14.638,
+   "end": 14.838
+  },
+  {
+   "w": "ese",
+   "line": 4,
+   "start": 14.858,
+   "end": 15.018
+  },
+  {
+   "w": "álbum.",
+   "line": 4,
+   "start": 15.038,
+   "end": 15.298
+  },
+  {
+   "w": "Y",
+   "line": 5,
+   "start": 15.554,
+   "end": 15.634
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 15.654,
+   "end": 15.934
+  },
+  {
+   "w": "JWT",
+   "line": 5,
+   "start": 15.954,
+   "end": 16.594
+  },
+  {
+   "w": "es",
+   "line": 5,
+   "start": 16.614,
+   "end": 16.926
+  },
+  {
+   "w": "una",
+   "line": 5,
+   "start": 16.946,
+   "end": 17.086
+  },
+  {
+   "w": "forma",
+   "line": 5,
+   "start": 17.106,
+   "end": 17.286
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 17.306,
+   "end": 17.446
+  },
+  {
+   "w": "fabricar",
+   "line": 5,
+   "start": 17.466,
+   "end": 17.766
+  },
+  {
+   "w": "ese",
+   "line": 5,
+   "start": 17.786,
+   "end": 17.906
+  },
+  {
+   "w": "pase,",
+   "line": 5,
+   "start": 17.926,
+   "end": 18.186
+  },
+  {
+   "w": "una",
+   "line": 5,
+   "start": 18.513,
+   "end": 18.673
+  },
+  {
+   "w": "tarjeta",
+   "line": 5,
+   "start": 18.693,
+   "end": 19.033
+  },
+  {
+   "w": "con",
+   "line": 5,
+   "start": 19.053,
+   "end": 19.133
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 19.153,
+   "end": 19.313
+  },
+  {
+   "w": "datos",
+   "line": 5,
+   "start": 19.333,
+   "end": 19.513
+  },
+  {
+   "w": "escritos",
+   "line": 5,
+   "start": 19.533,
+   "end": 19.913
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 19.933,
+   "end": 20.133
+  },
+  {
+   "w": "una",
+   "line": 5,
+   "start": 20.153,
+   "end": 20.293
+  },
+  {
+   "w": "firma",
+   "line": 5,
+   "start": 20.313,
+   "end": 20.513
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 20.533,
+   "end": 20.693
+  },
+  {
+   "w": "delata",
+   "line": 5,
+   "start": 20.713,
+   "end": 20.953
+  },
+  {
+   "w": "cualquier",
+   "line": 5,
+   "start": 20.973,
+   "end": 21.273
+  },
+  {
+   "w": "cambio.",
+   "line": 5,
+   "start": 21.293,
+   "end": 21.573
+  },
+  {
+   "w": "Se",
+   "line": 6,
+   "start": 21.837,
+   "end": 22.077
+  },
+  {
+   "w": "comprueba",
+   "line": 6,
+   "start": 22.097,
+   "end": 22.297
+  },
+  {
+   "w": "al",
+   "line": 6,
+   "start": 22.317,
+   "end": 22.457
+  },
+  {
+   "w": "momento,",
+   "line": 6,
+   "start": 22.477,
+   "end": 22.757
+  },
+  {
+   "w": "pero",
+   "line": 6,
+   "start": 22.957,
+   "end": 23.134
+  },
+  {
+   "w": "cuesta",
+   "line": 6,
+   "start": 23.154,
+   "end": 23.454
+  },
+  {
+   "w": "anularla,",
+   "line": 6,
+   "start": 23.474,
+   "end": 23.966
+  },
+  {
+   "w": "cuidado,",
+   "line": 6,
+   "start": 24.269,
+   "end": 24.549
+  },
+  {
+   "w": "así",
+   "line": 6,
+   "start": 24.873,
+   "end": 25.013
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 25.033,
+   "end": 25.133
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 25.153,
+   "end": 25.253
+  },
+  {
+   "w": "hace",
+   "line": 6,
+   "start": 25.273,
+   "end": 25.333
+  },
+  {
+   "w": "para",
+   "line": 6,
+   "start": 25.353,
+   "end": 25.513
+  },
+  {
+   "w": "durar",
+   "line": 6,
+   "start": 25.533,
+   "end": 25.813
+  },
+  {
+   "w": "poco,",
+   "line": 6,
+   "start": 25.833,
+   "end": 26.053
+  },
+  {
+   "w": "15",
+   "line": 6,
+   "start": 26.365,
+   "end": 26.505
+  },
+  {
+   "w": "minutos,",
+   "line": 6,
+   "start": 26.525,
+   "end": 26.865
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 27.051,
+   "end": 27.151
+  },
+  {
+   "w": "ejemplo.",
+   "line": 6,
+   "start": 27.171,
+   "end": 27.431
+  },
+  {
+   "w": "Guárdatelo,",
+   "line": 7,
+   "start": 28.035,
+   "end": 28.415
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 28.624,
+   "end": 28.744
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 28.764,
+   "end": 28.904
+  },
+  {
+   "w": "confunden",
+   "line": 7,
+   "start": 28.924,
+   "end": 29.184
+  },
+  {
+   "w": "siempre.",
+   "line": 7,
+   "start": 29.204,
+   "end": 29.504
+  },
+  {
+   "w": "Sígueme",
+   "line": 8,
+   "start": 29.87,
+   "end": 30.138
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 30.138,
+   "end": 30.198
+  },
+  {
+   "w": "noticias",
+   "line": 8,
+   "start": 30.218,
+   "end": 30.478
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 30.498,
+   "end": 30.598
+  },
+  {
+   "w": "punto",
+   "line": 8,
+   "start": 30.618,
+   "end": 30.758
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 30.778,
+   "end": 30.878
+  },
+  {
+   "w": "ya",
+   "line": 8,
+   "start": 30.898,
+   "end": 30.958
+  },
+  {
+   "w": "para",
+   "line": 8,
+   "start": 30.978,
+   "end": 31.178
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "start": 31.198,
+   "end": 31.298
+  },
+  {
+   "w": "perderte",
+   "line": 8,
+   "start": 31.318,
+   "end": 31.638
+  },
+  {
+   "w": "más",
+   "line": 8,
+   "start": 31.658,
+   "end": 31.838
+  },
+  {
+   "w": "información",
+   "line": 8,
+   "start": 31.858,
+   "end": 32.238
+  },
+  {
+   "w": "útil.",
+   "line": 8,
+   "start": 32.258,
+   "end": 32.478
+  }
+ ]
+}

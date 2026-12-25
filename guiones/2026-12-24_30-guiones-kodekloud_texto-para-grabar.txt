@@ -1,0 +1,453 @@
+1. El ingeniero que se muda a tu oficina
+
+Le pidieron un chatbot y lo primero que hizo fue no programarlo.
+Nuria trabaja en una empresa de IA y está en una gestoría.
+En vez de abrir el portátil, se pasa dos días sentada al lado de la gente, mirando.
+Y descubre que el atasco es otro: tres horas diarias copiando facturas a mano.
+Así que cambia el encargo por una meta: bajarlas a veinte minutos.
+Entonces sí, conecta los programas, monta la IA, arregla lo que falla y enseña al equipo a usarla sin ella.
+Ese puesto se llama forward deployed engineer: un ingeniero destinado en casa del cliente.
+Si conoces a un programador que sabe escuchar, mándaselo.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+2. La IA que aprendió a callarse
+
+Castigaron a una IA por pensar en hacer trampas.
+Salió regular.
+Muchas IA escriben sus pasos antes de contestar, como quien piensa en voz alta.
+Piensa en Hugo, nueve años, diez cuentas de deberes y una calculadora escondida.
+Si murmura "voy a copiar", le pillas.
+Pero si le castigas por murmurar, copiará en silencio.
+OpenAI contó algo muy parecido en marzo de dos mil veinticinco.
+Penalizó a un modelo cuando escribía que iba a hacer trampa.
+Las trampas siguieron, solo que dejó de anunciarlas.
+Por eso recomiendan no castigar esos pensamientos: son la ventana para vigilarlo.
+¿Tú te fías de una IA porque te explique sus pasos, sí o no?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+3. El pase y las normas del pase
+
+No le des tu contraseña a una web para imprimir fotos.
+Lola quiere veinte copias, y la imprenta le pide entrar en su cuenta.
+Si le da la clave, lo ve todo.
+Para evitarlo existe OAuth, unas normas para prestar solo una parte de tu cuenta.
+Lola elige un álbum, y su servicio de fotos le da a la imprenta un pase para ese álbum.
+¿Y el JWT? Una forma de fabricar ese pase: una tarjeta con los datos escritos y una firma que delata cualquier cambio.
+Se comprueba al momento, pero cuesta anularla.
+Así que se hace para durar poco, quince minutos, por ejemplo.
+Guárdatelo, que se confunden siempre.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+4. Claude Opus 5.6: mismo precio, menos factura
+
+Claude no ha bajado el precio, pero te puede salir más barato.
+Acaba de salir Opus 5.6 y cuesta como el anterior: cuatro dólares por millón de trocitos de palabra que lee y veinte por millón que escribe.
+El truco está en cuántos gasta.
+Pongamos que Irene paga cien dólares al mes por programar su tienda.
+En una prueba externa, el nuevo tardó la mitad y costó un cuarenta y cuatro por ciento menos.
+Con esa rebaja, Irene pagaría cincuenta y seis.
+Y según Anthropic, también programa mejor.
+Pero es una sola prueba, así que mide con tus propias tareas.
+¿Cambias ya o esperas?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+5. Examen de AWS: la respuesta a medias
+
+Pregunta de examen de AWS, y tienes tres opciones.
+La agencia de viajes de Teresa usa una IA que consulta dos mil fichas de hoteles.
+Si pregunta a qué hora cierra una piscina, acierta.
+Si le pide comparar tres hoteles para cinco noches con desayuno, contesta a medias.
+¿Qué haces?
+A, meter más fichas.
+B, entrenar otra IA desde cero.
+C, pedirle que razone paso a paso.
+Piénsalo.
+Es la C.
+Las fichas las encuentra; donde se pierde es al juntarlas.
+Con pasos, mira cada precio, suma los desayunos y solo entonces compara.
+Eso se llama chain of thought, cadena de razonamiento.
+Si alguien de tu equipo prepara el examen, mándaselo.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+6. Quién se queda la acción en la bolsa
+
+Hay una acción a la venta y tres personas la quieren.
+Pablo ofrece veinte euros.
+Carmen, veintiuno.
+Sonia también veintiuno, pero llega un segundo después.
+Entonces Raúl vende la suya a quien pague al menos veinte.
+Primero manda el precio, así que Pablo se queda fuera.
+Y como hay empate, manda la hora: gana Carmen.
+Vale, pero ¿cómo evitan vendérsela también a Sonia?
+En muchas bolsas, las órdenes de cada acción se atienden de una en una, como en una ventanilla con un solo empleado.
+Cuando le toca a Sonia, esa acción ya no está.
+¿Te parece justo que decida un segundo?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+7. La IA va lenta y el servidor dice que descansa
+
+Tu servidor va descansado y tus clientes llevan un minuto esperando.
+Con la IA pasa mucho, y se entiende en la pizzería de Bruno.
+Bruno pone otro horno cuando ve agobiado al camarero.
+Pero el camarero solo apunta pedidos, así que nunca se agobia.
+Entonces mira el horno, y tampoco: está encendido igual con dos pizzas que con veinte.
+Lo que tiene que mirar es la cola.
+¿Treinta pedidos esperando? Otro horno.
+En una IA, el camarero es el procesador normal, y el horno, la tarjeta gráfica, que hace casi todo el trabajo.
+Para saber cuándo añadir máquinas, cuenta las peticiones en espera.
+Mira hoy qué número vigila tu servidor.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+8. El becario que acelera a la IA
+
+Para escribir una sola palabra, esta IA mueve sesenta gigas.
+Son treinta mil millones de números, a dos bytes cada uno, y los repasa todos por cada palabra, más o menos.
+El chip calcula rapidísimo, pero se pasa el rato esperándolos.
+La solución es ponerle un becario.
+Dani, una IA pequeña y veloz, propone: "más vale pájaro en jaula".
+Elena, la grande, revisa las cinco palabras de una vez.
+Acepta cuatro, tacha "jaula" y pone "mano".
+Cinco palabras en un viaje, en vez de cinco viajes.
+Y el texto queda igual que si lo hubiera escrito Elena sola.
+Si Dani falla mucho, apenas se gana tiempo.
+¿Tú serías Dani o Elena?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+9. Dos formas de buscar las llaves
+
+¿Cómo buscas las llaves, por habitaciones o cajón a cajón?
+La casa de Sara tiene cocina, salón y dormitorio, con dos cajones en cada sitio.
+Puede echar un vistazo a las tres habitaciones y dejar los cajones para luego.
+Si las llaves están sobre la cama, las ve en la tercera mirada.
+O acabar cada habitación, con sus cajones, antes de pasar a otra.
+Así, la cama es la séptima.
+Pero si están en el primer cajón de la cocina, se da la vuelta: esta tarda dos miradas y la otra, cuatro.
+Los ordenadores buscan igual, y lo llaman búsqueda en anchura y en profundidad.
+Ninguna gana siempre.
+¿Cuál usas?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+10. Examen de AWS: la IA que se lo aprendió de memoria
+
+Noventa y nueve aciertos de cien, y esta IA no sirve.
+Vicent la usa en su cooperativa para separar las naranjas malas por foto.
+Los noventa y nueve son con las fotos con las que aprendió.
+Con fotos nuevas, setenta.
+Examen de AWS: ¿cómo lo arreglas?
+A, más horas con las mismas fotos.
+B, una IA todavía más grande.
+C, fotos más variadas y parar el entrenamiento antes.
+Tres, dos, uno.
+La C.
+Las otras dos la empujan a memorizar más.
+Eso es el sobreajuste: se sabe las respuestas, pero no ha entendido las naranjas.
+Se para justo cuando empieza a empeorar con fotos nuevas.
+¿La has acertado?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+11. Una IA repartida entre cuatro tarjetas
+
+Hay IA tan grandes que no caben en una tarjeta gráfica.
+Toca repartirlas, como Marina, que tiene una tarta de ocho capas y cuatro pasteleros.
+Puede ponerlos a todos en la misma capa, cada uno con un cuarto.
+Van a la vez, pero tienen que hablar sin parar para que las piezas encajen.
+O puede dar dos capas a cada uno y que se pasen la tarta en cadena.
+Hablan poco, pero el último está de brazos cruzados hasta que le llega algo.
+Lo primero se llama paralelismo de tensor, y lo segundo, de pipeline, que es una tubería.
+Los sistemas grandes suelen mezclar las dos.
+¿Tú cómo repartirías la tarta?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+12. Has borrado a todos tus clientes
+
+Son las cinco de la tarde y has borrado ocho mil clientes.
+Le pasa a Óscar en su gimnasio.
+Tiene una copia de las tres de la mañana, y lo primero que piensa es ponerla encima.
+Mala idea: perdería catorce horas de pagos y reservas.
+Mejor abrir esa copia en otro ordenador.
+Después usa el registro de cambios, un diario donde la base de datos apunta todo.
+Lo repite hasta las cuatro y cincuenta y nueve, un minuto antes del desastre.
+Y de ahí se lleva solo los clientes perdidos.
+Funciona si ese diario estaba encendido.
+Pregunta hoy mismo si el tuyo lo está.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+13. Un número entre un millón
+
+Piensa un número del uno al millón: lo saco en veinte preguntas.
+Leo pregunta si pasa de quinientos mil, y ya ha tirado la mitad.
+Repite, y tira otra mitad.
+Así guardan los datos muchos programas: en un árbol donde cada desvío descarta media lista.
+Pero si los metes en orden, uno, dos, tres, el árbol crece como un palo.
+Sin ramas no descartas nada, y puedes tardar un millón de pasos.
+Por eso hay árboles que se recolocan solos.
+El llamado AVL no deja que un lado le saque más de un nivel al otro.
+Guardar cuesta algo más, pero encuentras enseguida.
+Prueba el juego con alguien esta noche.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+14. Por qué se te emborrona YouTube
+
+Tu vídeo se pone borroso para que no se te pare.
+Julia va en el tren viendo YouTube y entra en una zona con mala cobertura.
+YouTube guarda cada vídeo en varias calidades y cortado en trocitos de pocos segundos.
+Imagina que un trozo de cuatro segundos pesa cinco megas en alta calidad y uno en baja.
+A Julia le entra ahora un mega por segundo.
+El trozo nítido tardaría cinco segundos en llegar y solo dura cuatro, así que el vídeo se pararía.
+El borroso llega en uno.
+El reproductor lo nota y cambia al borroso en el siguiente trozo.
+¿Qué prefieres, verlo borroso o verlo parado?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+15. Encontrar un paquete entre diez millones
+
+¿Cómo encuentras un paquete entre diez millones casi sin buscar?
+A Pilar solo le piden el teléfono.
+Acaba en ochenta y dos, así que van directos al estante ochenta y dos.
+Eso es una tabla hash: una cuenta rápida te dice en qué hueco está cada cosa.
+Si dos paquetes caen en el mismo, toca mirar los dos.
+La otra opción es un árbol: nombres ordenados, y en cada paso descartas la mitad.
+Con diez millones, unas veinticuatro comparaciones frente a un salto.
+Entonces, ¿para qué quieres el árbol?
+Para sacar todos los clientes de la A a la C, que ahí van seguidos.
+¿Salto o árbol, con cuál te quedas?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+16. Examen de AWS: mil papeles al día
+
+A Rosa le llegan mil solicitudes al día en fotos torcidas.
+Trabaja en un ayuntamiento y necesita sacar nombre, fecha e importe, y tapar los datos personales.
+En su equipo nadie sabe entrenar una IA.
+El examen de AWS te da tres salidas.
+Una, crear un modelo propio.
+Dos, juntar Amazon Textract con Amazon Comprehend.
+Tres, usar Amazon Polly.
+Párate un segundo y elige.
+Polly cae, porque convierte texto en voz.
+El modelo propio también, porque no hay quien lo entrene.
+Queda la dos: Textract lee la foto y saca los campos, y Comprehend señala qué datos son personales para taparlos.
+Los dos vienen ya entrenados.
+Guárdatelo si te examinas pronto.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+17. Cómo adivina el móvil lo que escribes
+
+Escribes tres letras y el móvil ya sabe por dónde vas.
+Mateo pone "cam", y le salen camión, camisa y camino.
+Podría comparar esas letras con todo el diccionario, palabra por palabra.
+Hay un atajo mejor: guardar las palabras como un camino de letras.
+La ce lleva a la a, la a lleva a la eme, y desde ahí solo sigues las salidas que existen.
+Se llama trie, y las palabras comparten el principio.
+Esas tres suman dieciocho letras, pero caben en diez casillas.
+La pega es que cada casilla también recuerda adónde se puede ir después, y eso ocupa memoria.
+¿Tú aceptas las sugerencias o las tienes quitadas?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+18. Cómo sabe WhatsApp que te están escribiendo
+
+¿Cómo sabe WhatsApp que alguien te está escribiendo?
+¿Y se chiva de lo que borra?
+Ana escribe a Luis cuarenta letras.
+Lo fácil: un aviso por letra. Cuarenta avisos.
+Pero WhatsApp mueve unos cien mil millones de mensajes al día.
+Si todos fueran así, serían cuatro billones de avisos diarios.
+Por eso, cuando Ana empieza, su móvil manda una señal aparte: "escribiendo".
+Pasa por el servidor y llega a Luis sin ninguna letra.
+Si Ana para o envía, se borra sola.
+Eso sí, si Ana se arrepiente, Luis quizá la ha visto.
+Resumen: Luis ve que Ana escribe, nunca lo que borra.
+Mándaselo a quien siempre escribe y nunca envía.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+19. ¿Ha llegado la singularidad?
+
+De una hora de trabajo a veintisiete, en menos de dos años.
+Hasta ahí ha crecido el encargo que una IA puede sacar sola, según METR, una organización que lo mide.
+Para Marcos, que programa, sería pasar de delegar un recado a delegar más de tres jornadas.
+Por eso se habla de la singularidad: el momento en que las máquinas diseñen máquinas mejores, tan rápido que no podamos seguirlas.
+¿Estamos ahí?
+No.
+Con esos encargos tan largos acierta la mitad de las veces.
+Además, son tareas que se pueden comprobar, y Marcos sigue decidiendo cuáles merecen la pena.
+¿Tú crees que lo veremos, sí o no?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+20. El candado del navegador no lo tapa todo
+
+¿Para qué quieres clave en el wifi si la web lleva candado?
+Candela abre su banco desde el sofá, y a diez metros hay un vecino con antena.
+El candado del navegador es un sobre cerrado: nadie lee lo de dentro.
+Pero muchas veces la dirección va escrita por fuera.
+El vecino no ve su saldo, aunque sí puede ver a qué banco entra.
+El cifrado del wifi mete ese sobre en una bolsa opaca desde el móvil hasta el router.
+Allí se quita la bolsa, y el sobre sigue cerrado hasta el banco.
+Mira en los ajustes que tu wifi ponga WPA dos o WPA tres.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+21. Por qué Amazon suelta su IA
+
+Amazon deja que te descargues una IA de más de un billón.
+Un billón de parámetros, los números donde guarda lo que ha aprendido.
+Se llama Ergo, y puedes usarla en tu negocio.
+Según una prueba de la propia Amazon, programa mejor que GPT 5.5: sesenta y cinco puntos frente a cincuenta y cinco.
+¿Y por qué la suelta?
+La jugada parece la de regalar la receta y alquilar el horno.
+Ramón se la quiere bajar para su tienda, pero no cabe en su portátil.
+Necesita ordenadores enormes, y Amazon vive de alquilarlos.
+Es mi lectura, ellos no lo cuentan así.
+¿Tú qué ves, generosidad o negocio?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+22. La IA y el candado de tu banco
+
+Una IA ha ayudado a abrir un candado de doscientas sesenta cifras.
+Antes de asustarte por tu banco, mira a Gabriel.
+Multiplica cincuenta y tres por sesenta y uno y le sale tres mil doscientos treinta y tres.
+Pero dale solo el resultado y que adivine los dos números.
+Ahí suda.
+Ese es el truco del cifrado RSA, con números gigantes.
+En septiembre, el agente Devin ayudó a deshacer uno de doscientas sesenta cifras.
+Dieciséis días después cayó otro de doscientas setenta, con ayuda de Claude.
+Las claves normales de hoy tienen seiscientas diecisiete, y cada cifra lo complica más.
+Siguen lejísimos.
+Mándaselo al amigo que ya quería sacar el dinero.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+23. Robar hoy para leer mañana
+
+Te pueden robar un secreto hoy y leerlo dentro de años.
+Alicia tiene treinta años y envía su historial médico cifrado.
+Un ladrón lo copia, no puede abrirlo y lo guarda.
+Espera a que exista un ordenador cuántico potente, una máquina capaz de abrir algunas cerraduras digitales de hoy.
+Alicia quiere que siga siendo privado cuando cumpla sesenta.
+Si cambiamos la cerradura cuando llegue esa máquina, para ella será tarde.
+Por eso se está cambiando ya, con problemas matemáticos que se creen difíciles también para un ordenador cuántico.
+Se llama criptografía poscuántica.
+Pero lo ya robado no se arregla, y cambiar todo internet lleva años.
+¿Te preocupa o te da igual?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+24. Así mira tu foto una IA
+
+Tu foto, para una IA, son ciento noventa y seis cuadraditos.
+Paula le manda una de su ficus, con hojas amarillas, y pregunta qué le pasa.
+Un modelo típico corta la imagen en catorce filas de catorce.
+Cada cuadradito se convierte en números, y una pieza los traduce al idioma de las palabras.
+Así lee la foto y la pregunta seguidas, como una sola frase.
+Y para contestar se fija más en los cuadraditos amarillos.
+Eso es una IA multimodal: entiende texto e imagen a la vez.
+El truco: si la mancha es pequeña, acércate, para que ocupe más cuadraditos.
+Pruébalo hoy con esa planta que tienes medio muerta.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+25. El primer cliente siempre espera
+
+¿Por qué tu web le va lenta justo al primer cliente?
+Lucas vende guitarras desde Sevilla, y le compran mucho en México.
+Para que las fotos no crucen el océano cada vez, usa una CDN, una red de almacenes con copias cerca del cliente.
+Con el sistema pull, el almacén pide la foto cuando alguien la quiere.
+El primer mexicano espera, digamos, tres segundos, y los demás la reciben casi al instante.
+Con el sistema push, Lucas la envía antes, y no espera nadie.
+Pero paga sitio por fotos que quizá nadie mire.
+Para un catálogo enorme, pull; para un gran estreno, push.
+¿Lo tuyo es catálogo o estreno?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+26. Por qué Anthropic se pasó a Rust
+
+Anthropic ha cambiado de idioma el programa que atiende a Claude.
+Piensa en Inés, una cocinera con la receta en japonés.
+Python, el lenguaje de antes, es cocinar con un intérprete que traduce cada paso.
+Para un plato, estupendo.
+Pero según Anthropic, desde principios de dos mil veinticuatro su tráfico se ha multiplicado por mil ochocientos.
+Rust, el nuevo, es traducir la receta entera antes de encender el fuego.
+Según ellos, cada petición gasta un setenta por ciento menos de procesador, y Claude empieza a responder un veinte por ciento antes.
+¿Y quién escribió la mayor parte?
+Agentes de Claude.
+Mándaselo al que defiende Python a muerte.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+27. Una IA grande enseña a una pequeña
+
+Esta IA pide ciento cuarenta gigas de memoria.
+Tu móvil no llega.
+Son setenta mil millones de números, a dos bytes cada uno.
+Si la recortas a lo loco, la estropeas.
+Mejor ponerla a dar clase.
+Manuela, la grande, completa la frase "café con".
+No dice solo "leche": reparte un ochenta por ciento a leche, un quince a hielo y un cinco al resto.
+Iker, la pequeña, copia ese reparto, dudas incluidas, y aprende más que viendo solo la respuesta.
+Tras muchas frases, Iker trabaja solo en tu móvil.
+Se llama destilación.
+Sabe menos que Manuela, pero cabe.
+¿Prefieres una IA lista en la nube o una apañada en el bolsillo?
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+28. La pizarra que salva tu web
+
+Doscientos clientes preguntan lo mismo: qué hay hoy de menú.
+Fran, el camarero, va a la cocina cada vez, treinta segundos por viaje.
+Son cien minutos andando para traer la misma respuesta.
+Así que va una vez y lo apunta en una pizarra.
+En una web, la cocina es la base de datos, que busca, cuenta y ordena para cada visita.
+La pizarra es la caché, una memoria rápida con la respuesta ya preparada.
+El peligro es que se acaben las lentejas y la pizarra no se entere.
+Por eso cada dato caduca, y entonces se vuelve a preguntar.
+Si tu web se arrastra, pregunta a tu informático por la pizarra.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+29. El coche de Uber no se mueve así
+
+El cochecito que ves moverse en Uber es medio inventado.
+Elsa espera en la estación y lo ve deslizarse por la calle, suave, sin saltos.
+Pero a su móvil la posición solo le llega cada pocos segundos.
+Pintada tal cual, el coche iría a brincos de, pongamos, cincuenta metros.
+Así que la app dibuja el recorrido entre el último punto y el nuevo.
+Eso se llama interpolar: rellenar el hueco entre dos datos.
+Y hay otro apaño, porque el GPS falla unos metros y puede colocar el coche encima de un edificio.
+Uber lo pega a la calle que mejor encaja.
+Fíjate la próxima vez que pidas uno.
+Sígueme en noticiasde.ia para no perderte más información útil.
+
+
+30. Una caseta aparte para tu IA
+
+¿Dejarías a una IA sola con tu portátil toda la noche?
+Víctor quiere tenerla ocho horas programando.
+Lo normal sería encerrarla en un contenedor, una habitación aislada dentro de tu ordenador.
+Pero esa habitación comparte los cimientos de la casa, y a veces se le deja la llave maestra para crear otras.
+Con ella, la IA puede pedir una habitación nueva con tus archivos dentro.
+Docker propone sacarla al jardín.
+Cada agente va en una microVM, un ordenador en miniatura con sus propios cimientos y su propia llave.
+Si rompe algo, lo rompe en su caseta.
+Se llama Docker Sandboxes, y todavía es experimental.
+¿Tú la dejarías, sí o no?
+Sígueme en noticiasde.ia para no perderte más información útil.

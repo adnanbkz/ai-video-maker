@@ -1,0 +1,749 @@
+{
+ "duration": 31.974467,
+ "words": [
+  {
+   "w": "Piensa",
+   "line": 0,
+   "start": 0.019,
+   "end": 0.359
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.379,
+   "end": 0.439
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 0.459,
+   "end": 0.539
+  },
+  {
+   "w": "número",
+   "line": 0,
+   "start": 0.559,
+   "end": 0.739
+  },
+  {
+   "w": "del",
+   "line": 0,
+   "start": 0.759,
+   "end": 0.919
+  },
+  {
+   "w": "uno",
+   "line": 0,
+   "start": 0.939,
+   "end": 1.059
+  },
+  {
+   "w": "al",
+   "line": 0,
+   "start": 1.079,
+   "end": 1.199
+  },
+  {
+   "w": "millón,",
+   "line": 0,
+   "start": 1.219,
+   "end": 1.537
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 1.701,
+   "end": 1.821
+  },
+  {
+   "w": "saco",
+   "line": 0,
+   "start": 1.841,
+   "end": 2.041
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.061,
+   "end": 2.101
+  },
+  {
+   "w": "20",
+   "line": 0,
+   "start": 2.101,
+   "end": 2.261
+  },
+  {
+   "w": "preguntas,",
+   "line": 0,
+   "start": 2.281,
+   "end": 2.761
+  },
+  {
+   "w": "leo",
+   "line": 0,
+   "start": 3.001,
+   "end": 3.181
+  },
+  {
+   "w": "preguntas",
+   "line": 0,
+   "start": 3.201,
+   "end": 3.481
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 3.501,
+   "end": 3.661
+  },
+  {
+   "w": "pasa",
+   "line": 0,
+   "start": 3.681,
+   "end": 3.821
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 3.841,
+   "end": 4.001
+  },
+  {
+   "w": "500",
+   "line": 0,
+   "start": 4.021,
+   "end": 4.241
+  },
+  {
+   "w": "mil,",
+   "line": 0,
+   "start": 4.261,
+   "end": 4.521
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 4.7,
+   "end": 4.82
+  },
+  {
+   "w": "ya",
+   "line": 0,
+   "start": 4.84,
+   "end": 4.96
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 4.98,
+   "end": 5.04
+  },
+  {
+   "w": "tirado",
+   "line": 0,
+   "start": 5.06,
+   "end": 5.24
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 5.26,
+   "end": 5.36
+  },
+  {
+   "w": "mitad,",
+   "line": 0,
+   "start": 5.38,
+   "end": 5.62
+  },
+  {
+   "w": "repite",
+   "line": 0,
+   "start": 6.077,
+   "end": 6.317
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 6.337,
+   "end": 6.497
+  },
+  {
+   "w": "tira",
+   "line": 0,
+   "start": 6.517,
+   "end": 6.657
+  },
+  {
+   "w": "otra",
+   "line": 0,
+   "start": 6.677,
+   "end": 6.797
+  },
+  {
+   "w": "mitad,",
+   "line": 0,
+   "start": 6.817,
+   "end": 7.097
+  },
+  {
+   "w": "así",
+   "line": 0,
+   "start": 7.336,
+   "end": 7.496
+  },
+  {
+   "w": "guardan",
+   "line": 0,
+   "start": 7.516,
+   "end": 7.796
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 7.816,
+   "end": 7.936
+  },
+  {
+   "w": "datos",
+   "line": 0,
+   "start": 7.956,
+   "end": 8.116
+  },
+  {
+   "w": "muchos",
+   "line": 0,
+   "start": 8.136,
+   "end": 8.396
+  },
+  {
+   "w": "programas,",
+   "line": 0,
+   "start": 8.416,
+   "end": 8.869
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 9.018,
+   "end": 9.188
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 9.208,
+   "end": 9.348
+  },
+  {
+   "w": "árbol",
+   "line": 0,
+   "start": 9.368,
+   "end": 9.548
+  },
+  {
+   "w": "donde",
+   "line": 0,
+   "start": 9.568,
+   "end": 9.788
+  },
+  {
+   "w": "cada",
+   "line": 0,
+   "start": 9.808,
+   "end": 10.068
+  },
+  {
+   "w": "desvío",
+   "line": 0,
+   "start": 10.088,
+   "end": 10.428
+  },
+  {
+   "w": "descarta",
+   "line": 0,
+   "start": 10.448,
+   "end": 10.868
+  },
+  {
+   "w": "media",
+   "line": 0,
+   "start": 10.888,
+   "end": 11.148
+  },
+  {
+   "w": "lista,",
+   "line": 0,
+   "start": 11.168,
+   "end": 11.408
+  },
+  {
+   "w": "pero",
+   "line": 0,
+   "start": 11.658,
+   "end": 11.798
+  },
+  {
+   "w": "si",
+   "line": 0,
+   "start": 11.818,
+   "end": 11.918
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 11.938,
+   "end": 12.098
+  },
+  {
+   "w": "metes",
+   "line": 0,
+   "start": 12.118,
+   "end": 12.318
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 12.338,
+   "end": 12.518
+  },
+  {
+   "w": "orden,",
+   "line": 0,
+   "start": 12.538,
+   "end": 12.738
+  },
+  {
+   "w": "uno,",
+   "line": 0,
+   "start": 12.938,
+   "end": 13.167
+  },
+  {
+   "w": "dos,",
+   "line": 0,
+   "start": 13.318,
+   "end": 13.558
+  },
+  {
+   "w": "tres,",
+   "line": 0,
+   "start": 13.766,
+   "end": 14.006
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 14.232,
+   "end": 14.352
+  },
+  {
+   "w": "árbol",
+   "line": 0,
+   "start": 14.372,
+   "end": 14.592
+  },
+  {
+   "w": "crece",
+   "line": 0,
+   "start": 14.612,
+   "end": 14.832
+  },
+  {
+   "w": "como",
+   "line": 0,
+   "start": 14.852,
+   "end": 15.032
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 15.052,
+   "end": 15.192
+  },
+  {
+   "w": "palo,",
+   "line": 0,
+   "start": 15.212,
+   "end": 15.432
+  },
+  {
+   "w": "sin",
+   "line": 0,
+   "start": 15.688,
+   "end": 15.808
+  },
+  {
+   "w": "dramas",
+   "line": 0,
+   "start": 15.828,
+   "end": 16.088
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 16.108,
+   "end": 16.308
+  },
+  {
+   "w": "descartas",
+   "line": 0,
+   "start": 16.328,
+   "end": 16.728
+  },
+  {
+   "w": "nada",
+   "line": 0,
+   "start": 16.748,
+   "end": 16.948
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 16.968,
+   "end": 17.168
+  },
+  {
+   "w": "ya",
+   "line": 0,
+   "start": 17.188,
+   "end": 17.328
+  },
+  {
+   "w": "puedes",
+   "line": 0,
+   "start": 17.348,
+   "end": 17.528
+  },
+  {
+   "w": "tardar",
+   "line": 0,
+   "start": 17.548,
+   "end": 17.828
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 17.848,
+   "end": 17.928
+  },
+  {
+   "w": "millón",
+   "line": 0,
+   "start": 17.948,
+   "end": 18.068
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 18.088,
+   "end": 18.248
+  },
+  {
+   "w": "pasos,",
+   "line": 0,
+   "start": 18.268,
+   "end": 18.5
+  },
+  {
+   "w": "por",
+   "line": 0,
+   "start": 18.751,
+   "end": 18.891
+  },
+  {
+   "w": "eso",
+   "line": 0,
+   "start": 18.911,
+   "end": 18.991
+  },
+  {
+   "w": "hay",
+   "line": 0,
+   "start": 19.011,
+   "end": 19.131
+  },
+  {
+   "w": "árboles",
+   "line": 0,
+   "start": 19.151,
+   "end": 19.411
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 19.431,
+   "end": 19.551
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 19.571,
+   "end": 19.751
+  },
+  {
+   "w": "recolocan",
+   "line": 0,
+   "start": 19.771,
+   "end": 20.131
+  },
+  {
+   "w": "solos,",
+   "line": 0,
+   "start": 20.151,
+   "end": 20.435
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 20.746,
+   "end": 20.886
+  },
+  {
+   "w": "llamado",
+   "line": 0,
+   "start": 20.906,
+   "end": 21.226
+  },
+  {
+   "w": "AVL",
+   "line": 0,
+   "start": 21.246,
+   "end": 21.926
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 21.946,
+   "end": 22.106
+  },
+  {
+   "w": "deja",
+   "line": 0,
+   "start": 22.126,
+   "end": 22.346
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 22.366,
+   "end": 22.769
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 22.769,
+   "end": 22.963
+  },
+  {
+   "w": "lado",
+   "line": 0,
+   "start": 22.983,
+   "end": 23.223
+  },
+  {
+   "w": "le",
+   "line": 0,
+   "start": 23.243,
+   "end": 23.483
+  },
+  {
+   "w": "saque",
+   "line": 0,
+   "start": 23.503,
+   "end": 23.643
+  },
+  {
+   "w": "más",
+   "line": 0,
+   "start": 23.663,
+   "end": 23.883
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 23.903,
+   "end": 23.983
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 24.003,
+   "end": 24.083
+  },
+  {
+   "w": "nivel",
+   "line": 0,
+   "start": 24.103,
+   "end": 24.243
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 24.263,
+   "end": 24.383
+  },
+  {
+   "w": "otro,",
+   "line": 0,
+   "start": 24.403,
+   "end": 24.543
+  },
+  {
+   "w": "guardar",
+   "line": 0,
+   "start": 24.804,
+   "end": 25.164
+  },
+  {
+   "w": "cuesta",
+   "line": 0,
+   "start": 25.184,
+   "end": 25.424
+  },
+  {
+   "w": "algo",
+   "line": 0,
+   "start": 25.444,
+   "end": 25.644
+  },
+  {
+   "w": "más,",
+   "line": 0,
+   "start": 25.664,
+   "end": 25.824
+  },
+  {
+   "w": "pero",
+   "line": 0,
+   "start": 26.035,
+   "end": 26.135
+  },
+  {
+   "w": "encuentras",
+   "line": 0,
+   "start": 26.155,
+   "end": 26.495
+  },
+  {
+   "w": "enseguida,",
+   "line": 0,
+   "start": 26.515,
+   "end": 26.94
+  },
+  {
+   "w": "prueba",
+   "line": 0,
+   "start": 27.23,
+   "end": 27.37
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 27.39,
+   "end": 27.53
+  },
+  {
+   "w": "juego",
+   "line": 0,
+   "start": 27.55,
+   "end": 27.71
+  },
+  {
+   "w": "con",
+   "line": 0,
+   "start": 27.73,
+   "end": 27.91
+  },
+  {
+   "w": "alguien",
+   "line": 0,
+   "start": 27.93,
+   "end": 28.15
+  },
+  {
+   "w": "esta",
+   "line": 0,
+   "start": 28.17,
+   "end": 28.35
+  },
+  {
+   "w": "noche,",
+   "line": 0,
+   "start": 28.37,
+   "end": 28.61
+  },
+  {
+   "w": "Sígueme",
+   "line": 0,
+   "start": 28.91,
+   "end": 29.301
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 29.301,
+   "end": 29.401
+  },
+  {
+   "w": "Noticias",
+   "line": 0,
+   "start": 29.421,
+   "end": 29.661
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 29.681,
+   "end": 29.781
+  },
+  {
+   "w": "Punta",
+   "line": 0,
+   "start": 29.801,
+   "end": 29.981
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 30.001,
+   "end": 30.041
+  },
+  {
+   "w": "Ya",
+   "line": 0,
+   "start": 30.041,
+   "end": 30.121
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 30.141,
+   "end": 30.361
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 30.381,
+   "end": 30.481
+  },
+  {
+   "w": "perderte",
+   "line": 0,
+   "start": 30.501,
+   "end": 30.781
+  },
+  {
+   "w": "más",
+   "line": 0,
+   "start": 30.801,
+   "end": 30.981
+  },
+  {
+   "w": "tips.",
+   "line": 0,
+   "start": 31.001,
+   "end": 31.241
+  }
+ ]
+}

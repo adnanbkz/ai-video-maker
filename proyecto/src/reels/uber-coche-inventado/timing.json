@@ -1,0 +1,737 @@
+{
+ "duration": 30.93771,
+ "words": [
+  {
+   "w": "El",
+   "line": 0,
+   "start": 0.019,
+   "end": 0.179
+  },
+  {
+   "w": "coche",
+   "line": 0,
+   "start": 0.199,
+   "end": 0.379
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.399,
+   "end": 0.579
+  },
+  {
+   "w": "Uber",
+   "line": 0,
+   "start": 0.599,
+   "end": 0.739
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 0.759,
+   "end": 0.939
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 0.959,
+   "end": 1.079
+  },
+  {
+   "w": "mueve",
+   "line": 0,
+   "start": 1.099,
+   "end": 1.239
+  },
+  {
+   "w": "así,",
+   "line": 0,
+   "start": 1.259,
+   "end": 1.459
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 1.752,
+   "end": 1.832
+  },
+  {
+   "w": "cochecito",
+   "line": 0,
+   "start": 1.852,
+   "end": 2.232
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 2.252,
+   "end": 2.332
+  },
+  {
+   "w": "ves",
+   "line": 0,
+   "start": 2.352,
+   "end": 2.472
+  },
+  {
+   "w": "moverse",
+   "line": 0,
+   "start": 2.492,
+   "end": 2.772
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.792,
+   "end": 2.892
+  },
+  {
+   "w": "Uber",
+   "line": 0,
+   "start": 2.912,
+   "end": 3.092
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 3.112,
+   "end": 3.332
+  },
+  {
+   "w": "medio",
+   "line": 0,
+   "start": 3.352,
+   "end": 3.472
+  },
+  {
+   "w": "inventado.",
+   "line": 0,
+   "start": 3.492,
+   "end": 3.972
+  },
+  {
+   "w": "Elsa",
+   "line": 1,
+   "start": 4.207,
+   "end": 4.387
+  },
+  {
+   "w": "espera",
+   "line": 1,
+   "start": 4.407,
+   "end": 4.687
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 4.707,
+   "end": 4.787
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 4.807,
+   "end": 4.927
+  },
+  {
+   "w": "estación",
+   "line": 1,
+   "start": 4.947,
+   "end": 5.227
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.247,
+   "end": 5.407
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 5.427,
+   "end": 5.507
+  },
+  {
+   "w": "ve",
+   "line": 1,
+   "start": 5.527,
+   "end": 5.587
+  },
+  {
+   "w": "deslizarse",
+   "line": 1,
+   "start": 5.607,
+   "end": 6.067
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 6.087,
+   "end": 6.207
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 6.227,
+   "end": 6.347
+  },
+  {
+   "w": "calle,",
+   "line": 1,
+   "start": 6.367,
+   "end": 6.507
+  },
+  {
+   "w": "suave,",
+   "line": 1,
+   "start": 6.806,
+   "end": 7.126
+  },
+  {
+   "w": "sin",
+   "line": 1,
+   "start": 7.246,
+   "end": 7.326
+  },
+  {
+   "w": "saltos,",
+   "line": 1,
+   "start": 7.346,
+   "end": 7.726
+  },
+  {
+   "w": "pero",
+   "line": 1,
+   "start": 7.929,
+   "end": 8.029
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 8.049,
+   "end": 8.169
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 8.189,
+   "end": 8.229
+  },
+  {
+   "w": "móvil",
+   "line": 1,
+   "start": 8.229,
+   "end": 8.449
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 8.469,
+   "end": 8.549
+  },
+  {
+   "w": "posición",
+   "line": 1,
+   "start": 8.569,
+   "end": 8.969
+  },
+  {
+   "w": "solo",
+   "line": 1,
+   "start": 8.989,
+   "end": 9.209
+  },
+  {
+   "w": "le",
+   "line": 1,
+   "start": 9.229,
+   "end": 9.409
+  },
+  {
+   "w": "llega",
+   "line": 1,
+   "start": 9.429,
+   "end": 9.549
+  },
+  {
+   "w": "cada",
+   "line": 1,
+   "start": 9.569,
+   "end": 9.769
+  },
+  {
+   "w": "pocos",
+   "line": 1,
+   "start": 9.789,
+   "end": 10.029
+  },
+  {
+   "w": "segundos.",
+   "line": 1,
+   "start": 10.049,
+   "end": 10.429
+  },
+  {
+   "w": "Printada",
+   "line": 2,
+   "start": 10.689,
+   "end": 11.029
+  },
+  {
+   "w": "tal",
+   "line": 2,
+   "start": 11.049,
+   "end": 11.229
+  },
+  {
+   "w": "cual,",
+   "line": 2,
+   "start": 11.249,
+   "end": 11.429
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 11.629,
+   "end": 11.729
+  },
+  {
+   "w": "coche",
+   "line": 2,
+   "start": 11.749,
+   "end": 11.869
+  },
+  {
+   "w": "iría",
+   "line": 2,
+   "start": 11.889,
+   "end": 12.129
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 12.149,
+   "end": 12.189
+  },
+  {
+   "w": "brincos",
+   "line": 2,
+   "start": 12.209,
+   "end": 12.649
+  },
+  {
+   "w": "de,",
+   "line": 2,
+   "start": 12.669,
+   "end": 12.937
+  },
+  {
+   "w": "pongamos,",
+   "line": 2,
+   "start": 13.069,
+   "end": 13.509
+  },
+  {
+   "w": "50",
+   "line": 2,
+   "start": 13.786,
+   "end": 14.026
+  },
+  {
+   "w": "metros,",
+   "line": 2,
+   "start": 14.046,
+   "end": 14.346
+  },
+  {
+   "w": "así",
+   "line": 2,
+   "start": 14.606,
+   "end": 14.786
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 14.806,
+   "end": 14.946
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 14.966,
+   "end": 15.046
+  },
+  {
+   "w": "app",
+   "line": 2,
+   "start": 15.066,
+   "end": 15.186
+  },
+  {
+   "w": "dibuja",
+   "line": 2,
+   "start": 15.206,
+   "end": 15.446
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 15.466,
+   "end": 15.586
+  },
+  {
+   "w": "recorrido",
+   "line": 2,
+   "start": 15.606,
+   "end": 15.966
+  },
+  {
+   "w": "entre",
+   "line": 2,
+   "start": 15.986,
+   "end": 16.166
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 16.186,
+   "end": 16.326
+  },
+  {
+   "w": "último",
+   "line": 2,
+   "start": 16.346,
+   "end": 16.566
+  },
+  {
+   "w": "punto",
+   "line": 2,
+   "start": 16.586,
+   "end": 16.786
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 16.806,
+   "end": 16.906
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 16.926,
+   "end": 17.006
+  },
+  {
+   "w": "nuevo.",
+   "line": 2,
+   "start": 17.026,
+   "end": 17.206
+  },
+  {
+   "w": "Eso",
+   "line": 3,
+   "start": 17.514,
+   "end": 17.674
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 17.694,
+   "end": 17.794
+  },
+  {
+   "w": "llama",
+   "line": 3,
+   "start": 17.814,
+   "end": 17.894
+  },
+  {
+   "w": "interpolar,",
+   "line": 3,
+   "start": 17.914,
+   "end": 18.569
+  },
+  {
+   "w": "rellenar",
+   "line": 3,
+   "start": 18.69,
+   "end": 19.11
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 19.13,
+   "end": 19.27
+  },
+  {
+   "w": "hueco",
+   "line": 3,
+   "start": 19.29,
+   "end": 19.45
+  },
+  {
+   "w": "entre",
+   "line": 3,
+   "start": 19.47,
+   "end": 19.67
+  },
+  {
+   "w": "dos",
+   "line": 3,
+   "start": 19.69,
+   "end": 19.91
+  },
+  {
+   "w": "datos,",
+   "line": 3,
+   "start": 19.93,
+   "end": 20.17
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 20.452,
+   "end": 20.552
+  },
+  {
+   "w": "hay",
+   "line": 3,
+   "start": 20.572,
+   "end": 20.692
+  },
+  {
+   "w": "otro",
+   "line": 3,
+   "start": 20.712,
+   "end": 20.892
+  },
+  {
+   "w": "apaño,",
+   "line": 3,
+   "start": 20.912,
+   "end": 21.208
+  },
+  {
+   "w": "porque",
+   "line": 3,
+   "start": 21.352,
+   "end": 21.492
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 21.512,
+   "end": 21.632
+  },
+  {
+   "w": "GPS",
+   "line": 3,
+   "start": 21.652,
+   "end": 22.012
+  },
+  {
+   "w": "falla",
+   "line": 3,
+   "start": 22.032,
+   "end": 22.481
+  },
+  {
+   "w": "unos",
+   "line": 3,
+   "start": 22.501,
+   "end": 22.661
+  },
+  {
+   "w": "metros",
+   "line": 3,
+   "start": 22.681,
+   "end": 22.961
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 22.981,
+   "end": 23.141
+  },
+  {
+   "w": "puede",
+   "line": 3,
+   "start": 23.161,
+   "end": 23.341
+  },
+  {
+   "w": "colocar",
+   "line": 3,
+   "start": 23.361,
+   "end": 23.661
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 23.681,
+   "end": 23.821
+  },
+  {
+   "w": "coche",
+   "line": 3,
+   "start": 23.841,
+   "end": 24.021
+  },
+  {
+   "w": "encima",
+   "line": 3,
+   "start": 24.041,
+   "end": 24.241
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 24.261,
+   "end": 24.361
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 24.381,
+   "end": 24.441
+  },
+  {
+   "w": "edificio.",
+   "line": 3,
+   "start": 24.461,
+   "end": 24.881
+  },
+  {
+   "w": "Uber",
+   "line": 4,
+   "start": 25.108,
+   "end": 25.408
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 25.428,
+   "end": 25.727
+  },
+  {
+   "w": "pega",
+   "line": 4,
+   "start": 25.727,
+   "end": 25.956
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 25.976,
+   "end": 26.196
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 26.216,
+   "end": 26.356
+  },
+  {
+   "w": "calle",
+   "line": 4,
+   "start": 26.376,
+   "end": 26.516
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 26.536,
+   "end": 26.716
+  },
+  {
+   "w": "mejor",
+   "line": 4,
+   "start": 26.736,
+   "end": 26.936
+  },
+  {
+   "w": "encaja.",
+   "line": 4,
+   "start": 26.956,
+   "end": 27.336
+  },
+  {
+   "w": "Fíjate",
+   "line": 5,
+   "start": 27.559,
+   "end": 27.939
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 27.959,
+   "end": 28.119
+  },
+  {
+   "w": "próxima",
+   "line": 5,
+   "start": 28.139,
+   "end": 28.379
+  },
+  {
+   "w": "vez",
+   "line": 5,
+   "start": 28.399,
+   "end": 28.539
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 28.559,
+   "end": 28.699
+  },
+  {
+   "w": "pidas",
+   "line": 5,
+   "start": 28.719,
+   "end": 28.839
+  },
+  {
+   "w": "uno.",
+   "line": 5,
+   "start": 28.859,
+   "end": 29.039
+  },
+  {
+   "w": "Sigue",
+   "line": 6,
+   "start": 29.059,
+   "end": 29.547
+  },
+  {
+   "w": "amén,",
+   "line": 6,
+   "start": 29.567,
+   "end": 29.727
+  },
+  {
+   "w": "atentos",
+   "line": 6,
+   "start": 29.807,
+   "end": 30.027
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 30.107,
+   "end": 30.127
+  },
+  {
+   "w": "punta",
+   "line": 6,
+   "start": 30.127,
+   "end": 30.367
+  },
+  {
+   "w": "ya.",
+   "line": 6,
+   "start": 30.387,
+   "end": 30.447
+  }
+ ]
+}

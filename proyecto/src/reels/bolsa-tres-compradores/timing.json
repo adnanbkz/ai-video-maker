@@ -1,0 +1,695 @@
+{
+ "duration": 30.088231,
+ "words": [
+  {
+   "w": "Hay",
+   "line": 0,
+   "start": 0.028,
+   "end": 0.208
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.228,
+   "end": 0.328
+  },
+  {
+   "w": "acción",
+   "line": 0,
+   "start": 0.348,
+   "end": 0.568
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.588,
+   "end": 0.688
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 0.708,
+   "end": 0.788
+  },
+  {
+   "w": "venta,",
+   "line": 0,
+   "start": 0.808,
+   "end": 1.108
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 1.248,
+   "end": 1.348
+  },
+  {
+   "w": "tres",
+   "line": 0,
+   "start": 1.368,
+   "end": 1.488
+  },
+  {
+   "w": "personas",
+   "line": 0,
+   "start": 1.508,
+   "end": 1.768
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 1.788,
+   "end": 2.008
+  },
+  {
+   "w": "quieren.",
+   "line": 0,
+   "start": 2.028,
+   "end": 2.188
+  },
+  {
+   "w": "Pablo",
+   "line": 1,
+   "start": 2.586,
+   "end": 2.766
+  },
+  {
+   "w": "ofrece",
+   "line": 1,
+   "start": 2.786,
+   "end": 3.246
+  },
+  {
+   "w": "20",
+   "line": 1,
+   "start": 3.266,
+   "end": 3.526
+  },
+  {
+   "w": "euros,",
+   "line": 1,
+   "start": 3.546,
+   "end": 3.881
+  },
+  {
+   "w": "Carmen",
+   "line": 1,
+   "start": 4.214,
+   "end": 4.354
+  },
+  {
+   "w": "21,",
+   "line": 1,
+   "start": 4.374,
+   "end": 4.834
+  },
+  {
+   "w": "Sonia",
+   "line": 1,
+   "start": 5.182,
+   "end": 5.382
+  },
+  {
+   "w": "también",
+   "line": 1,
+   "start": 5.402,
+   "end": 5.702
+  },
+  {
+   "w": "21,",
+   "line": 1,
+   "start": 5.722,
+   "end": 6.182
+  },
+  {
+   "w": "pero",
+   "line": 1,
+   "start": 6.4,
+   "end": 6.54
+  },
+  {
+   "w": "llega",
+   "line": 1,
+   "start": 6.56,
+   "end": 6.72
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 6.74,
+   "end": 6.9
+  },
+  {
+   "w": "segundo",
+   "line": 1,
+   "start": 6.92,
+   "end": 7.1
+  },
+  {
+   "w": "después.",
+   "line": 1,
+   "start": 7.12,
+   "end": 7.54
+  },
+  {
+   "w": "Entonces",
+   "line": 2,
+   "start": 7.856,
+   "end": 8.136
+  },
+  {
+   "w": "Raúl",
+   "line": 2,
+   "start": 8.156,
+   "end": 8.456
+  },
+  {
+   "w": "vende",
+   "line": 2,
+   "start": 8.476,
+   "end": 8.656
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 8.676,
+   "end": 8.796
+  },
+  {
+   "w": "suya",
+   "line": 2,
+   "start": 8.816,
+   "end": 9.076
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 9.096,
+   "end": 9.256
+  },
+  {
+   "w": "quien",
+   "line": 2,
+   "start": 9.276,
+   "end": 9.376
+  },
+  {
+   "w": "pague",
+   "line": 2,
+   "start": 9.396,
+   "end": 9.596
+  },
+  {
+   "w": "al",
+   "line": 2,
+   "start": 9.616,
+   "end": 9.736
+  },
+  {
+   "w": "menos",
+   "line": 2,
+   "start": 9.756,
+   "end": 9.896
+  },
+  {
+   "w": "20,",
+   "line": 2,
+   "start": 9.916,
+   "end": 10.196
+  },
+  {
+   "w": "primero",
+   "line": 2,
+   "start": 10.512,
+   "end": 10.792
+  },
+  {
+   "w": "manda",
+   "line": 2,
+   "start": 10.812,
+   "end": 11.112
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 11.132,
+   "end": 11.212
+  },
+  {
+   "w": "precio,",
+   "line": 2,
+   "start": 11.232,
+   "end": 11.452
+  },
+  {
+   "w": "así",
+   "line": 2,
+   "start": 11.701,
+   "end": 11.821
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 11.841,
+   "end": 11.981
+  },
+  {
+   "w": "Pablo",
+   "line": 2,
+   "start": 12.001,
+   "end": 12.161
+  },
+  {
+   "w": "se",
+   "line": 2,
+   "start": 12.181,
+   "end": 12.321
+  },
+  {
+   "w": "queda",
+   "line": 2,
+   "start": 12.341,
+   "end": 12.481
+  },
+  {
+   "w": "fuera,",
+   "line": 2,
+   "start": 12.501,
+   "end": 12.761
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 13.084,
+   "end": 13.164
+  },
+  {
+   "w": "como",
+   "line": 2,
+   "start": 13.184,
+   "end": 13.284
+  },
+  {
+   "w": "hay",
+   "line": 2,
+   "start": 13.304,
+   "end": 13.404
+  },
+  {
+   "w": "empate,",
+   "line": 2,
+   "start": 13.424,
+   "end": 13.844
+  },
+  {
+   "w": "manda",
+   "line": 2,
+   "start": 14.144,
+   "end": 14.204
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 14.224,
+   "end": 14.324
+  },
+  {
+   "w": "hora,",
+   "line": 2,
+   "start": 14.344,
+   "end": 14.504
+  },
+  {
+   "w": "gana",
+   "line": 2,
+   "start": 14.847,
+   "end": 15.047
+  },
+  {
+   "w": "Carmen.",
+   "line": 2,
+   "start": 15.067,
+   "end": 15.367
+  },
+  {
+   "w": "Vale,",
+   "line": 3,
+   "start": 15.737,
+   "end": 15.897
+  },
+  {
+   "w": "pero,",
+   "line": 3,
+   "start": 15.997,
+   "end": 16.257
+  },
+  {
+   "w": "¿cómo",
+   "line": 3,
+   "start": 16.433,
+   "end": 16.645
+  },
+  {
+   "w": "evitan",
+   "line": 3,
+   "start": 16.665,
+   "end": 16.945
+  },
+  {
+   "w": "vendérsela",
+   "line": 3,
+   "start": 16.965,
+   "end": 17.425
+  },
+  {
+   "w": "también",
+   "line": 3,
+   "start": 17.445,
+   "end": 17.625
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 17.645,
+   "end": 17.805
+  },
+  {
+   "w": "Sonia?",
+   "line": 3,
+   "start": 17.825,
+   "end": 18.005
+  },
+  {
+   "w": "En",
+   "line": 4,
+   "start": 18.286,
+   "end": 18.446
+  },
+  {
+   "w": "muchas",
+   "line": 4,
+   "start": 18.466,
+   "end": 18.666
+  },
+  {
+   "w": "bolsas,",
+   "line": 4,
+   "start": 18.686,
+   "end": 19.066
+  },
+  {
+   "w": "las",
+   "line": 4,
+   "start": 19.186,
+   "end": 19.226
+  },
+  {
+   "w": "órdenes",
+   "line": 4,
+   "start": 19.246,
+   "end": 19.546
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 19.566,
+   "end": 19.646
+  },
+  {
+   "w": "cada",
+   "line": 4,
+   "start": 19.666,
+   "end": 19.766
+  },
+  {
+   "w": "acción",
+   "line": 4,
+   "start": 19.786,
+   "end": 20.006
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 20.026,
+   "end": 20.146
+  },
+  {
+   "w": "atienden",
+   "line": 4,
+   "start": 20.166,
+   "end": 20.466
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 20.486,
+   "end": 20.646
+  },
+  {
+   "w": "una",
+   "line": 4,
+   "start": 20.666,
+   "end": 20.766
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 20.786,
+   "end": 20.926
+  },
+  {
+   "w": "una,",
+   "line": 4,
+   "start": 20.946,
+   "end": 21.106
+  },
+  {
+   "w": "como",
+   "line": 4,
+   "start": 21.354,
+   "end": 21.414
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 21.434,
+   "end": 21.554
+  },
+  {
+   "w": "una",
+   "line": 4,
+   "start": 21.574,
+   "end": 21.674
+  },
+  {
+   "w": "ventanilla",
+   "line": 4,
+   "start": 21.694,
+   "end": 22.094
+  },
+  {
+   "w": "con",
+   "line": 4,
+   "start": 22.114,
+   "end": 22.294
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 22.314,
+   "end": 22.414
+  },
+  {
+   "w": "solo",
+   "line": 4,
+   "start": 22.434,
+   "end": 22.534
+  },
+  {
+   "w": "empleado.",
+   "line": 4,
+   "start": 22.554,
+   "end": 22.914
+  },
+  {
+   "w": "Cuando",
+   "line": 5,
+   "start": 23.184,
+   "end": 23.324
+  },
+  {
+   "w": "le",
+   "line": 5,
+   "start": 23.344,
+   "end": 23.504
+  },
+  {
+   "w": "toca",
+   "line": 5,
+   "start": 23.524,
+   "end": 23.624
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 23.644,
+   "end": 23.784
+  },
+  {
+   "w": "Sonia,",
+   "line": 5,
+   "start": 23.804,
+   "end": 24.004
+  },
+  {
+   "w": "esa",
+   "line": 5,
+   "start": 24.164,
+   "end": 24.244
+  },
+  {
+   "w": "acción",
+   "line": 5,
+   "start": 24.264,
+   "end": 24.484
+  },
+  {
+   "w": "ya",
+   "line": 5,
+   "start": 24.504,
+   "end": 24.644
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 24.664,
+   "end": 24.824
+  },
+  {
+   "w": "está,",
+   "line": 5,
+   "start": 24.844,
+   "end": 24.924
+  },
+  {
+   "w": "¿te",
+   "line": 5,
+   "start": 25.195,
+   "end": 25.358
+  },
+  {
+   "w": "parece",
+   "line": 5,
+   "start": 25.378,
+   "end": 25.538
+  },
+  {
+   "w": "justo",
+   "line": 5,
+   "start": 25.558,
+   "end": 25.778
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 25.798,
+   "end": 25.998
+  },
+  {
+   "w": "decida",
+   "line": 5,
+   "start": 26.018,
+   "end": 26.178
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 26.198,
+   "end": 26.338
+  },
+  {
+   "w": "segundo?",
+   "line": 5,
+   "start": 26.358,
+   "end": 26.598
+  },
+  {
+   "w": "Sígueme",
+   "line": 6,
+   "start": 26.618,
+   "end": 27.259
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 27.279,
+   "end": 27.319
+  },
+  {
+   "w": "noticias",
+   "line": 6,
+   "start": 27.339,
+   "end": 27.559
+  },
+  {
+   "w": "del",
+   "line": 6,
+   "start": 27.579,
+   "end": 27.739
+  },
+  {
+   "w": "punto",
+   "line": 6,
+   "start": 27.759,
+   "end": 27.979
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 27.999,
+   "end": 28.079
+  },
+  {
+   "w": "ya",
+   "line": 6,
+   "start": 28.099,
+   "end": 28.159
+  },
+  {
+   "w": "para",
+   "line": 6,
+   "start": 28.179,
+   "end": 28.359
+  },
+  {
+   "w": "no",
+   "line": 6,
+   "start": 28.379,
+   "end": 28.479
+  },
+  {
+   "w": "perderte",
+   "line": 6,
+   "start": 28.499,
+   "end": 28.819
+  },
+  {
+   "w": "más",
+   "line": 6,
+   "start": 28.839,
+   "end": 28.959
+  },
+  {
+   "w": "información",
+   "line": 6,
+   "start": 28.979,
+   "end": 29.399
+  },
+  {
+   "w": "útil.",
+   "line": 6,
+   "start": 29.419,
+   "end": 29.639
+  }
+ ]
+}

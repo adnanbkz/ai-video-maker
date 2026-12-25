@@ -1,0 +1,779 @@
+{
+ "duration": 31.429501,
+ "words": [
+  {
+   "w": "¿Por",
+   "line": 0,
+   "start": 0.01,
+   "end": 0.17
+  },
+  {
+   "w": "qué",
+   "line": 0,
+   "start": 0.19,
+   "end": 0.29
+  },
+  {
+   "w": "Amazon",
+   "line": 0,
+   "start": 0.31,
+   "end": 0.57
+  },
+  {
+   "w": "suelta",
+   "line": 0,
+   "start": 0.59,
+   "end": 0.83
+  },
+  {
+   "w": "su",
+   "line": 0,
+   "start": 0.85,
+   "end": 0.97
+  },
+  {
+   "w": "IA?",
+   "line": 0,
+   "start": 0.99,
+   "end": 1.19
+  },
+  {
+   "w": "Amazon",
+   "line": 1,
+   "start": 1.361,
+   "end": 1.651
+  },
+  {
+   "w": "deja",
+   "line": 1,
+   "start": 1.671,
+   "end": 1.831
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 1.851,
+   "end": 1.991
+  },
+  {
+   "w": "te",
+   "line": 1,
+   "start": 2.011,
+   "end": 2.171
+  },
+  {
+   "w": "descargues",
+   "line": 1,
+   "start": 2.191,
+   "end": 2.471
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 2.491,
+   "end": 2.731
+  },
+  {
+   "w": "IA",
+   "line": 1,
+   "start": 2.751,
+   "end": 2.891
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 2.911,
+   "end": 3.011
+  },
+  {
+   "w": "más",
+   "line": 1,
+   "start": 3.031,
+   "end": 3.131
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.151,
+   "end": 3.211
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 3.231,
+   "end": 3.311
+  },
+  {
+   "w": "billón,",
+   "line": 1,
+   "start": 3.331,
+   "end": 3.575
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 3.756,
+   "end": 3.876
+  },
+  {
+   "w": "billón",
+   "line": 1,
+   "start": 3.896,
+   "end": 4.056
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.076,
+   "end": 4.216
+  },
+  {
+   "w": "parámetros,",
+   "line": 1,
+   "start": 4.236,
+   "end": 4.596
+  },
+  {
+   "w": "los",
+   "line": 1,
+   "start": 4.827,
+   "end": 4.927
+  },
+  {
+   "w": "números",
+   "line": 1,
+   "start": 4.947,
+   "end": 5.167
+  },
+  {
+   "w": "donde",
+   "line": 1,
+   "start": 5.187,
+   "end": 5.427
+  },
+  {
+   "w": "guarda",
+   "line": 1,
+   "start": 5.447,
+   "end": 5.867
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 5.887,
+   "end": 6.047
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 6.067,
+   "end": 6.147
+  },
+  {
+   "w": "ha",
+   "line": 1,
+   "start": 6.167,
+   "end": 6.247
+  },
+  {
+   "w": "aprendido.",
+   "line": 1,
+   "start": 6.267,
+   "end": 6.587
+  },
+  {
+   "w": "Se",
+   "line": 2,
+   "start": 6.847,
+   "end": 6.967
+  },
+  {
+   "w": "llama",
+   "line": 2,
+   "start": 6.987,
+   "end": 7.147
+  },
+  {
+   "w": "Ergo",
+   "line": 2,
+   "start": 7.167,
+   "end": 7.487
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 7.507,
+   "end": 7.667
+  },
+  {
+   "w": "puedes",
+   "line": 2,
+   "start": 7.687,
+   "end": 7.927
+  },
+  {
+   "w": "usarla",
+   "line": 2,
+   "start": 7.947,
+   "end": 8.227
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 8.247,
+   "end": 8.287
+  },
+  {
+   "w": "tu",
+   "line": 2,
+   "start": 8.307,
+   "end": 8.367
+  },
+  {
+   "w": "negocio.",
+   "line": 2,
+   "start": 8.387,
+   "end": 8.782
+  },
+  {
+   "w": "Según",
+   "line": 3,
+   "start": 9.098,
+   "end": 9.418
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 9.438,
+   "end": 9.618
+  },
+  {
+   "w": "prueba",
+   "line": 3,
+   "start": 9.638,
+   "end": 9.778
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 9.798,
+   "end": 9.938
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 9.958,
+   "end": 10.018
+  },
+  {
+   "w": "propia",
+   "line": 3,
+   "start": 10.038,
+   "end": 10.218
+  },
+  {
+   "w": "Amazon,",
+   "line": 3,
+   "start": 10.238,
+   "end": 10.558
+  },
+  {
+   "w": "programa",
+   "line": 3,
+   "start": 10.698,
+   "end": 10.958
+  },
+  {
+   "w": "mejor",
+   "line": 3,
+   "start": 10.978,
+   "end": 11.198
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 11.218,
+   "end": 11.378
+  },
+  {
+   "w": "GPT",
+   "line": 3,
+   "start": 11.398,
+   "end": 11.738
+  },
+  {
+   "w": "5",
+   "line": 3,
+   "start": 11.758,
+   "end": 11.898
+  },
+  {
+   "w": ".5,",
+   "line": 3,
+   "start": 11.918,
+   "end": 12.405
+  },
+  {
+   "w": "65",
+   "line": 3,
+   "start": 12.647,
+   "end": 13.047
+  },
+  {
+   "w": "puntos",
+   "line": 3,
+   "start": 13.067,
+   "end": 13.447
+  },
+  {
+   "w": "frente",
+   "line": 3,
+   "start": 13.467,
+   "end": 13.647
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 13.667,
+   "end": 13.767
+  },
+  {
+   "w": "55.",
+   "line": 3,
+   "start": 13.787,
+   "end": 14.167
+  },
+  {
+   "w": "¿Y",
+   "line": 4,
+   "start": 14.57,
+   "end": 14.67
+  },
+  {
+   "w": "por",
+   "line": 4,
+   "start": 14.69,
+   "end": 14.85
+  },
+  {
+   "w": "qué",
+   "line": 4,
+   "start": 14.87,
+   "end": 14.91
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 14.93,
+   "end": 15.05
+  },
+  {
+   "w": "suelta?",
+   "line": 4,
+   "start": 15.07,
+   "end": 15.31
+  },
+  {
+   "w": "La",
+   "line": 5,
+   "start": 15.542,
+   "end": 15.722
+  },
+  {
+   "w": "jugada",
+   "line": 5,
+   "start": 15.742,
+   "end": 16.002
+  },
+  {
+   "w": "parece",
+   "line": 5,
+   "start": 16.022,
+   "end": 16.262
+  },
+  {
+   "w": "ser",
+   "line": 5,
+   "start": 16.282,
+   "end": 16.482
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 16.502,
+   "end": 16.562
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 16.582,
+   "end": 16.682
+  },
+  {
+   "w": "regalar",
+   "line": 5,
+   "start": 16.702,
+   "end": 16.942
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 16.962,
+   "end": 17.122
+  },
+  {
+   "w": "receta",
+   "line": 5,
+   "start": 17.142,
+   "end": 17.462
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 17.482,
+   "end": 17.662
+  },
+  {
+   "w": "alquilar",
+   "line": 5,
+   "start": 17.682,
+   "end": 17.942
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 17.962,
+   "end": 18.102
+  },
+  {
+   "w": "horno.",
+   "line": 5,
+   "start": 18.122,
+   "end": 18.362
+  },
+  {
+   "w": "Ramón",
+   "line": 6,
+   "start": 18.678,
+   "end": 18.898
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 18.918,
+   "end": 19.038
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 19.058,
+   "end": 19.138
+  },
+  {
+   "w": "quiere",
+   "line": 6,
+   "start": 19.158,
+   "end": 19.198
+  },
+  {
+   "w": "bajar",
+   "line": 6,
+   "start": 19.218,
+   "end": 19.478
+  },
+  {
+   "w": "para",
+   "line": 6,
+   "start": 19.498,
+   "end": 19.638
+  },
+  {
+   "w": "su",
+   "line": 6,
+   "start": 19.658,
+   "end": 19.738
+  },
+  {
+   "w": "tienda,",
+   "line": 6,
+   "start": 19.758,
+   "end": 19.978
+  },
+  {
+   "w": "pero",
+   "line": 6,
+   "start": 20.137,
+   "end": 20.284
+  },
+  {
+   "w": "no",
+   "line": 6,
+   "start": 20.304,
+   "end": 20.404
+  },
+  {
+   "w": "cabe",
+   "line": 6,
+   "start": 20.424,
+   "end": 20.524
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 20.544,
+   "end": 20.624
+  },
+  {
+   "w": "su",
+   "line": 6,
+   "start": 20.644,
+   "end": 20.704
+  },
+  {
+   "w": "portátil.",
+   "line": 6,
+   "start": 20.724,
+   "end": 21.084
+  },
+  {
+   "w": "Necesita",
+   "line": 7,
+   "start": 21.348,
+   "end": 21.668
+  },
+  {
+   "w": "ordenadores",
+   "line": 7,
+   "start": 21.688,
+   "end": 22.068
+  },
+  {
+   "w": "enormes",
+   "line": 7,
+   "start": 22.088,
+   "end": 22.471
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 22.59,
+   "end": 22.685
+  },
+  {
+   "w": "Amazon",
+   "line": 7,
+   "start": 22.705,
+   "end": 23.065
+  },
+  {
+   "w": "vive",
+   "line": 7,
+   "start": 23.085,
+   "end": 23.305
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 23.325,
+   "end": 23.505
+  },
+  {
+   "w": "alquilarlos.",
+   "line": 7,
+   "start": 23.525,
+   "end": 23.915
+  },
+  {
+   "w": "Es",
+   "line": 8,
+   "start": 24.133,
+   "end": 24.313
+  },
+  {
+   "w": "mi",
+   "line": 8,
+   "start": 24.333,
+   "end": 24.413
+  },
+  {
+   "w": "lectura,",
+   "line": 8,
+   "start": 24.433,
+   "end": 24.793
+  },
+  {
+   "w": "ellos",
+   "line": 8,
+   "start": 24.976,
+   "end": 25.096
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "start": 25.116,
+   "end": 25.236
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 25.256,
+   "end": 25.356
+  },
+  {
+   "w": "cuentan",
+   "line": 8,
+   "start": 25.376,
+   "end": 25.596
+  },
+  {
+   "w": "así,",
+   "line": 8,
+   "start": 25.616,
+   "end": 25.796
+  },
+  {
+   "w": "pero",
+   "line": 8,
+   "start": 25.898,
+   "end": 25.996
+  },
+  {
+   "w": "es",
+   "line": 8,
+   "start": 26.016,
+   "end": 26.056
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 26.056,
+   "end": 26.156
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 26.176,
+   "end": 26.296
+  },
+  {
+   "w": "pienso.",
+   "line": 8,
+   "start": 26.316,
+   "end": 26.556
+  },
+  {
+   "w": "¿Tú",
+   "line": 9,
+   "start": 26.757,
+   "end": 26.853
+  },
+  {
+   "w": "qué",
+   "line": 9,
+   "start": 26.873,
+   "end": 26.993
+  },
+  {
+   "w": "ves?",
+   "line": 9,
+   "start": 27.013,
+   "end": 27.113
+  },
+  {
+   "w": "Generosidad",
+   "line": 10,
+   "start": 27.595,
+   "end": 27.935
+  },
+  {
+   "w": "o",
+   "line": 10,
+   "start": 27.955,
+   "end": 28.075
+  },
+  {
+   "w": "negocio?",
+   "line": 10,
+   "start": 28.095,
+   "end": 28.435
+  },
+  {
+   "w": "Sígueme",
+   "line": 11,
+   "start": 28.785,
+   "end": 28.985
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 29.005,
+   "end": 29.065
+  },
+  {
+   "w": "Noticias",
+   "line": 11,
+   "start": 29.085,
+   "end": 29.365
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 29.385,
+   "end": 29.465
+  },
+  {
+   "w": "Punta",
+   "line": 11,
+   "start": 29.485,
+   "end": 29.645
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 29.665,
+   "end": 29.705
+  },
+  {
+   "w": "IA",
+   "line": 11,
+   "start": 29.725,
+   "end": 29.765
+  },
+  {
+   "w": "para",
+   "line": 11,
+   "start": 29.785,
+   "end": 29.985
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 30.005,
+   "end": 30.225
+  },
+  {
+   "w": "perderte",
+   "line": 11,
+   "start": 30.245,
+   "end": 30.365
+  },
+  {
+   "w": "más",
+   "line": 11,
+   "start": 30.385,
+   "end": 30.545
+  },
+  {
+   "w": "información",
+   "line": 11,
+   "start": 30.565,
+   "end": 30.945
+  },
+  {
+   "w": "útil.",
+   "line": 11,
+   "start": 30.965,
+   "end": 31.165
+  }
+ ]
+}

@@ -1,0 +1,719 @@
+{
+ "duration": 31.100068,
+ "words": [
+  {
+   "w": "¿Por",
+   "line": 0,
+   "start": 0.01,
+   "end": 0.19
+  },
+  {
+   "w": "qué",
+   "line": 0,
+   "start": 0.21,
+   "end": 0.25
+  },
+  {
+   "w": "Anthropic",
+   "line": 0,
+   "start": 0.27,
+   "end": 0.57
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 0.59,
+   "end": 0.73
+  },
+  {
+   "w": "pasó",
+   "line": 0,
+   "start": 0.75,
+   "end": 0.89
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 0.91,
+   "end": 1.07
+  },
+  {
+   "w": "Rust?",
+   "line": 0,
+   "start": 1.09,
+   "end": 1.17
+  },
+  {
+   "w": "Anthropic",
+   "line": 1,
+   "start": 1.394,
+   "end": 1.774
+  },
+  {
+   "w": "ha",
+   "line": 1,
+   "start": 1.794,
+   "end": 1.994
+  },
+  {
+   "w": "cambiado",
+   "line": 1,
+   "start": 2.014,
+   "end": 2.234
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 2.254,
+   "end": 2.354
+  },
+  {
+   "w": "idioma",
+   "line": 1,
+   "start": 2.374,
+   "end": 2.674
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 2.694,
+   "end": 2.874
+  },
+  {
+   "w": "programa",
+   "line": 1,
+   "start": 2.894,
+   "end": 3.154
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 3.174,
+   "end": 3.334
+  },
+  {
+   "w": "atiende",
+   "line": 1,
+   "start": 3.354,
+   "end": 3.514
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 3.534,
+   "end": 3.694
+  },
+  {
+   "w": "Claude.",
+   "line": 1,
+   "start": 3.714,
+   "end": 3.874
+  },
+  {
+   "w": "Piensa",
+   "line": 2,
+   "start": 4.059,
+   "end": 4.259
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 4.279,
+   "end": 4.419
+  },
+  {
+   "w": "Inés,",
+   "line": 2,
+   "start": 4.439,
+   "end": 4.659
+  },
+  {
+   "w": "una",
+   "line": 2,
+   "start": 4.839,
+   "end": 4.979
+  },
+  {
+   "w": "cocinera",
+   "line": 2,
+   "start": 4.999,
+   "end": 5.359
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 5.379,
+   "end": 5.519
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 5.539,
+   "end": 5.699
+  },
+  {
+   "w": "receta",
+   "line": 2,
+   "start": 5.719,
+   "end": 5.879
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 5.899,
+   "end": 6.039
+  },
+  {
+   "w": "japonés.",
+   "line": 2,
+   "start": 6.059,
+   "end": 6.354
+  },
+  {
+   "w": "Python,",
+   "line": 3,
+   "start": 6.656,
+   "end": 6.876
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 7.056,
+   "end": 7.096
+  },
+  {
+   "w": "lenguaje",
+   "line": 3,
+   "start": 7.116,
+   "end": 7.336
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 7.356,
+   "end": 7.476
+  },
+  {
+   "w": "antes,",
+   "line": 3,
+   "start": 7.496,
+   "end": 7.656
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 7.836,
+   "end": 7.936
+  },
+  {
+   "w": "cocinar",
+   "line": 3,
+   "start": 7.956,
+   "end": 8.316
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 8.336,
+   "end": 8.496
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 8.516,
+   "end": 8.696
+  },
+  {
+   "w": "intérprete",
+   "line": 3,
+   "start": 8.716,
+   "end": 9.036
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 9.056,
+   "end": 9.236
+  },
+  {
+   "w": "traduce",
+   "line": 3,
+   "start": 9.256,
+   "end": 9.536
+  },
+  {
+   "w": "cada",
+   "line": 3,
+   "start": 9.556,
+   "end": 9.776
+  },
+  {
+   "w": "paso.",
+   "line": 3,
+   "start": 9.796,
+   "end": 10.036
+  },
+  {
+   "w": "Para",
+   "line": 4,
+   "start": 10.294,
+   "end": 10.414
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 10.434,
+   "end": 10.554
+  },
+  {
+   "w": "plato,",
+   "line": 4,
+   "start": 10.574,
+   "end": 10.834
+  },
+  {
+   "w": "estupendo.",
+   "line": 4,
+   "start": 10.974,
+   "end": 11.294
+  },
+  {
+   "w": "Pero",
+   "line": 5,
+   "start": 11.537,
+   "end": 11.657
+  },
+  {
+   "w": "según",
+   "line": 5,
+   "start": 11.677,
+   "end": 11.837
+  },
+  {
+   "w": "Anthropic,",
+   "line": 5,
+   "start": 11.857,
+   "end": 12.177
+  },
+  {
+   "w": "desde",
+   "line": 5,
+   "start": 12.34,
+   "end": 12.4
+  },
+  {
+   "w": "principios",
+   "line": 5,
+   "start": 12.497,
+   "end": 12.817
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 12.837,
+   "end": 12.997
+  },
+  {
+   "w": "2024,",
+   "line": 5,
+   "start": 13.017,
+   "end": 13.577
+  },
+  {
+   "w": "su",
+   "line": 5,
+   "start": 13.797,
+   "end": 13.857
+  },
+  {
+   "w": "tráfico",
+   "line": 5,
+   "start": 13.877,
+   "end": 14.337
+  },
+  {
+   "w": "se",
+   "line": 5,
+   "start": 14.357,
+   "end": 14.457
+  },
+  {
+   "w": "ha",
+   "line": 5,
+   "start": 14.477,
+   "end": 14.537
+  },
+  {
+   "w": "multiplicado",
+   "line": 5,
+   "start": 14.557,
+   "end": 15.057
+  },
+  {
+   "w": "por",
+   "line": 5,
+   "start": 15.077,
+   "end": 15.477
+  },
+  {
+   "w": "mil",
+   "line": 5,
+   "start": 15.497,
+   "end": 15.657
+  },
+  {
+   "w": "ochocientos.",
+   "line": 5,
+   "start": 15.677,
+   "end": 16.135
+  },
+  {
+   "w": "Rust,",
+   "line": 6,
+   "start": 16.461,
+   "end": 16.721
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 16.821,
+   "end": 16.961
+  },
+  {
+   "w": "nuevo,",
+   "line": 6,
+   "start": 16.981,
+   "end": 17.141
+  },
+  {
+   "w": "es",
+   "line": 6,
+   "start": 17.36,
+   "end": 17.46
+  },
+  {
+   "w": "traducir",
+   "line": 6,
+   "start": 17.461,
+   "end": 17.761
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 17.781,
+   "end": 17.921
+  },
+  {
+   "w": "receta",
+   "line": 6,
+   "start": 17.941,
+   "end": 18.121
+  },
+  {
+   "w": "entera",
+   "line": 6,
+   "start": 18.141,
+   "end": 18.381
+  },
+  {
+   "w": "antes",
+   "line": 6,
+   "start": 18.401,
+   "end": 18.621
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 18.641,
+   "end": 18.761
+  },
+  {
+   "w": "encender",
+   "line": 6,
+   "start": 18.781,
+   "end": 18.981
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 19.001,
+   "end": 19.141
+  },
+  {
+   "w": "fuego.",
+   "line": 6,
+   "start": 19.161,
+   "end": 19.321
+  },
+  {
+   "w": "Según",
+   "line": 7,
+   "start": 19.685,
+   "end": 19.885
+  },
+  {
+   "w": "ellos,",
+   "line": 7,
+   "start": 19.905,
+   "end": 20.045
+  },
+  {
+   "w": "cada",
+   "line": 7,
+   "start": 20.165,
+   "end": 20.245
+  },
+  {
+   "w": "petición",
+   "line": 7,
+   "start": 20.265,
+   "end": 20.605
+  },
+  {
+   "w": "gasta",
+   "line": 7,
+   "start": 20.625,
+   "end": 20.825
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 20.845,
+   "end": 20.925
+  },
+  {
+   "w": "70",
+   "line": 7,
+   "start": 20.945,
+   "end": 21.185
+  },
+  {
+   "w": "%",
+   "line": 7,
+   "start": 21.205,
+   "end": 21.485
+  },
+  {
+   "w": "menos",
+   "line": 7,
+   "start": 21.505,
+   "end": 21.665
+  },
+  {
+   "w": "del",
+   "line": 7,
+   "start": 21.685,
+   "end": 21.885
+  },
+  {
+   "w": "procesador,",
+   "line": 7,
+   "start": 21.905,
+   "end": 22.265
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 22.412,
+   "end": 22.512
+  },
+  {
+   "w": "Claude",
+   "line": 7,
+   "start": 22.532,
+   "end": 22.792
+  },
+  {
+   "w": "empieza",
+   "line": 7,
+   "start": 22.812,
+   "end": 23.152
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 23.172,
+   "end": 23.518
+  },
+  {
+   "w": "responder",
+   "line": 7,
+   "start": 23.538,
+   "end": 23.858
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 23.878,
+   "end": 24.098
+  },
+  {
+   "w": "20",
+   "line": 7,
+   "start": 24.118,
+   "end": 24.298
+  },
+  {
+   "w": "%",
+   "line": 7,
+   "start": 24.318,
+   "end": 24.558
+  },
+  {
+   "w": "antes.",
+   "line": 7,
+   "start": 24.578,
+   "end": 24.838
+  },
+  {
+   "w": "¿Y",
+   "line": 8,
+   "start": 25.073,
+   "end": 25.18
+  },
+  {
+   "w": "quién",
+   "line": 8,
+   "start": 25.2,
+   "end": 25.32
+  },
+  {
+   "w": "escribió",
+   "line": 8,
+   "start": 25.34,
+   "end": 25.6
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 25.62,
+   "end": 25.74
+  },
+  {
+   "w": "mayor",
+   "line": 8,
+   "start": 25.76,
+   "end": 25.92
+  },
+  {
+   "w": "parte?",
+   "line": 8,
+   "start": 25.94,
+   "end": 26.18
+  },
+  {
+   "w": "Los",
+   "line": 9,
+   "start": 26.438,
+   "end": 26.638
+  },
+  {
+   "w": "propios",
+   "line": 9,
+   "start": 26.658,
+   "end": 26.938
+  },
+  {
+   "w": "agentes",
+   "line": 9,
+   "start": 26.958,
+   "end": 27.138
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 27.158,
+   "end": 27.318
+  },
+  {
+   "w": "Claude.",
+   "line": 9,
+   "start": 27.338,
+   "end": 27.558
+  },
+  {
+   "w": "Mándaselo",
+   "line": 10,
+   "start": 27.874,
+   "end": 28.174
+  },
+  {
+   "w": "al",
+   "line": 10,
+   "start": 28.194,
+   "end": 28.294
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 28.314,
+   "end": 28.454
+  },
+  {
+   "w": "defiende",
+   "line": 10,
+   "start": 28.474,
+   "end": 28.654
+  },
+  {
+   "w": "Python",
+   "line": 10,
+   "start": 28.674,
+   "end": 28.914
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 28.934,
+   "end": 29.074
+  },
+  {
+   "w": "muerte.",
+   "line": 10,
+   "start": 29.094,
+   "end": 29.294
+  },
+  {
+   "w": "Sígueme",
+   "line": 11,
+   "start": 29.314,
+   "end": 29.931
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 29.951,
+   "end": 30.031
+  },
+  {
+   "w": "Noticias",
+   "line": 11,
+   "start": 30.051,
+   "end": 30.271
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 30.291,
+   "end": 30.391
+  },
+  {
+   "w": "Punto",
+   "line": 11,
+   "start": 30.411,
+   "end": 30.591
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 30.611,
+   "end": 30.671
+  },
+  {
+   "w": "ya.",
+   "line": 11,
+   "start": 30.691,
+   "end": 30.771
+  }
+ ]
+}

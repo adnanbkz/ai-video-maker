@@ -1,0 +1,737 @@
+{
+ "duration": 31.810862,
+ "words": [
+  {
+   "w": "Te",
+   "line": 0,
+   "start": 0.01,
+   "end": 0.126
+  },
+  {
+   "w": "pueden",
+   "line": 0,
+   "start": 0.126,
+   "end": 0.342
+  },
+  {
+   "w": "robar",
+   "line": 0,
+   "start": 0.342,
+   "end": 0.595
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 0.595,
+   "end": 0.685
+  },
+  {
+   "w": "secreto",
+   "line": 0,
+   "start": 0.685,
+   "end": 0.991
+  },
+  {
+   "w": "hoy",
+   "line": 0,
+   "start": 0.991,
+   "end": 1.225
+  },
+  {
+   "w": "y",
+   "line": 0,
+   "start": 1.225,
+   "end": 1.459
+  },
+  {
+   "w": "leerlo",
+   "line": 0,
+   "start": 1.459,
+   "end": 1.766
+  },
+  {
+   "w": "dentro",
+   "line": 0,
+   "start": 1.766,
+   "end": 1.946
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.946,
+   "end": 2.126
+  },
+  {
+   "w": "años.",
+   "line": 0,
+   "start": 2.126,
+   "end": 2.36
+  },
+  {
+   "w": "Alicia",
+   "line": 1,
+   "start": 2.622,
+   "end": 2.865
+  },
+  {
+   "w": "tiene",
+   "line": 1,
+   "start": 2.865,
+   "end": 3.063
+  },
+  {
+   "w": "30",
+   "line": 1,
+   "start": 3.063,
+   "end": 3.279
+  },
+  {
+   "w": "años",
+   "line": 1,
+   "start": 3.279,
+   "end": 3.586
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 3.586,
+   "end": 3.802
+  },
+  {
+   "w": "envía",
+   "line": 1,
+   "start": 3.802,
+   "end": 4.018
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 4.018,
+   "end": 4.144
+  },
+  {
+   "w": "historial",
+   "line": 1,
+   "start": 4.144,
+   "end": 4.432
+  },
+  {
+   "w": "médico",
+   "line": 1,
+   "start": 4.432,
+   "end": 4.667
+  },
+  {
+   "w": "cifrado.",
+   "line": 1,
+   "start": 4.667,
+   "end": 5.081
+  },
+  {
+   "w": "Un",
+   "line": 2,
+   "start": 5.225,
+   "end": 5.441
+  },
+  {
+   "w": "ladrón",
+   "line": 2,
+   "start": 5.441,
+   "end": 5.694
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 5.694,
+   "end": 5.838
+  },
+  {
+   "w": "copia,",
+   "line": 2,
+   "start": 5.838,
+   "end": 6.072
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 6.261,
+   "end": 6.378
+  },
+  {
+   "w": "puede",
+   "line": 2,
+   "start": 6.378,
+   "end": 6.559
+  },
+  {
+   "w": "abrirlo",
+   "line": 2,
+   "start": 6.559,
+   "end": 6.847
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 6.847,
+   "end": 6.919
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 6.919,
+   "end": 6.991
+  },
+  {
+   "w": "guarda.",
+   "line": 2,
+   "start": 6.991,
+   "end": 7.297
+  },
+  {
+   "w": "Espera",
+   "line": 3,
+   "start": 7.532,
+   "end": 7.784
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 7.784,
+   "end": 7.874
+  },
+  {
+   "w": "exista",
+   "line": 3,
+   "start": 7.874,
+   "end": 8.126
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 8.126,
+   "end": 8.234
+  },
+  {
+   "w": "ordenador",
+   "line": 3,
+   "start": 8.234,
+   "end": 8.595
+  },
+  {
+   "w": "cuántico",
+   "line": 3,
+   "start": 8.595,
+   "end": 8.937
+  },
+  {
+   "w": "potente,",
+   "line": 3,
+   "start": 8.937,
+   "end": 9.315
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 9.514,
+   "end": 9.658
+  },
+  {
+   "w": "máquina",
+   "line": 3,
+   "start": 9.658,
+   "end": 9.91
+  },
+  {
+   "w": "capaz",
+   "line": 3,
+   "start": 9.91,
+   "end": 10.144
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.144,
+   "end": 10.288
+  },
+  {
+   "w": "abrir",
+   "line": 3,
+   "start": 10.288,
+   "end": 10.469
+  },
+  {
+   "w": "algunas",
+   "line": 3,
+   "start": 10.469,
+   "end": 10.847
+  },
+  {
+   "w": "cerraduras",
+   "line": 3,
+   "start": 10.847,
+   "end": 11.297
+  },
+  {
+   "w": "digitales",
+   "line": 3,
+   "start": 11.297,
+   "end": 11.73
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 11.73,
+   "end": 11.82
+  },
+  {
+   "w": "hoy.",
+   "line": 3,
+   "start": 11.82,
+   "end": 11.964
+  },
+  {
+   "w": "Alicia",
+   "line": 4,
+   "start": 12.253,
+   "end": 12.55
+  },
+  {
+   "w": "quiere",
+   "line": 4,
+   "start": 12.55,
+   "end": 12.766
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 12.766,
+   "end": 12.892
+  },
+  {
+   "w": "siga",
+   "line": 4,
+   "start": 12.892,
+   "end": 13.126
+  },
+  {
+   "w": "siendo",
+   "line": 4,
+   "start": 13.126,
+   "end": 13.289
+  },
+  {
+   "w": "privado",
+   "line": 4,
+   "start": 13.289,
+   "end": 13.613
+  },
+  {
+   "w": "cuando",
+   "line": 4,
+   "start": 13.613,
+   "end": 13.847
+  },
+  {
+   "w": "cumpla",
+   "line": 4,
+   "start": 13.847,
+   "end": 14.081
+  },
+  {
+   "w": "60.",
+   "line": 4,
+   "start": 14.081,
+   "end": 14.352
+  },
+  {
+   "w": "Si",
+   "line": 5,
+   "start": 14.64,
+   "end": 14.87
+  },
+  {
+   "w": "cambiamos",
+   "line": 5,
+   "start": 14.87,
+   "end": 15.194
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 15.194,
+   "end": 15.32
+  },
+  {
+   "w": "cerradura",
+   "line": 5,
+   "start": 15.32,
+   "end": 15.681
+  },
+  {
+   "w": "cuando",
+   "line": 5,
+   "start": 15.681,
+   "end": 15.897
+  },
+  {
+   "w": "llegue",
+   "line": 5,
+   "start": 15.897,
+   "end": 16.149
+  },
+  {
+   "w": "esa",
+   "line": 5,
+   "start": 16.149,
+   "end": 16.257
+  },
+  {
+   "w": "máquina,",
+   "line": 5,
+   "start": 16.257,
+   "end": 16.509
+  },
+  {
+   "w": "para",
+   "line": 5,
+   "start": 16.726,
+   "end": 16.816
+  },
+  {
+   "w": "ella",
+   "line": 5,
+   "start": 16.816,
+   "end": 16.978
+  },
+  {
+   "w": "será",
+   "line": 5,
+   "start": 16.978,
+   "end": 17.176
+  },
+  {
+   "w": "tarde.",
+   "line": 5,
+   "start": 17.176,
+   "end": 17.464
+  },
+  {
+   "w": "Por",
+   "line": 6,
+   "start": 17.599,
+   "end": 17.87
+  },
+  {
+   "w": "eso",
+   "line": 6,
+   "start": 17.87,
+   "end": 17.996
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 17.996,
+   "end": 18.122
+  },
+  {
+   "w": "está",
+   "line": 6,
+   "start": 18.122,
+   "end": 18.266
+  },
+  {
+   "w": "cambiando",
+   "line": 6,
+   "start": 18.266,
+   "end": 18.573
+  },
+  {
+   "w": "ya,",
+   "line": 6,
+   "start": 18.573,
+   "end": 18.717
+  },
+  {
+   "w": "con",
+   "line": 6,
+   "start": 18.897,
+   "end": 19.095
+  },
+  {
+   "w": "problemas",
+   "line": 6,
+   "start": 19.095,
+   "end": 19.402
+  },
+  {
+   "w": "matemáticos",
+   "line": 6,
+   "start": 19.402,
+   "end": 19.96
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 19.96,
+   "end": 20.104
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 20.104,
+   "end": 20.212
+  },
+  {
+   "w": "creen",
+   "line": 6,
+   "start": 20.212,
+   "end": 20.411
+  },
+  {
+   "w": "difíciles",
+   "line": 6,
+   "start": 20.411,
+   "end": 20.879
+  },
+  {
+   "w": "también",
+   "line": 6,
+   "start": 20.879,
+   "end": 21.041
+  },
+  {
+   "w": "para",
+   "line": 6,
+   "start": 21.041,
+   "end": 21.239
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 21.239,
+   "end": 21.348
+  },
+  {
+   "w": "ordenador",
+   "line": 6,
+   "start": 21.348,
+   "end": 21.708
+  },
+  {
+   "w": "cuántico.",
+   "line": 6,
+   "start": 21.708,
+   "end": 22.104
+  },
+  {
+   "w": "Sigue",
+   "line": 7,
+   "start": 22.104,
+   "end": 22.384
+  },
+  {
+   "w": "Mac",
+   "line": 7,
+   "start": 22.384,
+   "end": 22.681
+  },
+  {
+   "w": "criptografía",
+   "line": 7,
+   "start": 22.681,
+   "end": 23.51
+  },
+  {
+   "w": "poscuántica,",
+   "line": 7,
+   "start": 23.51,
+   "end": 24.195
+  },
+  {
+   "w": "pero",
+   "line": 7,
+   "start": 24.195,
+   "end": 24.373
+  },
+  {
+   "w": "ya",
+   "line": 7,
+   "start": 24.373,
+   "end": 24.499
+  },
+  {
+   "w": "lo",
+   "line": 7,
+   "start": 24.499,
+   "end": 24.607
+  },
+  {
+   "w": "robado",
+   "line": 7,
+   "start": 24.607,
+   "end": 24.931
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 24.931,
+   "end": 25.057
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 25.057,
+   "end": 25.147
+  },
+  {
+   "w": "arregla",
+   "line": 7,
+   "start": 25.147,
+   "end": 25.454
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 25.553,
+   "end": 25.724
+  },
+  {
+   "w": "cambiar",
+   "line": 7,
+   "start": 25.724,
+   "end": 26.048
+  },
+  {
+   "w": "tu",
+   "line": 7,
+   "start": 26.048,
+   "end": 26.192
+  },
+  {
+   "w": "internet",
+   "line": 7,
+   "start": 26.192,
+   "end": 26.553
+  },
+  {
+   "w": "lleva",
+   "line": 7,
+   "start": 26.553,
+   "end": 26.769
+  },
+  {
+   "w": "años.",
+   "line": 7,
+   "start": 26.769,
+   "end": 27.057
+  },
+  {
+   "w": "¿Te",
+   "line": 8,
+   "start": 27.057,
+   "end": 27.366
+  },
+  {
+   "w": "preocupa",
+   "line": 8,
+   "start": 27.366,
+   "end": 27.816
+  },
+  {
+   "w": "o",
+   "line": 8,
+   "start": 27.816,
+   "end": 27.942
+  },
+  {
+   "w": "te",
+   "line": 8,
+   "start": 27.942,
+   "end": 28.032
+  },
+  {
+   "w": "da",
+   "line": 8,
+   "start": 28.032,
+   "end": 28.122
+  },
+  {
+   "w": "igual?",
+   "line": 8,
+   "start": 28.122,
+   "end": 28.375
+  },
+  {
+   "w": "Sígueme",
+   "line": 9,
+   "start": 28.681,
+   "end": 28.969
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 28.969,
+   "end": 29.059
+  },
+  {
+   "w": "noticias",
+   "line": 9,
+   "start": 29.059,
+   "end": 29.294
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 29.294,
+   "end": 29.456
+  },
+  {
+   "w": "punta",
+   "line": 9,
+   "start": 29.456,
+   "end": 29.582
+  },
+  {
+   "w": "ya",
+   "line": 9,
+   "start": 29.582,
+   "end": 29.762
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 29.762,
+   "end": 29.96
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 29.96,
+   "end": 30.104
+  },
+  {
+   "w": "perderte",
+   "line": 9,
+   "start": 30.104,
+   "end": 30.411
+  },
+  {
+   "w": "más",
+   "line": 9,
+   "start": 30.411,
+   "end": 30.591
+  },
+  {
+   "w": "información",
+   "line": 9,
+   "start": 30.591,
+   "end": 30.933
+  },
+  {
+   "w": "útil.",
+   "line": 9,
+   "start": 30.933,
+   "end": 31.24
+  }
+ ]
+}

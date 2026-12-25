@@ -1,0 +1,731 @@
+{
+ "duration": 32.636803,
+ "words": [
+  {
+   "w": "Para",
+   "line": 0,
+   "start": 0.01,
+   "end": 0.169
+  },
+  {
+   "w": "escribir",
+   "line": 0,
+   "start": 0.189,
+   "end": 0.469
+  },
+  {
+   "w": "una",
+   "line": 0,
+   "start": 0.489,
+   "end": 0.649
+  },
+  {
+   "w": "sola",
+   "line": 0,
+   "start": 0.669,
+   "end": 0.789
+  },
+  {
+   "w": "palabra,",
+   "line": 0,
+   "start": 0.809,
+   "end": 1.169
+  },
+  {
+   "w": "esta",
+   "line": 0,
+   "start": 1.409,
+   "end": 1.449
+  },
+  {
+   "w": "ella",
+   "line": 0,
+   "start": 1.469,
+   "end": 1.589
+  },
+  {
+   "w": "mueve",
+   "line": 0,
+   "start": 1.609,
+   "end": 1.889
+  },
+  {
+   "w": "60",
+   "line": 0,
+   "start": 1.909,
+   "end": 2.229
+  },
+  {
+   "w": "gigas.",
+   "line": 0,
+   "start": 2.249,
+   "end": 2.742
+  },
+  {
+   "w": "Son",
+   "line": 1,
+   "start": 2.872,
+   "end": 2.972
+  },
+  {
+   "w": "30",
+   "line": 1,
+   "start": 2.992,
+   "end": 3.332
+  },
+  {
+   "w": "mil",
+   "line": 1,
+   "start": 3.352,
+   "end": 3.552
+  },
+  {
+   "w": "millones",
+   "line": 1,
+   "start": 3.572,
+   "end": 3.772
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.792,
+   "end": 3.952
+  },
+  {
+   "w": "números,",
+   "line": 1,
+   "start": 3.972,
+   "end": 4.212
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 4.372,
+   "end": 4.492
+  },
+  {
+   "w": "dos",
+   "line": 1,
+   "start": 4.512,
+   "end": 4.632
+  },
+  {
+   "w": "bytes",
+   "line": 1,
+   "start": 4.652,
+   "end": 4.832
+  },
+  {
+   "w": "cada",
+   "line": 1,
+   "start": 4.852,
+   "end": 5.072
+  },
+  {
+   "w": "uno,",
+   "line": 1,
+   "start": 5.092,
+   "end": 5.272
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.352,
+   "end": 5.432
+  },
+  {
+   "w": "los",
+   "line": 1,
+   "start": 5.452,
+   "end": 5.552
+  },
+  {
+   "w": "repasa",
+   "line": 1,
+   "start": 5.572,
+   "end": 5.872
+  },
+  {
+   "w": "todos",
+   "line": 1,
+   "start": 5.892,
+   "end": 6.092
+  },
+  {
+   "w": "por",
+   "line": 1,
+   "start": 6.112,
+   "end": 6.332
+  },
+  {
+   "w": "cada",
+   "line": 1,
+   "start": 6.352,
+   "end": 6.472
+  },
+  {
+   "w": "palabra",
+   "line": 1,
+   "start": 6.492,
+   "end": 6.772
+  },
+  {
+   "w": "más",
+   "line": 1,
+   "start": 6.792,
+   "end": 7.052
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "start": 7.072,
+   "end": 7.152
+  },
+  {
+   "w": "menos.",
+   "line": 1,
+   "start": 7.172,
+   "end": 7.352
+  },
+  {
+   "w": "El",
+   "line": 2,
+   "start": 7.635,
+   "end": 7.795
+  },
+  {
+   "w": "chip",
+   "line": 2,
+   "start": 7.815,
+   "end": 7.935
+  },
+  {
+   "w": "calcula",
+   "line": 2,
+   "start": 7.955,
+   "end": 8.275
+  },
+  {
+   "w": "rapidísimo,",
+   "line": 2,
+   "start": 8.295,
+   "end": 8.735
+  },
+  {
+   "w": "pero",
+   "line": 2,
+   "start": 9.017,
+   "end": 9.097
+  },
+  {
+   "w": "se",
+   "line": 2,
+   "start": 9.117,
+   "end": 9.277
+  },
+  {
+   "w": "pasa",
+   "line": 2,
+   "start": 9.297,
+   "end": 9.437
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 9.457,
+   "end": 9.557
+  },
+  {
+   "w": "rato",
+   "line": 2,
+   "start": 9.577,
+   "end": 9.717
+  },
+  {
+   "w": "esperándolos.",
+   "line": 2,
+   "start": 9.737,
+   "end": 10.234
+  },
+  {
+   "w": "La",
+   "line": 3,
+   "start": 10.502,
+   "end": 10.642
+  },
+  {
+   "w": "solución",
+   "line": 3,
+   "start": 10.662,
+   "end": 11.062
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 11.082,
+   "end": 11.262
+  },
+  {
+   "w": "ponerle",
+   "line": 3,
+   "start": 11.282,
+   "end": 11.502
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 11.522,
+   "end": 11.602
+  },
+  {
+   "w": "becario.",
+   "line": 3,
+   "start": 11.622,
+   "end": 11.922
+  },
+  {
+   "w": "Dani,",
+   "line": 4,
+   "start": 12.32,
+   "end": 12.44
+  },
+  {
+   "w": "una",
+   "line": 4,
+   "start": 12.65,
+   "end": 12.929
+  },
+  {
+   "w": "ia",
+   "line": 4,
+   "start": 12.949,
+   "end": 13.109
+  },
+  {
+   "w": "pequeña",
+   "line": 4,
+   "start": 13.129,
+   "end": 13.429
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 13.449,
+   "end": 13.589
+  },
+  {
+   "w": "veloz,",
+   "line": 4,
+   "start": 13.609,
+   "end": 13.936
+  },
+  {
+   "w": "propone,",
+   "line": 4,
+   "start": 14.123,
+   "end": 14.343
+  },
+  {
+   "w": "más",
+   "line": 4,
+   "start": 14.529,
+   "end": 14.669
+  },
+  {
+   "w": "vale",
+   "line": 4,
+   "start": 14.689,
+   "end": 14.889
+  },
+  {
+   "w": "bajar",
+   "line": 4,
+   "start": 14.909,
+   "end": 15.149
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 15.169,
+   "end": 15.329
+  },
+  {
+   "w": "jaula.",
+   "line": 4,
+   "start": 15.349,
+   "end": 15.569
+  },
+  {
+   "w": "Elena,",
+   "line": 5,
+   "start": 15.905,
+   "end": 16.085
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 16.325,
+   "end": 16.445
+  },
+  {
+   "w": "grande,",
+   "line": 5,
+   "start": 16.465,
+   "end": 16.705
+  },
+  {
+   "w": "revisa",
+   "line": 5,
+   "start": 17.001,
+   "end": 17.161
+  },
+  {
+   "w": "las",
+   "line": 5,
+   "start": 17.181,
+   "end": 17.321
+  },
+  {
+   "w": "cinco",
+   "line": 5,
+   "start": 17.341,
+   "end": 17.501
+  },
+  {
+   "w": "palabras",
+   "line": 5,
+   "start": 17.521,
+   "end": 17.781
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 17.801,
+   "end": 17.921
+  },
+  {
+   "w": "una",
+   "line": 5,
+   "start": 17.941,
+   "end": 18.061
+  },
+  {
+   "w": "vez.",
+   "line": 5,
+   "start": 18.081,
+   "end": 18.201
+  },
+  {
+   "w": "Acepta",
+   "line": 6,
+   "start": 18.51,
+   "end": 18.81
+  },
+  {
+   "w": "4,",
+   "line": 6,
+   "start": 18.83,
+   "end": 19.11
+  },
+  {
+   "w": "tacha",
+   "line": 6,
+   "start": 19.412,
+   "end": 19.532
+  },
+  {
+   "w": "jaula",
+   "line": 6,
+   "start": 19.552,
+   "end": 19.892
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 19.912,
+   "end": 20.092
+  },
+  {
+   "w": "pone",
+   "line": 6,
+   "start": 20.112,
+   "end": 20.312
+  },
+  {
+   "w": "mano.",
+   "line": 6,
+   "start": 20.332,
+   "end": 20.592
+  },
+  {
+   "w": "5",
+   "line": 7,
+   "start": 20.911,
+   "end": 21.111
+  },
+  {
+   "w": "palabras",
+   "line": 7,
+   "start": 21.131,
+   "end": 21.411
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 21.431,
+   "end": 21.571
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 21.591,
+   "end": 21.711
+  },
+  {
+   "w": "viaje",
+   "line": 7,
+   "start": 21.731,
+   "end": 21.931
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 21.951,
+   "end": 22.251
+  },
+  {
+   "w": "vez",
+   "line": 7,
+   "start": 22.271,
+   "end": 22.331
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 22.351,
+   "end": 22.451
+  },
+  {
+   "w": "5",
+   "line": 7,
+   "start": 22.471,
+   "end": 22.671
+  },
+  {
+   "w": "viajes.",
+   "line": 7,
+   "start": 22.691,
+   "end": 23.071
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 23.316,
+   "end": 23.376
+  },
+  {
+   "w": "al",
+   "line": 8,
+   "start": 23.396,
+   "end": 23.476
+  },
+  {
+   "w": "texto",
+   "line": 8,
+   "start": 23.496,
+   "end": 23.756
+  },
+  {
+   "w": "queda",
+   "line": 8,
+   "start": 23.776,
+   "end": 24.016
+  },
+  {
+   "w": "igual",
+   "line": 8,
+   "start": 24.036,
+   "end": 24.356
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 24.376,
+   "end": 24.634
+  },
+  {
+   "w": "si",
+   "line": 8,
+   "start": 24.654,
+   "end": 24.754
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 24.774,
+   "end": 24.854
+  },
+  {
+   "w": "hubiera",
+   "line": 8,
+   "start": 24.874,
+   "end": 24.974
+  },
+  {
+   "w": "escrito",
+   "line": 8,
+   "start": 24.994,
+   "end": 25.254
+  },
+  {
+   "w": "Elena",
+   "line": 8,
+   "start": 25.274,
+   "end": 25.574
+  },
+  {
+   "w": "sola.",
+   "line": 8,
+   "start": 25.594,
+   "end": 25.834
+  },
+  {
+   "w": "Si",
+   "line": 9,
+   "start": 26.145,
+   "end": 26.285
+  },
+  {
+   "w": "Dani",
+   "line": 9,
+   "start": 26.305,
+   "end": 26.505
+  },
+  {
+   "w": "falla",
+   "line": 9,
+   "start": 26.525,
+   "end": 26.785
+  },
+  {
+   "w": "mucho,",
+   "line": 9,
+   "start": 26.805,
+   "end": 27.045
+  },
+  {
+   "w": "apenas",
+   "line": 9,
+   "start": 27.285,
+   "end": 27.505
+  },
+  {
+   "w": "se",
+   "line": 9,
+   "start": 27.525,
+   "end": 27.645
+  },
+  {
+   "w": "gana",
+   "line": 9,
+   "start": 27.665,
+   "end": 27.785
+  },
+  {
+   "w": "tiempo.",
+   "line": 9,
+   "start": 27.805,
+   "end": 28.065
+  },
+  {
+   "w": "Tú",
+   "line": 10,
+   "start": 28.318,
+   "end": 28.438
+  },
+  {
+   "w": "serías",
+   "line": 10,
+   "start": 28.458,
+   "end": 28.698
+  },
+  {
+   "w": "Dani",
+   "line": 10,
+   "start": 28.718,
+   "end": 28.938
+  },
+  {
+   "w": "o",
+   "line": 10,
+   "start": 28.958,
+   "end": 29.118
+  },
+  {
+   "w": "Elena.",
+   "line": 10,
+   "start": 29.138,
+   "end": 29.358
+  },
+  {
+   "w": "Sígueme",
+   "line": 11,
+   "start": 29.7,
+   "end": 29.981
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 29.981,
+   "end": 30.121
+  },
+  {
+   "w": "noticias",
+   "line": 11,
+   "start": 30.141,
+   "end": 30.361
+  },
+  {
+   "w": ".ya",
+   "line": 11,
+   "start": 30.381,
+   "end": 30.821
+  },
+  {
+   "w": "para",
+   "line": 11,
+   "start": 30.841,
+   "end": 31.041
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 31.061,
+   "end": 31.141
+  },
+  {
+   "w": "perderte",
+   "line": 11,
+   "start": 31.161,
+   "end": 31.481
+  },
+  {
+   "w": "más",
+   "line": 11,
+   "start": 31.501,
+   "end": 31.661
+  },
+  {
+   "w": "información",
+   "line": 11,
+   "start": 31.681,
+   "end": 32.081
+  },
+  {
+   "w": "útil.",
+   "line": 11,
+   "start": 32.101,
+   "end": 32.301
+  }
+ ]
+}

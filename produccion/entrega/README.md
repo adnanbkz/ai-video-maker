@@ -14,7 +14,7 @@ claramente que **no** está en Drive.
 |---|---|
 | Mac | `~/Library/CloudStorage/GoogleDrive-<cuenta>/My Drive/VIDEOS/` (antes, `open -a "Google Drive"`) |
 | Windows | `/g/Mi unidad/VIDEOS/` |
-| Nube | El conector solo sube ~3 MB: el vídeo va por el Mac |
+| Nube | El conector, pasando la ruta y el sha256 del archivo (2026-12-24: 3,2 MB sin problema). Con `disableConversionToGoogleType: true`, o convierte los PNG en documentos |
 
 Comprobar la copia con `python3 tools/mdat_md5.py <mp4>` (desde `proyecto/`). El vídeo no se queda en el Mac; los fotogramas
 renderizados ocupan GB: proponer borrarlos.

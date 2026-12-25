@@ -1,0 +1,755 @@
+{
+ "duration": 31.223968,
+ "words": [
+  {
+   "w": "El",
+   "line": 0,
+   "start": 0.046,
+   "end": 0.206
+  },
+  {
+   "w": "candado",
+   "line": 0,
+   "start": 0.226,
+   "end": 0.566
+  },
+  {
+   "w": "del",
+   "line": 0,
+   "start": 0.586,
+   "end": 0.726
+  },
+  {
+   "w": "navegador",
+   "line": 0,
+   "start": 0.746,
+   "end": 1.166
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 1.186,
+   "end": 1.326
+  },
+  {
+   "w": "lo",
+   "line": 0,
+   "start": 1.346,
+   "end": 1.466
+  },
+  {
+   "w": "tapa",
+   "line": 0,
+   "start": 1.486,
+   "end": 1.566
+  },
+  {
+   "w": "todo,",
+   "line": 0,
+   "start": 1.586,
+   "end": 1.866
+  },
+  {
+   "w": "¿para",
+   "line": 0,
+   "start": 2.124,
+   "end": 2.204
+  },
+  {
+   "w": "qué",
+   "line": 0,
+   "start": 2.224,
+   "end": 2.344
+  },
+  {
+   "w": "quieres",
+   "line": 0,
+   "start": 2.364,
+   "end": 2.544
+  },
+  {
+   "w": "clave",
+   "line": 0,
+   "start": 2.564,
+   "end": 2.764
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.784,
+   "end": 2.864
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 2.884,
+   "end": 3.024
+  },
+  {
+   "w": "wifi",
+   "line": 0,
+   "start": 3.044,
+   "end": 3.164
+  },
+  {
+   "w": "si",
+   "line": 0,
+   "start": 3.184,
+   "end": 3.364
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 3.384,
+   "end": 3.524
+  },
+  {
+   "w": "web",
+   "line": 0,
+   "start": 3.544,
+   "end": 3.644
+  },
+  {
+   "w": "lleva",
+   "line": 0,
+   "start": 3.664,
+   "end": 3.924
+  },
+  {
+   "w": "candado?",
+   "line": 0,
+   "start": 3.944,
+   "end": 4.304
+  },
+  {
+   "w": "Candela",
+   "line": 1,
+   "start": 4.539,
+   "end": 4.874
+  },
+  {
+   "w": "abre",
+   "line": 1,
+   "start": 4.894,
+   "end": 5.074
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 5.094,
+   "end": 5.254
+  },
+  {
+   "w": "banco",
+   "line": 1,
+   "start": 5.274,
+   "end": 5.434
+  },
+  {
+   "w": "desde",
+   "line": 1,
+   "start": 5.454,
+   "end": 5.694
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 5.714,
+   "end": 5.774
+  },
+  {
+   "w": "sofá,",
+   "line": 1,
+   "start": 5.794,
+   "end": 6.083
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 6.252,
+   "end": 6.312
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 6.332,
+   "end": 6.392
+  },
+  {
+   "w": "10",
+   "line": 1,
+   "start": 6.412,
+   "end": 6.512
+  },
+  {
+   "w": "metros",
+   "line": 1,
+   "start": 6.532,
+   "end": 6.772
+  },
+  {
+   "w": "hay",
+   "line": 1,
+   "start": 6.792,
+   "end": 6.932
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 6.952,
+   "end": 7.032
+  },
+  {
+   "w": "vecino",
+   "line": 1,
+   "start": 7.052,
+   "end": 7.378
+  },
+  {
+   "w": "con",
+   "line": 1,
+   "start": 7.494,
+   "end": 7.65
+  },
+  {
+   "w": "antena.",
+   "line": 1,
+   "start": 7.67,
+   "end": 8.171
+  },
+  {
+   "w": "El",
+   "line": 2,
+   "start": 8.311,
+   "end": 8.411
+  },
+  {
+   "w": "candado",
+   "line": 2,
+   "start": 8.431,
+   "end": 8.731
+  },
+  {
+   "w": "del",
+   "line": 2,
+   "start": 8.751,
+   "end": 8.871
+  },
+  {
+   "w": "navegador",
+   "line": 2,
+   "start": 8.891,
+   "end": 9.331
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 9.351,
+   "end": 9.591
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 9.611,
+   "end": 9.851
+  },
+  {
+   "w": "sobre",
+   "line": 2,
+   "start": 9.871,
+   "end": 9.971
+  },
+  {
+   "w": "cerrado,",
+   "line": 2,
+   "start": 9.991,
+   "end": 10.391
+  },
+  {
+   "w": "nadie",
+   "line": 2,
+   "start": 10.754,
+   "end": 10.894
+  },
+  {
+   "w": "lee",
+   "line": 2,
+   "start": 10.914,
+   "end": 11.114
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 11.134,
+   "end": 11.274
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 11.294,
+   "end": 11.414
+  },
+  {
+   "w": "dentro,",
+   "line": 2,
+   "start": 11.434,
+   "end": 11.674
+  },
+  {
+   "w": "pero",
+   "line": 2,
+   "start": 11.878,
+   "end": 12.038
+  },
+  {
+   "w": "muchas",
+   "line": 2,
+   "start": 12.058,
+   "end": 12.278
+  },
+  {
+   "w": "veces",
+   "line": 2,
+   "start": 12.298,
+   "end": 12.518
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 12.538,
+   "end": 12.698
+  },
+  {
+   "w": "dirección",
+   "line": 2,
+   "start": 12.718,
+   "end": 13.098
+  },
+  {
+   "w": "va",
+   "line": 2,
+   "start": 13.118,
+   "end": 13.278
+  },
+  {
+   "w": "escrita",
+   "line": 2,
+   "start": 13.298,
+   "end": 13.498
+  },
+  {
+   "w": "por",
+   "line": 2,
+   "start": 13.518,
+   "end": 13.718
+  },
+  {
+   "w": "fuera,",
+   "line": 2,
+   "start": 13.738,
+   "end": 13.878
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 14.188,
+   "end": 14.288
+  },
+  {
+   "w": "vecino",
+   "line": 2,
+   "start": 14.308,
+   "end": 14.568
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 14.588,
+   "end": 14.668
+  },
+  {
+   "w": "ve",
+   "line": 2,
+   "start": 14.688,
+   "end": 14.748
+  },
+  {
+   "w": "su",
+   "line": 2,
+   "start": 14.768,
+   "end": 14.928
+  },
+  {
+   "w": "saldo,",
+   "line": 2,
+   "start": 14.948,
+   "end": 15.27
+  },
+  {
+   "w": "aunque",
+   "line": 2,
+   "start": 15.37,
+   "end": 15.55
+  },
+  {
+   "w": "sí",
+   "line": 2,
+   "start": 15.57,
+   "end": 15.73
+  },
+  {
+   "w": "puede",
+   "line": 2,
+   "start": 15.75,
+   "end": 15.93
+  },
+  {
+   "w": "ver",
+   "line": 2,
+   "start": 15.95,
+   "end": 16.09
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 16.11,
+   "end": 16.23
+  },
+  {
+   "w": "qué",
+   "line": 2,
+   "start": 16.25,
+   "end": 16.31
+  },
+  {
+   "w": "banco",
+   "line": 2,
+   "start": 16.33,
+   "end": 16.53
+  },
+  {
+   "w": "entra.",
+   "line": 2,
+   "start": 16.55,
+   "end": 16.75
+  },
+  {
+   "w": "El",
+   "line": 3,
+   "start": 17.011,
+   "end": 17.151
+  },
+  {
+   "w": "cifrado",
+   "line": 3,
+   "start": 17.171,
+   "end": 17.431
+  },
+  {
+   "w": "del",
+   "line": 3,
+   "start": 17.451,
+   "end": 17.591
+  },
+  {
+   "w": "wifi",
+   "line": 3,
+   "start": 17.611,
+   "end": 17.891
+  },
+  {
+   "w": "mete",
+   "line": 3,
+   "start": 17.911,
+   "end": 18.211
+  },
+  {
+   "w": "ese",
+   "line": 3,
+   "start": 18.231,
+   "end": 18.471
+  },
+  {
+   "w": "sobre",
+   "line": 3,
+   "start": 18.491,
+   "end": 18.691
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 18.711,
+   "end": 18.951
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 18.971,
+   "end": 19.111
+  },
+  {
+   "w": "bolsa",
+   "line": 3,
+   "start": 19.131,
+   "end": 19.371
+  },
+  {
+   "w": "opaca",
+   "line": 3,
+   "start": 19.391,
+   "end": 19.691
+  },
+  {
+   "w": "desde",
+   "line": 3,
+   "start": 19.711,
+   "end": 19.891
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 19.911,
+   "end": 20.011
+  },
+  {
+   "w": "móvil",
+   "line": 3,
+   "start": 20.031,
+   "end": 20.171
+  },
+  {
+   "w": "hasta",
+   "line": 3,
+   "start": 20.191,
+   "end": 20.331
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 20.351,
+   "end": 20.451
+  },
+  {
+   "w": "router,",
+   "line": 3,
+   "start": 20.471,
+   "end": 20.611
+  },
+  {
+   "w": "ahí",
+   "line": 3,
+   "start": 20.935,
+   "end": 21.215
+  },
+  {
+   "w": "se",
+   "line": 3,
+   "start": 21.235,
+   "end": 21.475
+  },
+  {
+   "w": "quita",
+   "line": 3,
+   "start": 21.495,
+   "end": 21.575
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 21.595,
+   "end": 21.715
+  },
+  {
+   "w": "bolsa",
+   "line": 3,
+   "start": 21.735,
+   "end": 21.975
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 21.995,
+   "end": 22.095
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 22.115,
+   "end": 22.255
+  },
+  {
+   "w": "sobre",
+   "line": 3,
+   "start": 22.275,
+   "end": 22.475
+  },
+  {
+   "w": "sigue",
+   "line": 3,
+   "start": 22.495,
+   "end": 22.715
+  },
+  {
+   "w": "cerrado",
+   "line": 3,
+   "start": 22.735,
+   "end": 23.055
+  },
+  {
+   "w": "hasta",
+   "line": 3,
+   "start": 23.075,
+   "end": 23.215
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 23.235,
+   "end": 23.355
+  },
+  {
+   "w": "banco.",
+   "line": 3,
+   "start": 23.375,
+   "end": 23.535
+  },
+  {
+   "w": "Mira",
+   "line": 4,
+   "start": 23.854,
+   "end": 24.034
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 24.054,
+   "end": 24.294
+  },
+  {
+   "w": "los",
+   "line": 4,
+   "start": 24.314,
+   "end": 24.474
+  },
+  {
+   "w": "ajustes",
+   "line": 4,
+   "start": 24.494,
+   "end": 24.794
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 24.814,
+   "end": 24.914
+  },
+  {
+   "w": "tu",
+   "line": 4,
+   "start": 24.934,
+   "end": 25.034
+  },
+  {
+   "w": "wifi",
+   "line": 4,
+   "start": 25.054,
+   "end": 25.214
+  },
+  {
+   "w": "ponga",
+   "line": 4,
+   "start": 25.234,
+   "end": 25.634
+  },
+  {
+   "w": "WPA2",
+   "line": 4,
+   "start": 25.654,
+   "end": 26.534
+  },
+  {
+   "w": "o",
+   "line": 4,
+   "start": 26.554,
+   "end": 26.841
+  },
+  {
+   "w": "WPA3,",
+   "line": 4,
+   "start": 26.861,
+   "end": 27.674
+  },
+  {
+   "w": "sígueme",
+   "line": 4,
+   "start": 28.047,
+   "end": 28.227
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 28.247,
+   "end": 28.307
+  },
+  {
+   "w": "Noticias",
+   "line": 4,
+   "start": 28.327,
+   "end": 28.567
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 28.587,
+   "end": 28.707
+  },
+  {
+   "w": "Punto",
+   "line": 4,
+   "start": 28.727,
+   "end": 28.907
+  },
+  {
+   "w": "para",
+   "line": 4,
+   "start": 28.927,
+   "end": 29.247
+  },
+  {
+   "w": "no",
+   "line": 4,
+   "start": 29.267,
+   "end": 29.427
+  },
+  {
+   "w": "perderte",
+   "line": 4,
+   "start": 29.447,
+   "end": 29.767
+  },
+  {
+   "w": "más",
+   "line": 4,
+   "start": 29.787,
+   "end": 29.967
+  },
+  {
+   "w": "información",
+   "line": 4,
+   "start": 29.987,
+   "end": 30.347
+  },
+  {
+   "w": "como",
+   "line": 4,
+   "start": 30.367,
+   "end": 30.587
+  },
+  {
+   "w": "esta.",
+   "line": 4,
+   "start": 30.607,
+   "end": 30.747
+  }
+ ]
+}
