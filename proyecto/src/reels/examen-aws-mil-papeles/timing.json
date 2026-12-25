@@ -1,797 +1,801 @@
 {
- "duration": 32.721361,
+ "duration": 38.15034,
  "words": [
   {
    "w": "Examen",
    "line": 0,
-   "start": 0.0,
-   "end": 0.36
+   "start": 0.026,
+   "end": 0.366
   },
   {
    "w": "de",
    "line": 0,
-   "start": 0.36,
-   "end": 0.5
+   "start": 0.386,
+   "end": 0.506
   },
   {
    "w": "UWS,",
    "line": 0,
-   "start": 0.5,
-   "end": 0.9
+   "start": 0.526,
+   "end": 0.906
   },
   {
    "w": "mil",
    "line": 0,
-   "start": 1.14,
-   "end": 1.24
+   "start": 1.166,
+   "end": 1.246
   },
   {
    "w": "papeles",
    "line": 0,
-   "start": 1.24,
-   "end": 1.54
+   "start": 1.266,
+   "end": 1.546
   },
   {
    "w": "al",
    "line": 0,
-   "start": 1.54,
-   "end": 1.7
+   "start": 1.566,
+   "end": 1.706
   },
   {
    "w": "día.",
    "line": 0,
-   "start": 1.7,
-   "end": 1.86
+   "start": 1.726,
+   "end": 1.866
   },
   {
    "w": "A",
    "line": 1,
-   "start": 2.08,
-   "end": 2.12
+   "start": 2.149,
+   "end": 2.189
   },
   {
    "w": "Rosa",
    "line": 1,
-   "start": 2.12,
-   "end": 2.28
+   "start": 2.189,
+   "end": 2.329
   },
   {
    "w": "le",
    "line": 1,
-   "start": 2.28,
-   "end": 2.48
+   "start": 2.349,
+   "end": 2.529
   },
   {
    "w": "llegan",
    "line": 1,
-   "start": 2.48,
-   "end": 2.62
+   "start": 2.549,
+   "end": 2.669
   },
   {
    "w": "mil",
    "line": 1,
-   "start": 2.62,
-   "end": 2.76
+   "start": 2.689,
+   "end": 2.809
   },
   {
    "w": "solicitudes",
    "line": 1,
-   "start": 2.76,
-   "end": 3.18
+   "start": 2.829,
+   "end": 3.229
   },
   {
    "w": "al",
    "line": 1,
-   "start": 3.18,
-   "end": 3.34
+   "start": 3.249,
+   "end": 3.389
   },
   {
    "w": "día",
    "line": 1,
-   "start": 3.34,
-   "end": 3.54
+   "start": 3.409,
+   "end": 3.589
   },
   {
    "w": "en",
    "line": 1,
-   "start": 3.54,
-   "end": 3.66
+   "start": 3.609,
+   "end": 3.709
   },
   {
    "w": "fotos",
    "line": 1,
-   "start": 3.66,
-   "end": 3.84
+   "start": 3.729,
+   "end": 3.889
   },
   {
    "w": "torcidas.",
    "line": 1,
-   "start": 3.84,
-   "end": 4.32
+   "start": 3.909,
+   "end": 4.562
   },
   {
    "w": "Trabaja",
    "line": 2,
-   "start": 4.4,
-   "end": 4.68
+   "start": 4.603,
+   "end": 4.863
   },
   {
    "w": "en",
    "line": 2,
-   "start": 4.68,
-   "end": 4.8
+   "start": 4.883,
+   "end": 4.983
   },
   {
    "w": "un",
    "line": 2,
-   "start": 4.8,
-   "end": 4.92
+   "start": 5.003,
+   "end": 5.103
   },
   {
    "w": "ayuntamiento",
    "line": 2,
-   "start": 4.92,
-   "end": 5.32
+   "start": 5.123,
+   "end": 5.503
   },
   {
    "w": "y",
    "line": 2,
-   "start": 5.32,
-   "end": 5.52
+   "start": 5.523,
+   "end": 5.703
   },
   {
    "w": "necesita",
    "line": 2,
-   "start": 5.52,
-   "end": 5.76
+   "start": 5.723,
+   "end": 5.943
   },
   {
    "w": "sacar",
    "line": 2,
-   "start": 5.76,
-   "end": 6.08
+   "start": 5.963,
+   "end": 6.263
   },
   {
    "w": "nombre,",
    "line": 2,
-   "start": 6.08,
-   "end": 6.34
+   "start": 6.283,
+   "end": 6.523
   },
   {
    "w": "fecha",
    "line": 2,
-   "start": 6.48,
-   "end": 6.7
+   "start": 6.683,
+   "end": 6.883
   },
   {
    "w": "e",
    "line": 2,
-   "start": 6.7,
-   "end": 6.88
+   "start": 6.903,
+   "end": 7.063
   },
   {
    "w": "importe",
    "line": 2,
-   "start": 6.88,
-   "end": 7.18
+   "start": 7.083,
+   "end": 7.363
   },
   {
    "w": "y",
    "line": 2,
-   "start": 7.18,
-   "end": 7.34
+   "start": 7.383,
+   "end": 7.523
   },
   {
    "w": "tapar",
    "line": 2,
-   "start": 7.34,
-   "end": 7.6
+   "start": 7.543,
+   "end": 7.783
   },
   {
    "w": "los",
    "line": 2,
-   "start": 7.6,
-   "end": 7.68
+   "start": 7.803,
+   "end": 7.863
   },
   {
    "w": "datos",
    "line": 2,
-   "start": 7.68,
-   "end": 7.86
+   "start": 7.883,
+   "end": 8.043
   },
   {
    "w": "personales.",
    "line": 2,
-   "start": 7.86,
-   "end": 8.36
+   "start": 8.063,
+   "end": 8.521
   },
   {
    "w": "En",
    "line": 3,
-   "start": 8.42,
-   "end": 8.52
+   "start": 8.729,
+   "end": 8.809
   },
   {
    "w": "su",
    "line": 3,
-   "start": 8.52,
-   "end": 8.64
+   "start": 8.829,
+   "end": 8.929
   },
   {
    "w": "equipo",
    "line": 3,
-   "start": 8.64,
-   "end": 8.86
+   "start": 8.949,
+   "end": 9.149
   },
   {
    "w": "nadie",
    "line": 3,
-   "start": 8.86,
-   "end": 9.06
+   "start": 9.169,
+   "end": 9.349
   },
   {
    "w": "sabe",
    "line": 3,
-   "start": 9.06,
-   "end": 9.22
+   "start": 9.369,
+   "end": 9.509
   },
   {
    "w": "entrenar",
    "line": 3,
-   "start": 9.22,
-   "end": 9.6
+   "start": 9.529,
+   "end": 9.889
   },
   {
    "w": "una",
    "line": 3,
-   "start": 9.6,
-   "end": 9.76
+   "start": 9.909,
+   "end": 10.049
   },
   {
    "w": "IA.",
    "line": 3,
-   "start": 9.76,
-   "end": 9.96
+   "start": 10.069,
+   "end": 10.249
   },
   {
    "w": "El",
    "line": 4,
-   "start": 10.08,
-   "end": 10.24
+   "start": 10.513,
+   "end": 10.653
   },
   {
    "w": "examen",
    "line": 4,
-   "start": 10.24,
-   "end": 10.46
+   "start": 10.673,
+   "end": 10.873
   },
   {
    "w": "de",
    "line": 4,
-   "start": 10.46,
-   "end": 10.6
+   "start": 10.893,
+   "end": 11.013
   },
   {
    "w": "UWS",
    "line": 4,
-   "start": 10.6,
-   "end": 10.96
+   "start": 11.033,
+   "end": 11.373
   },
   {
    "w": "te",
    "line": 4,
-   "start": 10.96,
-   "end": 11.14
+   "start": 11.393,
+   "end": 11.553
   },
   {
    "w": "da",
    "line": 4,
-   "start": 11.14,
-   "end": 11.24
+   "start": 11.573,
+   "end": 11.653
   },
   {
    "w": "tres",
    "line": 4,
-   "start": 11.24,
-   "end": 11.4
+   "start": 11.673,
+   "end": 11.813
   },
   {
    "w": "salidas.",
    "line": 4,
-   "start": 11.4,
-   "end": 11.76
+   "start": 11.833,
+   "end": 12.17
   },
   {
    "w": "Una,",
    "line": 5,
-   "start": 11.9,
-   "end": 12.12
+   "start": 12.42,
+   "end": 12.62
   },
   {
    "w": "crear",
    "line": 5,
-   "start": 12.28,
-   "end": 12.5
+   "start": 12.849,
+   "end": 13.049
   },
   {
    "w": "un",
    "line": 5,
-   "start": 12.5,
-   "end": 12.64
+   "start": 13.069,
+   "end": 13.189
   },
   {
    "w": "modelo",
    "line": 5,
-   "start": 12.64,
-   "end": 12.8
+   "start": 13.209,
+   "end": 13.349
   },
   {
    "w": "propio.",
    "line": 5,
-   "start": 12.8,
-   "end": 13.08
+   "start": 13.369,
+   "end": 13.629
   },
   {
    "w": "Dos,",
    "line": 6,
-   "start": 13.26,
-   "end": 13.5
+   "start": 13.959,
+   "end": 14.179
   },
   {
    "w": "juntar",
    "line": 6,
-   "start": 13.56,
-   "end": 13.88
+   "start": 14.321,
+   "end": 14.621
   },
   {
    "w": "Amazon",
    "line": 6,
-   "start": 13.88,
-   "end": 14.2
+   "start": 14.641,
+   "end": 14.941
   },
   {
    "w": "Textract",
    "line": 6,
-   "start": 14.2,
-   "end": 14.66
+   "start": 14.961,
+   "end": 15.401
   },
   {
    "w": "con",
    "line": 6,
-   "start": 14.66,
-   "end": 14.9
+   "start": 15.421,
+   "end": 15.641
   },
   {
    "w": "Amazon",
    "line": 6,
-   "start": 14.9,
-   "end": 15.3
+   "start": 15.661,
+   "end": 16.041
   },
   {
    "w": "Comprehend.",
    "line": 6,
-   "start": 15.3,
-   "end": 15.74
+   "start": 16.061,
+   "end": 16.481
   },
   {
    "w": "Y",
    "line": 7,
-   "start": 15.9,
-   "end": 16.04
+   "start": 16.788,
+   "end": 16.908
   },
   {
    "w": "tres,",
    "line": 7,
-   "start": 16.04,
-   "end": 16.22
+   "start": 16.928,
+   "end": 17.088
   },
   {
    "w": "usar",
    "line": 7,
-   "start": 16.32,
-   "end": 16.66
+   "start": 17.224,
+   "end": 17.544
   },
   {
    "w": "Amazon",
    "line": 7,
-   "start": 16.66,
-   "end": 17.06
+   "start": 17.564,
+   "end": 17.944
   },
   {
    "w": "Poly.",
    "line": 7,
-   "start": 17.06,
-   "end": 17.28
+   "start": 17.964,
+   "end": 18.164
   },
   {
    "w": "Párate",
    "line": 8,
-   "start": 17.44,
-   "end": 17.62
+   "start": 18.45,
+   "end": 18.61
   },
   {
    "w": "un",
    "line": 8,
-   "start": 17.62,
-   "end": 17.76
+   "start": 18.63,
+   "end": 18.75
   },
   {
    "w": "segundo",
    "line": 8,
-   "start": 17.76,
-   "end": 17.96
+   "start": 18.77,
+   "end": 18.95
   },
   {
    "w": "y",
    "line": 8,
-   "start": 17.96,
-   "end": 18.1
+   "start": 18.97,
+   "end": 19.09
   },
   {
    "w": "elige.",
    "line": 8,
-   "start": 18.1,
-   "end": 18.36
+   "start": 19.11,
+   "end": 19.35
   },
   {
    "w": "Poly",
    "line": 9,
-   "start": 18.62,
-   "end": 18.84
+   "start": 22.928,
+   "end": 23.128
   },
   {
    "w": "cae,",
    "line": 9,
-   "start": 18.84,
-   "end": 19.22
+   "start": 23.148,
+   "end": 23.456
   },
   {
    "w": "porque",
    "line": 9,
-   "start": 19.28,
-   "end": 19.46
+   "start": 23.588,
+   "end": 23.748
   },
   {
    "w": "convierte",
    "line": 9,
-   "start": 19.46,
-   "end": 19.8
+   "start": 23.768,
+   "end": 24.088
   },
   {
    "w": "texto",
    "line": 9,
-   "start": 19.8,
-   "end": 20.02
+   "start": 24.108,
+   "end": 24.308
   },
   {
    "w": "en",
    "line": 9,
-   "start": 20.02,
-   "end": 20.16
+   "start": 24.328,
+   "end": 24.448
   },
   {
    "w": "voz.",
    "line": 9,
-   "start": 20.16,
-   "end": 20.26
+   "start": 24.468,
+   "end": 24.548
   },
   {
    "w": "El",
    "line": 10,
-   "start": 20.44,
-   "end": 20.58
+   "start": 24.854,
+   "end": 24.974
   },
   {
    "w": "modelo",
    "line": 10,
-   "start": 20.58,
-   "end": 20.78
+   "start": 24.994,
+   "end": 25.174
   },
   {
    "w": "propio",
    "line": 10,
-   "start": 20.78,
-   "end": 20.98
+   "start": 25.194,
+   "end": 25.374
   },
   {
    "w": "también,",
    "line": 10,
-   "start": 20.98,
-   "end": 21.34
+   "start": 25.394,
+   "end": 25.734
   },
   {
    "w": "porque",
    "line": 10,
-   "start": 21.44,
-   "end": 21.66
+   "start": 25.931,
+   "end": 26.112
   },
   {
    "w": "no",
    "line": 10,
-   "start": 21.66,
-   "end": 21.78
+   "start": 26.132,
+   "end": 26.232
   },
   {
    "w": "hay",
    "line": 10,
-   "start": 21.78,
-   "end": 21.82
+   "start": 26.252,
+   "end": 26.292
   },
   {
    "w": "quien",
    "line": 10,
-   "start": 21.82,
-   "end": 21.9
+   "start": 26.292,
+   "end": 26.352
   },
   {
    "w": "la",
    "line": 10,
-   "start": 21.9,
-   "end": 22.1
+   "start": 26.372,
+   "end": 26.552
   },
   {
    "w": "entrene.",
    "line": 10,
-   "start": 22.1,
-   "end": 22.34
+   "start": 26.572,
+   "end": 26.792
   },
   {
    "w": "Queda",
    "line": 11,
-   "start": 22.44,
-   "end": 22.64
+   "start": 27.025,
+   "end": 27.202
   },
   {
    "w": "la",
    "line": 11,
-   "start": 22.64,
-   "end": 22.78
+   "start": 27.222,
+   "end": 27.342
   },
   {
    "w": "2.",
    "line": 11,
-   "start": 22.78,
-   "end": 23.0
+   "start": 27.362,
+   "end": 27.562
   },
   {
    "w": "Textract",
    "line": 12,
-   "start": 23.24,
-   "end": 23.62
+   "start": 27.948,
+   "end": 28.257
   },
   {
    "w": "lee",
    "line": 12,
-   "start": 23.62,
-   "end": 23.92
+   "start": 28.257,
+   "end": 28.645
   },
   {
    "w": "la",
    "line": 12,
-   "start": 23.92,
-   "end": 24.14
+   "start": 28.665,
+   "end": 28.865
   },
   {
    "w": "foto",
    "line": 12,
-   "start": 24.14,
-   "end": 24.42
+   "start": 28.885,
+   "end": 29.145
   },
   {
    "w": "y",
    "line": 12,
-   "start": 24.42,
-   "end": 24.62
+   "start": 29.165,
+   "end": 29.345
   },
   {
    "w": "saca",
    "line": 12,
-   "start": 24.62,
-   "end": 24.78
+   "start": 29.365,
+   "end": 29.505
   },
   {
    "w": "los",
    "line": 12,
-   "start": 24.78,
-   "end": 24.9
+   "start": 29.525,
+   "end": 29.625
   },
   {
    "w": "campos.",
    "line": 12,
-   "start": 24.9,
-   "end": 25.2
+   "start": 29.645,
+   "end": 29.925
   },
   {
    "w": "Y",
    "line": 13,
-   "start": 25.28,
-   "end": 25.46
+   "start": 30.025,
+   "end": 30.185
   },
   {
    "w": "Comprehend",
    "line": 13,
-   "start": 25.46,
-   "end": 25.88
+   "start": 30.205,
+   "end": 30.605
   },
   {
    "w": "señala",
    "line": 13,
-   "start": 25.88,
-   "end": 26.22
+   "start": 30.625,
+   "end": 30.945
   },
   {
    "w": "que",
    "line": 13,
-   "start": 26.22,
-   "end": 26.38
+   "start": 30.965,
+   "end": 31.105
   },
   {
    "w": "datos",
    "line": 13,
-   "start": 26.38,
-   "end": 26.56
+   "start": 31.125,
+   "end": 31.285
   },
   {
    "w": "son",
    "line": 13,
-   "start": 26.56,
-   "end": 26.8
+   "start": 31.305,
+   "end": 31.525
   },
   {
    "w": "personales",
    "line": 13,
-   "start": 26.8,
-   "end": 27.1
+   "start": 31.545,
+   "end": 31.825
   },
   {
    "w": "para",
    "line": 13,
-   "start": 27.1,
-   "end": 27.28
+   "start": 31.845,
+   "end": 32.005
   },
   {
    "w": "taparlos.",
    "line": 13,
-   "start": 27.28,
-   "end": 27.62
+   "start": 32.025,
+   "end": 32.345
   },
   {
    "w": "Los",
    "line": 14,
-   "start": 27.7,
-   "end": 27.88
+   "start": 32.576,
+   "end": 32.736
   },
   {
    "w": "dos",
    "line": 14,
-   "start": 27.88,
-   "end": 28.0
+   "start": 32.756,
+   "end": 32.856
   },
   {
    "w": "vienen",
    "line": 14,
-   "start": 28.0,
-   "end": 28.18
+   "start": 32.876,
+   "end": 33.036
   },
   {
    "w": "ya",
    "line": 14,
-   "start": 28.18,
-   "end": 28.42
+   "start": 33.056,
+   "end": 33.276
   },
   {
    "w": "entrenados.",
    "line": 14,
-   "start": 28.42,
-   "end": 28.8
+   "start": 33.296,
+   "end": 33.656
   },
   {
    "w": "Guárdatelo",
    "line": 15,
-   "start": 28.8,
-   "end": 29.32
+   "start": 33.663,
+   "end": 34.273
   },
   {
    "w": "si",
    "line": 15,
-   "start": 29.32,
-   "end": 29.44
+   "start": 34.293,
+   "end": 34.393
   },
   {
    "w": "te",
    "line": 15,
-   "start": 29.44,
-   "end": 29.6
+   "start": 34.413,
+   "end": 34.553
   },
   {
    "w": "examinas",
    "line": 15,
-   "start": 29.6,
-   "end": 29.84
+   "start": 34.573,
+   "end": 34.793
   },
   {
    "w": "pronto.",
    "line": 15,
-   "start": 29.84,
-   "end": 30.16
+   "start": 34.813,
+   "end": 35.113
   },
   {
    "w": "Sígueme",
    "line": 16,
-   "start": 30.44,
-   "end": 30.6
+   "start": 35.516,
+   "end": 35.656
   },
   {
    "w": "de",
    "line": 16,
-   "start": 30.6,
-   "end": 30.7
+   "start": 35.676,
+   "end": 35.756
   },
   {
    "w": "Noticias",
    "line": 16,
-   "start": 30.7,
-   "end": 30.9
+   "start": 35.776,
+   "end": 35.956
   },
   {
    "w": "de",
    "line": 16,
-   "start": 30.9,
-   "end": 31.02
+   "start": 35.976,
+   "end": 36.076
   },
   {
    "w": "Punta",
    "line": 16,
-   "start": 31.02,
-   "end": 31.2
+   "start": 36.096,
+   "end": 36.256
   },
   {
    "w": "y",
    "line": 16,
-   "start": 31.2,
-   "end": 31.26
+   "start": 36.276,
+   "end": 36.316
   },
   {
    "w": "ya",
    "line": 16,
-   "start": 31.26,
-   "end": 31.32
+   "start": 36.336,
+   "end": 36.376
   },
   {
    "w": "para",
    "line": 16,
-   "start": 31.32,
-   "end": 31.54
+   "start": 36.396,
+   "end": 36.596
   },
   {
    "w": "no",
    "line": 16,
-   "start": 31.54,
-   "end": 31.68
+   "start": 36.616,
+   "end": 36.736
   },
   {
    "w": "perderte",
    "line": 16,
-   "start": 31.68,
-   "end": 32.06
+   "start": 36.756,
+   "end": 37.116
   },
   {
    "w": "más",
    "line": 16,
-   "start": 32.06,
-   "end": 32.28
+   "start": 37.136,
+   "end": 37.336
   },
   {
    "w": "como",
    "line": 16,
-   "start": 32.28,
-   "end": 32.5
+   "start": 37.356,
+   "end": 37.556
   },
   {
    "w": "esto.",
    "line": 16,
-   "start": 32.5,
-   "end": 32.7
+   "start": 37.576,
+   "end": 37.756
   }
- ]
+ ],
+ "contador": {
+  "inicio": 19.664,
+  "segundos": 3
+ }
 }

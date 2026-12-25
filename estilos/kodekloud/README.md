@@ -38,4 +38,7 @@ Pásale esto al subagente junto a [guion](../../guion/README.md):
 5. **El pero:** qué cuesta o cuándo no conviene.
 6. **Resumen** en un dibujo que responde a la pregunta, y el CTA.
 
+**Si hay opciones (A, B y C),** después de decirlas van 3 segundos para pensar, con `CuentaAtras` y sin adelantar la respuesta.
+En la voz se dejan 3,6 s de hueco y en `timing.json` va `"contador": {"inicio": s, "segundos": 3}`; la mezcla pone el tic.
+
 Los suyos duran 2:20–3:00; los nuestros, 30–60 s: un solo concepto y un solo ejemplo.

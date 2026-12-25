@@ -4,11 +4,12 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
 const A = makeA(timing.words as any);
+const CUENTA = timing.contador.inicio; // 3 segundos para pensar, después de las opciones
 
 const TRES = A("tres", 0);
 const AGENCIA = A("agencia");
@@ -129,7 +130,7 @@ export const ExamenRazonar: React.FC = () => {
       ]} />
       <Escribe y={310} size={66} out={PIDE - 0.12} lineas={[[pal("Pregunta", P1), pal("fácil:", P1 + 0.2), pal("acierta", ACIERTA, C.verde)]]} />
       <Escribe y={310} size={66} out={HACES - 0.24} lineas={[[pal("Pregunta", PIDE + 0.12), pal("larga:", PIDE + 0.3), pal("a", CONTESTA, C.rojo), pal("medias", CONTESTA + 0.1, C.rojo)]]} />
-      <Escribe y={270} size={70} out={LAC - 0.26} lineas={[[pal("¿Qué", HACES), pal("haces?", HACES + 0.1)], [pal("Piénsalo", PIENSA, C.ambar)]]} />
+      <Escribe y={270} size={70} out={CUENTA - 0.3} lineas={[[pal("¿Qué", HACES), pal("haces?", HACES + 0.1)], [pal("Piénsalo", PIENSA, C.ambar)]]} />
       <Escribe y={300} size={84} out={DONDE - 0.24} lineas={[[pal("Es", LAC), pal("la", LAC), pal("C", LAC + 0.05, C.verde)]]} />
       <Escribe y={310} size={66} out={CON - 0.08} lineas={[[pal("Se", DONDE), pal("pierde", PIERDE - 0.2, C.rojo), pal("al", A("al")), pal("juntarlas", JUNTAR - 0.05)]]} />
       <Escribe y={310} size={66} out={ESO + 0.05} lineas={[[pal("Con", CON + 0.18), pal("pasos:", CON + 0.3, C.cian), pal("acierta", COMPARA, C.verde)]]} />
@@ -142,6 +143,8 @@ export const ExamenRazonar: React.FC = () => {
         [pal("prepara", A("prepara")), pal("el", A("el", 0)), pal("examen?", EXAMEN2, C.ambar)],
       ]} />
       <Escribe y={270} size={66} lineas={[[pal("Sígueme", CTA), pal("en", CTA + 0.2)], [pal("noticiasde.ia", A("noticias|noticiasde.ia"), C.cian)]]} />
+
+      <CuentaAtras at={CUENTA} />
 
       {/* El caso */}
       <Tarjeta x={L} y={YC} w={W} h={hCaso} />

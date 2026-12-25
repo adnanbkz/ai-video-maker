@@ -245,6 +245,26 @@ export const Sello: React.FC<Vida & { x: number; y: number; tipo: "ok" | "mal"; 
   );
 };
 
+// Cuenta atrás para las preguntas con opciones: un aro que se vacía cada segundo con la cifra dentro.
+// `at` = cuándo empieza (al acabar de decir las opciones); dura `n` segundos justos y se va antes de la respuesta
+export const CuentaAtras: React.FC<{ at: number; n?: number; x?: number; y?: number; r?: number; color?: string }> = ({ at, n = 3, x = 540, y = 350, r = 92, color = C.ambar }) => {
+  const { t } = useT();
+  const s = t - at;
+  if (s < -0.2 || s > n + 0.2) return null;
+  const i = Math.min(n - 1, Math.max(0, Math.floor(s)));
+  const f = clamp01(s - i);
+  const L = 2 * Math.PI * r;
+  return (
+    <div style={{ position: "absolute", left: x - r - 10, top: y - r - 10, width: 2 * r + 20, height: 2 * r + 20, opacity: vis(t, at - 0.2, at + n) }}>
+      <svg width={2 * r + 20} height={2 * r + 20} style={{ position: "absolute", transform: "rotate(-90deg)" }}>
+        <circle cx={r + 10} cy={r + 10} r={r} fill={C.caja} stroke={C.linea} strokeWidth={12} />
+        <circle cx={r + 10} cy={r + 10} r={r} fill="none" stroke={color} strokeWidth={12} strokeLinecap="butt" strokeDasharray={`${L * (1 - f)} ${L}`} />
+      </svg>
+      <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: MONO, fontWeight: 700, fontSize: r * 1.35, lineHeight: 1, color: C.blanco }}>{n - i}</div>
+    </div>
+  );
+};
+
 // ---------- portada ----------
 export const EtiquetaPapel: React.FC<{ y: number; children: React.ReactNode }> = ({ y, children }) => (
   <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", justifyContent: "center" }}>

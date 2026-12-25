@@ -1,719 +1,719 @@
 {
- "duration": 31.085488,
+ "duration": 32.690113,
  "words": [
   {
    "w": "Castigaron",
    "line": 0,
-   "start": 0.0,
-   "end": 0.58
+   "start": 0.01,
+   "end": 0.57
   },
   {
    "w": "a",
    "line": 0,
-   "start": 0.58,
-   "end": 0.74
+   "start": 0.59,
+   "end": 0.73
   },
   {
    "w": "una",
    "line": 0,
-   "start": 0.74,
-   "end": 0.88
+   "start": 0.75,
+   "end": 0.87
   },
   {
    "w": "IA",
    "line": 0,
-   "start": 0.88,
-   "end": 1.04
+   "start": 0.89,
+   "end": 1.03
   },
   {
    "w": "por",
    "line": 0,
-   "start": 1.04,
-   "end": 1.24
+   "start": 1.05,
+   "end": 1.23
   },
   {
    "w": "pensar",
    "line": 0,
-   "start": 1.24,
-   "end": 1.7
+   "start": 1.25,
+   "end": 1.69
   },
   {
    "w": "en",
    "line": 0,
-   "start": 1.7,
-   "end": 1.94
+   "start": 1.71,
+   "end": 1.93
   },
   {
    "w": "hacer",
    "line": 0,
-   "start": 1.94,
-   "end": 2.12
+   "start": 1.95,
+   "end": 2.11
   },
   {
    "w": "trampas.",
    "line": 0,
-   "start": 2.12,
-   "end": 2.58
+   "start": 2.13,
+   "end": 2.641
   },
   {
    "w": "Salió",
    "line": 1,
-   "start": 2.68,
-   "end": 2.9
+   "start": 2.741,
+   "end": 2.941
   },
   {
    "w": "regular,",
    "line": 1,
-   "start": 2.9,
-   "end": 3.26
+   "start": 2.961,
+   "end": 3.301
   },
   {
    "w": "muchas",
    "line": 1,
-   "start": 3.54,
-   "end": 3.74
+   "start": 3.642,
+   "end": 3.822
   },
   {
    "w": "IA",
    "line": 1,
-   "start": 3.74,
-   "end": 4.18
+   "start": 3.842,
+   "end": 4.3
   },
   {
    "w": "escriben",
    "line": 1,
-   "start": 4.18,
-   "end": 4.56
+   "start": 4.317,
+   "end": 4.677
   },
   {
    "w": "sus",
    "line": 1,
-   "start": 4.56,
-   "end": 4.74
+   "start": 4.697,
+   "end": 4.857
   },
   {
    "w": "pasos",
    "line": 1,
-   "start": 4.74,
-   "end": 5.02
+   "start": 4.877,
+   "end": 5.137
   },
   {
    "w": "antes",
    "line": 1,
-   "start": 5.02,
-   "end": 5.24
+   "start": 5.157,
+   "end": 5.357
   },
   {
    "w": "de",
    "line": 1,
-   "start": 5.24,
-   "end": 5.4
+   "start": 5.377,
+   "end": 5.517
   },
   {
    "w": "contestar",
    "line": 1,
-   "start": 5.4,
-   "end": 5.76
+   "start": 5.537,
+   "end": 5.877
   },
   {
    "w": "como",
    "line": 1,
-   "start": 5.76,
-   "end": 5.98
+   "start": 5.897,
+   "end": 6.097
   },
   {
    "w": "quien",
    "line": 1,
-   "start": 5.98,
-   "end": 6.16
+   "start": 6.117,
+   "end": 6.277
   },
   {
    "w": "piensa",
    "line": 1,
-   "start": 6.16,
-   "end": 6.4
+   "start": 6.297,
+   "end": 6.517
   },
   {
    "w": "en",
    "line": 1,
-   "start": 6.4,
-   "end": 6.54
+   "start": 6.537,
+   "end": 6.657
   },
   {
    "w": "voz",
    "line": 1,
-   "start": 6.54,
-   "end": 6.66
+   "start": 6.677,
+   "end": 6.777
   },
   {
    "w": "alta.",
    "line": 1,
-   "start": 6.66,
-   "end": 6.9
+   "start": 6.797,
+   "end": 7.017
   },
   {
    "w": "Piensa",
    "line": 2,
-   "start": 7.16,
-   "end": 7.26
+   "start": 7.415,
+   "end": 7.495
   },
   {
    "w": "en",
    "line": 2,
-   "start": 7.26,
-   "end": 7.38
+   "start": 7.515,
+   "end": 7.615
   },
   {
    "w": "Hugo,",
    "line": 2,
-   "start": 7.38,
-   "end": 7.54
+   "start": 7.635,
+   "end": 7.775
   },
   {
    "w": "nueve",
    "line": 2,
-   "start": 7.72,
-   "end": 7.92
+   "start": 7.975,
+   "end": 8.155
   },
   {
    "w": "años,",
    "line": 2,
-   "start": 7.92,
-   "end": 8.18
+   "start": 8.175,
+   "end": 8.415
   },
   {
    "w": "diez",
    "line": 2,
-   "start": 8.36,
-   "end": 8.48
+   "start": 8.615,
+   "end": 8.715
   },
   {
    "w": "cuentas",
    "line": 2,
-   "start": 8.48,
-   "end": 8.8
+   "start": 8.735,
+   "end": 9.035
   },
   {
    "w": "de",
    "line": 2,
-   "start": 8.8,
-   "end": 8.94
+   "start": 9.055,
+   "end": 9.175
   },
   {
    "w": "deberes",
    "line": 2,
-   "start": 8.94,
-   "end": 9.24
+   "start": 9.195,
+   "end": 9.475
   },
   {
    "w": "y",
    "line": 2,
-   "start": 9.24,
-   "end": 9.34
+   "start": 9.516,
+   "end": 9.575
   },
   {
    "w": "una",
    "line": 2,
-   "start": 9.34,
-   "end": 9.5
+   "start": 9.595,
+   "end": 9.735
   },
   {
    "w": "calculadora",
    "line": 2,
-   "start": 9.5,
-   "end": 9.9
+   "start": 9.755,
+   "end": 10.135
   },
   {
    "w": "escondida.",
    "line": 2,
-   "start": 9.9,
-   "end": 10.34
+   "start": 10.155,
+   "end": 10.575
   },
   {
    "w": "Si",
    "line": 3,
-   "start": 10.5,
-   "end": 10.58
+   "start": 10.87,
+   "end": 10.93
   },
   {
    "w": "murmura,",
    "line": 3,
-   "start": 10.58,
-   "end": 10.96
+   "start": 10.95,
+   "end": 11.31
   },
   {
    "w": "voy",
    "line": 3,
-   "start": 11.16,
-   "end": 11.3
+   "start": 11.587,
+   "end": 11.707
   },
   {
    "w": "a",
    "line": 3,
-   "start": 11.3,
-   "end": 11.44
+   "start": 11.727,
+   "end": 11.847
   },
   {
    "w": "copiar,",
    "line": 3,
-   "start": 11.44,
-   "end": 11.84
+   "start": 11.867,
+   "end": 12.247
   },
   {
    "w": "le",
    "line": 3,
-   "start": 11.98,
-   "end": 12.12
+   "start": 12.407,
+   "end": 12.527
   },
   {
    "w": "pillas.",
    "line": 3,
-   "start": 12.12,
-   "end": 12.62
+   "start": 12.547,
+   "end": 13.082
   },
   {
    "w": "Pero,",
    "line": 4,
-   "start": 12.68,
-   "end": 12.98
+   "start": 13.229,
+   "end": 13.493
   },
   {
    "w": "si",
    "line": 4,
-   "start": 13.14,
-   "end": 13.26
+   "start": 13.706,
+   "end": 13.806
   },
   {
    "w": "le",
    "line": 4,
-   "start": 13.26,
-   "end": 13.4
+   "start": 13.826,
+   "end": 13.946
   },
   {
    "w": "castigas",
    "line": 4,
-   "start": 13.4,
-   "end": 13.72
+   "start": 13.966,
+   "end": 14.266
   },
   {
    "w": "por",
    "line": 4,
-   "start": 13.72,
-   "end": 13.9
+   "start": 14.286,
+   "end": 14.446
   },
   {
    "w": "murmurar,",
    "line": 4,
-   "start": 13.9,
-   "end": 14.36
+   "start": 14.466,
+   "end": 14.906
   },
   {
    "w": "copiarán",
    "line": 4,
-   "start": 14.62,
-   "end": 14.82
+   "start": 15.227,
+   "end": 15.407
   },
   {
    "w": "silencio.",
    "line": 4,
-   "start": 14.82,
-   "end": 15.24
+   "start": 15.427,
+   "end": 15.827
   },
   {
    "w": "OpenAI",
    "line": 5,
-   "start": 15.42,
-   "end": 15.78
+   "start": 16.149,
+   "end": 16.489
   },
   {
    "w": "contó",
    "line": 5,
-   "start": 15.78,
-   "end": 16.02
+   "start": 16.509,
+   "end": 16.729
   },
   {
    "w": "algo",
    "line": 5,
-   "start": 16.02,
-   "end": 16.18
+   "start": 16.749,
+   "end": 16.889
   },
   {
    "w": "muy",
    "line": 5,
-   "start": 16.18,
-   "end": 16.4
+   "start": 16.909,
+   "end": 17.109
   },
   {
    "w": "parecido",
    "line": 5,
-   "start": 16.4,
-   "end": 16.6
+   "start": 17.129,
+   "end": 17.309
   },
   {
    "w": "a",
    "line": 5,
-   "start": 16.6,
-   "end": 16.66
+   "start": 17.329,
+   "end": 17.369
   },
   {
    "w": "marzo",
    "line": 5,
-   "start": 16.66,
-   "end": 16.9
+   "start": 17.389,
+   "end": 17.609
   },
   {
    "w": "de",
    "line": 5,
-   "start": 16.9,
-   "end": 17.1
+   "start": 17.629,
+   "end": 17.809
   },
   {
    "w": "2025.",
    "line": 5,
-   "start": 17.1,
-   "end": 17.68
+   "start": 17.829,
+   "end": 18.389
   },
   {
    "w": "Penalizó",
    "line": 6,
-   "start": 17.9,
-   "end": 18.24
+   "start": 18.763,
+   "end": 19.083
   },
   {
    "w": "a",
    "line": 6,
-   "start": 18.24,
-   "end": 18.32
+   "start": 19.103,
+   "end": 19.163
   },
   {
    "w": "un",
    "line": 6,
-   "start": 18.32,
-   "end": 18.44
+   "start": 19.183,
+   "end": 19.283
   },
   {
    "w": "modelo",
    "line": 6,
-   "start": 18.44,
-   "end": 18.64
+   "start": 19.303,
+   "end": 19.483
   },
   {
    "w": "cuando",
    "line": 6,
-   "start": 18.64,
-   "end": 18.98
+   "start": 19.503,
+   "end": 19.823
   },
   {
    "w": "escribía",
    "line": 6,
-   "start": 18.98,
-   "end": 19.36
+   "start": 19.843,
+   "end": 20.203
   },
   {
    "w": "que",
    "line": 6,
-   "start": 19.36,
-   "end": 19.46
+   "start": 20.223,
+   "end": 20.303
   },
   {
    "w": "iba",
    "line": 6,
-   "start": 19.46,
-   "end": 19.58
+   "start": 20.323,
+   "end": 20.423
   },
   {
    "w": "a",
    "line": 6,
-   "start": 19.58,
-   "end": 19.64
+   "start": 20.443,
+   "end": 20.483
   },
   {
    "w": "hacer",
    "line": 6,
-   "start": 19.64,
-   "end": 19.8
+   "start": 20.503,
+   "end": 20.643
   },
   {
    "w": "trampa.",
    "line": 6,
-   "start": 19.8,
-   "end": 20.06
+   "start": 20.663,
+   "end": 20.903
   },
   {
    "w": "Las",
    "line": 7,
-   "start": 20.2,
-   "end": 20.38
+   "start": 21.168,
+   "end": 21.328
   },
   {
    "w": "trampas",
    "line": 7,
-   "start": 20.38,
-   "end": 20.6
+   "start": 21.348,
+   "end": 21.548
   },
   {
    "w": "siguieron,",
    "line": 7,
-   "start": 20.6,
-   "end": 21.02
+   "start": 21.568,
+   "end": 21.968
   },
   {
    "w": "solo",
    "line": 7,
-   "start": 21.14,
-   "end": 21.26
+   "start": 22.108,
+   "end": 22.208
   },
   {
    "w": "que",
    "line": 7,
-   "start": 21.26,
-   "end": 21.42
+   "start": 22.228,
+   "end": 22.368
   },
   {
    "w": "dejó",
    "line": 7,
-   "start": 21.42,
-   "end": 21.6
+   "start": 22.388,
+   "end": 22.548
   },
   {
    "w": "de",
    "line": 7,
-   "start": 21.6,
-   "end": 21.8
+   "start": 22.568,
+   "end": 22.748
   },
   {
    "w": "decirlas.",
    "line": 7,
-   "start": 21.8,
-   "end": 22.12
+   "start": 22.768,
+   "end": 23.054
   },
   {
    "w": "Por",
    "line": 8,
-   "start": 22.18,
-   "end": 22.32
+   "start": 23.271,
+   "end": 23.391
   },
   {
    "w": "eso",
    "line": 8,
-   "start": 22.32,
-   "end": 22.46
+   "start": 23.411,
+   "end": 23.531
   },
   {
    "w": "recomiendan",
    "line": 8,
-   "start": 22.46,
-   "end": 22.9
+   "start": 23.551,
+   "end": 23.971
   },
   {
    "w": "no",
    "line": 8,
-   "start": 22.9,
-   "end": 23.04
+   "start": 23.991,
+   "end": 24.111
   },
   {
    "w": "castigar",
    "line": 8,
-   "start": 23.04,
-   "end": 23.4
+   "start": 24.131,
+   "end": 24.471
   },
   {
    "w": "sus",
    "line": 8,
-   "start": 23.4,
-   "end": 23.54
+   "start": 24.491,
+   "end": 24.611
   },
   {
    "w": "pensamientos.",
    "line": 8,
-   "start": 23.54,
-   "end": 24.04
+   "start": 24.631,
+   "end": 25.111
   },
   {
    "w": "Son",
    "line": 9,
-   "start": 24.26,
-   "end": 24.32
+   "start": 25.383,
+   "end": 25.423
   },
   {
    "w": "la",
    "line": 9,
-   "start": 24.32,
-   "end": 24.46
+   "start": 25.443,
+   "end": 25.563
   },
   {
    "w": "ventana",
    "line": 9,
-   "start": 24.46,
-   "end": 24.7
+   "start": 25.583,
+   "end": 25.803
   },
   {
    "w": "para",
    "line": 9,
-   "start": 24.7,
-   "end": 24.9
+   "start": 25.823,
+   "end": 26.003
   },
   {
    "w": "vigilarlo.",
    "line": 9,
-   "start": 24.9,
-   "end": 25.36
+   "start": 26.023,
+   "end": 26.463
   },
   {
    "w": "¿Tú",
    "line": 10,
-   "start": 25.46,
-   "end": 25.58
+   "start": 26.706,
+   "end": 26.806
   },
   {
    "w": "te",
    "line": 10,
-   "start": 25.58,
-   "end": 25.76
+   "start": 26.826,
+   "end": 26.986
   },
   {
    "w": "fías",
    "line": 10,
-   "start": 25.76,
-   "end": 25.88
+   "start": 27.006,
+   "end": 27.106
   },
   {
    "w": "de",
    "line": 10,
-   "start": 25.88,
-   "end": 26.0
+   "start": 27.126,
+   "end": 27.226
   },
   {
    "w": "una",
    "line": 10,
-   "start": 26.0,
-   "end": 26.12
+   "start": 27.246,
+   "end": 27.346
   },
   {
    "w": "IA",
    "line": 10,
-   "start": 26.12,
-   "end": 26.34
+   "start": 27.366,
+   "end": 27.566
   },
   {
    "w": "porque",
    "line": 10,
-   "start": 26.34,
-   "end": 26.66
+   "start": 27.627,
+   "end": 27.886
   },
   {
    "w": "te",
    "line": 10,
-   "start": 26.66,
-   "end": 26.92
+   "start": 27.906,
+   "end": 28.146
   },
   {
    "w": "explique",
    "line": 10,
-   "start": 26.92,
-   "end": 27.08
+   "start": 28.166,
+   "end": 28.306
   },
   {
    "w": "sus",
    "line": 10,
-   "start": 27.08,
-   "end": 27.24
+   "start": 28.326,
+   "end": 28.466
   },
   {
    "w": "pasos?",
    "line": 10,
-   "start": 27.24,
-   "end": 27.6
+   "start": 28.486,
+   "end": 28.791
   },
   {
    "w": "Sí",
    "line": 11,
-   "start": 27.7,
-   "end": 27.88
+   "start": 28.946,
+   "end": 29.106
   },
   {
    "w": "o",
    "line": 11,
-   "start": 27.88,
-   "end": 27.94
+   "start": 29.126,
+   "end": 29.166
   },
   {
    "w": "no.",
    "line": 11,
-   "start": 27.94,
-   "end": 28.1
+   "start": 29.186,
+   "end": 29.326
   },
   {
    "w": "Sígueme",
    "line": 12,
-   "start": 28.1,
-   "end": 28.58
+   "start": 29.346,
+   "end": 29.919
   },
   {
    "w": "en",
    "line": 12,
-   "start": 28.58,
-   "end": 28.64
+   "start": 29.939,
+   "end": 29.979
   },
   {
    "w": "Noticias",
    "line": 12,
-   "start": 28.64,
-   "end": 28.92
+   "start": 29.999,
+   "end": 30.259
   },
   {
    "w": "de",
    "line": 12,
-   "start": 28.92,
-   "end": 29.04
+   "start": 30.279,
+   "end": 30.379
   },
   {
    "w": "Punta",
    "line": 12,
-   "start": 29.04,
-   "end": 29.26
+   "start": 30.399,
+   "end": 30.599
   },
   {
    "w": "Ea",
    "line": 12,
-   "start": 29.26,
-   "end": 29.38
+   "start": 30.619,
+   "end": 30.719
   },
   {
    "w": "para",
    "line": 12,
-   "start": 29.38,
-   "end": 29.62
+   "start": 30.739,
+   "end": 30.959
   },
   {
    "w": "no",
    "line": 12,
-   "start": 29.62,
-   "end": 29.74
+   "start": 30.979,
+   "end": 31.079
   },
   {
    "w": "perderte",
    "line": 12,
-   "start": 29.74,
-   "end": 30.06
+   "start": 31.099,
+   "end": 31.399
   },
   {
    "w": "más",
    "line": 12,
-   "start": 30.06,
-   "end": 30.28
+   "start": 31.419,
+   "end": 31.619
   },
   {
    "w": "información",
    "line": 12,
-   "start": 30.28,
-   "end": 30.68
+   "start": 31.639,
+   "end": 32.019
   },
   {
    "w": "útil.",
    "line": 12,
-   "start": 30.68,
-   "end": 30.92
+   "start": 32.039,
+   "end": 32.259
   }
  ]
 }

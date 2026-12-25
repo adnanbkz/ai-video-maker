@@ -5,11 +5,12 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
 const A = makeA(timing.words as any);
+const CUENTA = timing.contador.inicio; // 3 segundos para pensar, después de las opciones
 
 const MIL = A("mil", 0);
 const ROSA = A("rosa");
@@ -249,7 +250,7 @@ export const ExamenDocumentos: React.FC = () => {
         [pal("El", EXAMEN - 0.04), pal("examen", EXAMEN), pal("te", A("te", 0)), pal("da", A("da"))],
         [pal("tres", TRES), pal("salidas", A("salidas"))],
       ]} />
-      <Escribe y={305} size={76} out={POLLY - 0.22} lineas={[[pal("Párate", PARATE), pal("y", PARATE + 0.1), pal("elige", PARATE + 0.18)]]} />
+      <Escribe y={305} size={76} out={CUENTA - 0.3} lineas={[[pal("Párate", PARATE), pal("y", PARATE + 0.1), pal("elige", PARATE + 0.18)]]} />
       <Escribe y={305} size={76} out={PROPIO - 0.38} lineas={[[pal("Polly", POLLY), pal("cae", CAE, C.rojo)]]} />
       <Escribe y={270} size={68} out={QUEDA - 0.24} lineas={[
         [pal("El", PROPIO - 0.14), pal("modelo", PROPIO), pal("propio", A("propio", 1))],
@@ -275,6 +276,7 @@ export const ExamenDocumentos: React.FC = () => {
       <Escribe y={270} size={68} lineas={[[pal("Sígueme", CTA), pal("en", CTA + 0.16)], [pal("noticiasde.ia", A("noticias|noticiasde.ia"), C.cian)]]} />
 
       {/* Rosa y su ayuntamiento */}
+      <CuentaAtras at={CUENTA} />
       <Persona x={214} y={tramo(t, T2, 640, 512, 0.45)} nombre="Rosa" color={C.rosa} at={ROSA + 0.2} out={T3 - 0.12} size={140} />
       <div style={{ position: "absolute", left: 144, top: tramo(t, T2, 890, 726, 0.45), opacity: vis(t, AYTO - 0.05, T3 - 0.12) }}><Glifo n="ayuntamiento" size={140} /></div>
       <Texto x={214} y={tramo(t, T2, 1066, 896, 0.45)} size={36} ancla="centro" at={AYTO} out={T3 - 0.12}>ayuntamiento</Texto>

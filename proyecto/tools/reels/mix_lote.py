@@ -44,8 +44,11 @@ def at(word, n=0):
 
 # TOPE DURO DE PAUSAS (2026-11-22): si la voz tiene algún silencio > 0,30 s (0,22 s en el gancho) no se mezcla,
 # así no existe public/mix/<tema>.wav y el render no puede salir. Arreglar con tools/voz/pausas.py fix.
+# Única excepción: la cuenta atrás de las preguntas con opciones (timing.json -> "contador").
+contador = timing.get("contador")
 _chk = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools/voz/pausas.py"), "check",
-                       os.path.join(ROOT, f"public/voice/{TEMA}.wav")])
+                       os.path.join(ROOT, f"public/voice/{TEMA}.wav")]
+                      + (["--contador", str(contador["inicio"])] if contador else []))
 if _chk.returncode != 0:
     sys.exit("ABORTADO: la voz tiene pausas largas. Nada de mezclar ni renderizar hasta arreglarlo.")
 voice = read_wav(os.path.join(ROOT, f"public/voice/{TEMA}.wav"))
@@ -79,6 +82,13 @@ def cue(t, name, gain):
 # sonidos: [palabra, vez, desfase, efecto, volumen], anclados a la voz igual que las escenas
 for palabra, vez, d, sfx, vol in json.load(open(os.path.join(ROOT, f"src/reels/{TEMA}/sonidos.json"), encoding="utf-8")):
     cue(at(palabra, vez) + d, sfx, vol)
+
+# cuenta atrás: un tic por segundo, el mismo sonido las tres veces
+if contador:
+    tic = banco.get("click/hi75-soft") if os.path.isdir(os.path.join(ROOT, "sfx/lib/click")) else banco.get("tap")
+    for s in range(contador["segundos"]):
+        i = int((contador["inicio"] + s) * SR)
+        mixbuf[i : i + len(tic)] += tic * 0.22
 
 # limitador suave: compresión de picos por encima de 0.9 (sin recorte duro)
 peak = np.max(np.abs(mixbuf))

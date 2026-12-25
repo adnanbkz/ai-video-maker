@@ -1,743 +1,743 @@
 {
- "duration": 30.664422,
+ "duration": 31.899184,
  "words": [
   {
    "w": "Le",
    "line": 0,
-   "start": 0.0,
-   "end": 0.24
+   "start": 0.037,
+   "end": 0.257
   },
   {
    "w": "pidieron",
    "line": 0,
-   "start": 0.24,
-   "end": 0.52
+   "start": 0.277,
+   "end": 0.537
   },
   {
    "w": "un",
    "line": 0,
-   "start": 0.52,
-   "end": 0.74
+   "start": 0.557,
+   "end": 0.757
   },
   {
    "w": "chatbot",
    "line": 0,
-   "start": 0.74,
-   "end": 0.98
+   "start": 0.777,
+   "end": 0.997
   },
   {
    "w": "y",
    "line": 0,
-   "start": 0.98,
-   "end": 1.08
+   "start": 1.017,
+   "end": 1.097
   },
   {
    "w": "lo",
    "line": 0,
-   "start": 1.08,
-   "end": 1.2
+   "start": 1.117,
+   "end": 1.217
   },
   {
    "w": "primero",
    "line": 0,
-   "start": 1.2,
-   "end": 1.42
+   "start": 1.237,
+   "end": 1.437
   },
   {
    "w": "que",
    "line": 0,
-   "start": 1.42,
-   "end": 1.62
+   "start": 1.457,
+   "end": 1.637
   },
   {
    "w": "hizo",
    "line": 0,
-   "start": 1.62,
-   "end": 1.78
+   "start": 1.657,
+   "end": 1.797
   },
   {
    "w": "fue",
    "line": 0,
-   "start": 1.78,
-   "end": 2.0
+   "start": 1.817,
+   "end": 2.017
   },
   {
    "w": "no",
    "line": 0,
-   "start": 2.0,
-   "end": 2.22
+   "start": 2.037,
+   "end": 2.237
   },
   {
    "w": "programarlo.",
    "line": 0,
-   "start": 2.22,
-   "end": 2.72
+   "start": 2.257,
+   "end": 2.737
   },
   {
    "w": "Nuria",
    "line": 1,
-   "start": 2.96,
-   "end": 3.16
+   "start": 3.017,
+   "end": 3.197
   },
   {
    "w": "trabaja",
    "line": 1,
-   "start": 3.16,
-   "end": 3.54
+   "start": 3.217,
+   "end": 3.577
   },
   {
    "w": "en",
    "line": 1,
-   "start": 3.54,
-   "end": 3.6
+   "start": 3.597,
+   "end": 3.637
   },
   {
    "w": "una",
    "line": 1,
-   "start": 3.6,
-   "end": 3.72
+   "start": 3.657,
+   "end": 3.757
   },
   {
    "w": "empresa",
    "line": 1,
-   "start": 3.72,
-   "end": 3.98
+   "start": 3.777,
+   "end": 4.017
   },
   {
    "w": "de",
    "line": 1,
-   "start": 3.98,
-   "end": 4.14
+   "start": 4.037,
+   "end": 4.177
   },
   {
    "w": "ella",
    "line": 1,
-   "start": 4.14,
-   "end": 4.24
+   "start": 4.197,
+   "end": 4.277
   },
   {
    "w": "y",
    "line": 1,
-   "start": 4.24,
-   "end": 4.46
+   "start": 4.297,
+   "end": 4.497
   },
   {
    "w": "está",
    "line": 1,
-   "start": 4.46,
-   "end": 4.56
+   "start": 4.517,
+   "end": 4.597
   },
   {
    "w": "en",
    "line": 1,
-   "start": 4.56,
-   "end": 4.62
+   "start": 4.617,
+   "end": 4.657
   },
   {
    "w": "una",
    "line": 1,
-   "start": 4.62,
-   "end": 4.78
+   "start": 4.677,
+   "end": 4.817
   },
   {
    "w": "gestoría.",
    "line": 1,
-   "start": 4.78,
-   "end": 5.18
+   "start": 4.837,
+   "end": 5.217
   },
   {
    "w": "En",
    "line": 2,
-   "start": 5.38,
-   "end": 5.46
+   "start": 5.545,
+   "end": 5.605
   },
   {
    "w": "vez",
    "line": 2,
-   "start": 5.46,
-   "end": 5.56
+   "start": 5.625,
+   "end": 5.705
   },
   {
    "w": "de",
    "line": 2,
-   "start": 5.56,
-   "end": 5.66
+   "start": 5.725,
+   "end": 5.805
   },
   {
    "w": "abrir",
    "line": 2,
-   "start": 5.66,
-   "end": 5.74
+   "start": 5.825,
+   "end": 5.885
   },
   {
    "w": "el",
    "line": 2,
-   "start": 5.74,
-   "end": 5.9
+   "start": 5.905,
+   "end": 6.045
   },
   {
    "w": "portátil,",
    "line": 2,
-   "start": 5.9,
-   "end": 6.22
+   "start": 6.065,
+   "end": 6.365
   },
   {
    "w": "se",
    "line": 2,
-   "start": 6.3,
-   "end": 6.38
+   "start": 6.465,
+   "end": 6.525
   },
   {
    "w": "pasa",
    "line": 2,
-   "start": 6.38,
-   "end": 6.52
+   "start": 6.545,
+   "end": 6.665
   },
   {
    "w": "dos",
    "line": 2,
-   "start": 6.52,
-   "end": 6.72
+   "start": 6.685,
+   "end": 6.865
   },
   {
    "w": "días",
    "line": 2,
-   "start": 6.72,
-   "end": 6.9
+   "start": 6.885,
+   "end": 7.045
   },
   {
    "w": "sentada",
    "line": 2,
-   "start": 6.9,
-   "end": 7.3
+   "start": 7.065,
+   "end": 7.445
   },
   {
    "w": "al",
    "line": 2,
-   "start": 7.3,
-   "end": 7.4
+   "start": 7.465,
+   "end": 7.545
   },
   {
    "w": "lado",
    "line": 2,
-   "start": 7.4,
-   "end": 7.48
+   "start": 7.565,
+   "end": 7.625
   },
   {
    "w": "de",
    "line": 2,
-   "start": 7.48,
-   "end": 7.62
+   "start": 7.645,
+   "end": 7.765
   },
   {
    "w": "la",
    "line": 2,
-   "start": 7.62,
-   "end": 7.74
+   "start": 7.785,
+   "end": 7.885
   },
   {
    "w": "gente,",
    "line": 2,
-   "start": 7.74,
-   "end": 7.96
+   "start": 7.905,
+   "end": 8.105
   },
   {
    "w": "mirando,",
    "line": 2,
-   "start": 8.22,
-   "end": 8.54
+   "start": 8.393,
+   "end": 8.693
   },
   {
    "w": "y",
    "line": 2,
-   "start": 8.64,
-   "end": 8.88
+   "start": 8.92,
+   "end": 9.14
   },
   {
    "w": "descubre",
    "line": 2,
-   "start": 8.88,
-   "end": 9.16
+   "start": 9.16,
+   "end": 9.42
   },
   {
    "w": "que",
    "line": 2,
-   "start": 9.16,
-   "end": 9.3
+   "start": 9.44,
+   "end": 9.56
   },
   {
    "w": "el",
    "line": 2,
-   "start": 9.3,
-   "end": 9.4
+   "start": 9.58,
+   "end": 9.66
   },
   {
    "w": "atasco",
    "line": 2,
-   "start": 9.4,
-   "end": 9.62
+   "start": 9.68,
+   "end": 9.88
   },
   {
    "w": "es",
    "line": 2,
-   "start": 9.62,
-   "end": 9.76
+   "start": 9.9,
+   "end": 10.02
   },
   {
    "w": "otro.",
    "line": 2,
-   "start": 9.76,
-   "end": 9.94
+   "start": 10.04,
+   "end": 10.2
   },
   {
    "w": "Tres",
    "line": 3,
-   "start": 10.1,
-   "end": 10.32
+   "start": 10.484,
+   "end": 10.684
   },
   {
    "w": "horas",
    "line": 3,
-   "start": 10.32,
-   "end": 10.54
+   "start": 10.704,
+   "end": 10.904
   },
   {
    "w": "diarias",
    "line": 3,
-   "start": 10.54,
-   "end": 10.9
+   "start": 10.924,
+   "end": 11.264
   },
   {
    "w": "copiando",
    "line": 3,
-   "start": 10.9,
-   "end": 11.3
+   "start": 11.284,
+   "end": 11.664
   },
   {
    "w": "facturas",
    "line": 3,
-   "start": 11.3,
-   "end": 11.7
+   "start": 11.684,
+   "end": 12.064
   },
   {
    "w": "a",
    "line": 3,
-   "start": 11.7,
-   "end": 11.86
+   "start": 12.084,
+   "end": 12.224
   },
   {
    "w": "mano.",
    "line": 3,
-   "start": 11.86,
-   "end": 12.0
+   "start": 12.244,
+   "end": 12.364
   },
   {
    "w": "Así",
    "line": 4,
-   "start": 12.2,
-   "end": 12.34
+   "start": 12.718,
+   "end": 12.838
   },
   {
    "w": "que",
    "line": 4,
-   "start": 12.34,
-   "end": 12.5
+   "start": 12.858,
+   "end": 12.998
   },
   {
    "w": "cambia",
    "line": 4,
-   "start": 12.5,
-   "end": 12.68
+   "start": 13.018,
+   "end": 13.178
   },
   {
    "w": "de",
    "line": 4,
-   "start": 12.68,
-   "end": 12.76
+   "start": 13.198,
+   "end": 13.258
   },
   {
    "w": "encargo",
    "line": 4,
-   "start": 12.76,
-   "end": 13.04
+   "start": 13.278,
+   "end": 13.538
   },
   {
    "w": "por",
    "line": 4,
-   "start": 13.04,
-   "end": 13.2
+   "start": 13.558,
+   "end": 13.698
   },
   {
    "w": "una",
    "line": 4,
-   "start": 13.2,
-   "end": 13.36
+   "start": 13.718,
+   "end": 13.858
   },
   {
    "w": "meta,",
    "line": 4,
-   "start": 13.36,
-   "end": 13.58
+   "start": 13.878,
+   "end": 14.078
   },
   {
    "w": "bajarlas",
    "line": 4,
-   "start": 13.84,
-   "end": 14.16
+   "start": 14.412,
+   "end": 14.712
   },
   {
    "w": "a",
    "line": 4,
-   "start": 14.16,
-   "end": 14.28
+   "start": 14.732,
+   "end": 14.832
   },
   {
    "w": "20",
    "line": 4,
-   "start": 14.28,
-   "end": 14.44
+   "start": 14.852,
+   "end": 14.992
   },
   {
    "w": "minutos.",
    "line": 4,
-   "start": 14.44,
-   "end": 14.86
+   "start": 15.012,
+   "end": 15.404
   },
   {
    "w": "Entonces",
    "line": 5,
-   "start": 15.06,
-   "end": 15.36
+   "start": 15.726,
+   "end": 16.006
   },
   {
    "w": "sí,",
    "line": 5,
-   "start": 15.36,
-   "end": 15.66
+   "start": 16.026,
+   "end": 16.306
   },
   {
    "w": "conecta",
    "line": 5,
-   "start": 15.88,
-   "end": 16.12
+   "start": 16.546,
+   "end": 16.766
   },
   {
    "w": "los",
    "line": 5,
-   "start": 16.12,
-   "end": 16.28
+   "start": 16.786,
+   "end": 16.926
   },
   {
    "w": "programas,",
    "line": 5,
-   "start": 16.28,
-   "end": 16.76
+   "start": 16.946,
+   "end": 17.406
   },
   {
    "w": "montar",
    "line": 5,
-   "start": 16.96,
-   "end": 17.16
+   "start": 17.626,
+   "end": 17.806
   },
   {
    "w": "a",
    "line": 5,
-   "start": 17.16,
-   "end": 17.24
+   "start": 17.826,
+   "end": 17.886
   },
   {
    "w": "ella,",
    "line": 5,
-   "start": 17.24,
-   "end": 17.38
+   "start": 17.906,
+   "end": 18.026
   },
   {
    "w": "arreglar",
    "line": 5,
-   "start": 17.62,
-   "end": 17.82
+   "start": 18.286,
+   "end": 18.466
   },
   {
    "w": "lo",
    "line": 5,
-   "start": 17.82,
-   "end": 17.96
+   "start": 18.486,
+   "end": 18.606
   },
   {
    "w": "que",
    "line": 5,
-   "start": 17.96,
-   "end": 18.14
+   "start": 18.626,
+   "end": 18.786
   },
   {
    "w": "falla",
    "line": 5,
-   "start": 18.14,
-   "end": 18.32
+   "start": 18.806,
+   "end": 18.966
   },
   {
    "w": "y",
    "line": 5,
-   "start": 18.32,
-   "end": 18.5
+   "start": 18.986,
+   "end": 19.146
   },
   {
    "w": "enseña",
    "line": 5,
-   "start": 18.5,
-   "end": 18.72
+   "start": 19.166,
+   "end": 19.366
   },
   {
    "w": "al",
    "line": 5,
-   "start": 18.72,
-   "end": 18.84
+   "start": 19.386,
+   "end": 19.486
   },
   {
    "w": "equipo",
    "line": 5,
-   "start": 18.84,
-   "end": 19.0
+   "start": 19.506,
+   "end": 19.646
   },
   {
    "w": "a",
    "line": 5,
-   "start": 19.0,
-   "end": 19.22
+   "start": 19.666,
+   "end": 19.866
   },
   {
    "w": "usarlas",
    "line": 5,
-   "start": 19.22,
-   "end": 19.4
+   "start": 19.886,
+   "end": 20.046
   },
   {
    "w": "sin",
    "line": 5,
-   "start": 19.4,
-   "end": 19.58
+   "start": 20.066,
+   "end": 20.226
   },
   {
    "w": "ella.",
    "line": 5,
-   "start": 19.58,
-   "end": 19.74
+   "start": 20.246,
+   "end": 20.386
   },
   {
    "w": "Ese",
    "line": 6,
-   "start": 19.96,
-   "end": 20.16
+   "start": 20.725,
+   "end": 20.905
   },
   {
    "w": "puesto",
    "line": 6,
-   "start": 20.16,
-   "end": 20.42
+   "start": 20.925,
+   "end": 21.165
   },
   {
    "w": "se",
    "line": 6,
-   "start": 20.42,
-   "end": 20.58
+   "start": 21.185,
+   "end": 21.325
   },
   {
    "w": "llama",
    "line": 6,
-   "start": 20.58,
-   "end": 20.7
+   "start": 21.345,
+   "end": 21.445
   },
   {
    "w": "Forward",
    "line": 6,
-   "start": 20.7,
-   "end": 21.16
+   "start": 21.465,
+   "end": 21.905
   },
   {
    "w": "Deployed",
    "line": 6,
-   "start": 21.16,
-   "end": 21.8
+   "start": 21.925,
+   "end": 22.545
   },
   {
    "w": "Engineer,",
    "line": 6,
-   "start": 21.8,
-   "end": 22.2
+   "start": 22.565,
+   "end": 22.945
   },
   {
    "w": "un",
    "line": 6,
-   "start": 22.4,
-   "end": 22.56
+   "start": 23.195,
+   "end": 23.335
   },
   {
    "w": "ingeniero",
    "line": 6,
-   "start": 22.56,
-   "end": 22.88
+   "start": 23.355,
+   "end": 23.655
   },
   {
    "w": "destinado",
    "line": 6,
-   "start": 22.88,
-   "end": 23.44
+   "start": 23.675,
+   "end": 24.208
   },
   {
    "w": "en",
    "line": 6,
-   "start": 23.44,
-   "end": 23.74
+   "start": 24.208,
+   "end": 24.554
   },
   {
    "w": "casa",
    "line": 6,
-   "start": 23.74,
-   "end": 23.98
+   "start": 24.574,
+   "end": 24.794
   },
   {
    "w": "del",
    "line": 6,
-   "start": 23.98,
-   "end": 24.18
+   "start": 24.814,
+   "end": 24.994
   },
   {
    "w": "cliente.",
    "line": 6,
-   "start": 24.18,
-   "end": 24.68
+   "start": 25.014,
+   "end": 25.45
   },
   {
    "w": "Si",
    "line": 7,
-   "start": 24.74,
-   "end": 24.94
+   "start": 25.666,
+   "end": 25.846
   },
   {
    "w": "conoces",
    "line": 7,
-   "start": 24.94,
-   "end": 25.2
+   "start": 25.866,
+   "end": 26.106
   },
   {
    "w": "a",
    "line": 7,
-   "start": 25.2,
-   "end": 25.3
+   "start": 26.126,
+   "end": 26.206
   },
   {
    "w": "un",
    "line": 7,
-   "start": 25.3,
-   "end": 25.48
+   "start": 26.226,
+   "end": 26.386
   },
   {
    "w": "programador",
    "line": 7,
-   "start": 25.48,
-   "end": 25.92
+   "start": 26.406,
+   "end": 26.826
   },
   {
    "w": "que",
    "line": 7,
-   "start": 25.92,
-   "end": 26.18
+   "start": 26.846,
+   "end": 27.086
   },
   {
    "w": "sabe",
    "line": 7,
-   "start": 26.18,
-   "end": 26.34
+   "start": 27.106,
+   "end": 27.246
   },
   {
    "w": "escuchar,",
    "line": 7,
-   "start": 26.34,
-   "end": 26.84
+   "start": 27.266,
+   "end": 27.746
   },
   {
    "w": "mándaselo.",
    "line": 7,
-   "start": 27.0,
-   "end": 27.32
+   "start": 27.926,
+   "end": 28.226
   },
   {
    "w": "Sígueme",
    "line": 8,
-   "start": 27.32,
-   "end": 27.82
+   "start": 28.246,
+   "end": 28.845
   },
   {
    "w": "en",
    "line": 8,
-   "start": 27.82,
-   "end": 27.9
+   "start": 28.865,
+   "end": 28.925
   },
   {
    "w": "Noticias",
    "line": 8,
-   "start": 27.9,
-   "end": 28.2
+   "start": 28.945,
+   "end": 29.225
   },
   {
    "w": "de",
    "line": 8,
-   "start": 28.2,
-   "end": 28.34
+   "start": 29.245,
+   "end": 29.365
   },
   {
    "w": "Punta",
    "line": 8,
-   "start": 28.34,
-   "end": 28.52
+   "start": 29.385,
+   "end": 29.545
   },
   {
    "w": "de",
    "line": 8,
-   "start": 28.52,
-   "end": 28.62
+   "start": 29.565,
+   "end": 29.645
   },
   {
    "w": "Ya",
    "line": 8,
-   "start": 28.62,
-   "end": 28.7
+   "start": 29.665,
+   "end": 29.725
   },
   {
    "w": "para",
    "line": 8,
-   "start": 28.7,
-   "end": 28.94
+   "start": 29.745,
+   "end": 29.965
   },
   {
    "w": "no",
    "line": 8,
-   "start": 28.94,
-   "end": 29.08
+   "start": 29.985,
+   "end": 30.105
   },
   {
    "w": "perderte",
    "line": 8,
-   "start": 29.08,
-   "end": 29.44
+   "start": 30.125,
+   "end": 30.465
   },
   {
    "w": "más",
    "line": 8,
-   "start": 29.44,
-   "end": 29.64
+   "start": 30.485,
+   "end": 30.665
   },
   {
    "w": "información",
    "line": 8,
-   "start": 29.64,
-   "end": 30.1
+   "start": 30.685,
+   "end": 31.125
   },
   {
    "w": "útil.",
    "line": 8,
-   "start": 30.1,
-   "end": 30.42
+   "start": 31.145,
+   "end": 31.445
   }
  ]
 }

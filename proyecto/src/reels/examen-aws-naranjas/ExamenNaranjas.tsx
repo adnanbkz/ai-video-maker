@@ -5,11 +5,12 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
 const A = makeA(timing.words as any);
+const CUENTA = timing.contador.inicio; // 3 segundos para pensar, después de las opciones
 
 const ESTA = A("esta");
 const NO = A("no", 0);
@@ -178,7 +179,7 @@ export const ExamenNaranjas: React.FC = () => {
         [pal("con", A("con", 1)), pal("las", A("las", 2)), pal("que", A("que")), pal("aprendió", APRENDIO)],
       ]} />
       <Escribe y={300} size={70} out={EXAMEN - 0.24} lineas={[[pal("Con", CON2), pal("fotos", A("fotos", 2)), pal("nuevas,", NUEVAS), pal(cifra(70), SETENTA, C.rojo)]]} />
-      <Escribe y={270} size={70} out={LAC - 0.24} lineas={[
+      <Escribe y={270} size={70} out={CUENTA - 0.3} lineas={[
         [pal("Examen", EXAMEN), pal("de", A("de", 1)), pal("AWS:", A("uws|aws"))],
         [pal("¿cómo", COMO), pal("lo", A("lo", 0)), pal("arreglas?", A("arreglas"))],
       ]} />
@@ -194,6 +195,8 @@ export const ExamenNaranjas: React.FC = () => {
       ]} />
       <Escribe y={300} size={70} out={CTA - 0.24} lineas={[[pal("¿La", ACERTADO), pal("has", A("has")), pal("acertado?", A("acertado"))]]} />
       <Escribe y={270} size={66} lineas={[[pal("Sígueme", CTA), pal("en", A("en", 1))], [pal("noticiasde.ia", A("noticias|noticiasde.ia"), C.cian)]]} />
+
+      <CuentaAtras at={CUENTA} />
 
       {/* El camino: foto → IA → buenas o malas */}
       <div style={{ opacity: camino }}>
@@ -280,7 +283,7 @@ export const ExamenNaranjas: React.FC = () => {
       {/* Las opciones A, B y C */}
       {["A", "B", "C"].map((letra, i) => {
         const y = oy(i), dicha = ease(t, OP[i], 0.2), buena = i === 2 && t >= LAC, mala = i < 2 && t >= EMPUJAN;
-        const leida = i < 2 ? ease(t, OP[i + 1] - 0.15, 0.2) - ease(t, OTRAS - 0.1, 0.2) : 0;
+        const leida = i < 2 ? ease(t, OP[i + 1] - 0.15, 0.2) - ease(t, CUENTA - 0.2, 0.2) : 0;
         const apagada = leida * 0.65 + (i < 2 ? k * 0.5 : ease(t, OTRAS, 0.2) * 0.4 - ease(t, ACERTADO - 0.1, 0.2) * 0.4);
         const activa = t >= OP[i];
         const abierta = Math.max(0, 1 - 2.5 * k), plegada = Math.max(0, 2.5 * k - 1.5);
@@ -341,7 +344,8 @@ export const ExamenNaranjas: React.FC = () => {
       <Seleccion x={L} y={820} w={W2} h={620} at={T2 + 0.4} out={CON2 - 0.3} color={C.blanco} r={26} />
       <Seleccion x={X2} y={820} w={W2} h={620} at={CON2} out={T3 - 0.15} color={C.blanco} r={26} />
       <Seleccion x={L} y={756} w={W} h={724} at={COMO - 0.1} out={OP[0] - 0.24} color={C.blanco} r={26} />
-      {OP.map((a, i) => <Seleccion key={i} x={L} y={756 + 248 * i} w={W} h={228} at={a - 0.06} out={(OP[i + 1] ?? LAC) - 0.26} color={C.blanco} r={26} />)}
+      {OP.map((a, i) => <Seleccion key={i} x={L} y={756 + 248 * i} w={W} h={228} at={a - 0.06} out={(OP[i + 1] ?? CUENTA) - 0.26} color={C.blanco} r={26} />)}
+      <Seleccion x={L} y={756} w={W} h={724} at={CUENTA - 0.02} out={LAC - 0.28} color={C.ambar} r={26} />
       <Seleccion x={L} y={1252} w={W} h={228} at={LAC - 0.08} out={OTRAS - 0.2} color={C.verde} r={26} />
       <Seleccion x={L} y={756} w={W} h={476} at={OTRAS} out={T4 - 0.18} color={C.rojo} r={26} />
       <Seleccion x={L + 16} y={738} w={W2 - 32} h={436} at={SABE - 0.1} out={PERO - 0.24} color={C.blanco} />
