@@ -59,7 +59,9 @@
   "PATH": "path",
   "DO": "du",
   "NOT": "not",
-  "TRACK": "track"
+  "TRACK": "track",
+  "RTX": "artiéx",
+  "PC": "pecé"
  },
  "palabras": {
   "GitHub": "GitHub",
@@ -222,7 +224,9 @@
   "worktree": "worktree",
   "worktrees": "worktrees",
   "Worktrees": "Worktrees",
-  "Threads": "Threads"
+  "Threads": "Threads",
+  "driver": "dráiver",
+  "nvdriver": "envi dráiver"
  },
  "ok": [
   "IA",

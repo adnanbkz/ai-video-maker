@@ -1,0 +1,9 @@
+Tu gráfica obedece a un archivo que tú no podías leer. Hasta ahora.
+El driver traduce tus juegos y tus programas de IA al idioma de la gráfica. El de NVIDIA en Linux es una caja cerrada: la usas, pero no la abres.
+Unos agentes de IA la han desmontado función a función. Y la han reescrito en Rust, comparando cada pieza con la original.
+Se llama nvdriver: en menos de un mes, más de diez mil estrellas en GitHub.
+¿Y qué había dentro? Candados.
+Según el proyecto, sin ellos, dos RTX de juego se pasan datos directamente, como las profesionales.
+Pero aún no es para el día a día: puede colgarte el ordenador. Pruébalo en otro PC.
+Si tienes un amigo con dos gráficas, mándaselo.
+Sígueme en noticiasde.ia para no perderte más información útil.
