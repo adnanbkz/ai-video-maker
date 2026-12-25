@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fila, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fila, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -184,9 +184,9 @@ export const VeintePreguntas: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={280} size={70} out={PASA - 0.34} lineas={[
-        [pal("Piensa", -1), pal("un", A("un", 0)), pal("número:", A("numero"))],
-        [pal("lo", LO), pal("saco", A("saco")), pal("en", VEINTE - 0.1), pal("20", VEINTE, C.cian), pal("preguntas", VEINTE + 0.08, C.cian)],
+      <Arranque tema="Árboles de búsqueda" out={PASA - 0.34} lineas={[
+        [["Un dato entre un millón"]],
+        [["en solo"], ["20 pasos", C.cian]],
       ]} />
       <Escribe y={280} size={70} out={ASI - 0.24} lineas={[
         [pal("Cada", PASA - 0.1), pal("pregunta,", PASA + 0.05)],

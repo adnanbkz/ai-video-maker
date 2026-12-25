@@ -6,7 +6,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -211,9 +211,9 @@ export const FotoCuadraditos: React.FC = () => {
       <Defs />
 
       {/* Títulos */}
-      <Escribe y={266} size={74} out={SOFIA - 0.24} lineas={[
-        [pal("Así", -1), pal("mira", A("mira")), pal("tu", A("tu", 0)), pal("foto", A("foto", 0), C.cian)],
-        [pal("una", A("una", 0)), pal("IA", A("una", 0) + 0.08)],
+      <Arranque tema="La IA por dentro" out={SOFIA - 0.24} lineas={[
+        [["Cómo ve una IA"]],
+        [["la"], ["foto", C.cian], ["que le mandas"]],
       ]} />
       <Escribe y={330} size={70} out={UN - 0.24} lineas={[[pal("Sofía", SOFIA, C.violeta), pal("y", MANDA), pal("su", A("de", 0)), pal("ficus", A("suficus|ficus"))]]} />
       <Escribe y={280} size={62} out={CADA + 0.12} lineas={[

@@ -7,7 +7,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -239,9 +239,9 @@ export const TartaPasteleros: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={76} out={TOCA - 0.24} lineas={[
-        [pal("Hay", -1), pal("IA", -1, C.violeta), pal("tan", A("tan")), pal("grandes", A("grandes", 0))],
-        [pal("que", A("que", 0)), pal("no", NO, C.violeta), pal("caben", A("caben"), C.violeta)],
+      <Arranque tema="IA y tarjetas gráficas" out={TOCA - 0.24} lineas={[
+        [["Una IA que"], ["no cabe:", C.violeta]],
+        [["¿cómo la repartes?"]],
       ]} />
       <Escribe y={310} size={70} out={MARINA - 0.24} lineas={[[pal("Toca", TOCA), pal("repartirlas", A("repartirlas"))]]} />
       <Escribe y={280} size={66} out={PUEDE - 0.24} lineas={[

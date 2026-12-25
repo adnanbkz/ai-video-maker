@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, Marca, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, Marca, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -176,10 +176,9 @@ export const Poscuantica: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={262} size={72} out={ALICIA - 0.24} lineas={[
-        [pal("Te", -1), pal("pueden", A("pueden")), pal("robar", ROBAR, C.rojo)],
-        [pal("un", A("un", 0)), pal("secreto", A("secreto")), pal("hoy", A("hoy", 0))],
-        [pal("y", A("y", 0)), pal("leerlo", LEERLO, C.rojo), pal("dentro", A("dentro") - 0.1), pal("de", A("dentro") + 0.05), pal("años", A("dentro") + 0.12)],
+      <Arranque tema="Ordenador cuántico" out={ALICIA - 0.24} lineas={[
+        [["Roban"], ["hoy", C.rojo], ["tus datos"]],
+        [["para leerlos"], ["en el futuro", C.rojo]],
       ]} />
       <Escribe y={280} size={66} out={LADRON - 0.36} lineas={[
         [pal("Alicia", ALICIA, C.violeta), pal("envía", ENVIA)],

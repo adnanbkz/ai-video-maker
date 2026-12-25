@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fila, Flecha, Fondo, HAND, Icono, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fila, Flecha, Fondo, HAND, Icono, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -162,9 +162,9 @@ export const OauthJwt: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={66} out={LOLA - 0.3} lineas={[
-        [pal("No", -1), pal("le", A("le", 0)), pal("des", A("des")), pal("tu", A("tu", 0)), pal("contraseña", CONTRA, C.rojo)],
-        [pal("para", A("para", 0)), pal("imprimir", A("imprimir")), pal("fotos", FOTOS)],
+      <Arranque tema="OAuth y JWT" out={LOLA - 0.3} lineas={[
+        [["Imprime tus fotos"]],
+        [["sin dar tu contraseña", C.rojo]],
       ]} />
       <Escribe y={270} size={66} out={A("si", 0) - 0.24} lineas={[
         [pal("Lola", LOLA, C.violeta), pal("quiere", A("quiere")), pal("sus", VEINTE), pal("fotos", VEINTE + 0.2)],

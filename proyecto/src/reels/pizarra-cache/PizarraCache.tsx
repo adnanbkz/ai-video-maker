@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fila, Flecha, Fondo, HAND, Icono, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fila, Flecha, Fondo, HAND, Icono, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -174,13 +174,9 @@ export const PizarraCache: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={262} size={76} out={DOSC} lineas={[
-        [pal("La", -1), pal("pizarra", -1, C.cian)],
-        [pal("que", 0.3), pal("salva", 0.42), pal("tu", 0.54), pal("web", 0.64)],
-      ]} />
-      <Escribe y={262} size={66} out={VA - 0.24} lineas={[
-        [pal("200", DOSC + 0.24), pal("clientes", DOSC + 0.24), pal("preguntan", PREG)],
-        [pal("¿qué", A("que", 1)), pal("hay", A("hay")), pal("hoy", A("hoy")), pal("de", A("de", 0)), pal("menú?", A("menu"))],
+      <Arranque tema="Webs rápidas: la caché" out={VA - 0.24} lineas={[
+        [["Cómo hacer que tu web"]],
+        [["vaya más rápida", C.cian]],
       ]} />
       <Escribe y={300} size={66} out={CIEN - 0.42} lineas={[[pal("Fran", VA, C.violeta), pal("va", VA + 0.08), pal("a", VA + 0.16), pal("la", A("la", 1)), pal("cocina", A("cocina", 0))]]} />
       <Escribe y={300} size={66} out={ASI - 0.24} lineas={[[pal("100", CIEN - 0.18, C.rojo), pal("minutos", CIEN, C.rojo), pal("andando", ANDANDO)]]} />

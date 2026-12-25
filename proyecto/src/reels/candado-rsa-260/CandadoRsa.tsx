@@ -7,7 +7,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -176,13 +176,9 @@ export const CandadoRsa: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={74} out={AYUDADO - 0.24} lineas={[
-        [pal("La", -1), pal("IA", A("ia", 0)), pal("y", A("y", 0)), pal("el", A("el", 0)), pal("candado", A("candado", 0))],
-        [pal("de", A("de", 0)), pal("tu", A("tu", 0)), pal("banco", A("banco", 0))],
-      ]} />
-      <Escribe y={270} size={70} out={ASUSTARTE - 0.24} lineas={[
-        [pal("Una", AYUDADO), pal("IA", AYUDADO + 0.12), pal("ayudó", AYUDADO + 0.24)],
-        [pal("a", A("a", 0)), pal("abrir", ABRIR, C.rojo), pal("un", A("un", 0)), pal("candado", A("candado", 1))],
+      <Arranque tema="IA y cifrado" out={ASUSTARTE - 0.24} lineas={[
+        [["Una IA ayuda a"], ["romper", C.rojo]],
+        [["claves.", C.rojo], ["¿Y tu banco?"]],
       ]} />
       <Escribe y={300} size={72} out={MULTIPLICA - 0.24} lineas={[[pal("¿Y", ASUSTARTE), pal("tu", ASUSTARTE + 0.15), pal("banco?", ASUSTARTE + 0.3)]]} />
       <Escribe y={300} size={72} out={PERO - 0.24} lineas={[[pal("De", MULTIPLICA), pal("ida,", MULTIPLICA + 0.12), pal("fácil", SALE, C.cian)]]} />

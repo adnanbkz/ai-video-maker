@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fila, Flecha, Fondo, HAND, Icono, MONO, Marca, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fila, Flecha, Fondo, HAND, Icono, MONO, Marca, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -152,13 +152,9 @@ export const HttpsWifi: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={74} out={QUIERES - 0.24} lineas={[
-        [pal("El", -1), pal("candado", CANDADO, C.cian)],
-        [pal("no", NO), pal("lo", NO + 0.12), pal("tapa", A("tapa") - 0.05), pal("todo", TODO - 0.08)],
-      ]} />
-      <Escribe y={270} size={62} out={ABRE - 0.22} lineas={[
-        [pal("¿Para", QUIERES), pal("qué", QUIERES + 0.08), pal("clave", CLAVE, C.violeta), pal("en", CLAVE + 0.15), pal("el", CLAVE + 0.25), pal("wifi", A("wifi", 0))],
-        [pal("si", SI), pal("la", A("la", 0)), pal("web", A("web")), pal("lleva", LLEVA), pal("candado?", LLEVA + 0.14, C.cian)],
+      <Arranque tema="Tu wifi y tu banco" out={ABRE - 0.22} lineas={[
+        [["Lo que"], ["ve tu vecino", C.rojo]],
+        [["cuando entras al banco"]],
       ]} />
       <Escribe y={300} size={66} out={UN - 0.24} lineas={[[pal("Candela", ABRE), pal("abre", ABRE + 0.1), pal("su", A("su", 0)), pal("banco", BANCO)]]} />
       <Escribe y={300} size={66} out={CAND2 - 0.24} lineas={[[pal("Un", UN), pal("vecino", VECINO), pal("con", A("con")), pal("antena", ANTENA)]]} />
@@ -224,7 +220,7 @@ export const HttpsWifi: React.FC = () => {
           <div style={{ position: "absolute", left: 34, right: 34, top: 34, height: 104, borderRadius: 52, background: C.hueco, border: `2px solid ${C.linea}`, display: "flex", alignItems: "center", gap: 22, paddingLeft: 32, fontFamily: MONO, fontWeight: 700, fontSize: 52, color: rojoBarra > 0.5 ? C.rojo : C.blanco }}>
             <Icono n="candado" size={58} color={C.cian} />{DOM}
           </div>
-          <div style={{ position: "absolute", left: 46, top: 186, fontFamily: HAND, fontSize: 44, lineHeight: 1, color: C.gris }}>Su saldo</div>
+          <div style={{ position: "absolute", left: 46, top: 186, fontFamily: HAND, fontSize: 44, lineHeight: 1, color: C.gris }}>{t < ABRE - 0.1 ? "Tu" : "Su"} saldo</div>
           <div style={{ position: "absolute", left: 46, top: 246, fontFamily: MONO, fontWeight: 700, fontSize: 96, lineHeight: 1, color: C.blanco }}>{PUNTOS} €</div>
           {[0, 1].map((i) => <div key={i} style={{ position: "absolute", left: 46, width: i ? 420 : 600, top: 378 + i * 42, height: 20, borderRadius: 10, background: C.fila }} />)}
         </div>

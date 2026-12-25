@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, Marca, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, Marca, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -186,11 +186,10 @@ export const CdnPullPush: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={256} size={72} out={P1 - 0.02} lineas={[
-        [pal("El", -1), pal("primer", A("primer", 0)), pal("cliente", A("cliente", 0))],
-        [pal("siempre", A("siempre")), pal("espera", A("espera", 0), C.rojo)],
+      <Arranque tema="Webs rápidas: la CDN" out={P1 - 0.02} lineas={[
+        [["Por qué tu web"], ["va lenta", C.rojo]],
+        [["al primer cliente"]],
       ]} />
-      <Escribe y={462} size={50} out={P1 - 0.02} lineas={[[pal("¿Por", A("por", 0)), pal("qué", A("que", 0)), pal("tu", A("tu")), pal("web", A("web")), pal("le", A("le")), pal("va", A("va")), pal("lenta?", A("lenta"))]]} />
       <Escribe y={300} size={66} out={FOTOS - 0.24} lineas={[[pal("Lucas", LUCAS), pal("vende", A("vende")), pal("guitarras", GUITARRAS)]]} />
       <Escribe y={300} size={66} out={USA - 0.24} lineas={[[pal("Cada", FOTOS), pal("foto", FOTOS + 0.12), pal("cruza", CRUCEN, C.rojo), pal("el", A("el", 1)), pal("océano", OCEANO)]]} />
       <Escribe y={256} size={66} out={PULL - 0.24} lineas={[

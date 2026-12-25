@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fila, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fila, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -161,10 +161,9 @@ export const WhatsappEscribiendo: React.FC = () => {
       <Marca />
 
       {/* Títulos: cada uno se va antes de que entre el siguiente */}
-      <Escribe y={264} size={72} out={QOUT} lineas={[
-        [pal("¿Cómo", -1), pal("sabe", A("sabe")), pal("WhatsApp", A("whatsapp", 0))],
-        [pal("que", A("que", 0)), pal("te", A("te")), pal("están", A("estan"))],
-        [pal("escribiendo?", A("escribiendo", 0), C.verde)],
+      <Arranque tema="WhatsApp por dentro" out={QOUT} lineas={[
+        [["¿Se ve lo que escribes"]],
+        [["y luego"], ["borras?", C.rojo]],
       ]} />
       <Escribe y={552} size={60} out={QOUT} lineas={[
         [pal("¿Y", Q2 - 0.3), pal("se", Q2 - 0.2), pal("chiva", A("chiva") - 0.2), pal("de", A("de", 0) - 0.25), pal("lo", A("lo", 0) - 0.25), pal("que", A("que", 1) - 0.27), pal("borra?", A("borra", 0) - 0.3, C.rojo)],

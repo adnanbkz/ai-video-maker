@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -230,13 +230,9 @@ export const ExamenDocumentos: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={74} out={ROSA + 0.02} lineas={[
-        [pal("Examen", -1), pal("de", A("de", 0)), pal("AWS:", A("uws|aws", 0))],
-        [pal("mil", MIL), pal("papeles", A("papeles")), pal("al", MIL + 0.24), pal("día", MIL + 0.32)],
-      ]} />
-      <Escribe y={270} size={68} out={NECESITA - 0.24} lineas={[
-        [pal("A", LLEGAN - 0.12), pal("Rosa", LLEGAN - 0.08, C.rosa), pal("le", LLEGAN), pal("llegan", LLEGAN + 0.05)],
-        [pal("en", A("en", 0)), pal("fotos", FOTOS), pal("torcidas", TORCIDAS)],
+      <Arranque tema="Examen de AWS" out={NECESITA - 0.24} lineas={[
+        [["¿Qué IA usas para leer"]],
+        [["1.000 impresos", C.ambar], ["al día?"]],
       ]} />
       <Escribe y={270} size={68} out={EN_SU - 0.44} lineas={[
         [pal("Sacar", NECESITA), pal("tres", A("sacar")), pal("datos", A("sacar") + 0.12)],

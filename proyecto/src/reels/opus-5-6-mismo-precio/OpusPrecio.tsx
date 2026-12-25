@@ -6,7 +6,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -167,10 +167,9 @@ export const OpusPrecio: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={256} size={62} out={OPUS - 0.24} lineas={[
-        [pal("Claude", -1), pal("no", NO), pal("ha", A("ha")), pal("bajado", A("bajado"))],
-        [pal("el", A("el", 0)), pal("precio,", A("precio")), pal("pero", PERO0), pal("te", A("te")), pal("puede", A("puede"))],
-        [pal("salir", SALIR), pal("más", A("mas", 0), C.verde), pal("barato", BARATO, C.verde)],
+      <Arranque tema="Claude Opus 5.6" out={OPUS - 0.24} lineas={[
+        [["Programar con Claude"]],
+        [["puede"], ["costarte menos", C.verde]],
       ]} />
       <Escribe y={290} size={66} out={TRUCO - 0.24} lineas={[
         [pal("Opus", OPUS), pal("5.6", A("5")), pal("cuesta", CUESTA)],

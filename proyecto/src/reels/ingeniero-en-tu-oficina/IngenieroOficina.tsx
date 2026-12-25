@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fila, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fila, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -64,9 +64,9 @@ export const IngenieroOficina: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={280} size={74} out={NURIA - 0.3} lineas={[
-        [pal("Le", -1), pal("pidieron", -1), pal("un", A("un", 0)), pal("chatbot", A("chatbot"), C.cian)],
-        [pal("y", A("y", 0)), pal("no", NO, C.rojo), pal("lo", NO + 0.12, C.rojo), pal("programó", A("programarlo"), C.rojo)],
+      <Arranque tema="Empleos con IA" out={NURIA - 0.3} lineas={[
+        [["El ingeniero que lleva"]],
+        [["la IA a tu empresa", C.violeta]],
       ]} />
       <Escribe y={300} size={66} out={DOS - 0.24} lineas={[[pal("Se", ESTA), pal("muda", ESTA + 0.15, C.violeta), pal("a", ESTA + 0.3), pal("su", ESTA + 0.4), pal("oficina", A("gestoria"))]]} />
       <Escribe y={300} size={66} out={DESCUBRE - 0.24} lineas={[[pal("Dos", DOS), pal("días", A("dias")), pal("solo", MIRANDO - 0.12), pal("mirando", MIRANDO, C.violeta)]]} />
@@ -87,7 +87,7 @@ export const IngenieroOficina: React.FC = () => {
       <Tarjeta x={ex} y={ey} w={ew} h={eh} borde={t >= VEINTE ? C.verde : undefined} apagada={Math.max(0, ease(t, NURIA, 0.3) - ease(t, CAMBIA - 0.1, 0.3)) * 0.7}>
         {/* versión grande: la ventana de chat que le piden */}
         <div style={{ position: "absolute", inset: 0, opacity: grande }}>
-          <div style={{ position: "absolute", left: 34, top: 30, fontFamily: HAND, fontSize: 42, lineHeight: 1, color: C.gris }}>El encargo</div>
+          <div style={{ position: "absolute", left: 34, top: 30, fontFamily: HAND, fontSize: 42, lineHeight: 1, color: C.gris }}>El encargo: un chatbot</div>
           <div style={{ position: "absolute", left: 34, top: 112, padding: "24px 28px", borderRadius: 16, background: C.fila, fontFamily: MONO, fontWeight: 700, fontSize: 38, lineHeight: 1.2, color: C.blanco }}>Hola, ¿en qué te ayudo?</div>
           <div style={{ position: "absolute", right: 34, top: 226, padding: "24px 28px", borderRadius: 16, background: C.caja2, border: `2px solid ${C.linea}`, fontFamily: MONO, fontWeight: 700, fontSize: 38, lineHeight: 1.2, color: C.cian }}>Tengo una factura…</div>
           <div style={{ position: "absolute", left: 34, right: 34, bottom: 32, height: 74, borderRadius: 14, background: C.hueco, border: `2px solid ${C.linea}` }} />

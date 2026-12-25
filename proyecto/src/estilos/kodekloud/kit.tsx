@@ -271,3 +271,26 @@ export const EtiquetaPapel: React.FC<{ y: number; children: React.ReactNode }> =
     <div style={{ background: C.blanco, color: "#111", fontFamily: HAND, fontSize: 58, lineHeight: 1, padding: "20px 34px", borderRadius: 8, transform: "rotate(-2.500deg)" }}>{children}</div>
   </div>
 );
+
+// ---------- arranque ----------
+// Primera pantalla del reel: el tema en la etiqueta y de qué va en una o dos líneas, enteros desde el fotograma 0.
+// Nunca palabra a palabra: quien pasa el dedo decide con ese primer fotograma y sin sonido.
+export const Arranque: React.FC<{ tema: string; lineas: [string, string?][][]; out: number; y?: number }> = ({ tema, lineas, out, y = 136 }) => {
+  const { t } = useT();
+  const largo = Math.max(...lineas.map((l) => l.map((p) => p[0]).join(" ").length));
+  const size = Math.min(88, 930 / (largo * 0.555));
+  return (
+    <div style={{ position: "absolute", inset: 0, opacity: 1 - ease(t, out, 0.2) }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", justifyContent: "center" }}>
+        <div style={{ background: C.blanco, color: "#111", fontFamily: HAND, fontSize: 50, lineHeight: 1, padding: "16px 30px", borderRadius: 8, transform: "rotate(-2deg)" }}>{tema}</div>
+      </div>
+      <div style={{ position: "absolute", left: 30, top: y + 112, width: 1020, textAlign: "center", fontFamily: HAND, fontSize: size, lineHeight: 1.2, color: C.blanco }}>
+        {lineas.map((l, i) => (
+          <div key={i} style={{ whiteSpace: "nowrap" }}>
+            {l.map(([w, c], j) => <span key={j} style={{ color: c }}>{w}{j < l.length - 1 ? " " : ""}</span>)}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};

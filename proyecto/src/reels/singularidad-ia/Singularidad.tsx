@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -142,9 +142,9 @@ export const Singularidad: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={74} out={ENCARGO - 0.4} lineas={[
-        [pal("¿Ha", -1), pal("llegado", -1), pal("la", -1)],
-        [pal("singularidad?", A("singularidad", 0), C.cian)],
+      <Arranque tema="La singularidad" out={ENCARGO - 0.4} lineas={[
+        [["¿Cuánto trabajo puede"]],
+        [["hacer una IA sola?", C.cian]],
       ]} />
       <Escribe y={270} size={66} out={MARCOS - 0.42} lineas={[
         [pal("El", ENCARGO - 0.14), pal("encargo", ENCARGO), pal("que", A("que", 0)), pal("una", A("una", 1)), pal("IA", A("ella"), C.cian)],
@@ -174,8 +174,9 @@ export const Singularidad: React.FC = () => {
       <div style={{ opacity: vis(t, -1, G1) }}>
         {Array.from({ length: 27 }, (_, i) => <Caja key={i} r={torre(i)} color={C.linea} />)}
       </div>
-      <Texto x={230} y={1415} size={38} ancla="centro" color={C.gris} out={MARCOS - 0.3}>antes</Texto>
-      <Texto x={TX + 130} y={1415} size={38} ancla="centro" color={C.gris} out={G1}>ahora</Texto>
+      <Texto x={230} y={1415} size={38} ancla="centro" color={C.blanco} out={MARCOS - 0.3}>antes</Texto>
+      <Texto x={540} y={1490} size={40} ancla="centro" color={C.gris} out={MARCOS - 0.4}>horas de trabajo que hace sola</Texto>
+      <Texto x={TX + 130} y={1415} size={38} ancla="centro" color={C.blanco} out={G1}>ahora</Texto>
       <Texto x={TX + 130} y={538} size={92} ancla="centro" tipo="dato" color={C.gris} out={V27 - 0.15}>? h</Texto>
       <Flecha de={[375, 1235]} a={[665, 640]} at={MENOS - 0.1} dur={0.5} out={MARCOS - 0.3} color={C.blanco} />
       <Texto x={300} y={850} size={44} ancla="centro" at={MENOS} out={MARCOS - 0.3}>en menos</Texto>

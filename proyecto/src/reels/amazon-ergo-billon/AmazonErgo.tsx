@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -140,9 +140,9 @@ export const AmazonErgo: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={290} size={72} out={MAS - 0.3} lineas={[
-        [pal("¿Por", -1), pal("qué", A("que", 0)), pal("Amazon", A("amazon", 0))],
-        [pal("suelta", SUELTA), pal("su", A("su", 0)), pal("IA?", A("ia", 0), C.cian)],
+      <Arranque tema="Amazon Ergo" out={MAS - 0.3} lineas={[
+        [["Por qué Amazon"]],
+        [["regala su IA", C.cian]],
       ]} />
       <Escribe y={290} size={66} out={GUARDA - 0.26} lineas={[
         [pal("Más", MAS), pal("de", MAS + 0.1), pal("un", A("un", 0)), pal("billón", BILLON, C.cian)],

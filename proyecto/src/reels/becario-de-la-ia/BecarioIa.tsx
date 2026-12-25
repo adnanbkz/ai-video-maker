@@ -6,7 +6,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -125,9 +125,9 @@ export const BecarioIa: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={290} size={64} out={REPASA - 0.36} lineas={[
-        [pal("Para", -1), pal("escribir", A("escribir")), pal("una", UNA), pal("palabra,", A("palabra", 0))],
-        [pal("esta", ESTA), pal("IA", ESTA + 0.1), pal("mueve", MUEVE), pal("60 GB", A("60"), C.rojo)],
+      <Arranque tema="La IA por dentro" out={REPASA - 0.36} lineas={[
+        [["Dos IA juntas escriben"]],
+        [["más rápido que una", C.verde]],
       ]} />
       <Escribe y={290} size={64} out={CHIP - 0.24} lineas={[
         [pal("Los", REPASA - 0.1), pal("repasa", REPASA), pal("todos", A("todos"))],

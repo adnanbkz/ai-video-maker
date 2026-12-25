@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -109,9 +109,9 @@ export const IaCallada: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={280} size={70} out={SALIO - 0.24} lineas={[
-        [pal("Castigaron", -1, C.ambar), pal("a", A("a", 0)), pal("una", A("una", 0)), pal("IA", A("ia", 0), C.cian)],
-        [pal("por", A("por", 0)), pal("pensar", PENSAR), pal("en", A("en", 0)), pal("trampas", TRAMPAS, C.rojo)],
+      <Arranque tema="IA que hace trampas" out={SALIO - 0.24} lineas={[
+        [["Por qué"], ["sale mal", C.rojo]],
+        [["castigar", C.ambar], ["a una IA"]],
       ]} />
       <Escribe y={310} size={74} out={ESCRIBEN - 0.24} lineas={[[pal("Salió", SALIO), pal("regular", REGULAR)]]} />
       <Escribe y={280} size={68} out={PIENSA - 0.24} lineas={[

@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Sello, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Sello, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -148,13 +148,9 @@ export const IaCaseta: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={280} size={76} out={DEJARIAS - 0.08} lineas={[
-        [pal("Una", -1), pal("caseta", -1, C.verde), pal("aparte", CASETA)],
-        [pal("para", CASETA + 0.12), pal("tu", CASETA + 0.24), pal("IA", CASETA + 0.34)],
-      ]} />
-      <Escribe y={270} size={70} out={VICTOR + 0.08} lineas={[
-        [pal("¿Dejarías", DEJARIAS + 0.16), pal("a", DEJARIAS + 0.32), pal("una", DEJARIAS + 0.42), pal("IA", A("hija|ia", 1))],
-        [pal("sola", SOLA), pal("toda", NOCHE - 0.5), pal("la", NOCHE - 0.4), pal("noche?", NOCHE - 0.24)],
+      <Arranque tema="Docker Sandboxes" out={VICTOR - 0.2} lineas={[
+        [["Una IA programa sola"]],
+        [["sin tocar tus archivos", C.verde]],
       ]} />
       <Escribe y={300} size={70} out={NORMAL - 0.16} lineas={[[pal("Ocho", OCHO - 0.12), pal("horas", OCHO + 0.08), pal("programando", PROGRAMANDO - 0.06)]]} />
       <Escribe y={300} size={70} out={PERO - 0.2} lineas={[[pal("Lo", NORMAL + 0.08), pal("normal:", NORMAL + 0.2), pal("un", A("un")), pal("contenedor", CONTENEDOR)]]} />

@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -207,9 +207,9 @@ export const YoutubeBorroso: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={280} size={66} out={JULIA - 0.04} lineas={[
-        [pal("Tu", -1), pal("vídeo", A("video", 0)), pal("se", A("se", 0)), pal("pone", A("pone")), pal("borroso", BORROSO)],
-        [pal("para", A("para", 0)), pal("que", A("para", 0) + 0.1), pal("no", A("que", 0) + 0.02, C.verde), pal("se", A("no", 0), C.verde), pal("te", A("no", 0) + 0.05, C.verde), pal("pare", A("se", 1), C.verde)],
+      <Arranque tema="YouTube por dentro" out={JULIA - 0.04} lineas={[
+        [["Por qué tu vídeo"]],
+        [["se pone borroso", C.ambar]],
       ]} />
       <Escribe y={310} size={66} out={A("entra", 0) - 0.24} lineas={[[pal("Julia", JULIA + 0.2, C.violeta), pal("va", A("va")), pal("en", A("en", 0)), pal("el", A("el", 0)), pal("tren", TREN)]]} />
       <Escribe y={280} size={66} out={A("cada") - 0.24} lineas={[[pal("Entra", A("entra", 0)), pal("en", A("en", 1)), pal("una", A("una")), pal("zona", A("zona"))], [pal("con", A("con")), pal("mala", MALA, C.violeta), pal("cobertura", A("cobertura"), C.violeta)]]} />

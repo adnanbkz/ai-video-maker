@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -166,9 +166,9 @@ export const ExamenNaranjas: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={72} out={VICENT - 0.24} lineas={[
-        [pal(cifra(99), -1, C.verde), pal("aciertos", A("aciertos")), pal("de", A("de", 0)), pal(cifra(100), A("100"))],
-        [pal("y", A("y", 0)), pal("esta", ESTA), pal("IA", A("ia", 0)), pal("no", NO, C.rojo), pal("sirve", A("sirve"), C.rojo)],
+      <Arranque tema="Examen de AWS" out={VICENT - 0.24} lineas={[
+        [["Tu IA acierta"], ["99 de 100", C.verde]],
+        [["y"], ["falla con fotos nuevas", C.rojo]],
       ]} />
       <Escribe y={270} size={66} out={LOS - 0.24} lineas={[
         [pal("Vicent", VICENT), pal("la", A("la", 0)), pal("usa", USA)],

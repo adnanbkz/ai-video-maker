@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Icono, MONO, Marca, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Icono, MONO, Marca, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -120,10 +120,9 @@ export const TablaHash: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={258} size={58} out={SOLO - 0.24} lineas={[
-        [pal("¿Cómo", -1), pal("encuentras", A("encuentras")), pal("un", A("un", 0)), pal("paquete", A("paquete"))],
-        [pal("entre", A("entre")), pal("diez", A("10|diez", 0)), pal("millones", A("millones", 0))],
-        [pal("casi", CASI, C.verde), pal("sin", CASI + 0.12, C.verde), pal("buscar?", CASI + 0.24, C.verde)],
+      <Arranque tema="Tablas hash" out={SOLO - 0.24} lineas={[
+        [["Un paquete entre millones"]],
+        [["casi sin buscar", C.verde]],
       ]} />
       <Escribe y={280} size={64} out={ESO - 0.24} lineas={[
         [pal("Solo", SOLO), pal("su", PIDEN - 0.1), pal("teléfono", A("telefono") - 0.1, C.violeta)],

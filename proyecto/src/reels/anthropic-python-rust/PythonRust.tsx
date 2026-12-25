@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -197,11 +197,10 @@ export const PythonRust: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={262} size={74} out={IDIOMA - 0.24} lineas={[
-        [pal("¿Por", -1), pal("qué", A("que", 0)), pal("Anthropic", A("anthropic", 0))],
-        [pal("se", A("se", 0)), pal("pasó", A("paso", 0)), pal("a", A("a", 0)), pal("Rust?", RUST0, RSC)],
+      <Arranque tema="De Python a Rust" out={INES - 0.24} lineas={[
+        [["Por qué la IA Claude"]],
+        [["ahora tarda menos", C.cian]],
       ]} />
-      <Escribe y={300} size={68} out={INES - 0.24} lineas={[[pal("Ha", IDIOMA), pal("cambiado", IDIOMA + 0.08), pal("de", IDIOMA + 0.18), pal("idioma", IDIOMA + 0.26, RSC)]]} />
       <Escribe y={262} size={66} out={PY + 0.2} lineas={[
         [pal("Inés", INES), pal("tiene", COCINERA), pal("la", COCINERA + 0.15), pal("receta", RECETA)],
         [pal("en", A("en", 1)), pal("japonés", JAPONES)],

@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -101,9 +101,9 @@ export const BolsaTres: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={68} out={QUIEN - 0.24} lineas={[
-        [pal("Hay", -1), pal("una", A("una", 0)), pal("acción", A("accion", 0)), pal("a", A("a", 0)), pal("la", A("la", 0)), pal("venta", A("venta"))],
-        [pal("y", A("y", 0)), pal("tres", TRES), pal("la", A("la", 1)), pal("quieren", A("quieren"))],
+      <Arranque tema="La bolsa por dentro" out={QUIEN - 0.24} lineas={[
+        [["Empate por una acción:"]],
+        [["¿quién se la lleva?", C.ambar]],
       ]} />
       <Escribe y={320} size={74} out={RAUL - 0.24} lineas={[[pal("¿Quién", QUIEN), pal("se", QUIEN + 0.15), pal("la", QUIEN + 0.25), pal("lleva?", QUIEN + 0.35)]]} />
       <Escribe y={320} size={70} out={PRIMERO - 0.24} lineas={[[pal("Raúl", RAUL), pal("vende", A("vende")), pal("la", A("la", 2)), pal("suya", A("suya"))]]} />

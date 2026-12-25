@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Icono, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Icono, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -143,10 +143,9 @@ export const BorradoClientes: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={256} size={66} out={OSCAR - 0.24} lineas={[
-        [pal("Son", -1), pal("las", A("las", 0)), pal("cinco", A("5|cinco")), pal("de", A("de", 0)), pal("la", A("la", 0)), pal("tarde", A("tarde"))],
-        [pal("y", A("y", 0)), pal("has", A("has")), pal("borrado", BORRADO, C.rojo)],
-        [pal("ocho", A("8000|ocho"), C.rojo), pal("mil", A("8000|ocho") + 0.12, C.rojo), pal("clientes", A("clientes", 0), C.rojo)],
+      <Arranque tema="Copias de seguridad" out={OSCAR - 0.24} lineas={[
+        [["Borras"], ["8.000 clientes", C.rojo]],
+        [["¿Cómo los recuperas?"]],
       ]} />
       <Escribe y={270} size={66} out={PONERLA - 0.24} lineas={[
         [pal("Óscar,", OSCAR), pal("en", A("en", 0)), pal("su", A("su")), pal("gimnasio,", A("gimnasio"))],

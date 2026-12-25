@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, CuentaAtras, Escribe, Flecha, Fondo, HAND, Marca, MONO, Paquete, Palabra, Persona, Seleccion, Sello, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -120,9 +120,9 @@ export const ExamenRazonar: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={70} out={AGENCIA - 0.24} lineas={[
-        [pal("Pregunta", -1), pal("de", A("de", 0)), pal("examen", A("examen", 0), C.ambar)],
-        [pal("de", A("de", 1)), pal("AWS,", A("uws|aws"), C.ambar), pal("tres", TRES), pal("opciones", TRES + 0.12)],
+      <Arranque tema="Examen de AWS" out={AGENCIA - 0.24} lineas={[
+        [["Tu IA"], ["se lía al comparar:", C.rojo]],
+        [["¿cómo lo arreglas?"]],
       ]} />
       <Escribe y={270} size={66} out={P1 - 0.24} lineas={[
         [pal("La", AGENCIA), pal("agencia", AGENCIA + 0.05), pal("de", A("de", 3)), pal("Teresa", TERESA, C.violeta)],

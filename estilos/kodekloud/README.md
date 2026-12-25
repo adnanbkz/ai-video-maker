@@ -22,10 +22,17 @@ Muestras: [piezas](muestra/piezas.png) · [demo](muestra/demo-fotogramas.png) ·
 | Flechas y paquetes | Flechas finas, grises y rectas, de color solo si pasa algo; paquetes blancos |
 | Personas | Icono de trazo, nombre y color fijo (Ana violeta, Luis rosa). Sin mascota ni presentador (2026-12-23) |
 | Colores | Cian `#3CAED4`, violeta `#A896FF`, ámbar `#FFB42A`, naranja `#FF903C`, rosa `#FF7E9C`. Verde `#42CC7E` = bien, rojo `#F0483C` = mal. Máximo 3 a la vez |
+| Arranque | `Arranque`: tema en la etiqueta y de qué va en 2 líneas (máx. 24 letras), **enteros desde el fotograma 0**, 2,5 s o más. Nunca palabra a palabra |
 | Subtítulos | No hay. Solo se escriben la pregunta y las 2–3 frases clave |
 | Logos | Los reales, pequeños, dentro de su tarjeta |
 | Marca | `noticiasde.ia` arriba a la derecha |
 | Portada | Etiqueta de papel torcida, pregunta a rotulador con 1–2 palabras en color, y el esquema (`KodekloudPortada`) |
+
+## Primera pantalla
+
+Tiene que quedar claro de qué va el vídeo **sin sonido y aunque la voz no lo diga** (Adnan, 2026-12-25). La jerga va en la
+etiqueta («OAuth y JWT») y el titular dice en llano qué te llevas («Imprime tus fotos sin dar tu contraseña»). No promete nada
+que el guion no dé. Antes de renderizar, enseña solo el fotograma 0 a alguien que no conozca el guion: si no acierta, se cambia.
 
 ## Para el guion
 

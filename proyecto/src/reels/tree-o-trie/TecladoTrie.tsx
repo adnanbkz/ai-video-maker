@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolateColors, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fila, Flecha, Fondo, HAND, Marca, MONO, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fila, Flecha, Fondo, HAND, Marca, MONO, P, Palabra, Paquete, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -181,9 +181,9 @@ export const TecladoTrie: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={276} size={72} out={MATEO - 0.24} lineas={[
-        [pal("¿Cómo", -1), pal("adivina", A("adivina"), C.verde), pal("el", A("el", 0)), pal("móvil", A("movil", 0))],
-        [pal("lo", A("lo")), pal("que", A("que", 0)), pal("escribes?", A("escribes", 0), C.cian)],
+      <Arranque tema="Tu teclado por dentro" out={MATEO - 0.24} lineas={[
+        [["Cómo"], ["adivina", C.verde], ["el móvil"]],
+        [["lo que escribes"]],
       ]} />
       <Escribe y={320} size={72} out={PODRIA - 0.24} lineas={[[pal("Mateo", MATEO), pal("escribe", A("pone")), pal("«cam»", CAM, C.cian)]]} />
       <Escribe y={276} size={64} out={HAY + 0.11} lineas={[

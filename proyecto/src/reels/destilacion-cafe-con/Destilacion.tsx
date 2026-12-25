@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fila, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fila, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Seleccion, Tarjeta, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -133,11 +133,10 @@ export const Destilacion: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={270} size={68} out={PIDE - 0.24} lineas={[
-        [pal("Una", -1), pal("IA", 0.2), pal("grande", A("grande", 0), C.violeta)],
-        [pal("enseña", ENSENA), pal("a", ENSENA + 0.22), pal("una", ENSENA + 0.32), pal("pequeña", ENSENA + 0.45, C.cian)],
+      <Arranque tema="IA en tu móvil" out={TU - 0.24} lineas={[
+        [["Una IA"], ["gigante", C.violeta], ["enseña"]],
+        [["a la de"], ["tu móvil", C.cian]],
       ]} />
-      <Escribe y={290} size={70} out={TU - 0.24} lineas={[[pal("Pide", PIDE), pal("mucha", A("140")), pal("memoria", A("140") + 0.2, C.violeta)]]} />
       <Escribe y={300} size={70} out={SON + 0.3} lineas={[[pal("Tu", TU), pal("móvil", A("movil", 0)), pal("no", NOLLEGA, C.rojo), pal("llega", A("llega"), C.rojo)]]} />
       <Escribe y={300} size={66} out={RECORTAS - 0.24} lineas={[[pal("Está", SETENTA + 0.38), pal("hecha", SETENTA + 0.5), pal("de", A("de", 1)), pal("números", NUMEROS, C.violeta)]]} />
       <Escribe y={270} size={66} out={PONERLA - 0.24} lineas={[

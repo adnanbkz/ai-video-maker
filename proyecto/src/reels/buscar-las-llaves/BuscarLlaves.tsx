@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fondo, HAND, Marca, MONO, Palabra, Persona, Seleccion, Tarjeta, Texto, tramo, useFuentes } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -276,10 +276,9 @@ export const BuscarLlaves: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={252} size={68} out={SARA - 0.36} lineas={[
-        [pal("¿Cómo", -1), pal("buscas", A("buscas")), pal("las", A("las", 0)), pal("llaves?", A("llaves", 0), C.ambar)],
-        [pal("¿Por", A("por")), pal("habitaciones", HAB, C.cian)],
-        [pal("o", A("o", 0)), pal("cajón", CAJ[0], C.violeta), pal("a", A("a", 0), C.violeta), pal("cajón?", CAJ[1], C.violeta)],
+      <Arranque tema="Dos formas de buscar" out={SARA - 0.36} lineas={[
+        [["Busca"], ["las llaves", C.ambar], ["como"]],
+        [["lo hace un ordenador"]],
       ]} />
       <Escribe y={330} size={68} out={PUEDE - 0.24} lineas={[[pal("La", SARA - 0.1), pal("casa", SARA - 0.05), pal("de", SARA), pal("Sara", SARA + 0.05)]]} />
       <Escribe y={300} size={66} out={SI - 0.24} lineas={[

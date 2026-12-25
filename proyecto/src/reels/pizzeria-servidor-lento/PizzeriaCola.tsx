@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Sello, Tarjeta, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Flecha, Fondo, HAND, Marca, MONO, Palabra, Paquete, Persona, Seleccion, Sello, Tarjeta, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -171,9 +171,9 @@ export const PizzeriaCola: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={280} size={68} out={A("la", 1) - 0.24} lineas={[
-        [pal("Tu", -1), pal("servidor,", -1), pal("descansado", A("descansado"))],
-        [pal("Tus", A("tus")), pal("clientes,", CLIENTES), pal("esperando", A("esperando", 0), C.rojo)],
+      <Arranque tema="Servidores con IA" out={A("la", 1) - 0.24} lineas={[
+        [["Tu IA"], ["va lenta", C.rojo], ["y el"]],
+        [["servidor parece libre"]],
       ]} />
       <Escribe y={320} size={68} out={OTRO1 - 0.24} lineas={[[pal("La", A("la", 1)), pal("pizzería", PIZZ), pal("de", A("de")), pal("Bruno", BRUNO, C.cian)]]} />
       <Escribe y={280} size={66} out={PERO - 0.24} lineas={[

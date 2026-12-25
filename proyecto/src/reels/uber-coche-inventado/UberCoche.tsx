@@ -5,7 +5,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { clamp01, ease, makeA, useT } from "../../kit/motion";
-import { C, Escribe, Fondo, HAND, Icono, Marca, P, Palabra, Persona, Seleccion, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
+import { Arranque, C, Escribe, Fondo, HAND, Icono, Marca, P, Palabra, Persona, Seleccion, Texto, tramo, useFuentes, vis } from "../../estilos/kodekloud/kit";
 import timing from "./timing.json";
 
 export const DURATION = timing.duration + 1;
@@ -141,9 +141,10 @@ export const UberCoche: React.FC = () => {
       <Marca />
 
       {/* Títulos */}
-      <Escribe y={280} size={74} out={ESTACION - 0.24} lineas={[[pal("El", -1), pal("coche", -1), pal("de", -1), pal("Uber", -1)]]} />
-      <Escribe y={372} size={74} out={ES - 0.24} lineas={[[pal("no", NO), pal("se", A("se", 0)), pal("mueve", A("mueve")), pal("así", A("asi", 0))]]} />
-      <Escribe y={372} size={74} out={ESTACION - 0.24} lineas={[[pal("es", ES), pal("medio", MEDIO, C.violeta), pal("inventado", A("inventado"), C.violeta)]]} />
+      <Arranque tema="Uber por dentro" out={ESTACION - 0.24} lineas={[
+        [["El coche del mapa"]],
+        [["es"], ["medio inventado", C.violeta]],
+      ]} />
       <Escribe y={290} size={66} out={POSICION - 0.24} lineas={[
         [pal("Elsa", ESTACION), pal("lo", A("lo", 0)), pal("ve", A("ve")), pal("suave,", A("suave"))],
         [pal("sin", A("sin")), pal("saltos", SALTOS)],
