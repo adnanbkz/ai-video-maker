@@ -5,7 +5,7 @@ Espera, ¿quién es ese "tú"?
 Si yo monto un modelo abierto en mi propio servidor y alguien abusa de él, también puedo echarlo.
 Dario tiene razón en una cosa.
 Cuando el modelo sale, el laboratorio no puede recuperar todas las copias.
-Pero adivina quién usó dos modelos abiertos para estudiar por qué la IA se inventa cosas.
+Pero adivina: ¿quién usó dos modelos abiertos para estudiar por qué la IA se inventa cosas?
 Anthropic, su propia empresa. Y otros investigadores pueden comprobar su trabajo.
 Dario donó un millón de dólares a un super PAC.
 En solo nueve meses, Anthropic se gastó más de cinco millones de dólares en lobby federal.
