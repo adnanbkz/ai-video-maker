@@ -191,7 +191,7 @@ const Label: React.FC<{ a: string; txt: string; sub?: string; t0: number; t1: nu
   sub,
   t0,
   t1,
-  side = 1,
+  side: side0 = 1,
   dy = -90,
   len = 150,
   col = "#FFFFFF",
@@ -200,6 +200,11 @@ const Label: React.FC<{ a: string; txt: string; sub?: string; t0: number; t1: nu
   if (t < t0 - 0.05 || t > t1 + 0.3) return null;
   const p = anchorAt(a, frame);
   if (!p.vis || p.x < 60 || p.x > 1020 || p.y < 420 || p.y > 1500) return null;
+  // si el texto se saldría de pantalla, la etiqueta va al otro lado
+  const wTxt = Math.max(txt.length, (sub ?? "").length) * 20 + 30;
+  let side = side0;
+  if (side === -1 && p.x - len - wTxt < 24) side = 1;
+  else if (side === 1 && p.x + len + wTxt > 1056) side = -1;
   const out = 1 - outc(t, t1, 0.25);
   const kDot = outc(t, t0, 0.15) * out;
   const kLine = outc(t, t0 + 0.08, 0.2) * out;
@@ -269,13 +274,14 @@ const SalaryBox: React.FC = () => {
   );
 };
 
-const BigNumber: React.FC<{ t0: number; t1: number; top: number; children: React.ReactNode; sub?: string; src?: string }> = ({ t0, t1, top, children, sub, src }) => {
+const BigNumber: React.FC<{ t0: number; t1: number; top: number; children: React.ReactNode; sub?: string; src?: string; panel?: boolean; size?: number }> = ({ t0, t1, top, children, sub, src, panel, size = 104 }) => {
   const { t } = useT();
   if (t < t0 - 0.05 || t > t1 + 0.3) return null;
   const k = outc(t, t0, 0.3) * (1 - outc(t, t1, 0.25));
   return (
     <Abs style={{ top, left: 0, width: 1080, textAlign: "center", opacity: k, transform: `translateY(${(1 - k) * 24}px)` }}>
-      <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 104, letterSpacing: -3, color: "#fff", textShadow: "0 6px 30px rgba(0,0,0,0.85)", lineHeight: 1.02 }}>
+      <div style={panel ? { display: "inline-block", padding: "30px 44px 26px", background: "rgba(7,18,26,0.97)", border: "1.5px solid rgba(255,255,255,0.14)", borderRadius: 30, boxShadow: "0 20px 60px rgba(0,0,0,0.6)" } : {}}>
+      <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: size, fontVariantNumeric: "tabular-nums", letterSpacing: -3, color: "#fff", textShadow: "0 6px 30px rgba(0,0,0,0.85)", lineHeight: 1.02 }}>
         {children}
       </div>
       {sub ? (
@@ -286,6 +292,7 @@ const BigNumber: React.FC<{ t0: number; t1: number; top: number; children: React
       {src ? (
         <div style={{ fontFamily: SANS, fontWeight: 500, fontSize: 22, color: "rgba(255,255,255,0.5)", marginTop: 10 }}>{src}</div>
       ) : null}
+      </div>
     </Abs>
   );
 };
@@ -299,7 +306,7 @@ const Salary: React.FC = () => {
   const showB = t >= T.n325 - 0.7;
   const plus = outc(t, T.acciones - 0.05, 0.25);
   return (
-    <BigNumber t0={T.n185 - 0.7} t1={T.que} top={1250} sub={undefined}>
+    <BigNumber t0={T.n185 - 0.7} t1={T.que} top={1225} sub={undefined} panel size={84}>
       <span style={{ color: AMBER }}>{fmt(a)} $</span>
       {showB ? <span style={{ color: "#fff" }}> – </span> : null}
       {showB ? <span style={{ color: AMBER }}>{fmt(b)} $</span> : null}
@@ -374,14 +381,14 @@ export const FDEReel: React.FC = () => {
       <Label a="a_boton" txt="APROBACIÓN" sub="DEL MÉDICO" t0={T.ok - 0.1} t1={T.porque + 0.3} side={-1} dy={-120} len={150} col={GREEN} />
 
       {/* 800 % */}
-      <BigNumber t0={T.n800 - 0.75} t1={T.segun - 0.05} top={470} sub="OFERTAS DE FDE · ENE–SEP 2025" src="Financial Times">
+      <BigNumber t0={T.n800 - 0.75} t1={T.segun - 0.05} top={470} panel size={96} sub="OFERTAS DE FDE · ENE–SEP 2025" src="Financial Times">
         <span style={{ color: AMBER }}>+{fmt(count(t, T.n800 - 0.75, T.n800, 0, 800))} %</span>
       </BigNumber>
       <Label a="a_barra_ini" txt="ENERO" t0={T.ofertas} t1={T.segun - 0.1} side={-1} dy={-40} len={80} />
       <Label a="a_barra_fin" txt="SEPTIEMBRE" t0={T.meses - 0.1} t1={T.segun - 0.1} side={-1} dy={-60} len={110} col={AMBER} />
 
       {/* 2.000 */}
-      <BigNumber t0={T.n2000 - 0.75} t1={T.mandaselo - 0.05} top={470} sub="INGENIEROS QUE LO HACEN BIEN · EE. UU." src="Estudio Christian & Timbers, 2026">
+      <BigNumber t0={T.n2000 - 0.75} t1={T.mandaselo - 0.05} top={470} panel size={96} sub="INGENIEROS QUE LO HACEN BIEN · EE. UU." src="Estudio Christian & Timbers, 2026">
         <span style={{ color: AMBER }}>{fmt(count(t, T.n2000 - 0.75, T.n2000, 0, 2000))}</span>
       </BigNumber>
 

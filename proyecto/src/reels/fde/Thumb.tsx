@@ -16,8 +16,8 @@ export const FDEThumb: React.FC = () => (
       El trabajo más caliente
     </div>
     <div style={{ position: "absolute", top: 1330, left: 0, width: 1080, display: "flex", justifyContent: "center" }}>
-      <div style={{ position: "relative", padding: "6px 26px", outline: `4px solid ${AMBER}`, background: `${AMBER}33`, fontFamily: SANS, fontWeight: 900, fontSize: 104, letterSpacing: -3, color: "#fff", textShadow: "0 6px 30px rgba(0,0,0,0.8)" }}>
-        325.000 $/año
+      <div style={{ position: "relative", padding: "6px 26px", outline: `4px solid ${AMBER}`, background: "rgba(7,18,26,0.95)", fontFamily: SANS, fontWeight: 900, fontSize: 92, letterSpacing: -3, color: "#fff", textShadow: "0 6px 30px rgba(0,0,0,0.8)" }}>
+        hasta <span style={{ color: AMBER }}>325.000 $</span>/año
         <C x="left" y="top" />
         <C x="right" y="top" />
         <C x="left" y="bottom" />
