@@ -1,0 +1,17 @@
+Google Flow no tiene API. Así que alguien se ha fabricado una.
+
+Ana paga Google AI Pro y necesita cuatro fotos de producto para su tienda.
+
+Lo normal sería pedírselas a Claude Code. Pero Claude no puede entrar en Flow. Y por la API de Gemini pagas cada imagen otra vez.
+
+El truco es un MCP. Un servidor pequeño con tres herramientas: comprobar que tu sesión de Google sigue abierta, escribir el prompt y descargar el resultado.
+
+Por debajo, Playwright mueve un navegador invisible con tu cuenta. Claude solo llama a las herramientas.
+
+En su demo, cuatro imágenes con Nano Banana en cincuenta y cuatro segundos, sin gastar créditos.
+
+Pero ojo, no es oficial. Por eso imita un ratón humano, para que Google no lo detecte. Si lo pilla, te puede bloquear la cuenta.
+
+Si tienes un amigo que paga Google AI Pro, mándaselo.
+
+Sígueme en noticiasde.ia para no perderte más información útil.
