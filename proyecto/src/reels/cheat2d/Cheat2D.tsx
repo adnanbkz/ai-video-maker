@@ -86,8 +86,8 @@ const Paper: React.FC<{ dark?: boolean }> = ({ dark }) => {
 const Head: React.FC<{ at: number; at2?: number; label: string; l1: string; l2: string; dark?: boolean }> = ({ at, at2, label, l1, l2, dark }) => {
   const t = useT();
   const line = (s: string, t0: number, color: string) => (
-    <div style={{ overflow: "hidden", height: 214, marginTop: -28, marginBottom: -14, paddingBottom: 14, boxSizing: "border-box", display: "flex", alignItems: "flex-end" }}>
-      <div style={{ font: `800 ${fit(s)}px/0.94 ${BC}`, color, textTransform: "uppercase", whiteSpace: "nowrap", transform: `translateY(${(1 - ramp(t, t0, 0.25)) * 110}%)` }}>{s}</div>
+    <div style={{ overflow: "hidden", height: 230, marginTop: -28, marginBottom: -30, paddingBottom: 30, boxSizing: "border-box", display: "flex", alignItems: "flex-end" }}>
+      <div style={{ font: `800 ${fit(s)}px/0.94 ${BC}`, color, textTransform: "uppercase", whiteSpace: "nowrap", transform: `translateY(${(1 - ramp(t, t0, 0.25)) * 125}%)` }}>{s}</div>
     </div>
   );
   return (
