@@ -1,0 +1,5 @@
+modelos-pov.blend: 13 modelos de Poly Pizza, ajustados a tamaño real.
+Citar al publicar (CC-BY 3.0):
+- "Cat" de Poly by Google, https://poly.pizza/m/dYKICaHpK0c
+- "Gaming Computer" de Alex Safayan, https://poly.pizza/m/5cN7W4ufoII
+CC0: Night Stand, Light Desk, Bed Single, Office Chair, Bookcase with Books, Houseplant y Pizza Slice (Quaternius); Pizza Box, Soda Can y Books (Kenney); Slippers (Isa Lousberg).

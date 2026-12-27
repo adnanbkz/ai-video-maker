@@ -34,7 +34,8 @@
 "inversa"
 ],
 "boom/boom_003.wav": [
-"fable"
+"fable",
+"guardia-3am"
 ],
 "boom/boom_004.wav": [
 "todo-a-rust",
@@ -59,11 +60,13 @@
 "switch"
 ],
 "boom/boom_010.wav": [
-"switch"
+"switch",
+"guardia-3am"
 ],
 "boom/boom_011.wav": [
 "switch",
-"negocios"
+"negocios",
+"guardia-3am"
 ],
 "boom/boom_012.wav": [
 "switch",
@@ -71,7 +74,8 @@
 ],
 "boom/boom_013.wav": [
 "quick",
-"roblox"
+"roblox",
+"guardia-3am"
 ],
 "boom/boom_014.wav": [
 "pentest",
@@ -154,19 +158,24 @@
 "claude_oauth"
 ],
 "click/asus-kbd-hard_01.wav": [
-"pc"
+"pc",
+"guardia-3am"
 ],
 "click/asus-kbd-medium_05.wav": [
-"pc"
+"pc",
+"guardia-3am"
 ],
 "click/asus-kbd-medium_06.wav": [
-"carpetas"
+"carpetas",
+"guardia-3am"
 ],
 "click/asus-kbd-soft_01.wav": [
-"nombre-procesador"
+"nombre-procesador",
+"guardia-3am"
 ],
 "click/asus-kbd-soft_05.wav": [
-"determinista"
+"determinista",
+"guardia-3am"
 ],
 "click/asus-kbd-space_02.wav": [
 "nombre-procesador"
@@ -250,7 +259,8 @@
 "pc"
 ],
 "click/kvm-switch_04.wav": [
-"pc"
+"pc",
+"guardia-3am"
 ],
 "click/ps5-clicky_02.wav": [
 "nombre-procesador"
@@ -775,7 +785,8 @@
 "impact/impact_005.wav": [
 "fone",
 "caidas",
-"repos"
+"repos",
+"guardia-3am"
 ],
 "impact/impact_006.wav": [
 "gemma"
@@ -934,7 +945,8 @@
 "rsa-2048"
 ],
 "impact/impact_065.wav": [
-"cali"
+"cali",
+"guardia-3am"
 ],
 "impact/impact_066.wav": [
 "fzero"
@@ -1063,7 +1075,8 @@
 "ram-baja-2028"
 ],
 "impact/impact_113.wav": [
-"nemotron"
+"nemotron",
+"guardia-3am"
 ],
 "impact/impact_114.wav": [
 "roblox"
@@ -1075,19 +1088,23 @@
 "huggingbay"
 ],
 "impact/impact_118.wav": [
-"ram-baja-2028"
+"ram-baja-2028",
+"guardia-3am"
 ],
 "impact/impact_119.wav": [
-"claude-apps"
+"claude-apps",
+"guardia-3am"
 ],
 "impact/impact_120.wav": [
-"fone"
+"fone",
+"guardia-3am"
 ],
 "impact/impact_121.wav": [
 "t3code"
 ],
 "impact/impact_122.wav": [
-"rsa-2048"
+"rsa-2048",
+"guardia-3am"
 ],
 "impact/impact_123.wav": [
 "nombre-procesador"
@@ -1141,7 +1158,8 @@
 "todo-a-rust"
 ],
 "impact/impact_142.wav": [
-"fone"
+"fone",
+"guardia-3am"
 ],
 "impact/impact_143.wav": [
 "osi"
@@ -1845,7 +1863,8 @@
 "ram",
 "nsa",
 "t3code",
-"explore"
+"explore",
+"guardia-3am"
 ],
 "stamp/stamp_019.wav": [
 "pentest",
@@ -1859,7 +1878,8 @@
 "xcode",
 "mal",
 "nemotron",
-"gemma"
+"gemma",
+"guardia-3am"
 ],
 "stamp/stamp_021.wav": [
 "fable",
@@ -1873,7 +1893,8 @@
 "gta6",
 "gtaleak",
 "t3code",
-"gemma"
+"gemma",
+"guardia-3am"
 ],
 "stamp/stamp_023.wav": [
 "osi",
@@ -1887,21 +1908,24 @@
 "inversa",
 "enter",
 "nemotron",
-"claude_oauth"
+"claude_oauth",
+"guardia-3am"
 ],
 "stamp/stamp_025.wav": [
 "pentest",
 "todo-a-rust",
 "gtaleak",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"guardia-3am"
 ],
 "stamp/stamp_026.wav": [
 "osi",
 "huggingbay",
 "gtaleak",
 "cheat-engine",
-"gemma"
+"gemma",
+"guardia-3am"
 ],
 "stamp/stamp_027.wav": [
 "osi",
@@ -1915,7 +1939,8 @@
 "inversa",
 "gp",
 "openworks",
-"explore"
+"explore",
+"guardia-3am"
 ],
 "stamp/stamp_029.wav": [
 "switch",
@@ -2346,7 +2371,8 @@
 "tap/tap_001.wav": [
 "rmrf",
 "caidas",
-"repos"
+"repos",
+"guardia-3am"
 ],
 "tap/tap_002.wav": [
 "xcode",
@@ -2908,10 +2934,12 @@
 "carpetas"
 ],
 "toggle/low-thumps_05.wav": [
-"explore"
+"explore",
+"guardia-3am"
 ],
 "toggle/low-thumps_06.wav": [
-"nombre-procesador"
+"nombre-procesador",
+"guardia-3am"
 ],
 "toggle/popper-dice_01.wav": [
 "pc"
@@ -3581,5 +3609,104 @@
 "cali",
 "claude-apple-watch",
 "pc"
+],
+"click/asus-kbd-hard_02.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_04.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_05.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_01.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_02.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_04.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_02.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_04.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_06.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_07.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_08.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-space_01.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-space_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-space_04.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-space_05.wav": [
+"guardia-3am"
+],
+"click/kvm-switch_01.wav": [
+"guardia-3am"
+],
+"click/kvm-switch_05.wav": [
+"guardia-3am"
+],
+"click/uhk-soft_06.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_01.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_02.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_03.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_04.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_05.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_06.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_07.wav": [
+"guardia-3am"
+],
+"toggle/led-blacklight_01.wav": [
+"guardia-3am"
+],
+"toggle/low-thumps_02.wav": [
+"guardia-3am"
+],
+"toggle/low-thumps_03.wav": [
+"guardia-3am"
+],
+"toggle/low-thumps_04.wav": [
+"guardia-3am"
+],
+"toggle/ps5-dull_02.wav": [
+"guardia-3am"
 ]
 }

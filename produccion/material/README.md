@@ -22,4 +22,5 @@ Reglas de qué vale: [estilos/comun](../../estilos/comun/README.md). Los comando
 
 ## TTS
 
-Solo si Adnan lo pide: ElevenLabs, voz Emilio (`ZCh4e9eZSUf41K4cmCEL`), `eleven_multilingual_v2`.
+Solo si Adnan lo pide: ElevenLabs, voz Emilio (`ZCh4e9eZSUf41K4cmCEL`), `eleven_multilingual_v2`. En estilo pov, las voces
+fijas de [su guía](../../estilos/pov/README.md): Ricky y Daniel.
