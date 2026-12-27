@@ -10,7 +10,7 @@ Cada una tiene su `README.md`. Lee solo la del paso en el que estés.
 | Carpeta | Qué es | Cuándo |
 |---|---|---|
 | [estilos/](estilos/README.md) | speedy, kodekloud, sello, explicacion-2d y lo común a todos | Al elegir estilo y al montar |
-| [guion/](guion/README.md) | Cómo se escribe el guion | Se le pasa entero al subagente Opus 5.5 |
+| [guion/](guion/README.md) | Cómo se escribe el guion | Se le pasa entero al subagente Opus 5.6 |
 | [produccion/material/](produccion/material/README.md) | 3D, capturas, logos, imágenes IA | Al buscar material |
 | [produccion/portada/](produccion/portada/README.md) | Miniatura | Al acabar el vídeo |
 | [produccion/entrega/](produccion/entrega/README.md) | Nombres y Drive | Al entregar |
@@ -23,7 +23,8 @@ Cada una tiene su `README.md`. Lee solo la del paso en el que estés.
 
 1. **Preguntar el estilo** antes de cada vídeo, salvo que ya lo haya dicho (2026-12-22).
 2. **Su voz siempre.** TTS solo si él lo pide.
-3. **El guion lo escribe Claude Opus 5.5** (subagente con model `opus`). A Adnan se le pasa solo el texto plano.
+3. **El guion lo escribe Claude Opus 5.6** (`claude-opus-5-6`, subagente con model `opus`; 2026-12-27).
+   A Adnan se le pasa solo el texto plano.
 4. **Datos comprobados** en fuentes recientes. Lo no confirmado se dice como rumor. Un reel de otro es solo la fuente.
 5. **Sin mascota ni personaje de marca** en vídeos, portadas ni web (2026-12-23).
 6. **Material real o generado, sin engañar:** nada generado que finja ser una captura o foto real.
