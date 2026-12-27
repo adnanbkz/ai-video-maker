@@ -1,0 +1,779 @@
+{
+"words": [
+{
+"w": "Hacías",
+"start": 0.0,
+"end": 0.28
+},
+{
+"w": "trampas",
+"start": 0.28,
+"end": 0.76
+},
+{
+"w": "en",
+"start": 0.76,
+"end": 0.9
+},
+{
+"w": "los",
+"start": 0.9,
+"end": 1.02
+},
+{
+"w": "juegos",
+"start": 1.02,
+"end": 1.28
+},
+{
+"w": "y",
+"start": 1.28,
+"end": 1.64
+},
+{
+"w": "estabas",
+"start": 1.64,
+"end": 1.98
+},
+{
+"w": "aprendiendo",
+"start": 1.98,
+"end": 2.48
+},
+{
+"w": "a",
+"start": 2.48,
+"end": 2.58
+},
+{
+"w": "hackear,",
+"start": 2.58,
+"end": 3.02
+},
+{
+"w": "abrías",
+"start": 3.14,
+"end": 3.5
+},
+{
+"w": "Cheat",
+"start": 3.5,
+"end": 3.8
+},
+{
+"w": "Engine,",
+"start": 3.8,
+"end": 4.2
+},
+{
+"w": "buscabas",
+"start": 4.52,
+"end": 4.96
+},
+{
+"w": "tu",
+"start": 4.96,
+"end": 5.1
+},
+{
+"w": "vida,",
+"start": 5.1,
+"end": 5.3
+},
+{
+"w": "cien,",
+"start": 5.56,
+"end": 5.86
+},
+{
+"w": "te",
+"start": 6.12,
+"end": 6.2
+},
+{
+"w": "pegaban,",
+"start": 6.2,
+"end": 6.56
+},
+{
+"w": "buscabas",
+"start": 6.86,
+"end": 7.4
+},
+{
+"w": "ochenta",
+"start": 7.4,
+"end": 7.92
+},
+{
+"w": "y",
+"start": 7.92,
+"end": 8.06
+},
+{
+"w": "cinco,",
+"start": 8.06,
+"end": 8.36
+},
+{
+"w": "y",
+"start": 8.66,
+"end": 8.7
+},
+{
+"w": "de",
+"start": 8.7,
+"end": 8.8
+},
+{
+"w": "miles",
+"start": 8.8,
+"end": 9.0
+},
+{
+"w": "de",
+"start": 9.0,
+"end": 9.16
+},
+{
+"w": "números,",
+"start": 9.16,
+"end": 9.48
+},
+{
+"w": "quedaba",
+"start": 9.7,
+"end": 10.08
+},
+{
+"w": "uno,",
+"start": 10.08,
+"end": 10.5
+},
+{
+"w": "lo",
+"start": 10.78,
+"end": 10.88
+},
+{
+"w": "cambiabas",
+"start": 10.88,
+"end": 11.46
+},
+{
+"w": "a",
+"start": 11.46,
+"end": 11.62
+},
+{
+"w": "novecientos",
+"start": 11.62,
+"end": 12.28
+},
+{
+"w": "noventa",
+"start": 12.28,
+"end": 12.72
+},
+{
+"w": "y",
+"start": 12.72,
+"end": 12.8
+},
+{
+"w": "nueve,",
+"start": 12.8,
+"end": 13.1
+},
+{
+"w": "inmortal.",
+"start": 13.32,
+"end": 13.86
+},
+{
+"w": "Pero",
+"start": 14.2,
+"end": 14.28
+},
+{
+"w": "eso",
+"start": 14.28,
+"end": 14.48
+},
+{
+"w": "que",
+"start": 14.48,
+"end": 14.62
+},
+{
+"w": "hacías",
+"start": 14.62,
+"end": 14.9
+},
+{
+"w": "tiene",
+"start": 14.9,
+"end": 15.2
+},
+{
+"w": "nombre,",
+"start": 15.2,
+"end": 15.52
+},
+{
+"w": "leer",
+"start": 15.82,
+"end": 15.98
+},
+{
+"w": "la",
+"start": 15.98,
+"end": 16.18
+},
+{
+"w": "memoria",
+"start": 16.18,
+"end": 16.52
+},
+{
+"w": "de",
+"start": 16.52,
+"end": 16.64
+},
+{
+"w": "un",
+"start": 16.64,
+"end": 16.76
+},
+{
+"w": "programa",
+"start": 16.76,
+"end": 17.14
+},
+{
+"w": "mientras",
+"start": 17.14,
+"end": 17.62
+},
+{
+"w": "funciona,",
+"start": 17.62,
+"end": 18.26
+},
+{
+"w": "es",
+"start": 18.5,
+"end": 18.58
+},
+{
+"w": "lo",
+"start": 18.58,
+"end": 18.7
+},
+{
+"w": "primero",
+"start": 18.7,
+"end": 18.94
+},
+{
+"w": "que",
+"start": 18.94,
+"end": 19.12
+},
+{
+"w": "aprende",
+"start": 19.12,
+"end": 19.5
+},
+{
+"w": "un",
+"start": 19.5,
+"end": 19.6
+},
+{
+"w": "analista",
+"start": 19.6,
+"end": 19.96
+},
+{
+"w": "de",
+"start": 19.96,
+"end": 20.1
+},
+{
+"w": "malware.",
+"start": 20.1,
+"end": 20.32
+},
+{
+"w": "Manfred",
+"start": 20.65,
+"end": 20.97
+},
+{
+"w": "se",
+"start": 20.97,
+"end": 21.23
+},
+{
+"w": "pasó",
+"start": 21.23,
+"end": 21.49
+},
+{
+"w": "más",
+"start": 21.49,
+"end": 21.77
+},
+{
+"w": "de",
+"start": 21.77,
+"end": 21.93
+},
+{
+"w": "veinte",
+"start": 21.93,
+"end": 22.17
+},
+{
+"w": "años",
+"start": 22.17,
+"end": 22.49
+},
+{
+"w": "rompiendo",
+"start": 22.49,
+"end": 23.17
+},
+{
+"w": "juegos",
+"start": 23.17,
+"end": 23.57
+},
+{
+"w": "online,",
+"start": 23.57,
+"end": 23.99
+},
+{
+"w": "llegó",
+"start": 24.31,
+"end": 24.51
+},
+{
+"w": "a",
+"start": 24.51,
+"end": 24.67
+},
+{
+"w": "acumular",
+"start": 24.67,
+"end": 25.03
+},
+{
+"w": "doce",
+"start": 25.03,
+"end": 25.37
+},
+{
+"w": "billones",
+"start": 25.37,
+"end": 25.73
+},
+{
+"w": "de",
+"start": 25.73,
+"end": 25.89
+},
+{
+"w": "dólares",
+"start": 25.89,
+"end": 26.17
+},
+{
+"w": "en",
+"start": 26.17,
+"end": 26.47
+},
+{
+"w": "monedas",
+"start": 26.47,
+"end": 26.87
+},
+{
+"w": "del",
+"start": 26.87,
+"end": 27.01
+},
+{
+"w": "juego.",
+"start": 27.01,
+"end": 27.27
+},
+{
+"w": "En",
+"start": 27.27,
+"end": 27.61
+},
+{
+"w": "2017",
+"start": 27.61,
+"end": 28.41
+},
+{
+"w": "lo",
+"start": 28.41,
+"end": 28.75
+},
+{
+"w": "contó",
+"start": 28.75,
+"end": 29.11
+},
+{
+"w": "todo",
+"start": 29.11,
+"end": 29.37
+},
+{
+"w": "en",
+"start": 29.37,
+"end": 29.71
+},
+{
+"w": "la",
+"start": 29.71,
+"end": 29.81
+},
+{
+"w": "DEF CON,",
+"start": 29.81,
+"end": 30.27
+},
+{
+"w": "en",
+"start": 30.55,
+"end": 30.61
+},
+{
+"w": "Las",
+"start": 30.61,
+"end": 30.77
+},
+{
+"w": "Vegas,",
+"start": 30.77,
+"end": 31.03
+},
+{
+"w": "y",
+"start": 31.45,
+"end": 31.51
+},
+{
+"w": "hoy",
+"start": 31.51,
+"end": 31.67
+},
+{
+"w": "es",
+"start": 31.67,
+"end": 31.99
+},
+{
+"w": "investigador",
+"start": 31.99,
+"end": 32.63
+},
+{
+"w": "de",
+"start": 32.63,
+"end": 32.75
+},
+{
+"w": "ciberseguridad",
+"start": 32.75,
+"end": 33.49
+},
+{
+"w": "para",
+"start": 33.49,
+"end": 33.73
+},
+{
+"w": "las",
+"start": 33.73,
+"end": 33.91
+},
+{
+"w": "mismas",
+"start": 33.91,
+"end": 34.23
+},
+{
+"w": "empresas",
+"start": 34.23,
+"end": 34.57
+},
+{
+"w": "de",
+"start": 34.57,
+"end": 34.79
+},
+{
+"w": "juegos,",
+"start": 34.79,
+"end": 35.05
+},
+{
+"w": "porque",
+"start": 35.33,
+"end": 35.55
+},
+{
+"w": "saltarse",
+"start": 35.55,
+"end": 36.05
+},
+{
+"w": "un",
+"start": 36.05,
+"end": 36.21
+},
+{
+"w": "sistema",
+"start": 36.21,
+"end": 36.53
+},
+{
+"w": "y",
+"start": 36.53,
+"end": 36.61
+},
+{
+"w": "protegerlo",
+"start": 36.61,
+"end": 37.17
+},
+{
+"w": "es",
+"start": 37.17,
+"end": 37.37
+},
+{
+"w": "el",
+"start": 37.37,
+"end": 37.51
+},
+{
+"w": "mismo",
+"start": 37.51,
+"end": 37.81
+},
+{
+"w": "conocimiento.",
+"start": 37.81,
+"end": 38.53
+},
+{
+"w": "Los",
+"start": 38.71,
+"end": 38.83
+},
+{
+"w": "punteros",
+"start": 38.83,
+"end": 39.35
+},
+{
+"w": "que",
+"start": 39.35,
+"end": 39.45
+},
+{
+"w": "buscabas",
+"start": 39.45,
+"end": 39.97
+},
+{
+"w": "son",
+"start": 39.97,
+"end": 40.29
+},
+{
+"w": "pura",
+"start": 40.29,
+"end": 40.67
+},
+{
+"w": "ingeniería",
+"start": 40.67,
+"end": 41.21
+},
+{
+"w": "inversa,",
+"start": 41.21,
+"end": 41.73
+},
+{
+"w": "y",
+"start": 41.81,
+"end": 41.93
+},
+{
+"w": "el",
+"start": 41.93,
+"end": 42.05
+},
+{
+"w": "anti-cheat",
+"start": 42.05,
+"end": 42.61
+},
+{
+"w": "contra",
+"start": 42.61,
+"end": 42.91
+},
+{
+"w": "el",
+"start": 42.91,
+"end": 43.03
+},
+{
+"w": "que",
+"start": 43.03,
+"end": 43.13
+},
+{
+"w": "peleabas",
+"start": 43.13,
+"end": 43.63
+},
+{
+"w": "funciona",
+"start": 43.63,
+"end": 43.93
+},
+{
+"w": "como",
+"start": 43.93,
+"end": 44.33
+},
+{
+"w": "un",
+"start": 44.33,
+"end": 44.49
+},
+{
+"w": "antivirus.",
+"start": 44.49,
+"end": 44.95
+},
+{
+"w": "No",
+"start": 45.21,
+"end": 45.29
+},
+{
+"w": "eras",
+"start": 45.29,
+"end": 45.53
+},
+{
+"w": "un",
+"start": 45.53,
+"end": 45.65
+},
+{
+"w": "tramposo,",
+"start": 45.65,
+"end": 46.13
+},
+{
+"w": "eras",
+"start": 46.31,
+"end": 46.61
+},
+{
+"w": "un",
+"start": 46.61,
+"end": 46.75
+},
+{
+"w": "aprendiz,",
+"start": 46.75,
+"end": 47.31
+},
+{
+"w": "¿qué",
+"start": 47.49,
+"end": 47.57
+},
+{
+"w": "juego",
+"start": 47.57,
+"end": 47.81
+},
+{
+"w": "rompiste",
+"start": 47.81,
+"end": 48.31
+},
+{
+"w": "tú",
+"start": 48.31,
+"end": 48.51
+},
+{
+"w": "con",
+"start": 48.51,
+"end": 48.69
+},
+{
+"w": "Cheat",
+"start": 48.69,
+"end": 48.85
+},
+{
+"w": "Engine?",
+"start": 48.85,
+"end": 49.11
+},
+{
+"w": "Te",
+"start": 49.41,
+"end": 49.51
+},
+{
+"w": "leo",
+"start": 49.51,
+"end": 49.71
+},
+{
+"w": "en",
+"start": 49.71,
+"end": 49.81
+},
+{
+"w": "comentarios,",
+"start": 49.81,
+"end": 50.17
+},
+{
+"w": "sígueme",
+"start": 50.59,
+"end": 50.89
+},
+{
+"w": "en",
+"start": 50.89,
+"end": 51.01
+},
+{
+"w": "noticiasde.ia",
+"start": 51.01,
+"end": 52.19
+}
+]
+}
