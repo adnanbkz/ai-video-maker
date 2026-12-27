@@ -1,8 +1,8 @@
 # Guion
 
 Objetivo: que la gente **no pase el vídeo, lo vea entero y se lo mande a alguien** (2026-12-15). Lo escribe un subagente
-**Claude Opus 5.5** (model `opus`) con este archivo, la investigación y el "Para el guion" del estilo, si lo tiene. El hilo
-principal comprueba los datos.
+**Claude Opus 5.6** (`claude-opus-5-6`, model `opus`) con este archivo, la investigación y el "Para el guion" del
+estilo, si lo tiene. El hilo principal comprueba los datos.
 
 Instagram premia, en este orden: que no salten en 3 s (gancho), que lo vean entero (bucle abierto) y que lo manden, guarden
 o comenten.
