@@ -127,6 +127,8 @@ const TRAZOS: Record<string, React.ReactNode> = {
   datos: <><ellipse cx="12" cy="5" rx="8" ry="3" /><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" /></>,
   mundo: <><circle cx="12" cy="12" r="9.5" /><path d="M2.5 12h19M12 2.5c3 3 3.8 6 3.8 9.5S15 18.500 12 21.500C9 18.500 8.200 15.500 8.200 12S9 5.500 12 2.500" /></>,
   candado: <><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2" /></>,
+  ordenador: <><rect x="4" y="4" width="16" height="11" rx="2" /><path d="M2 19.500h20" /></>,
+  foto: <><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="8.500" cy="9.500" r="1.800" /><path d="M21 16l-5.500-5.500L6 20" /></>,
   agenda: <><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 3v18M12 8h4M12 12h4" /></>,
 };
 export const Icono: React.FC<{ n: string; size?: number; color?: string }> = ({ n, size = 40, color = C.blanco }) => (
