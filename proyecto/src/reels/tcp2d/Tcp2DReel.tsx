@@ -96,11 +96,11 @@ const Head: React.FC<{ at: number; label: string; l1: string; l2: string; max?: 
         {label}
       </div>
       <div style={{ position: "absolute", left: 66, top: 325, font: `800 ${s}px/0.9 ${BC}`, textTransform: "uppercase", color: dark ? "#F2F0EC" : INK, whiteSpace: "nowrap" }}>
-        <div style={{ overflow: "hidden", paddingBottom: 4 }}>
-          <div style={{ transform: `translateY(${(1 - k2) * 105}%)` }}>{l1}</div>
+        <div style={{ overflow: "hidden", paddingBottom: "0.2em", marginBottom: "calc(4px - 0.2em)" }}>
+          <div style={{ transform: `translateY(${(1 - k2) * 130}%)` }}>{l1}</div>
         </div>
-        <div style={{ overflow: "hidden", color: RED, paddingBottom: 4 }}>
-          <div style={{ transform: `translateY(${(1 - k3) * 105}%)` }}>{l2}</div>
+        <div style={{ overflow: "hidden", color: RED, paddingBottom: "0.2em" }}>
+          <div style={{ transform: `translateY(${(1 - k3) * 130}%)` }}>{l2}</div>
         </div>
       </div>
     </>
@@ -465,11 +465,11 @@ const Fiable: Sc = ({ p }) => {
   const k = ramp(t, at, 0.35);
   return (
     <>
-      <Head at={p.at} label="¿Y AHORA?" l1="¿Qué hemos" l2="conseguido?" />
+      <Head at={p.at} label="¿Y AHORA?" l1="Con este saludo" l2="¿qué ganamos?" />
       {t >= at ? (
         <div style={{ position: "absolute", left: 66, top: 820, opacity: clamp01(k * 2) }}>
           <div style={{ font: `800 90px/1 ${BC}`, color: INK, textTransform: "uppercase" }}>Una conexión</div>
-          <div style={{ font: `900 380px/0.85 ${BC}`, color: RED, textTransform: "uppercase", transform: `scale(${0.9 + 0.1 * k})`, transformOrigin: "left top" }}>fiable</div>
+          <div style={{ font: `900 345px/0.85 ${BC}`, color: RED, textTransform: "uppercase", transform: `scale(${0.9 + 0.1 * k})`, transformOrigin: "left top" }}>fiable</div>
         </div>
       ) : null}
     </>
@@ -538,7 +538,7 @@ const Solucion: Sc = ({ p }) => {
   const k = ramp(t, c3, 0.35);
   return (
     <>
-      <Head at={p.at} label="LA SOLUCIÓN" l1="Antes de HTTP" l2="protegerla" />
+      <Head at={p.at} label="PASO 3 · TLS" l1="Antes de HTTP" l2="protegerla" />
       <Stack>
         <Card at={c1}>
           <Row ic="⏸" t1="La petición HTTP espera" />
@@ -653,7 +653,7 @@ const Https2: Sc = ({ p }) => {
       <Head at={p.at} label="TLS HANDSHAKE" l1="La primera parte" l2="de HTTPS" />
       {t >= at ? (
         <div style={{ position: "absolute", left: 60, top: 800, opacity: clamp01(k * 2) }}>
-          <div style={{ font: `900 400px/0.85 ${BC}`, color: INK, whiteSpace: "nowrap" }}>
+          <div style={{ font: `900 355px/0.85 ${BC}`, color: INK, whiteSpace: "nowrap" }}>
             HTTP<span style={{ color: ks > 0 ? RED : INK, display: "inline-block", transform: `scale(${1 + 0.15 * (1 - ks) * (ks > 0 ? 1 : 0)})` }}>S</span>
           </div>
           <div style={{ font: `600 34px ${PM}`, color: RED, letterSpacing: 2, marginTop: 20, opacity: ks }}>LA S = TLS</div>
