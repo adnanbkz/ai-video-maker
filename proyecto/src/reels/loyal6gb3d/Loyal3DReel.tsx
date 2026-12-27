@@ -461,7 +461,7 @@ const Ollama: React.FC<{ t: number }> = ({ t }) => {
   }), []);
   const down = ease(t, T.s6, hit - T.s6, Easing.in(Easing.quad));
   const b = clamp01((t - hit) / 0.6);
-  const y = t < hit ? mix(4.2, 1.72, down) : 1.72 + Math.sin(b * Math.PI * 0.6) * 0.55;
+  const y = t < hit ? mix(2.75, 1.72, down) : 1.72 + Math.sin(b * Math.PI * 0.6) * 0.55;
   const bad = clamp01((t - hit) / 0.08);
   return (
     <group position={[0, -0.8, 0]}>
@@ -590,7 +590,7 @@ const Overlay: React.FC = () => {
         return (
           <React.Fragment key={i}>
             {cd(i, b.a, bx(i) - 0.3, "#E1EAF1", oc(t, T.segun + i * 0.16, 0.7))}
-            {cd(i, b.b, bx(i) + 0.3, CYAN, oc(t, T.empata - 0.25 + i * 0.16, 0.6))}
+            {cd(i, b.b, bx(i) + 0.3, CYAN, back(t, T.empata - 0.25 + i * 0.16, 0.7))}
             <Abs style={{ left: px - 120, width: 240, top: py + 14, textAlign: "center", fontFamily: MONO, fontWeight: 800, fontSize: 34, color: "#fff" }}>{b.n}</Abs>
           </React.Fragment>
         );
@@ -660,7 +660,7 @@ const CHUNKS = (() => {
   WORDS.forEach((w) => {
     if (cur.length && cur.map((x) => x.w).join(" ").length + w.w.length > 23) { out.push(cur); cur = []; }
     cur.push(w);
-    if (/[.?!,]$/.test(w.w)) { out.push(cur); cur = []; }
+    if (/[.?!,:]$/.test(w.w)) { out.push(cur); cur = []; }
   });
   if (cur.length) out.push(cur);
   return out;
@@ -716,8 +716,11 @@ export const Loyal3DReel: React.FC<{ thumb?: boolean }> = ({ thumb }) => {
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(3,9,13,0.75) 0%, rgba(3,9,13,0) 24%, rgba(3,9,13,0) 66%, rgba(3,9,13,0.6) 100%)" }} />
       {thumb ? null : (
         <>
-          <Overlay />
-          <Captions />
+          {/* capa nueva en cada fotograma: si se reutiliza, el navegador deja trozos de texto del fotograma anterior */}
+          <AbsoluteFill key={now.frame} style={{ willChange: "transform" }}>
+            <Overlay />
+            <Captions />
+          </AbsoluteFill>
           <Abs style={{ right: 40, top: 1490, fontFamily: SANS, fontWeight: 800, fontSize: 24, color: "rgba(255,255,255,0.5)", letterSpacing: 1 }}>{t < T.sigueme ? "noticiasde.ia" : ""}</Abs>
           {flash > 0 ? <AbsoluteFill style={{ background: `rgba(255,255,255,${flash * 0.12})` }} /> : null}
           <Audio src={staticFile("mix/loyal6gb.wav")} />
