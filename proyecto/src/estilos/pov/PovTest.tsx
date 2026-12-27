@@ -16,15 +16,15 @@ const TEAL = "#3FD6C8";
 const GOLD = "#F2C84B";
 
 // ---------- tiempo ----------
-const useT = () => {
+export const useT = () => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   return f / fps;
 };
-const k = (t: number, a: number, b: number, e = Easing.inOut(Easing.cubic)) =>
+export const k = (t: number, a: number, b: number, e = Easing.inOut(Easing.cubic)) =>
   interpolate(t, [a, b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: e });
 const lerp = (a: number, b: number, x: number) => a + (b - a) * x;
-const fade = (t: number, a: number, b: number, d = 0.35) => Math.min(k(t, a, a + d), 1 - k(t, b - d, b));
+export const fade = (t: number, a: number, b: number, d = 0.35) => Math.min(k(t, a, a + d), 1 - k(t, b - d, b));
 
 // ---------- guion de la prueba ----------
 const HOOK_END = 2.6;
@@ -35,7 +35,7 @@ const LINES = [
 ];
 
 // ---------- fuentes ----------
-const useFonts = () => {
+export const useFonts = () => {
   const [h] = useState(() => delayRender("fuentes pov"));
   useEffect(() => {
     const faces = [
