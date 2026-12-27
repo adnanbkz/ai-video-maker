@@ -8,11 +8,12 @@ Enséñale esta tabla a Adnan. Después lee **solo** la carpeta del que elija. N
 | [kodekloud](kodekloud/README.md) (`/kodekloud`) | Pizarra negra, rotulador y un esquema que se construye con la voz | Cómo funciona algo, comparar, pasos |
 | [sello](sello/README.md) | Fondo petróleo, letra condensada a la izquierda, turquesa y pruebas reales con zoom al dato | Noticias con titulares, documentos y cifras |
 | [explicacion-2d](explicacion-2d/README.md) | Papel claro, títulos enormes en negro y rojo, tarjetas que se apilan | Problema y solución, pasos, listas |
+| [pov](pov/README.md) (a prueba) | Primera persona en un mundo 3D de bloques, tus manos abajo, etiqueta de lugar y día, texto en serif cursiva | "¿Y si...?" que te pasa a ti: tu trabajo, tu cuenta, tu móvil |
 
 En cada carpeta: `README.md` (piezas fijas) y `direccion.md` (cámara, planos y ritmo, en detalle). Lo que vale para todos
 está en [comun](comun/README.md).
 
-`speedy` y `kodekloud` tienen código aquí. El de `sello` está solo en el Mac y `explicacion-2d` aún no tiene: avisar a Adnan
+`speedy`, `kodekloud` y `pov` tienen código aquí. El de `sello` está solo en el Mac y `explicacion-2d` aún no tiene: avisar a Adnan
 si elige uno de esos dos.
 
 ## Otros, sin carpeta
