@@ -24,7 +24,7 @@ const T = {
   un: A("un", 2), quitado: A("quitado"), gpu: A("gpu"), diecinueve: A("19.000"), estrellas: A("estrellas"),
   como: A("cómo"), driver0: A("driver", 0), carga: A("carga"), encender: A("encender"), antes: A("antes"), driver1: A("driver", 1),
   levanta: A("levanta"), limite1: A("límite", 1), flashear: A("flashear"), bios: A("bios"), repetirlo: A("repetirlo"), cada: A("cada"),
-  en: A("rtx", 0) - 0.6, treinta: A("30"), cuarenta: A("40"), doble: A("doble"), generar: A("generar"), pct: A("55%"),
+  en: A("rtx", 0) - 0.3, treinta: A("30"), cuarenta: A("40"), doble: A("doble"), generar: A("generar"), pct: A("55%"),
   eso: A("eso", 1), linux: A("linux"), rtx50: A("50"), juegos: A("juegos"), nada: A("nada"),
   lo: A("lo", 2), sigueme: A("sígueme"),
 };
@@ -639,7 +639,7 @@ const Boot: React.FC<{ m: Models; tx: Tx }> = ({ m, tx }) => {
 const LANE = 0.62;
 const Bench: React.FC<{ m: Models; tx: Tx }> = ({ m, tx }) => {
   const { t } = useT();
-  const a = back(t, T.treinta - 0.35, 0.5);
+  const a = back(t, CUT.bench - 0.08, 0.5);
   const b = back(t, T.cuarenta - 0.3, 0.45);
   const g1 = out(t, T.doble - 0.55, 0.45);
   const g2 = io(t, T.doble - 0.1, 0.8);
