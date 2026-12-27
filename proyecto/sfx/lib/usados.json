@@ -28,14 +28,16 @@
 "claude-apps"
 ],
 "boom/boom_001.wav": [
-"fable"
+"fable",
+"servidor-hackeado-2d"
 ],
 "boom/boom_002.wav": [
 "bubble",
 "inversa"
 ],
 "boom/boom_003.wav": [
-"fable"
+"fable",
+"servidor-hackeado-2d"
 ],
 "boom/boom_004.wav": [
 "todo-a-rust",
@@ -46,7 +48,8 @@
 "cali"
 ],
 "boom/boom_006.wav": [
-"huggingbay"
+"huggingbay",
+"servidor-hackeado-2d"
 ],
 "boom/boom_007.wav": [
 "top5db",
@@ -83,10 +86,12 @@
 "t3code"
 ],
 "boom/boom_016.wav": [
-"pentest"
+"pentest",
+"servidor-hackeado-2d"
 ],
 "boom/boom_017.wav": [
-"switch"
+"switch",
+"servidor-hackeado-2d"
 ],
 "camera/camera_001.wav": [
 "switch",
@@ -186,6 +191,9 @@
 ],
 "click/halo-hard_01.wav": [
 "pc"
+],
+"click/halo-hard_02.wav": [
+"servidor-hackeado-2d"
 ],
 "click/halo-hard_05.wav": [
 "pc"
@@ -910,6 +918,9 @@
 "impact/impact_048.wav": [
 "rmrf"
 ],
+"impact/impact_049.wav": [
+"servidor-hackeado-2d"
+],
 "impact/impact_050.wav": [
 "claude-apple-watch"
 ],
@@ -949,6 +960,9 @@
 "impact/impact_063.wav": [
 "rsa-2048"
 ],
+"impact/impact_064.wav": [
+"servidor-hackeado-2d"
+],
 "impact/impact_065.wav": [
 "cali"
 ],
@@ -966,6 +980,9 @@
 ],
 "impact/impact_070.wav": [
 "todo-a-rust"
+],
+"impact/impact_071.wav": [
+"servidor-hackeado-2d"
 ],
 "impact/impact_072.wav": [
 "nombre-procesador"
@@ -1011,6 +1028,9 @@
 ],
 "impact/impact_086.wav": [
 "roblox"
+],
+"impact/impact_087.wav": [
+"servidor-hackeado-2d"
 ],
 "impact/impact_088.wav": [
 "rtx"
@@ -1059,6 +1079,12 @@
 ],
 "impact/impact_104.wav": [
 "ag2"
+],
+"impact/impact_105.wav": [
+"servidor-hackeado-2d"
+],
+"impact/impact_106.wav": [
+"servidor-hackeado-2d"
 ],
 "impact/impact_107.wav": [
 "fable"
@@ -1781,7 +1807,8 @@
 "negocios",
 "caidas",
 "repos",
-"claude_oauth"
+"claude_oauth",
+"servidor-hackeado-2d"
 ],
 "stamp/stamp_006.wav": [
 "fone",
@@ -1796,14 +1823,16 @@
 "gta6",
 "g61",
 "ag2",
-"explore"
+"explore",
+"servidor-hackeado-2d"
 ],
 "stamp/stamp_008.wav": [
 "fone",
 "xcode",
 "hackeo",
 "cheat-engine",
-"claude_oauth"
+"claude_oauth",
+"servidor-hackeado-2d"
 ],
 "stamp/stamp_009.wav": [
 "fable",
@@ -1824,7 +1853,8 @@
 "inversa",
 "repos",
 "t3code",
-"gemma"
+"gemma",
+"servidor-hackeado-2d"
 ],
 "stamp/stamp_012.wav": [
 "fone",
@@ -1898,7 +1928,8 @@
 "todo-a-rust",
 "ianr",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"servidor-hackeado-2d"
 ],
 "stamp/stamp_022.wav": [
 "fable",
@@ -1966,7 +1997,8 @@
 "ram",
 "hackeo",
 "ag2",
-"explore"
+"explore",
+"servidor-hackeado-2d"
 ],
 "success/success_001.wav": [
 "fzero",
@@ -2152,7 +2184,8 @@
 "claude_oauth",
 "determinista",
 "freehand",
-"pc"
+"pc",
+"servidor-hackeado-2d"
 ],
 "swipe/swipe_004.wav": [
 "bubble",
@@ -2200,7 +2233,8 @@
 "claude-apple-watch",
 "sonnet56",
 "pc",
-"cpp3d"
+"cpp3d",
+"servidor-hackeado-2d"
 ],
 "swipe/swipe_008.wav": [
 "bubble",
@@ -2212,7 +2246,8 @@
 "ram-baja-2028",
 "sonnet56",
 "carpetas",
-"nombre-procesador"
+"nombre-procesador",
+"servidor-hackeado-2d"
 ],
 "swipe/swipe_009.wav": [
 "fone",
@@ -2286,7 +2321,8 @@
 "gemma",
 "sonnet56",
 "nombre-procesador",
-"pc"
+"pc",
+"servidor-hackeado-2d"
 ],
 "swipe/swipe_015.wav": [
 "bubble",
@@ -2335,7 +2371,8 @@
 "rtx",
 "carpetas",
 "nanobanana",
-"universalbrain"
+"universalbrain",
+"servidor-hackeado-2d"
 ],
 "swipe/swipe_019.wav": [
 "fone",
@@ -2386,7 +2423,8 @@
 "gemma",
 "sonnet56",
 "pc",
-"carpetas"
+"carpetas",
+"servidor-hackeado-2d"
 ],
 "tap/tap_001.wav": [
 "rmrf",
@@ -2483,7 +2521,8 @@
 "chmod"
 ],
 "tap/tap_026.wav": [
-"pentest"
+"pentest",
+"servidor-hackeado-2d"
 ],
 "tap/tap_027.wav": [
 "rmrf"
@@ -2683,7 +2722,8 @@
 "rtx"
 ],
 "tap/tap_078.wav": [
-"rmrf"
+"rmrf",
+"servidor-hackeado-2d"
 ],
 "tap/tap_079.wav": [
 "huggingbay",
@@ -2784,7 +2824,8 @@
 "cali"
 ],
 "tap/tap_104.wav": [
-"fable"
+"fable",
+"servidor-hackeado-2d"
 ],
 "tap/tap_105.wav": [
 "todo-a-rust",
@@ -2843,7 +2884,8 @@
 "claude_oauth"
 ],
 "tap/tap_119.wav": [
-"gta6"
+"gta6",
+"servidor-hackeado-2d"
 ],
 "tap/tap_120.wav": [
 "xcode",
@@ -2886,7 +2928,8 @@
 "karpathy"
 ],
 "tap/tap_130.wav": [
-"roblox"
+"roblox",
+"servidor-hackeado-2d"
 ],
 "tap/tap_131.wav": [
 "xcode",
@@ -2924,7 +2967,8 @@
 "cpp3d"
 ],
 "tap/tap_140.wav": [
-"switch"
+"switch",
+"servidor-hackeado-2d"
 ],
 "tap/tap_141.wav": [
 "osi",
@@ -3030,7 +3074,8 @@
 "xcode",
 "negocios",
 "claude-apps",
-"intruso-mac"
+"intruso-mac",
+"servidor-hackeado-2d"
 ],
 "typing/typing_002.wav": [
 "fone",
@@ -3046,7 +3091,8 @@
 "top5db",
 "rmrf",
 "nemotron",
-"freehand"
+"freehand",
+"servidor-hackeado-2d"
 ],
 "typing/typing_004.wav": [
 "pentest",
@@ -3097,7 +3143,8 @@
 "oficina",
 "roblox",
 "t3code",
-"freehand"
+"freehand",
+"servidor-hackeado-2d"
 ],
 "typing/typing_010.wav": [
 "fzero",
@@ -3105,7 +3152,8 @@
 "roblox",
 "cali",
 "gemma",
-"explore"
+"explore",
+"servidor-hackeado-2d"
 ],
 "typing/typing_s01.wav": [
 "fone",
@@ -3122,7 +3170,8 @@
 "oficina",
 "inversa",
 "gemma",
-"universalbrain"
+"universalbrain",
+"servidor-hackeado-2d"
 ],
 "typing/typing_s03.wav": [
 "fone",
@@ -3130,7 +3179,8 @@
 "huggingbay",
 "roblox",
 "cheat-engine",
-"carpetas"
+"carpetas",
+"servidor-hackeado-2d"
 ],
 "typing/typing_s04.wav": [
 "bubble",
@@ -3521,7 +3571,8 @@
 "negocios",
 "t3code",
 "carpetas",
-"explore"
+"explore",
+"servidor-hackeado-2d"
 ],
 "whoosh/whoosh_s08.wav": [
 "fone",
