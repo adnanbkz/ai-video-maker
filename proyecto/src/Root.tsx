@@ -3,6 +3,7 @@
 import React from "react";
 import { RemotionRoot as Speedy } from "./estilos/speedy/Root";
 import { RemotionRoot as Kodekloud } from "./estilos/kodekloud/Root";
+import { RemotionRoot as Pov } from "./estilos/pov/Root";
 import { RemotionRoot as Ag2 } from "./reels/ag2/Root";
 import { Root as Ramb } from "./reels/ramb/Root";
 import { Root as Sap } from "./reels/sap/Root";
@@ -16,6 +17,7 @@ export const RemotionRoot: React.FC = () => (
   <>
     <Speedy />
     <Kodekloud />
+    <Pov />
     <Ag2 />
     <Ramb />
     <Sap />
