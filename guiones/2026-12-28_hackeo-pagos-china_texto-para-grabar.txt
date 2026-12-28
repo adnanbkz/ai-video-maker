@@ -1,0 +1,11 @@
+En Nochebuena robaron millones sin hackear ni un solo banco.
+Fue en China. Según el medio Caixin, hackers con ayuda de IA atacaron las cuentas de más de cincuenta empresas de pagos.
+Y los bancos, intactos. Entonces, ¿quién abrió la caja?
+Nadie. Se colaron en el programa de contabilidad de las empresas. Está conectado al banco, y puede ordenar pagos él solo.
+Le cambiaron el código y empezó a pedir transferencias. Al banco le llegaba una orden normal, de un cliente de siempre. Así que pagó.
+Una sola empresa perdió varios millones de yuanes.
+Ojo, qué hizo exactamente la IA todavía no lo ha explicado nadie.
+Pero fíjate en lo que pidió al día siguiente Kingdee, que fabrica uno de esos programas: apagar los pagos automáticos de noche, en fin de semana y en festivos. Y que una persona revise cada pago.
+El parche contra la IA es un humano despierto.
+Si en tu empresa los pagos salen solos, mándaselo a quien lleva las cuentas.
+Sígueme en noticiasde.ia para no perderte más información útil.

@@ -1,0 +1,1049 @@
+{
+ "duration": 52.347914,
+ "words": [
+  {
+   "w": "En",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "Nochebuena",
+   "line": 0,
+   "start": 0.14,
+   "end": 0.66
+  },
+  {
+   "w": "robaron",
+   "line": 0,
+   "start": 0.66,
+   "end": 1.02
+  },
+  {
+   "w": "millones",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.4
+  },
+  {
+   "w": "sin",
+   "line": 0,
+   "start": 1.4,
+   "end": 1.82
+  },
+  {
+   "w": "hackear",
+   "line": 0,
+   "start": 1.82,
+   "end": 2.26
+  },
+  {
+   "w": "ni",
+   "line": 0,
+   "start": 2.26,
+   "end": 2.44
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 2.44,
+   "end": 2.6
+  },
+  {
+   "w": "solo",
+   "line": 0,
+   "start": 2.6,
+   "end": 2.88
+  },
+  {
+   "w": "banco.",
+   "line": 0,
+   "start": 2.88,
+   "end": 3.18
+  },
+  {
+   "w": "Fue",
+   "line": 1,
+   "start": 3.4,
+   "end": 3.54
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 3.54,
+   "end": 3.66
+  },
+  {
+   "w": "China.",
+   "line": 1,
+   "start": 3.66,
+   "end": 3.86
+  },
+  {
+   "w": "Según",
+   "line": 2,
+   "start": 4.12,
+   "end": 4.34
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 4.34,
+   "end": 4.46
+  },
+  {
+   "w": "medio",
+   "line": 2,
+   "start": 4.46,
+   "end": 4.64
+  },
+  {
+   "w": "Caixin,",
+   "line": 2,
+   "start": 4.64,
+   "end": 5.26
+  },
+  {
+   "w": "hackers",
+   "line": 2,
+   "start": 5.52,
+   "end": 5.74
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 5.74,
+   "end": 6.04
+  },
+  {
+   "w": "ayuda",
+   "line": 2,
+   "start": 6.04,
+   "end": 6.24
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 6.24,
+   "end": 6.44
+  },
+  {
+   "w": "IA",
+   "line": 2,
+   "start": 6.44,
+   "end": 6.68
+  },
+  {
+   "w": "atacaron",
+   "line": 2,
+   "start": 6.68,
+   "end": 7.2
+  },
+  {
+   "w": "las",
+   "line": 2,
+   "start": 7.2,
+   "end": 7.36
+  },
+  {
+   "w": "cuentas",
+   "line": 2,
+   "start": 7.36,
+   "end": 7.68
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 7.68,
+   "end": 7.82
+  },
+  {
+   "w": "más",
+   "line": 2,
+   "start": 7.82,
+   "end": 7.94
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 7.94,
+   "end": 8.08
+  },
+  {
+   "w": "50",
+   "line": 2,
+   "start": 8.08,
+   "end": 8.42
+  },
+  {
+   "w": "empresas",
+   "line": 2,
+   "start": 8.42,
+   "end": 9.02
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 9.02,
+   "end": 9.24
+  },
+  {
+   "w": "pagos.",
+   "line": 2,
+   "start": 9.24,
+   "end": 9.62
+  },
+  {
+   "w": "Y",
+   "line": 3,
+   "start": 9.78,
+   "end": 9.86
+  },
+  {
+   "w": "los",
+   "line": 3,
+   "start": 9.86,
+   "end": 9.98
+  },
+  {
+   "w": "bancos,",
+   "line": 3,
+   "start": 9.98,
+   "end": 10.34
+  },
+  {
+   "w": "intactos.",
+   "line": 3,
+   "start": 10.76,
+   "end": 11.2
+  },
+  {
+   "w": "Entonces,",
+   "line": 4,
+   "start": 11.36,
+   "end": 11.72
+  },
+  {
+   "w": "¿quién",
+   "line": 4,
+   "start": 12.06,
+   "end": 12.18
+  },
+  {
+   "w": "abrió",
+   "line": 4,
+   "start": 12.18,
+   "end": 12.42
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 12.42,
+   "end": 12.54
+  },
+  {
+   "w": "caja?",
+   "line": 4,
+   "start": 12.54,
+   "end": 12.82
+  },
+  {
+   "w": "Nadie.",
+   "line": 5,
+   "start": 13.0,
+   "end": 13.28
+  },
+  {
+   "w": "Se",
+   "line": 6,
+   "start": 13.5,
+   "end": 13.62
+  },
+  {
+   "w": "colaron",
+   "line": 6,
+   "start": 13.62,
+   "end": 13.92
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 13.92,
+   "end": 14.08
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 14.08,
+   "end": 14.18
+  },
+  {
+   "w": "programa",
+   "line": 6,
+   "start": 14.18,
+   "end": 14.42
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 14.42,
+   "end": 14.62
+  },
+  {
+   "w": "contabilidad",
+   "line": 6,
+   "start": 14.62,
+   "end": 15.2
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 15.2,
+   "end": 15.32
+  },
+  {
+   "w": "las",
+   "line": 6,
+   "start": 15.32,
+   "end": 15.44
+  },
+  {
+   "w": "empresas.",
+   "line": 6,
+   "start": 15.44,
+   "end": 15.8
+  },
+  {
+   "w": "Está",
+   "line": 7,
+   "start": 16.14,
+   "end": 16.34
+  },
+  {
+   "w": "conectado",
+   "line": 7,
+   "start": 16.34,
+   "end": 16.78
+  },
+  {
+   "w": "al",
+   "line": 7,
+   "start": 16.78,
+   "end": 16.88
+  },
+  {
+   "w": "banco",
+   "line": 7,
+   "start": 16.88,
+   "end": 17.14
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 17.14,
+   "end": 17.46
+  },
+  {
+   "w": "puede",
+   "line": 7,
+   "start": 17.46,
+   "end": 17.64
+  },
+  {
+   "w": "ordenar",
+   "line": 7,
+   "start": 17.64,
+   "end": 18.06
+  },
+  {
+   "w": "pagos",
+   "line": 7,
+   "start": 18.06,
+   "end": 18.42
+  },
+  {
+   "w": "él",
+   "line": 7,
+   "start": 18.42,
+   "end": 18.64
+  },
+  {
+   "w": "solo.",
+   "line": 7,
+   "start": 18.64,
+   "end": 18.96
+  },
+  {
+   "w": "Le",
+   "line": 8,
+   "start": 19.16,
+   "end": 19.22
+  },
+  {
+   "w": "cambiaron",
+   "line": 8,
+   "start": 19.22,
+   "end": 19.62
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 19.62,
+   "end": 19.78
+  },
+  {
+   "w": "código",
+   "line": 8,
+   "start": 19.78,
+   "end": 20.0
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 20.0,
+   "end": 20.34
+  },
+  {
+   "w": "empezó",
+   "line": 8,
+   "start": 20.34,
+   "end": 20.74
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 20.74,
+   "end": 20.8
+  },
+  {
+   "w": "pedir",
+   "line": 8,
+   "start": 20.8,
+   "end": 20.98
+  },
+  {
+   "w": "transferencias.",
+   "line": 8,
+   "start": 20.98,
+   "end": 21.68
+  },
+  {
+   "w": "Al",
+   "line": 9,
+   "start": 21.96,
+   "end": 22.08
+  },
+  {
+   "w": "banco",
+   "line": 9,
+   "start": 22.08,
+   "end": 22.34
+  },
+  {
+   "w": "le",
+   "line": 9,
+   "start": 22.34,
+   "end": 22.46
+  },
+  {
+   "w": "llegaba",
+   "line": 9,
+   "start": 22.46,
+   "end": 22.74
+  },
+  {
+   "w": "una",
+   "line": 9,
+   "start": 22.74,
+   "end": 22.94
+  },
+  {
+   "w": "orden",
+   "line": 9,
+   "start": 22.94,
+   "end": 23.18
+  },
+  {
+   "w": "normal,",
+   "line": 9,
+   "start": 23.18,
+   "end": 23.56
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 23.84,
+   "end": 23.92
+  },
+  {
+   "w": "un",
+   "line": 9,
+   "start": 23.92,
+   "end": 24.0
+  },
+  {
+   "w": "cliente",
+   "line": 9,
+   "start": 24.0,
+   "end": 24.36
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 24.36,
+   "end": 24.44
+  },
+  {
+   "w": "siempre.",
+   "line": 9,
+   "start": 24.44,
+   "end": 24.72
+  },
+  {
+   "w": "Así",
+   "line": 10,
+   "start": 24.94,
+   "end": 25.12
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 25.12,
+   "end": 25.28
+  },
+  {
+   "w": "pagó.",
+   "line": 10,
+   "start": 25.28,
+   "end": 25.56
+  },
+  {
+   "w": "Una",
+   "line": 11,
+   "start": 25.74,
+   "end": 25.88
+  },
+  {
+   "w": "sola",
+   "line": 11,
+   "start": 25.88,
+   "end": 26.1
+  },
+  {
+   "w": "empresa",
+   "line": 11,
+   "start": 26.1,
+   "end": 26.5
+  },
+  {
+   "w": "perdió",
+   "line": 11,
+   "start": 26.5,
+   "end": 26.96
+  },
+  {
+   "w": "varios",
+   "line": 11,
+   "start": 26.96,
+   "end": 27.28
+  },
+  {
+   "w": "millones",
+   "line": 11,
+   "start": 27.28,
+   "end": 27.72
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 27.72,
+   "end": 27.94
+  },
+  {
+   "w": "yuanes.",
+   "line": 11,
+   "start": 27.94,
+   "end": 28.4
+  },
+  {
+   "w": "Ojo,",
+   "line": 12,
+   "start": 28.4,
+   "end": 28.8
+  },
+  {
+   "w": "qué",
+   "line": 12,
+   "start": 29.0,
+   "end": 29.1
+  },
+  {
+   "w": "hizo",
+   "line": 12,
+   "start": 29.1,
+   "end": 29.34
+  },
+  {
+   "w": "exactamente",
+   "line": 12,
+   "start": 29.34,
+   "end": 29.84
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 29.84,
+   "end": 30.12
+  },
+  {
+   "w": "IA",
+   "line": 12,
+   "start": 30.12,
+   "end": 30.3
+  },
+  {
+   "w": "todavía",
+   "line": 12,
+   "start": 30.3,
+   "end": 30.66
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 30.66,
+   "end": 31.02
+  },
+  {
+   "w": "lo",
+   "line": 12,
+   "start": 31.02,
+   "end": 31.14
+  },
+  {
+   "w": "ha",
+   "line": 12,
+   "start": 31.14,
+   "end": 31.22
+  },
+  {
+   "w": "explicado",
+   "line": 12,
+   "start": 31.22,
+   "end": 31.66
+  },
+  {
+   "w": "nadie.",
+   "line": 12,
+   "start": 31.66,
+   "end": 31.88
+  },
+  {
+   "w": "Pero",
+   "line": 13,
+   "start": 32.1,
+   "end": 32.2
+  },
+  {
+   "w": "fíjate",
+   "line": 13,
+   "start": 32.2,
+   "end": 32.56
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 32.56,
+   "end": 32.68
+  },
+  {
+   "w": "lo",
+   "line": 13,
+   "start": 32.68,
+   "end": 32.76
+  },
+  {
+   "w": "que",
+   "line": 13,
+   "start": 32.76,
+   "end": 32.84
+  },
+  {
+   "w": "pidió",
+   "line": 13,
+   "start": 32.84,
+   "end": 33.16
+  },
+  {
+   "w": "al",
+   "line": 13,
+   "start": 33.16,
+   "end": 33.24
+  },
+  {
+   "w": "día",
+   "line": 13,
+   "start": 33.24,
+   "end": 33.38
+  },
+  {
+   "w": "siguiente",
+   "line": 13,
+   "start": 33.38,
+   "end": 33.72
+  },
+  {
+   "w": "Kingdee,",
+   "line": 13,
+   "start": 33.72,
+   "end": 34.5
+  },
+  {
+   "w": "que",
+   "line": 13,
+   "start": 34.54,
+   "end": 34.58
+  },
+  {
+   "w": "fabrica",
+   "line": 13,
+   "start": 34.58,
+   "end": 35.04
+  },
+  {
+   "w": "uno",
+   "line": 13,
+   "start": 35.04,
+   "end": 35.24
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 35.24,
+   "end": 35.38
+  },
+  {
+   "w": "esos",
+   "line": 13,
+   "start": 35.38,
+   "end": 35.54
+  },
+  {
+   "w": "programas:",
+   "line": 13,
+   "start": 35.54,
+   "end": 36.18
+  },
+  {
+   "w": "apagar",
+   "line": 13,
+   "start": 36.3,
+   "end": 36.66
+  },
+  {
+   "w": "los",
+   "line": 13,
+   "start": 36.66,
+   "end": 36.82
+  },
+  {
+   "w": "pagos",
+   "line": 13,
+   "start": 36.82,
+   "end": 37.12
+  },
+  {
+   "w": "automáticos",
+   "line": 13,
+   "start": 37.12,
+   "end": 37.7
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 37.7,
+   "end": 37.84
+  },
+  {
+   "w": "noche,",
+   "line": 13,
+   "start": 37.84,
+   "end": 38.06
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 38.36,
+   "end": 38.46
+  },
+  {
+   "w": "fin",
+   "line": 13,
+   "start": 38.46,
+   "end": 38.62
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 38.62,
+   "end": 38.72
+  },
+  {
+   "w": "semana",
+   "line": 13,
+   "start": 38.72,
+   "end": 39.02
+  },
+  {
+   "w": "y",
+   "line": 13,
+   "start": 39.02,
+   "end": 39.32
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 39.32,
+   "end": 39.44
+  },
+  {
+   "w": "festivos.",
+   "line": 13,
+   "start": 39.44,
+   "end": 39.88
+  },
+  {
+   "w": "Y",
+   "line": 14,
+   "start": 40.14,
+   "end": 40.22
+  },
+  {
+   "w": "que",
+   "line": 14,
+   "start": 40.22,
+   "end": 40.36
+  },
+  {
+   "w": "una",
+   "line": 14,
+   "start": 40.36,
+   "end": 40.52
+  },
+  {
+   "w": "persona",
+   "line": 14,
+   "start": 40.52,
+   "end": 40.94
+  },
+  {
+   "w": "revise",
+   "line": 14,
+   "start": 40.94,
+   "end": 41.3
+  },
+  {
+   "w": "cada",
+   "line": 14,
+   "start": 41.3,
+   "end": 41.68
+  },
+  {
+   "w": "pago.",
+   "line": 14,
+   "start": 41.68,
+   "end": 42.06
+  },
+  {
+   "w": "El",
+   "line": 15,
+   "start": 42.22,
+   "end": 42.36
+  },
+  {
+   "w": "parche",
+   "line": 15,
+   "start": 42.36,
+   "end": 42.64
+  },
+  {
+   "w": "contra",
+   "line": 15,
+   "start": 42.64,
+   "end": 42.88
+  },
+  {
+   "w": "la",
+   "line": 15,
+   "start": 42.88,
+   "end": 43.02
+  },
+  {
+   "w": "IA",
+   "line": 15,
+   "start": 43.02,
+   "end": 43.34
+  },
+  {
+   "w": "es",
+   "line": 15,
+   "start": 43.34,
+   "end": 43.56
+  },
+  {
+   "w": "un",
+   "line": 15,
+   "start": 43.56,
+   "end": 43.7
+  },
+  {
+   "w": "humano",
+   "line": 15,
+   "start": 43.7,
+   "end": 43.94
+  },
+  {
+   "w": "despierto.",
+   "line": 15,
+   "start": 43.94,
+   "end": 44.48
+  },
+  {
+   "w": "Si",
+   "line": 16,
+   "start": 44.72,
+   "end": 44.82
+  },
+  {
+   "w": "en",
+   "line": 16,
+   "start": 44.82,
+   "end": 44.92
+  },
+  {
+   "w": "tu",
+   "line": 16,
+   "start": 44.92,
+   "end": 45.0
+  },
+  {
+   "w": "empresa",
+   "line": 16,
+   "start": 45.0,
+   "end": 45.28
+  },
+  {
+   "w": "los",
+   "line": 16,
+   "start": 45.28,
+   "end": 45.46
+  },
+  {
+   "w": "pagos",
+   "line": 16,
+   "start": 45.46,
+   "end": 45.8
+  },
+  {
+   "w": "salen",
+   "line": 16,
+   "start": 45.8,
+   "end": 46.04
+  },
+  {
+   "w": "solos,",
+   "line": 16,
+   "start": 46.04,
+   "end": 46.42
+  },
+  {
+   "w": "mándaselo",
+   "line": 16,
+   "start": 46.68,
+   "end": 47.2
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 47.2,
+   "end": 47.26
+  },
+  {
+   "w": "quien",
+   "line": 16,
+   "start": 47.26,
+   "end": 47.4
+  },
+  {
+   "w": "lleva",
+   "line": 16,
+   "start": 47.4,
+   "end": 47.66
+  },
+  {
+   "w": "las",
+   "line": 16,
+   "start": 47.66,
+   "end": 47.8
+  },
+  {
+   "w": "cuentas.",
+   "line": 16,
+   "start": 47.8,
+   "end": 48.28
+  },
+  {
+   "w": "Sígueme",
+   "line": 17,
+   "start": 48.44,
+   "end": 48.8
+  },
+  {
+   "w": "en",
+   "line": 17,
+   "start": 48.8,
+   "end": 48.94
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 17,
+   "start": 48.94,
+   "end": 50.1
+  },
+  {
+   "w": "para",
+   "line": 17,
+   "start": 50.1,
+   "end": 50.38
+  },
+  {
+   "w": "no",
+   "line": 17,
+   "start": 50.38,
+   "end": 50.54
+  },
+  {
+   "w": "perderte",
+   "line": 17,
+   "start": 50.54,
+   "end": 50.98
+  },
+  {
+   "w": "más",
+   "line": 17,
+   "start": 50.98,
+   "end": 51.22
+  },
+  {
+   "w": "información",
+   "line": 17,
+   "start": 51.22,
+   "end": 51.74
+  },
+  {
+   "w": "útil.",
+   "line": 17,
+   "start": 51.74,
+   "end": 52.08
+  }
+ ]
+}

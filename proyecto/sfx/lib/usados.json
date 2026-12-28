@@ -3,7 +3,8 @@
 "pentest",
 "nsa",
 "g61",
-"ag2"
+"ag2",
+"hackeopagos"
 ],
 "alarm/alarm_002.wav": [
 "todo-a-rust",
@@ -17,7 +18,8 @@
 "roblox",
 "gtaleak",
 "openworks",
-"t3code"
+"t3code",
+"hackeopagos"
 ],
 "alarm/alarm_004.wav": [
 "osi",
@@ -27,7 +29,8 @@
 "claude-apps"
 ],
 "boom/boom_001.wav": [
-"fable"
+"fable",
+"hackeopagos"
 ],
 "boom/boom_002.wav": [
 "bubble",
@@ -46,7 +49,8 @@
 "cali"
 ],
 "boom/boom_006.wav": [
-"huggingbay"
+"huggingbay",
+"hackeopagos"
 ],
 "boom/boom_007.wav": [
 "top5db",
@@ -108,11 +112,13 @@
 ],
 "cash/cash_002.wav": [
 "switch",
-"openworks"
+"openworks",
+"hackeopagos"
 ],
 "cash/cash_003.wav": [
 "todo-a-rust",
-"negocios"
+"negocios",
+"hackeopagos"
 ],
 "cash/cash_004.wav": [
 "fzero",
@@ -131,7 +137,8 @@
 ],
 "cash/cash_007.wav": [
 "fone",
-"openworks"
+"openworks",
+"hackeopagos"
 ],
 "cash/cash_008.wav": [
 "fone",
@@ -150,7 +157,8 @@
 ],
 "cash/cash_011.wav": [
 "ram",
-"negocios"
+"negocios",
+"hackeopagos"
 ],
 "cash/cash_012.wav": [
 "fone",
@@ -159,6 +167,30 @@
 ],
 "click/asus-kbd-hard_01.wav": [
 "pc",
+"guardia-3am"
+],
+"click/asus-kbd-hard_02.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_04.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_05.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_01.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_02.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_04.wav": [
 "guardia-3am"
 ],
 "click/asus-kbd-medium_05.wav": [
@@ -173,15 +205,51 @@
 "nombre-procesador",
 "guardia-3am"
 ],
+"click/asus-kbd-soft_02.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_04.wav": [
+"guardia-3am"
+],
 "click/asus-kbd-soft_05.wav": [
 "determinista",
+"guardia-3am"
+],
+"click/asus-kbd-soft_06.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_07.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-soft_08.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-space_01.wav": [
 "guardia-3am"
 ],
 "click/asus-kbd-space_02.wav": [
 "nombre-procesador"
 ],
+"click/asus-kbd-space_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-space_04.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-space_05.wav": [
+"guardia-3am"
+],
 "click/asus-mouse_01.wav": [
 "freehand"
+],
+"click/asus-mouse_03.wav": [
+"hackeopagos"
+],
+"click/asus-mouse_07.wav": [
+"hackeopagos"
 ],
 "click/carson-microflip_01.wav": [
 "claude_oauth"
@@ -228,6 +296,9 @@
 "click/hi75-hard_05.wav": [
 "nanobanana"
 ],
+"click/hi75-knob_03.wav": [
+"hackeopagos"
+],
 "click/hi75-medium_05.wav": [
 "pc"
 ],
@@ -258,8 +329,14 @@
 "click/hi75-space_06.wav": [
 "pc"
 ],
+"click/kvm-switch_01.wav": [
+"guardia-3am"
+],
 "click/kvm-switch_04.wav": [
 "pc",
+"guardia-3am"
+],
+"click/kvm-switch_05.wav": [
 "guardia-3am"
 ],
 "click/ps5-clicky_02.wav": [
@@ -283,6 +360,9 @@
 "click/rival-3-middle_01.wav": [
 "claude_oauth"
 ],
+"click/rival-3-middle_03.wav": [
+"hackeopagos"
+],
 "click/rival-3_02.wav": [
 "carpetas"
 ],
@@ -291,6 +371,9 @@
 ],
 "click/sd-clicky_01.wav": [
 "nanobanana"
+],
+"click/sd-clicky_02.wav": [
+"hackeopagos"
 ],
 "click/uhk-medium_02.wav": [
 "explore"
@@ -303,6 +386,9 @@
 ],
 "click/uhk-medium_07.wav": [
 "claude_oauth"
+],
+"click/uhk-soft_06.wav": [
+"guardia-3am"
 ],
 "click/uhk-space_03.wav": [
 "pc"
@@ -682,7 +768,8 @@
 ],
 "glitch/glitch_006.wav": [
 "gta6",
-"tortugas"
+"tortugas",
+"hackeopagos"
 ],
 "glitch/glitch_007.wav": [
 "pentest",
@@ -728,7 +815,8 @@
 ],
 "glitch/glitch_s08.wav": [
 "switch",
-"enter"
+"enter",
+"hackeopagos"
 ],
 "glitch/glitch_s09.wav": [
 "roblox",
@@ -896,6 +984,9 @@
 "impact/impact_043.wav": [
 "cali"
 ],
+"impact/impact_044.wav": [
+"hackeopagos"
+],
 "impact/impact_045.wav": [
 "gta6"
 ],
@@ -944,6 +1035,9 @@
 "impact/impact_063.wav": [
 "rsa-2048"
 ],
+"impact/impact_064.wav": [
+"hackeopagos"
+],
 "impact/impact_065.wav": [
 "cali",
 "guardia-3am"
@@ -962,6 +1056,9 @@
 ],
 "impact/impact_070.wav": [
 "todo-a-rust"
+],
+"impact/impact_071.wav": [
+"hackeopagos"
 ],
 "impact/impact_072.wav": [
 "nombre-procesador"
@@ -1291,7 +1388,8 @@
 "cheat-engine",
 "gemma",
 "ram-baja-2028",
-"carpetas"
+"carpetas",
+"hackeopagos"
 ],
 "pop/pop_004.wav": [
 "osi",
@@ -1335,7 +1433,8 @@
 "nemotron",
 "gemma",
 "ram-baja-2028",
-"nombre-procesador"
+"nombre-procesador",
+"hackeopagos"
 ],
 "pop/pop_007.wav": [
 "fzero",
@@ -1422,7 +1521,8 @@
 "t3code",
 "gemma",
 "sonnet56",
-"explore"
+"explore",
+"hackeopagos"
 ],
 "pop/pop_013.wav": [
 "fone",
@@ -1480,7 +1580,8 @@
 "t3code",
 "claude_oauth",
 "claude-apple-watch",
-"nanobanana"
+"nanobanana",
+"hackeopagos"
 ],
 "pop/pop_017.wav": [
 "switch",
@@ -1537,7 +1638,8 @@
 "nemotron",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"hackeopagos"
 ],
 "pop/pop_021.wav": [
 "fzero",
@@ -1682,7 +1784,8 @@
 ],
 "riser/riser_014.wav": [
 "fone",
-"top5db"
+"top5db",
+"hackeopagos"
 ],
 "riser/riser_015.wav": [
 "fable",
@@ -1814,7 +1917,8 @@
 "inversa",
 "repos",
 "t3code",
-"gemma"
+"gemma",
+"hackeopagos"
 ],
 "stamp/stamp_012.wav": [
 "fone",
@@ -1828,7 +1932,8 @@
 "gaming",
 "gp",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"hackeopagos"
 ],
 "stamp/stamp_014.wav": [
 "fzero",
@@ -1970,7 +2075,8 @@
 ],
 "success/success_004.wav": [
 "fable",
-"huggingbay"
+"huggingbay",
+"hackeopagos"
 ],
 "success/success_005.wav": [
 "fone",
@@ -2123,7 +2229,8 @@
 "gemma",
 "sonnet56",
 "pc",
-"ytcarpetas"
+"ytcarpetas",
+"hackeopagos"
 ],
 "swipe/swipe_003.wav": [
 "quick",
@@ -2159,7 +2266,8 @@
 "claude-apple-watch",
 "carpetas",
 "nombre-procesador",
-"ytcarpetas"
+"ytcarpetas",
+"hackeopagos"
 ],
 "swipe/swipe_006.wav": [
 "switch",
@@ -2268,7 +2376,8 @@
 "gemma",
 "sonnet56",
 "nombre-procesador",
-"pc"
+"pc",
+"hackeopagos"
 ],
 "swipe/swipe_015.wav": [
 "bubble",
@@ -2366,7 +2475,8 @@
 "gemma",
 "sonnet56",
 "pc",
-"carpetas"
+"carpetas",
+"hackeopagos"
 ],
 "tap/tap_001.wav": [
 "rmrf",
@@ -2416,7 +2526,8 @@
 "bubble"
 ],
 "tap/tap_013.wav": [
-"todo-a-rust"
+"todo-a-rust",
+"hackeopagos"
 ],
 "tap/tap_014.wav": [
 "fable"
@@ -2425,7 +2536,8 @@
 "rmrf"
 ],
 "tap/tap_016.wav": [
-"fzero"
+"fzero",
+"hackeopagos"
 ],
 "tap/tap_017.wav": [
 "xcode",
@@ -2460,13 +2572,15 @@
 "ag2"
 ],
 "tap/tap_025.wav": [
-"chmod"
+"chmod",
+"hackeopagos"
 ],
 "tap/tap_026.wav": [
 "pentest"
 ],
 "tap/tap_027.wav": [
-"rmrf"
+"rmrf",
+"hackeopagos"
 ],
 "tap/tap_028.wav": [
 "fone",
@@ -2658,7 +2772,8 @@
 "rtx"
 ],
 "tap/tap_078.wav": [
-"rmrf"
+"rmrf",
+"hackeopagos"
 ],
 "tap/tap_079.wav": [
 "huggingbay",
@@ -2797,7 +2912,8 @@
 "rmrf"
 ],
 "tap/tap_114.wav": [
-"roblox"
+"roblox",
+"hackeopagos"
 ],
 "tap/tap_115.wav": [
 "quick",
@@ -2927,11 +3043,44 @@
 "toggle/guitar-toggle-on_01.wav": [
 "nombre-procesador"
 ],
+"toggle/heated-blanket_01.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_02.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_03.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_04.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_05.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_06.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_07.wav": [
+"guardia-3am"
+],
+"toggle/led-blacklight_01.wav": [
+"guardia-3am"
+],
 "toggle/lock-closed_01.wav": [
 "nombre-procesador"
 ],
 "toggle/low-thumps_01.wav": [
 "carpetas"
+],
+"toggle/low-thumps_02.wav": [
+"guardia-3am"
+],
+"toggle/low-thumps_03.wav": [
+"guardia-3am"
+],
+"toggle/low-thumps_04.wav": [
+"guardia-3am"
 ],
 "toggle/low-thumps_05.wav": [
 "explore",
@@ -2961,6 +3110,9 @@
 ],
 "toggle/ps5-double_06.wav": [
 "nombre-procesador"
+],
+"toggle/ps5-dull_02.wav": [
+"guardia-3am"
 ],
 "toggle/ps5-dull_06.wav": [
 "nombre-procesador"
@@ -3213,7 +3365,8 @@
 "xcode",
 "inversa",
 "openworks",
-"claude_oauth"
+"claude_oauth",
+"hackeopagos"
 ],
 "whoosh/whoosh_011.wav": [
 "todo-a-rust",
@@ -3260,7 +3413,8 @@
 "roblox",
 "gaming",
 "claude-apps",
-"freehand"
+"freehand",
+"hackeopagos"
 ],
 "whoosh/whoosh_017.wav": [
 "fone",
@@ -3275,7 +3429,8 @@
 "huggingbay",
 "chmod",
 "openworks",
-"freehand"
+"freehand",
+"hackeopagos"
 ],
 "whoosh/whoosh_019.wav": [
 "pentest",
@@ -3394,7 +3549,8 @@
 "xcode",
 "mal",
 "nemotron",
-"nanobanana"
+"nanobanana",
+"hackeopagos"
 ],
 "whoosh/whoosh_034.wav": [
 "fone",
@@ -3409,7 +3565,8 @@
 "ram",
 "g61",
 "cali",
-"claude_oauth"
+"claude_oauth",
+"hackeopagos"
 ],
 "whoosh/whoosh_036.wav": [
 "fable",
@@ -3504,7 +3661,8 @@
 "top5db",
 "chmod",
 "cali",
-"karpathy"
+"karpathy",
+"hackeopagos"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",
@@ -3609,104 +3767,5 @@
 "cali",
 "claude-apple-watch",
 "pc"
-],
-"click/asus-kbd-hard_02.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-hard_03.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-hard_04.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-hard_05.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-medium_01.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-medium_02.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-medium_03.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-medium_04.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_02.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_03.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_04.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_06.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_07.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_08.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-space_01.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-space_03.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-space_04.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-space_05.wav": [
-"guardia-3am"
-],
-"click/kvm-switch_01.wav": [
-"guardia-3am"
-],
-"click/kvm-switch_05.wav": [
-"guardia-3am"
-],
-"click/uhk-soft_06.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_01.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_02.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_03.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_04.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_05.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_06.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_07.wav": [
-"guardia-3am"
-],
-"toggle/led-blacklight_01.wav": [
-"guardia-3am"
-],
-"toggle/low-thumps_02.wav": [
-"guardia-3am"
-],
-"toggle/low-thumps_03.wav": [
-"guardia-3am"
-],
-"toggle/low-thumps_04.wav": [
-"guardia-3am"
-],
-"toggle/ps5-dull_02.wav": [
-"guardia-3am"
 ]
 }
