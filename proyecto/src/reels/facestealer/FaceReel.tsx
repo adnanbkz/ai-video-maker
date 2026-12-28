@@ -772,7 +772,7 @@ const World: React.FC<{ x: Texs; m: Modelos; im: HTMLImageElement[] }> = ({ x, m
               })
             : null}
           {es("jefe") ? (
-            <group position={[GUA, lerp(3.2, 1.0, ease(t, T.jefe - 0.18, 0.32, Easing.in(Easing.quad))), 2.1]} rotation={[-0.16, 0, 0]} scale={0.78}>
+            <group position={[GUA, lerp(6.2, 1.0, ease(t, T.jefe - 0.24, 0.38, Easing.in(Easing.quad))), 2.1]} rotation={[-0.16, 0, 0]} scale={0.78}>
               <mesh castShadow position={[0, 0.26, 0]}>
                 <boxGeometry args={[1.75, 0.5, 0.1]} />
                 <meshStandardMaterial color="#8A6224" metalness={0.6} roughness={0.35} />
@@ -1060,6 +1060,20 @@ export const Textos: React.FC = () => {
       <Cifra t={t} at={T.n900} fin={startOf("dinero")} n={900} pre="+" post="" sub="vídeos de caras robadas" col="#FFFFFF" top={1080} />
       <Cifra t={t} at={T.n400} fin={startOf("quien") + 0.1} n={400} pre="+" post=" M$" sub="en cripto, en 18 meses" col="#FFFFFF" top={560} />
       <Checks t={t} />
+      {(() => {
+        const o = win(t, T.wall - 0.25, T.gemini - 0.1, 0.25, 0.2);
+        return o <= 0.01 ? null : (
+          <Abs style={{ left: 90, width: 900, top: 760, textAlign: "center", opacity: o, transform: `translateY(${(1 - outc(t, T.wall - 0.25, 0.4)) * 50}px)` }}>
+            <div style={{ fontFamily: "Georgia, 'Times New Roman', 'Liberation Serif', serif", fontWeight: 700, fontSize: 88, lineHeight: 1.05, color: "#fff", textShadow: "0 4px 30px rgba(0,0,0,0.95)" }}>The Wall Street Journal</div>
+            <div style={{ height: 4, width: 520 * outc(t, T.wall, 0.6), background: ACC, margin: "30px auto" }} />
+            <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 50, lineHeight: 1.25, color: "#DCE7ED", textShadow: "0 3px 20px rgba(0,0,0,1)" }}>
+              Días que abrieron cada IA
+              <br />
+              en un año
+            </div>
+          </Abs>
+        );
+      })()}
       <Captions />
     </AbsoluteFill>
   );

@@ -213,12 +213,12 @@ export const pinta = (c: C, p: Pant, avatar: HTMLImageElement | null) => {
   const lineas = ["Hazme un programa que grabe", "la cámara sin que se note"];
   const n = Math.floor(p.escribe * (lineas[0].length + lineas[1].length));
   c.fillStyle = "#24506A";
-  rr(c, 420, 130, 1066, 250, 40);
+  rr(c, 376, 130, 1110, 250, 40);
   c.fill();
   c.fillStyle = "#fff";
-  c.font = "600 68px Inter";
-  c.fillText(lineas[0].slice(0, n), 466, 236);
-  c.fillText(lineas[1].slice(0, Math.max(0, n - lineas[0].length)), 466, 326);
+  c.font = "600 66px Inter";
+  c.fillText(lineas[0].slice(0, n), 424, 236);
+  c.fillText(lineas[1].slice(0, Math.max(0, n - lineas[0].length)), 424, 326);
   if (p.no > 0) {
     c.globalAlpha = p.no;
     c.fillStyle = "#1E282F";
