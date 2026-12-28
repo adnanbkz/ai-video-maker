@@ -230,7 +230,7 @@ const Palancas: React.FC = () => {
   if (t < t0 || t > t1 + 0.2) return null;
   const out = 1 - outc(t, t1, 0.2);
   const ps = [0, 1, 2].map((i) => anchorAt(`pal${i}`, frame));
-  const it: [string, number][] = [["NOCHE", T.noche], ["FIN DE\nSEMANA", T.finde + 0.1], ["FESTIVOS", T.festivos]];
+  const it: [string, number][] = [["NOCHE", T.noche], ["FINDE", T.finde + 0.1], ["FESTIVOS", T.festivos]];
   const k0 = outc(t, t0 + 0.1, 0.25) * out;
   return (
     <>
@@ -240,7 +240,7 @@ const Palancas: React.FC = () => {
       {it.map(([txt, ti], i) => {
         const k = outc(t, ti - 0.05, 0.2) * out;
         return (
-          <div key={txt} style={{ position: "absolute", left: ps[i].x - 150, width: 300, top: ps[i].y - 90, height: 72, display: "flex", alignItems: "flex-end", justifyContent: "center", textAlign: "center", whiteSpace: "pre-line", opacity: k, transform: `translateY(${(1 - k) * 10}px)`, fontFamily: MONO, fontWeight: 800, fontSize: 30, lineHeight: 1.1, color: GREEN, textShadow: "0 2px 12px rgba(0,0,0,0.95)" }}>
+          <div key={txt} style={{ position: "absolute", left: ps[i].x - 150, width: 300, top: ps[i].y - 66, height: 40, display: "flex", alignItems: "flex-end", justifyContent: "center", textAlign: "center", whiteSpace: "pre-line", opacity: k, transform: `translateY(${(1 - k) * 10}px)`, fontFamily: MONO, fontWeight: 800, fontSize: 34, lineHeight: 1.1, color: "#fff", textShadow: "0 2px 12px rgba(0,0,0,0.95)" }}>
             {txt}
           </div>
         );
@@ -271,17 +271,17 @@ export const HackeoPagosReel: React.FC = () => {
   const f = Math.min(anchors.frames, frame + 1);
   const flash = CUTS.reduce((acc, s) => Math.max(acc, 1 - Math.abs(t - s - 0.04) / 0.12), 0);
   const fade = clamp01((t - (T.fin + 0.75)) / 0.4);
+  // empuje lento sobre el aviso de Kingdee (la cámara de Blender está casi quieta en ese plano)
+  const zoom = 1 + 0.13 * ease(t, T.pero + 0.7, T.apagar - T.pero - 1, Easing.inOut(Easing.quad)) * (1 - ease(t, T.apagar - 0.28, 0.35, Easing.inOut(Easing.cubic)));
   return (
     <AbsoluteFill style={{ background: "#0A1A24", overflow: "hidden" }}>
-      <Img src={staticFile(`hackeopagos/plate/f${String(f).padStart(4, "0")}.png`)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920 }} />
+      <Img src={staticFile(`hackeopagos/plate/f${String(f).padStart(4, "0")}.png`)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, transform: zoom > 1.0005 ? `scale(${zoom})` : undefined, transformOrigin: "46% 52%" }} />
       <Grain />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 66%, rgba(0,0,0,0.25) 100%)", pointerEvents: "none" }} />
 
       <Contador />
-      <Label a="volante" txt="EL BANCO" sub="SIN DAÑOS" t0={T.intactos - 0.1} t1={T.entonces + 0.35} side={1} dy={-150} len={120} col={GREEN} />
-      <Label a="marco" txt="PROGRAMA DE" sub="CONTABILIDAD" t0={T.programa + 0.1} t1={T.esta - 0.1} side={1} dy={-110} len={110} col={CYAN} />
+      <Label a="volante" txt="EL BANCO" sub="SIN DAÑOS" t0={T.intactos - 0.1} t1={T.entonces + 0.1} side={1} dy={-120} len={120} col={GREEN} />
       <Label a="cable" txt="CONECTADO AL BANCO" t0={T.esta + 0.55} t1={T.le - 0.35} side={1} dy={-170} len={60} col={CYAN} />
-      <Label a="marco" txt="CÓDIGO" sub="CAMBIADO" t0={T.codigo + 0.1} t1={T.empezo + 0.5} side={1} dy={-90} len={110} col={RED} />
       <Label bg a="fajos" txt="VARIOS MILLONES" sub="DE YUANES, UNA EMPRESA" t0={T.varios - 0.05} t1={T.ojo - 0.25} side={-1} dy={60} len={90} col={RED} />
       <PapelIA />
       <Palancas />
