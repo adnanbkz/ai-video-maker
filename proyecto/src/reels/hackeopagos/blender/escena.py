@@ -298,7 +298,7 @@ def ciudad():
     for a in ag:
         if a.name.startswith("aguja") and a.name not in bpy.context.scene.collection.objects:
             link(a); aligera(a, .22); a.hide_render = True
-    for k, (n, x, y, h) in enumerate([(0, -17, 62, 92), (1, 34, 96, 90), (2, 48, 100, 100), (0, -52, 110, 104), (1, -34, 190, 104), (0, 30, 230, 110), (2, 3, 128, 96), (0, 74, 180, 104)]):
+    for k, (n, x, y, h) in enumerate([(0, -17, 62, 92), (1, 34, 96, 90), (2, 48, 100, 100), (0, -52, 110, 104), (1, -34, 190, 104), (0, 30, 230, 110), (2, -44, 150, 96), (0, 74, 180, 104)]):
         src = next(o for o in ag if o.name.startswith(f"aguja{n}"))
         o = link(bpy.data.objects.new(f"torre{k}", src.data))
         o.data.materials.clear(); o.data.materials.append(stone)
@@ -334,8 +334,8 @@ def ciudad():
         o = cy if i == 0 else link(bpy.data.objects.new(f"haz{i}", cy.data))
         o.location = p
         t = t0 + (t1 - t0) * i / 49
-        keys(o, "scale", [(0, (0, 0, 0)), (t, (0, 0, 0)), (t + .2, (1.6, 1.6, 34))])
-        ventana(o, (t0 - .1, T["y"] - 0.15))
+        keys(o, "scale", [(0, (0, 0, 0)), (t, (0, 0, 0)), (t + .2, (.85, .85, 30))])
+        ventana(o, (t0 - .1, T["y"] - 0.02))
     print("haces", len(pts))
 
 
@@ -725,7 +725,7 @@ def camara():
     # 1 gancho
     s(0, H0, H1); s(T["millones"] + .3, (.62, -3.0, 1.6), (-.03, 1.4, 1.72)); s(T["fue"] - .04, (.12, -1.5, 2.3), (0, 4.4, 2.25))
     # 2 ciudad: gárgola y los 50
-    corte(T["fue"], (10.7, 6.6, 3.0), (7.1, 8.5, 2.75)); s(T["hackers"] - .4, (10.2, 5.4, 4.0), (6.6, 9.2, 3.1)); s(T["atacaron"] + .1, (0, -10, 34), (0, 140, -14)); s(T["y"] - .13, (0, -26, 50), (0, 150, -18))
+    corte(T["fue"], (10.7, 6.6, 3.0), (7.1, 8.5, 2.75)); s(T["hackers"] - .4, (10.2, 5.4, 4.0), (6.6, 9.2, 3.1)); s(T["atacaron"] + .1, (0, -10, 34), (0, 140, -14)); s(T["y"] - .13, (3, 62, 44), (0, 230, -16))
     # 3 los bancos, intactos
     corte(T["y"] - .1, (1.5, -.9, 2.35), (.05, 4.4, 2.2)); s(T["entonces"], (.7, .1, 2.2), (0, 4.4, 2.15)); s(T["nadie"] + .3, (.1, 1.3, 2.2), (0, 4.4, 2.12))
     # 4 el programa
