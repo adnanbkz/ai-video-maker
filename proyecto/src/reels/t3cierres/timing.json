@@ -1,0 +1,708 @@
+{
+ "duration": 47.55,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Theo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.324
+  },
+  {
+   "w": "publica",
+   "line": 0,
+   "start": 0.379,
+   "end": 0.751
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.806,
+   "end": 1.114
+  },
+  {
+   "w": "pidió",
+   "line": 0,
+   "start": 1.169,
+   "end": 1.509
+  },
+  {
+   "w": "cerrar",
+   "line": 0,
+   "start": 1.564,
+   "end": 1.92
+  },
+  {
+   "w": "los",
+   "line": 0,
+   "start": 1.975,
+   "end": 2.283
+  },
+  {
+   "w": "hilos",
+   "line": 0,
+   "start": 2.338,
+   "end": 2.678
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.733,
+   "end": 3.025
+  },
+  {
+   "w": "Mistral.",
+   "line": 0,
+   "start": 3.08,
+   "end": 3.468
+  },
+  {
+   "w": "A",
+   "line": 1,
+   "start": 3.683,
+   "end": 3.959
+  },
+  {
+   "w": "las",
+   "line": 1,
+   "start": 4.014,
+   "end": 4.322
+  },
+  {
+   "w": "veintitrés",
+   "line": 1,
+   "start": 4.377,
+   "end": 4.701
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 4.756,
+   "end": 5.032
+  },
+  {
+   "w": "cuarenta",
+   "line": 1,
+   "start": 5.087,
+   "end": 5.475
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.53,
+   "end": 5.806
+  },
+  {
+   "w": "seis,",
+   "line": 1,
+   "start": 5.861,
+   "end": 6.201
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 6.256,
+   "end": 6.548
+  },
+  {
+   "w": "cuenta",
+   "line": 1,
+   "start": 6.603,
+   "end": 6.959
+  },
+  {
+   "w": "cerró",
+   "line": 1,
+   "start": 7.014,
+   "end": 7.354
+  },
+  {
+   "w": "tres",
+   "line": 1,
+   "start": 7.409,
+   "end": 7.733
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 7.788,
+   "end": 8.08
+  },
+  {
+   "w": "GitHub.",
+   "line": 1,
+   "start": 8.135,
+   "end": 8.507
+  },
+  {
+   "w": "Los",
+   "line": 2,
+   "start": 8.722,
+   "end": 9.03
+  },
+  {
+   "w": "dos",
+   "line": 2,
+   "start": 9.085,
+   "end": 9.393
+  },
+  {
+   "w": "arreglos",
+   "line": 2,
+   "start": 9.448,
+   "end": 9.836
+  },
+  {
+   "w": "siguen",
+   "line": 2,
+   "start": 9.891,
+   "end": 10.247
+  },
+  {
+   "w": "sin",
+   "line": 2,
+   "start": 10.302,
+   "end": 10.61
+  },
+  {
+   "w": "fusionar.",
+   "line": 2,
+   "start": 10.665,
+   "end": 11.069
+  },
+  {
+   "w": "Otro",
+   "line": 3,
+   "start": 11.284,
+   "end": 11.608
+  },
+  {
+   "w": "hilo",
+   "line": 3,
+   "start": 11.663,
+   "end": 11.987
+  },
+  {
+   "w": "abierto",
+   "line": 3,
+   "start": 12.042,
+   "end": 12.414
+  },
+  {
+   "w": "nombra",
+   "line": 3,
+   "start": 12.469,
+   "end": 12.825
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 12.88,
+   "end": 13.156
+  },
+  {
+   "w": "Mistral",
+   "line": 3,
+   "start": 13.211,
+   "end": 13.583
+  },
+  {
+   "w": "Vibe.",
+   "line": 3,
+   "start": 13.638,
+   "end": 13.978
+  },
+  {
+   "w": "Mistral",
+   "line": 4,
+   "start": 14.193,
+   "end": 14.565
+  },
+  {
+   "w": "Vibe",
+   "line": 4,
+   "start": 14.62,
+   "end": 14.944
+  },
+  {
+   "w": "sigue",
+   "line": 4,
+   "start": 14.999,
+   "end": 15.339
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 15.394,
+   "end": 15.686
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 15.741,
+   "end": 16.033
+  },
+  {
+   "w": "registro",
+   "line": 4,
+   "start": 16.088,
+   "end": 16.476
+  },
+  {
+   "w": "ACP.",
+   "line": 4,
+   "start": 16.531,
+   "end": 16.855
+  },
+  {
+   "w": "T3",
+   "line": 5,
+   "start": 17.07,
+   "end": 17.362
+  },
+  {
+   "w": "Code",
+   "line": 5,
+   "start": 17.417,
+   "end": 17.741
+  },
+  {
+   "w": "deja",
+   "line": 5,
+   "start": 17.796,
+   "end": 18.12
+  },
+  {
+   "w": "añadir",
+   "line": 5,
+   "start": 18.175,
+   "end": 18.531
+  },
+  {
+   "w": "cualquier",
+   "line": 5,
+   "start": 18.586,
+   "end": 18.99
+  },
+  {
+   "w": "agente",
+   "line": 5,
+   "start": 19.045,
+   "end": 19.401
+  },
+  {
+   "w": "del",
+   "line": 5,
+   "start": 19.456,
+   "end": 19.764
+  },
+  {
+   "w": "registro.",
+   "line": 5,
+   "start": 19.819,
+   "end": 20.223
+  },
+  {
+   "w": "Mistral",
+   "line": 6,
+   "start": 20.438,
+   "end": 20.81
+  },
+  {
+   "w": "deja",
+   "line": 6,
+   "start": 20.865,
+   "end": 21.189
+  },
+  {
+   "w": "entrar",
+   "line": 6,
+   "start": 21.244,
+   "end": 21.6
+  },
+  {
+   "w": "con",
+   "line": 6,
+   "start": 21.655,
+   "end": 21.963
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 22.018,
+   "end": 22.31
+  },
+  {
+   "w": "cuenta",
+   "line": 6,
+   "start": 22.365,
+   "end": 22.721
+  },
+  {
+   "w": "o",
+   "line": 6,
+   "start": 22.776,
+   "end": 23.052
+  },
+  {
+   "w": "con",
+   "line": 6,
+   "start": 23.107,
+   "end": 23.415
+  },
+  {
+   "w": "una",
+   "line": 6,
+   "start": 23.47,
+   "end": 23.778
+  },
+  {
+   "w": "clave.",
+   "line": 6,
+   "start": 23.833,
+   "end": 24.189
+  },
+  {
+   "w": "En",
+   "line": 7,
+   "start": 24.404,
+   "end": 24.696
+  },
+  {
+   "w": "su",
+   "line": 7,
+   "start": 24.751,
+   "end": 25.043
+  },
+  {
+   "w": "web,",
+   "line": 7,
+   "start": 25.098,
+   "end": 25.422
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 25.477,
+   "end": 25.769
+  },
+  {
+   "w": "uso",
+   "line": 7,
+   "start": 25.824,
+   "end": 26.132
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 26.187,
+   "end": 26.479
+  },
+  {
+   "w": "otras",
+   "line": 7,
+   "start": 26.534,
+   "end": 26.874
+  },
+  {
+   "w": "herramientas",
+   "line": 7,
+   "start": 26.929,
+   "end": 27.381
+  },
+  {
+   "w": "cuenta",
+   "line": 7,
+   "start": 27.436,
+   "end": 27.792
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 27.847,
+   "end": 28.139
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 28.194,
+   "end": 28.486
+  },
+  {
+   "w": "cuota",
+   "line": 7,
+   "start": 28.541,
+   "end": 28.881
+  },
+  {
+   "w": "mensual",
+   "line": 7,
+   "start": 28.936,
+   "end": 29.308
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 29.363,
+   "end": 29.655
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 29.71,
+   "end": 30.002
+  },
+  {
+   "w": "API.",
+   "line": 7,
+   "start": 30.057,
+   "end": 30.381
+  },
+  {
+   "w": "Theo",
+   "line": 8,
+   "start": 30.596,
+   "end": 30.92
+  },
+  {
+   "w": "dice",
+   "line": 8,
+   "start": 30.975,
+   "end": 31.299
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 31.354,
+   "end": 31.662
+  },
+  {
+   "w": "por",
+   "line": 8,
+   "start": 31.717,
+   "end": 32.025
+  },
+  {
+   "w": "ACP",
+   "line": 8,
+   "start": 32.08,
+   "end": 32.388
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 32.443,
+   "end": 32.735
+  },
+  {
+   "w": "suscripción",
+   "line": 8,
+   "start": 32.79,
+   "end": 33.226
+  },
+  {
+   "w": "queda",
+   "line": 8,
+   "start": 33.281,
+   "end": 33.621
+  },
+  {
+   "w": "fuera.",
+   "line": 8,
+   "start": 33.676,
+   "end": 34.032
+  },
+  {
+   "w": "Eso",
+   "line": 9,
+   "start": 34.247,
+   "end": 34.555
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 34.61,
+   "end": 34.902
+  },
+  {
+   "w": "dice",
+   "line": 9,
+   "start": 34.957,
+   "end": 35.281
+  },
+  {
+   "w": "él.",
+   "line": 9,
+   "start": 35.336,
+   "end": 35.644
+  },
+  {
+   "w": "La",
+   "line": 9,
+   "start": 35.699,
+   "end": 35.991
+  },
+  {
+   "w": "página",
+   "line": 9,
+   "start": 36.046,
+   "end": 36.402
+  },
+  {
+   "w": "oficial",
+   "line": 9,
+   "start": 36.457,
+   "end": 36.829
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 36.884,
+   "end": 37.176
+  },
+  {
+   "w": "nombra",
+   "line": 9,
+   "start": 37.231,
+   "end": 37.587
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 37.642,
+   "end": 37.918
+  },
+  {
+   "w": "T3",
+   "line": 9,
+   "start": 37.973,
+   "end": 38.265
+  },
+  {
+   "w": "Code.",
+   "line": 9,
+   "start": 38.32,
+   "end": 38.66
+  },
+  {
+   "w": "Si",
+   "line": 10,
+   "start": 38.875,
+   "end": 39.167
+  },
+  {
+   "w": "usas",
+   "line": 10,
+   "start": 39.222,
+   "end": 39.546
+  },
+  {
+   "w": "Mistral,",
+   "line": 10,
+   "start": 39.601,
+   "end": 39.989
+  },
+  {
+   "w": "revisa",
+   "line": 10,
+   "start": 40.044,
+   "end": 40.4
+  },
+  {
+   "w": "esa",
+   "line": 10,
+   "start": 40.455,
+   "end": 40.763
+  },
+  {
+   "w": "cuota.",
+   "line": 10,
+   "start": 40.818,
+   "end": 41.174
+  },
+  {
+   "w": "Mándaselo",
+   "line": 11,
+   "start": 41.389,
+   "end": 41.793
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 41.848,
+   "end": 42.124
+  },
+  {
+   "w": "quien",
+   "line": 11,
+   "start": 42.179,
+   "end": 42.519
+  },
+  {
+   "w": "use",
+   "line": 11,
+   "start": 42.574,
+   "end": 42.882
+  },
+  {
+   "w": "Mistral.",
+   "line": 11,
+   "start": 42.937,
+   "end": 43.325
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 43.54,
+   "end": 43.912
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 43.967,
+   "end": 44.259
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 12,
+   "start": 44.314,
+   "end": 44.782
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 44.837,
+   "end": 45.161
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 45.216,
+   "end": 45.508
+  },
+  {
+   "w": "perderte",
+   "line": 12,
+   "start": 45.563,
+   "end": 45.951
+  },
+  {
+   "w": "más",
+   "line": 12,
+   "start": 46.006,
+   "end": 46.314
+  },
+  {
+   "w": "información",
+   "line": 12,
+   "start": 46.369,
+   "end": 46.805
+  },
+  {
+   "w": "útil.",
+   "line": 12,
+   "start": 46.86,
+   "end": 47.2
+  }
+ ]
+}
