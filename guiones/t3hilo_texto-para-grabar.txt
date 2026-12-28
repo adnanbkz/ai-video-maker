@@ -1,0 +1,11 @@
+Theo pide sacar un hilo del portátil.
+La captura enseña el hilo ya movido, de lightbook a be be uno.
+T3 Code deja pasar un hilo a otra máquina enlazada.
+Se lleva la conversación y el código que aún no has subido.
+Tú lo confirmas en una tarjeta. El agente solo pregunta.
+Si el hilo está quieto, también lo mueves desde el menú.
+Los archivos punto env se quedan en la máquina de origen.
+Las tareas programadas se quedan aquí y hay que crearlas otra vez.
+La copia de aquí queda en solo lectura.
+Si un amigo cierra el portátil a mitad de un hilo, mándaselo.
+Sígueme en noticiasde.ia para no perderte más información útil.
