@@ -1,0 +1,13 @@
+Rauch dice que el enrutado automático ya funciona.
+Esa frase es suya.
+Vercel lo llama Auto Routing, en beta pública.
+Tú pides un solo modelo: vercel auto.
+Otro modelo, vercel decision, la marca Light, Standard, Advanced o Frontier.
+Ese modelo no responde.
+Vercel elige por capacidad y por precio, contando la caché.
+Si la caché sigue caliente, no baja a uno más barato.
+No hay recargo por enrutar.
+Pagas el modelo que contesta y, si corre, la llamada que decide.
+La nota oficial lleva fecha del veintiséis de diciembre.
+Si un amigo cambia de modelo en cada mensaje, mándaselo.
+Sígueme en noticiasde.ia para no perderte más información útil.
