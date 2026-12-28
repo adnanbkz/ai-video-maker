@@ -929,18 +929,12 @@ const Cifra: React.FC<{ n: string; txt: string; o: number; col?: string; size?: 
     </Abs>
   );
 
-export const BodaReel: React.FC<{ mute?: boolean }> = ({ mute }) => {
+const Textos: React.FC = () => {
   const { t } = useT();
   const id = SCENES[sceneAt(t)].id;
-  // fundidos cortos al cambiar de lugar
-  const negro = ["lago", "fiesta", "pruebas", "cuidado"].reduce((a, s) => a + inc(t, startOf(s as SceneId) - 0.16, 0.15) * (1 - outc(t, startOf(s as SceneId), 0.28)), 0);
   const real = id === "juego" || id === "jakub";
   return (
-    <AbsoluteFill style={{ background: BG, overflow: "hidden" }}>
-      <Escena />
-      <AbsoluteFill style={{ background: `rgba(3,8,12,${clamp01(negro)})` }} />
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(6,14,20,0.88) 0%, rgba(6,14,20,0) 25%, rgba(6,14,20,0) 74%, rgba(6,14,20,0.6) 100%)" }} />
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.5) 100%)" }} />
+    <>
       <Abs style={{ left: 40, top: 236, fontFamily: SANS, fontWeight: 500, fontSize: 24, color: "rgba(255,255,255,0.6)" }}>{id === "musica" ? "Partitura real, del informe de OpenAI" : real ? "Imagen real del informe de OpenAI" : "Ilustración"}</Abs>
       <Cifra n="17" txt="agentes de IA" o={win(t, 1.5, startOf("pide") + 0.05, 0.3, 0.2)} />
       <Cifra n="3 horas" txt="después de empezar" size={150} y={820} o={win(t, 7.2, 8.4, 0.22, 0.2)} />
@@ -952,6 +946,27 @@ export const BodaReel: React.FC<{ mute?: boolean }> = ({ mute }) => {
       <Cifra n="22" txt="pruebas más: «sé profesional»" o={win(t, 39.55, 42.2, 0.25, 0.15)} />
       <Cifra n={t < 42.7 ? "Bodas" : "0"} txt={t < 42.7 ? " " : "bodas"} col={t < 42.7 ? "#fff" : GREEN} o={win(t, 42.22, startOf("cuidado"), 0.15, 0.1)} />
       <Captions />
+    </>
+  );
+};
+
+// El reel se renderiza en dos pasadas (capa "base" = 3D, capa "texto" = rótulos con fondo transparente) y se unen con ffmpeg:
+// con el lienzo 3D cargando la máquina, Chromium a veces capturaba un subtítulo a medio repintar.
+export const BodaReel: React.FC<{ mute?: boolean; capa?: "todo" | "base" | "texto" }> = ({ mute, capa = "todo" }) => {
+  const { t } = useT();
+  // fundidos cortos al cambiar de lugar
+  const negro = ["lago", "fiesta", "pruebas", "cuidado"].reduce((a, s) => a + inc(t, startOf(s as SceneId) - 0.16, 0.15) * (1 - outc(t, startOf(s as SceneId), 0.28)), 0);
+  return (
+    <AbsoluteFill style={{ background: capa === "texto" ? "transparent" : BG, overflow: "hidden" }}>
+      {capa === "texto" ? null : (
+        <>
+          <Escena />
+          <AbsoluteFill style={{ background: `rgba(3,8,12,${clamp01(negro)})` }} />
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(6,14,20,0.88) 0%, rgba(6,14,20,0) 25%, rgba(6,14,20,0) 74%, rgba(6,14,20,0.6) 100%)" }} />
+          <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.5) 100%)" }} />
+        </>
+      )}
+      {capa === "base" ? null : <Textos />}
       {mute ? null : <Audio src={staticFile("mix/bodaia.wav")} />}
     </AbsoluteFill>
   );
