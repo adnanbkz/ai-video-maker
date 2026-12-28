@@ -13,6 +13,7 @@ import { Root as Explore } from "./reels/explore/Root";
 import { Root as Roc } from "./reels/roc/Root";
 import { XPRoot } from "./reels/xp/Root";
 import { RemotionRoot as T3smart } from "./reels/t3smart/Root";
+import { RemotionRoot as Vercelauto } from "./reels/vercelauto/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -28,5 +29,6 @@ export const RemotionRoot: React.FC = () => (
     <Roc />
     <XPRoot />
     <T3smart />
+    <Vercelauto />
   </>
 );

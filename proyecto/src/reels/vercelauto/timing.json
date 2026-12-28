@@ -1,0 +1,654 @@
+{
+ "duration": 43.33,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Rauch",
+   "line": 0,
+   "start": 0.08,
+   "end": 0.39
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 0.45,
+   "end": 0.74
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.8,
+   "end": 1.08
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.39
+  },
+  {
+   "w": "enrutado",
+   "line": 0,
+   "start": 1.45,
+   "end": 1.82
+  },
+  {
+   "w": "automático",
+   "line": 0,
+   "start": 1.88,
+   "end": 2.28
+  },
+  {
+   "w": "ya",
+   "line": 0,
+   "start": 2.34,
+   "end": 2.59
+  },
+  {
+   "w": "funciona.",
+   "line": 0,
+   "start": 2.65,
+   "end": 3.02
+  },
+  {
+   "w": "Esa",
+   "line": 1,
+   "start": 3.36,
+   "end": 3.63
+  },
+  {
+   "w": "frase",
+   "line": 1,
+   "start": 3.69,
+   "end": 4.0
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 4.06,
+   "end": 4.32
+  },
+  {
+   "w": "suya.",
+   "line": 1,
+   "start": 4.38,
+   "end": 4.67
+  },
+  {
+   "w": "Vercel",
+   "line": 2,
+   "start": 5.01,
+   "end": 5.34
+  },
+  {
+   "w": "lo",
+   "line": 2,
+   "start": 5.4,
+   "end": 5.65
+  },
+  {
+   "w": "llama",
+   "line": 2,
+   "start": 5.71,
+   "end": 6.02
+  },
+  {
+   "w": "Auto",
+   "line": 2,
+   "start": 6.08,
+   "end": 6.37
+  },
+  {
+   "w": "Routing,",
+   "line": 2,
+   "start": 6.43,
+   "end": 6.78
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 6.84,
+   "end": 7.1
+  },
+  {
+   "w": "beta",
+   "line": 2,
+   "start": 7.16,
+   "end": 7.45
+  },
+  {
+   "w": "pública.",
+   "line": 2,
+   "start": 7.51,
+   "end": 7.85
+  },
+  {
+   "w": "Tú",
+   "line": 3,
+   "start": 8.19,
+   "end": 8.45
+  },
+  {
+   "w": "pides",
+   "line": 3,
+   "start": 8.51,
+   "end": 8.82
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 8.88,
+   "end": 9.14
+  },
+  {
+   "w": "solo",
+   "line": 3,
+   "start": 9.2,
+   "end": 9.49
+  },
+  {
+   "w": "modelo:",
+   "line": 3,
+   "start": 9.55,
+   "end": 9.88
+  },
+  {
+   "w": "vercel",
+   "line": 3,
+   "start": 10.1,
+   "end": 10.42
+  },
+  {
+   "w": "auto.",
+   "line": 3,
+   "start": 10.48,
+   "end": 10.78
+  },
+  {
+   "w": "Otro",
+   "line": 4,
+   "start": 11.12,
+   "end": 11.41
+  },
+  {
+   "w": "modelo,",
+   "line": 4,
+   "start": 11.47,
+   "end": 11.8
+  },
+  {
+   "w": "vercel",
+   "line": 4,
+   "start": 11.86,
+   "end": 12.18
+  },
+  {
+   "w": "decision,",
+   "line": 4,
+   "start": 12.24,
+   "end": 12.61
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 12.67,
+   "end": 12.92
+  },
+  {
+   "w": "marca",
+   "line": 4,
+   "start": 12.98,
+   "end": 13.29
+  },
+  {
+   "w": "Light,",
+   "line": 4,
+   "start": 13.35,
+   "end": 13.66
+  },
+  {
+   "w": "Standard,",
+   "line": 4,
+   "start": 13.72,
+   "end": 14.09
+  },
+  {
+   "w": "Advanced",
+   "line": 4,
+   "start": 14.15,
+   "end": 14.51
+  },
+  {
+   "w": "o",
+   "line": 4,
+   "start": 14.57,
+   "end": 14.81
+  },
+  {
+   "w": "Frontier.",
+   "line": 4,
+   "start": 14.87,
+   "end": 15.23
+  },
+  {
+   "w": "Ese",
+   "line": 5,
+   "start": 15.57,
+   "end": 15.85
+  },
+  {
+   "w": "modelo",
+   "line": 5,
+   "start": 15.91,
+   "end": 16.24
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 16.3,
+   "end": 16.55
+  },
+  {
+   "w": "responde.",
+   "line": 5,
+   "start": 16.61,
+   "end": 16.98
+  },
+  {
+   "w": "Vercel",
+   "line": 6,
+   "start": 17.32,
+   "end": 17.64
+  },
+  {
+   "w": "elige",
+   "line": 6,
+   "start": 17.7,
+   "end": 18.01
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 18.07,
+   "end": 18.35
+  },
+  {
+   "w": "capacidad",
+   "line": 6,
+   "start": 18.41,
+   "end": 18.79
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 18.85,
+   "end": 19.09
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 19.15,
+   "end": 19.42
+  },
+  {
+   "w": "precio,",
+   "line": 6,
+   "start": 19.48,
+   "end": 19.81
+  },
+  {
+   "w": "contando",
+   "line": 6,
+   "start": 19.87,
+   "end": 20.23
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 20.29,
+   "end": 20.55
+  },
+  {
+   "w": "caché.",
+   "line": 6,
+   "start": 20.61,
+   "end": 20.92
+  },
+  {
+   "w": "Si",
+   "line": 7,
+   "start": 21.26,
+   "end": 21.52
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 21.58,
+   "end": 21.83
+  },
+  {
+   "w": "caché",
+   "line": 7,
+   "start": 21.89,
+   "end": 22.2
+  },
+  {
+   "w": "sigue",
+   "line": 7,
+   "start": 22.26,
+   "end": 22.57
+  },
+  {
+   "w": "caliente,",
+   "line": 7,
+   "start": 22.63,
+   "end": 23.0
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 23.06,
+   "end": 23.31
+  },
+  {
+   "w": "baja",
+   "line": 7,
+   "start": 23.37,
+   "end": 23.68
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 23.74,
+   "end": 24.0
+  },
+  {
+   "w": "uno",
+   "line": 7,
+   "start": 24.06,
+   "end": 24.31
+  },
+  {
+   "w": "más",
+   "line": 7,
+   "start": 24.37,
+   "end": 24.68
+  },
+  {
+   "w": "barato.",
+   "line": 7,
+   "start": 24.74,
+   "end": 25.07
+  },
+  {
+   "w": "No",
+   "line": 8,
+   "start": 25.41,
+   "end": 25.67
+  },
+  {
+   "w": "hay",
+   "line": 8,
+   "start": 25.73,
+   "end": 26.0
+  },
+  {
+   "w": "recargo",
+   "line": 8,
+   "start": 26.06,
+   "end": 26.41
+  },
+  {
+   "w": "por",
+   "line": 8,
+   "start": 26.47,
+   "end": 26.74
+  },
+  {
+   "w": "enrutar.",
+   "line": 8,
+   "start": 26.8,
+   "end": 27.15
+  },
+  {
+   "w": "Pagas",
+   "line": 9,
+   "start": 27.49,
+   "end": 27.8
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 27.86,
+   "end": 28.11
+  },
+  {
+   "w": "modelo",
+   "line": 9,
+   "start": 28.17,
+   "end": 28.5
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 28.56,
+   "end": 28.84
+  },
+  {
+   "w": "contesta",
+   "line": 9,
+   "start": 28.9,
+   "end": 29.26
+  },
+  {
+   "w": "y,",
+   "line": 9,
+   "start": 29.32,
+   "end": 29.56
+  },
+  {
+   "w": "si",
+   "line": 9,
+   "start": 29.62,
+   "end": 29.87
+  },
+  {
+   "w": "corre,",
+   "line": 9,
+   "start": 29.93,
+   "end": 30.24
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 30.3,
+   "end": 30.56
+  },
+  {
+   "w": "llamada",
+   "line": 9,
+   "start": 30.62,
+   "end": 30.97
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 31.03,
+   "end": 31.3
+  },
+  {
+   "w": "decide.",
+   "line": 9,
+   "start": 31.36,
+   "end": 31.69
+  },
+  {
+   "w": "La",
+   "line": 10,
+   "start": 32.03,
+   "end": 32.28
+  },
+  {
+   "w": "nota",
+   "line": 10,
+   "start": 32.34,
+   "end": 32.64
+  },
+  {
+   "w": "oficial",
+   "line": 10,
+   "start": 32.7,
+   "end": 33.04
+  },
+  {
+   "w": "lleva",
+   "line": 10,
+   "start": 33.1,
+   "end": 33.41
+  },
+  {
+   "w": "fecha",
+   "line": 10,
+   "start": 33.47,
+   "end": 33.78
+  },
+  {
+   "w": "del",
+   "line": 10,
+   "start": 33.84,
+   "end": 34.12
+  },
+  {
+   "w": "veintiséis",
+   "line": 10,
+   "start": 34.18,
+   "end": 34.58
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 34.64,
+   "end": 34.89
+  },
+  {
+   "w": "diciembre.",
+   "line": 10,
+   "start": 34.95,
+   "end": 35.33
+  },
+  {
+   "w": "Si",
+   "line": 11,
+   "start": 35.67,
+   "end": 35.93
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 35.99,
+   "end": 36.25
+  },
+  {
+   "w": "amigo",
+   "line": 11,
+   "start": 36.31,
+   "end": 36.62
+  },
+  {
+   "w": "cambia",
+   "line": 11,
+   "start": 36.68,
+   "end": 37.0
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 37.06,
+   "end": 37.32
+  },
+  {
+   "w": "modelo",
+   "line": 11,
+   "start": 37.38,
+   "end": 37.71
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 37.77,
+   "end": 38.02
+  },
+  {
+   "w": "cada",
+   "line": 11,
+   "start": 38.08,
+   "end": 38.38
+  },
+  {
+   "w": "mensaje,",
+   "line": 11,
+   "start": 38.44,
+   "end": 38.78
+  },
+  {
+   "w": "mándaselo.",
+   "line": 11,
+   "start": 38.84,
+   "end": 39.22
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 39.56,
+   "end": 39.91
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 39.97,
+   "end": 40.23
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 12,
+   "start": 40.29,
+   "end": 40.72
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 40.78,
+   "end": 41.07
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 41.13,
+   "end": 41.39
+  },
+  {
+   "w": "perderte",
+   "line": 12,
+   "start": 41.45,
+   "end": 41.81
+  },
+  {
+   "w": "más",
+   "line": 12,
+   "start": 41.87,
+   "end": 42.15
+  },
+  {
+   "w": "información",
+   "line": 12,
+   "start": 42.21,
+   "end": 42.63
+  },
+  {
+   "w": "útil.",
+   "line": 12,
+   "start": 42.69,
+   "end": 42.98
+  }
+ ]
+}
