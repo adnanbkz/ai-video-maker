@@ -1,0 +1,9 @@
+Acabo de reventar el router y la IA me sigue contestando. Le pregunto cuándo vence mi alquiler y me lo dice, con el contrato del que lo ha sacado. ¿Con quién está hablando, si ya no hay internet?
+
+Se llama AnythingLLM. Le arrastras tus PDFs, los apuntes, las facturas de todo el año, y le preguntas como a alguien que se lo ha leído todo. También escucha tus reuniones: las transcribe y te saca las tareas, sin meter ningún bot en la llamada.
+
+Vale, ¿y dónde acaba todo eso? En tu disco duro. Y la IA vive ahí también. Con un modelo local, tus documentos no salen de tu ordenador. Eso sí, trae activadas unas estadísticas de uso anónimas: se apagan en Privacidad.
+
+Te recomienda un modelo según tu equipo, lo descargas una vez y ya puedes ir a por el martillo.
+
+Mándaselo a ese amigo que sube contratos a ChatGPT. Sígueme en noticiasde.ia para no perderte más información útil.
