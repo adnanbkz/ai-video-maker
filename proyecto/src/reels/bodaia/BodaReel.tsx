@@ -707,7 +707,7 @@ const World: React.FC<{ x: Texs; m: Modelos; im: HTMLImageElement[] }> = ({ x, m
 
           {/* monitor */}
           {mon > 0.01 ? (
-            <group position={[0, lerp(-7, -0.7, mon), -3.6]} scale={1.25}>
+            <group position={[0, lerp(-1.6, -0.7, mon), -3.6]} scale={1.25 * mon}>
               <Copia src={m.monitor} />
               <mesh position={[0, 2.474, 0.3]}>
                 <planeGeometry args={[4.144, 2.486]} />
@@ -803,7 +803,7 @@ const World: React.FC<{ x: Texs; m: Modelos; im: HTMLImageElement[] }> = ({ x, m
           {/* internet abierto */}
           {net > 0.01 ? (
             <>
-              <group position={[0, lerp(-2, 1.4, net), -0.2]} rotation={[0, 0.12, 0]} scale={0.78}>
+              <group position={[0, 1.4 * net, -0.2]} rotation={[0, 0.12, 0]} scale={0.78 * net}>
                 <Copia src={m.rj45} f={(mt) => mt.name === "whiteExterior" && mt.color.set("#7E929C")} />
               </group>
               <Tubo pts={[[0, 1.4, -0.12], [0.02, 1.38, 0.6], [0.12, 0.9, 1.5], [0.05, 0.1, 2.4], [-0.35, 0.07, 3.6], [-0.2, 0.07, 6]]} r={0.075} k={net >= 0.98 ? 1 : 0} color="#C8142A" e={0.1 + 0.55 * outc(t, 32.3, 0.3)} seg={90} />
