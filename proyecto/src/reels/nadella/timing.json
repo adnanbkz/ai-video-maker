@@ -1,0 +1,726 @@
+{
+ "duration": 42.55,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "El",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "w": "CEO",
+   "line": 0,
+   "start": 0.61,
+   "end": 0.83
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "w": "Microsoft",
+   "line": 0,
+   "start": 1.07,
+   "end": 1.53
+  },
+  {
+   "w": "quiere",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.9
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.93,
+   "end": 2.11
+  },
+  {
+   "w": "freno",
+   "line": 0,
+   "start": 2.14,
+   "end": 2.44
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.47,
+   "end": 2.65
+  },
+  {
+   "w": "emergencia",
+   "line": 0,
+   "start": 2.68,
+   "end": 3.18
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 3.21,
+   "end": 3.47
+  },
+  {
+   "w": "tus",
+   "line": 0,
+   "start": 3.5,
+   "end": 3.72
+  },
+  {
+   "w": "agentes.",
+   "line": 0,
+   "start": 3.75,
+   "end": 4.13
+  },
+  {
+   "w": "Satya",
+   "line": 1,
+   "start": 4.51,
+   "end": 4.81
+  },
+  {
+   "w": "Nadella",
+   "line": 1,
+   "start": 4.84,
+   "end": 5.22
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 5.25,
+   "end": 5.43
+  },
+  {
+   "w": "ha",
+   "line": 1,
+   "start": 5.46,
+   "end": 5.64
+  },
+  {
+   "w": "escrito",
+   "line": 1,
+   "start": 5.67,
+   "end": 6.05
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 6.08,
+   "end": 6.26
+  },
+  {
+   "w": "su",
+   "line": 1,
+   "start": 6.29,
+   "end": 6.47
+  },
+  {
+   "w": "blog",
+   "line": 1,
+   "start": 6.5,
+   "end": 6.76
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 6.79,
+   "end": 6.93
+  },
+  {
+   "w": "en",
+   "line": 1,
+   "start": 6.96,
+   "end": 7.14
+  },
+  {
+   "w": "X.",
+   "line": 1,
+   "start": 7.17,
+   "end": 7.31
+  },
+  {
+   "w": "Compara",
+   "line": 2,
+   "start": 7.69,
+   "end": 8.07
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 8.1,
+   "end": 8.28
+  },
+  {
+   "w": "IA",
+   "line": 2,
+   "start": 8.31,
+   "end": 8.49
+  },
+  {
+   "w": "con",
+   "line": 2,
+   "start": 8.52,
+   "end": 8.74
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 8.77,
+   "end": 8.95
+  },
+  {
+   "w": "Renacimiento:",
+   "line": 2,
+   "start": 8.98,
+   "end": 9.56
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 9.94,
+   "end": 10.12
+  },
+  {
+   "w": "David,",
+   "line": 3,
+   "start": 10.15,
+   "end": 10.45
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 10.63,
+   "end": 10.81
+  },
+  {
+   "w": "Mona",
+   "line": 3,
+   "start": 10.84,
+   "end": 11.1
+  },
+  {
+   "w": "Lisa.",
+   "line": 3,
+   "start": 11.13,
+   "end": 11.39
+  },
+  {
+   "w": "Pero",
+   "line": 4,
+   "start": 11.77,
+   "end": 12.03
+  },
+  {
+   "w": "quien",
+   "line": 4,
+   "start": 12.06,
+   "end": 12.36
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 12.39,
+   "end": 12.57
+  },
+  {
+   "w": "vivió",
+   "line": 4,
+   "start": 12.6,
+   "end": 12.9
+  },
+  {
+   "w": "tuvo",
+   "line": 4,
+   "start": 12.93,
+   "end": 13.19
+  },
+  {
+   "w": "peste",
+   "line": 4,
+   "start": 13.22,
+   "end": 13.52
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 13.55,
+   "end": 13.69
+  },
+  {
+   "w": "guerras.",
+   "line": 4,
+   "start": 13.72,
+   "end": 14.1
+  },
+  {
+   "w": "Y",
+   "line": 5,
+   "start": 14.48,
+   "end": 14.62
+  },
+  {
+   "w": "admite",
+   "line": 5,
+   "start": 14.65,
+   "end": 14.99
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 15.02,
+   "end": 15.24
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 15.27,
+   "end": 15.41
+  },
+  {
+   "w": "veces",
+   "line": 5,
+   "start": 15.44,
+   "end": 15.74
+  },
+  {
+   "w": "duda",
+   "line": 5,
+   "start": 15.77,
+   "end": 16.03
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 16.06,
+   "end": 16.24
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 16.27,
+   "end": 16.49
+  },
+  {
+   "w": "nos",
+   "line": 5,
+   "start": 16.52,
+   "end": 16.74
+  },
+  {
+   "w": "deje",
+   "line": 5,
+   "start": 16.77,
+   "end": 17.03
+  },
+  {
+   "w": "mejor.",
+   "line": 5,
+   "start": 17.06,
+   "end": 17.36
+  },
+  {
+   "w": "Pide",
+   "line": 6,
+   "start": 17.74,
+   "end": 18.0
+  },
+  {
+   "w": "medirla",
+   "line": 6,
+   "start": 18.03,
+   "end": 18.41
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 18.44,
+   "end": 18.66
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 18.69,
+   "end": 18.87
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 18.9,
+   "end": 19.12
+  },
+  {
+   "w": "resuelve,",
+   "line": 6,
+   "start": 19.15,
+   "end": 19.57
+  },
+  {
+   "w": "no",
+   "line": 6,
+   "start": 19.75,
+   "end": 19.93
+  },
+  {
+   "w": "solo",
+   "line": 6,
+   "start": 19.96,
+   "end": 20.22
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 20.25,
+   "end": 20.47
+  },
+  {
+   "w": "benchmarks.",
+   "line": 6,
+   "start": 20.5,
+   "end": 21.0
+  },
+  {
+   "w": "Y",
+   "line": 7,
+   "start": 21.38,
+   "end": 21.52
+  },
+  {
+   "w": "pide",
+   "line": 7,
+   "start": 21.55,
+   "end": 21.81
+  },
+  {
+   "w": "tratar",
+   "line": 7,
+   "start": 21.84,
+   "end": 22.18
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 22.21,
+   "end": 22.35
+  },
+  {
+   "w": "cada",
+   "line": 7,
+   "start": 22.38,
+   "end": 22.64
+  },
+  {
+   "w": "agente",
+   "line": 7,
+   "start": 22.67,
+   "end": 23.01
+  },
+  {
+   "w": "como",
+   "line": 7,
+   "start": 23.04,
+   "end": 23.3
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 23.33,
+   "end": 23.51
+  },
+  {
+   "w": "riesgo",
+   "line": 7,
+   "start": 23.54,
+   "end": 23.88
+  },
+  {
+   "w": "interno.",
+   "line": 7,
+   "start": 23.91,
+   "end": 24.29
+  },
+  {
+   "w": "Cada",
+   "line": 8,
+   "start": 24.67,
+   "end": 24.93
+  },
+  {
+   "w": "uno",
+   "line": 8,
+   "start": 24.96,
+   "end": 25.18
+  },
+  {
+   "w": "con",
+   "line": 8,
+   "start": 25.21,
+   "end": 25.43
+  },
+  {
+   "w": "su",
+   "line": 8,
+   "start": 25.46,
+   "end": 25.64
+  },
+  {
+   "w": "identidad.",
+   "line": 8,
+   "start": 25.67,
+   "end": 26.13
+  },
+  {
+   "w": "Solo",
+   "line": 9,
+   "start": 26.51,
+   "end": 26.77
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 26.8,
+   "end": 26.98
+  },
+  {
+   "w": "acceso",
+   "line": 9,
+   "start": 27.01,
+   "end": 27.35
+  },
+  {
+   "w": "que",
+   "line": 9,
+   "start": 27.38,
+   "end": 27.6
+  },
+  {
+   "w": "necesita.",
+   "line": 9,
+   "start": 27.63,
+   "end": 28.05
+  },
+  {
+   "w": "Con",
+   "line": 10,
+   "start": 28.43,
+   "end": 28.65
+  },
+  {
+   "w": "un",
+   "line": 10,
+   "start": 28.68,
+   "end": 28.86
+  },
+  {
+   "w": "registro",
+   "line": 10,
+   "start": 28.89,
+   "end": 29.31
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 29.34,
+   "end": 29.56
+  },
+  {
+   "w": "una",
+   "line": 10,
+   "start": 29.59,
+   "end": 29.81
+  },
+  {
+   "w": "persona",
+   "line": 10,
+   "start": 29.84,
+   "end": 30.22
+  },
+  {
+   "w": "pueda",
+   "line": 10,
+   "start": 30.25,
+   "end": 30.55
+  },
+  {
+   "w": "leer.",
+   "line": 10,
+   "start": 30.58,
+   "end": 30.84
+  },
+  {
+   "w": "Y",
+   "line": 11,
+   "start": 31.22,
+   "end": 31.36
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 31.39,
+   "end": 31.57
+  },
+  {
+   "w": "freno",
+   "line": 11,
+   "start": 31.6,
+   "end": 31.9
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 31.93,
+   "end": 32.15
+  },
+  {
+   "w": "pueda",
+   "line": 11,
+   "start": 32.18,
+   "end": 32.48
+  },
+  {
+   "w": "tirar",
+   "line": 11,
+   "start": 32.51,
+   "end": 32.81
+  },
+  {
+   "w": "cualquier",
+   "line": 11,
+   "start": 32.84,
+   "end": 33.3
+  },
+  {
+   "w": "persona",
+   "line": 11,
+   "start": 33.33,
+   "end": 33.71
+  },
+  {
+   "w": "autorizada.",
+   "line": 11,
+   "start": 33.74,
+   "end": 34.24
+  },
+  {
+   "w": "Si",
+   "line": 12,
+   "start": 34.62,
+   "end": 34.8
+  },
+  {
+   "w": "tu",
+   "line": 12,
+   "start": 34.83,
+   "end": 35.01
+  },
+  {
+   "w": "empresa",
+   "line": 12,
+   "start": 35.04,
+   "end": 35.42
+  },
+  {
+   "w": "mete",
+   "line": 12,
+   "start": 35.45,
+   "end": 35.71
+  },
+  {
+   "w": "agentes",
+   "line": 12,
+   "start": 35.74,
+   "end": 36.12
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 36.15,
+   "end": 36.33
+  },
+  {
+   "w": "todo,",
+   "line": 12,
+   "start": 36.36,
+   "end": 36.62
+  },
+  {
+   "w": "mándaselo",
+   "line": 12,
+   "start": 36.8,
+   "end": 37.26
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "start": 37.29,
+   "end": 37.43
+  },
+  {
+   "w": "tu",
+   "line": 12,
+   "start": 37.46,
+   "end": 37.64
+  },
+  {
+   "w": "jefe.",
+   "line": 12,
+   "start": 37.67,
+   "end": 37.93
+  },
+  {
+   "w": "Sígueme",
+   "line": 13,
+   "start": 38.31,
+   "end": 38.69
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 38.72,
+   "end": 38.9
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 13,
+   "start": 38.93,
+   "end": 39.51
+  },
+  {
+   "w": "para",
+   "line": 13,
+   "start": 39.54,
+   "end": 39.8
+  },
+  {
+   "w": "no",
+   "line": 13,
+   "start": 39.83,
+   "end": 40.01
+  },
+  {
+   "w": "perderte",
+   "line": 13,
+   "start": 40.04,
+   "end": 40.46
+  },
+  {
+   "w": "más",
+   "line": 13,
+   "start": 40.49,
+   "end": 40.71
+  },
+  {
+   "w": "información",
+   "line": 13,
+   "start": 40.74,
+   "end": 41.28
+  },
+  {
+   "w": "útil.",
+   "line": 13,
+   "start": 41.31,
+   "end": 41.57
+  }
+ ]
+}
