@@ -1,6 +1,6 @@
 # ChatGPT, humano por un día (GPT-4o)
 
-Estado: Adnan eligió «Contar la historia real» (28-12). Voz IA Emilio (eleven_v4, tranquila). Estilo: 3D cálido (Blender + Sketchfab).
+Estado: Adnan eligió «Contar la historia real» (28-12). Voz IA Emilio (eleven_v4, tranquila). Renderizado: 45,8 s, 1080x1920, -14 LUFS. Estilo: 3D cálido (Blender + Sketchfab).
 
 ## Datos y fuentes
 - El post citado por Grok (x.com/Govindtwtt/status/2136825956681785380, 26-12-2026) son 5 capturas de TEXTO. No hay cómic, anciano ni robot, tampoco en las imágenes de las respuestas revisadas (unas 40).
