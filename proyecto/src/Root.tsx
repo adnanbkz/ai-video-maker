@@ -19,6 +19,7 @@ import { RemotionRoot as Orcaprev } from "./reels/orcaprev/Root";
 import { RemotionRoot as T3apple } from "./reels/t3apple/Root";
 import { RemotionRoot as Iphonejuego } from "./reels/iphonejuego/Root";
 import { RemotionRoot as Laurenagentes } from "./reels/laurenagentes/Root";
+import { RemotionRoot as Claudecopyright } from "./reels/claudecopyright/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -40,5 +41,6 @@ export const RemotionRoot: React.FC = () => (
     <T3apple />
     <Iphonejuego />
     <Laurenagentes />
+    <Claudecopyright />
   </>
 );
