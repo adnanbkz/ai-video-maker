@@ -1,0 +1,17 @@
+Según Lauren Tan, su proyecto lanzó 67.223 agentes en siete días.
+Dirige la ingeniería de Grok Bot y no dice qué construyen.
+Pero enseña sus filtros.
+Usan Projects de Grok Build.
+Según la documentación, un coordinador reparte tareas entre agentes en paralelo.
+Ella cuenta que un proyecto principal dirige otros dos.
+Sus láminas dejan las reglas en el código y en las pruebas.
+Su diagrama pone a dos modelos a programar la misma tarea.
+Otros dos la revisan.
+Luego los cambios pasan por Linux, macOS y Windows.
+Sus gráficos cuentan 227 fallos bloqueados.
+De 4.654 commits, solo deshicieron uno.
+Eso sí, cada agente en la nube gasta uso de tu plan.
+Entonces, ¿qué puedes copiar tú?
+Que ningún modelo se revise a sí mismo.
+Mándaselo a quien deja que su IA se corrija sola.
+Sígueme en noticiasde.ia para no perderte más información útil.
