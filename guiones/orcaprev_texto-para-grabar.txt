@@ -1,0 +1,16 @@
+Theo dice que Orca se ve genial.
+Orca enseña un avance: dice que llega esta semana.
+Pero el vídeo cierra: llega en la próxima versión.
+Orca dice que podrás chatear sin proyecto.
+Dice que la barra lateral será más limpia.
+Y que podrás apagar los trabajadores y las tareas.
+Dice que el bot responderá al momento y hará el trabajo.
+Hoy la ayuda oficial dice otra cosa.
+Si el código cambia, el bot se lo pasa a un trabajador.
+El registro oficial se quedó el 27 de diciembre.
+Esos cambios no aparecen.
+En GitHub, la licencia es MIT.
+Theo no dice que lo haya probado.
+Pide más software abierto para construir con agentes.
+Mándaselo a quien programa con agentes.
+Sígueme en noticiasde.ia para no perderte más información útil.

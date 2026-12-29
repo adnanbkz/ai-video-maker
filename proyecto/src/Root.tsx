@@ -15,6 +15,7 @@ import { XPRoot } from "./reels/xp/Root";
 import { RemotionRoot as T3smart } from "./reels/t3smart/Root";
 import { RemotionRoot as T3cierres } from "./reels/t3cierres/Root";
 import { RemotionRoot as Codexiphone } from "./reels/codexiphone/Root";
+import { RemotionRoot as Orcaprev } from "./reels/orcaprev/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -32,5 +33,6 @@ export const RemotionRoot: React.FC = () => (
     <T3smart />
     <T3cierres />
     <Codexiphone />
+    <Orcaprev />
   </>
 );
