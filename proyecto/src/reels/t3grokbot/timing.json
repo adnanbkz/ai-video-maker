@@ -1,0 +1,894 @@
+{
+ "duration": 54.24,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Grok",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.66
+  },
+  {
+   "w": "Bot",
+   "line": 0,
+   "start": 0.69,
+   "end": 0.91
+  },
+  {
+   "w": "puede",
+   "line": 0,
+   "start": 0.94,
+   "end": 1.24
+  },
+  {
+   "w": "encargarle",
+   "line": 0,
+   "start": 1.27,
+   "end": 1.77
+  },
+  {
+   "w": "tareas",
+   "line": 0,
+   "start": 1.8,
+   "end": 2.14
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 2.17,
+   "end": 2.31
+  },
+  {
+   "w": "tu",
+   "line": 0,
+   "start": 2.34,
+   "end": 2.52
+  },
+  {
+   "w": "Claude",
+   "line": 0,
+   "start": 2.55,
+   "end": 2.89
+  },
+  {
+   "w": "Code.",
+   "line": 0,
+   "start": 2.92,
+   "end": 3.18
+  },
+  {
+   "w": "Lo",
+   "line": 1,
+   "start": 3.56,
+   "end": 3.74
+  },
+  {
+   "w": "conecta",
+   "line": 1,
+   "start": 3.77,
+   "end": 4.15
+  },
+  {
+   "w": "T3",
+   "line": 1,
+   "start": 4.18,
+   "end": 4.36
+  },
+  {
+   "w": "Code,",
+   "line": 1,
+   "start": 4.39,
+   "end": 4.65
+  },
+  {
+   "w": "pero",
+   "line": 1,
+   "start": 4.83,
+   "end": 5.09
+  },
+  {
+   "w": "cuidado",
+   "line": 1,
+   "start": 5.12,
+   "end": 5.5
+  },
+  {
+   "w": "con",
+   "line": 1,
+   "start": 5.53,
+   "end": 5.75
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 5.78,
+   "end": 5.96
+  },
+  {
+   "w": "último",
+   "line": 1,
+   "start": 5.99,
+   "end": 6.33
+  },
+  {
+   "w": "permiso.",
+   "line": 1,
+   "start": 6.36,
+   "end": 6.74
+  },
+  {
+   "w": "Según",
+   "line": 2,
+   "start": 7.12,
+   "end": 7.42
+  },
+  {
+   "w": "Theo",
+   "line": 2,
+   "start": 7.45,
+   "end": 7.71
+  },
+  {
+   "w": "Browne,",
+   "line": 2,
+   "start": 7.74,
+   "end": 8.08
+  },
+  {
+   "w": "CEO",
+   "line": 2,
+   "start": 8.26,
+   "end": 8.48
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 8.51,
+   "end": 8.69
+  },
+  {
+   "w": "T3,",
+   "line": 2,
+   "start": 8.72,
+   "end": 8.9
+  },
+  {
+   "w": "se",
+   "line": 2,
+   "start": 9.08,
+   "end": 9.26
+  },
+  {
+   "w": "monta",
+   "line": 2,
+   "start": 9.29,
+   "end": 9.59
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 9.62,
+   "end": 9.8
+  },
+  {
+   "w": "unos",
+   "line": 2,
+   "start": 9.83,
+   "end": 10.09
+  },
+  {
+   "w": "cuatro",
+   "line": 2,
+   "start": 10.12,
+   "end": 10.46
+  },
+  {
+   "w": "clics.",
+   "line": 2,
+   "start": 10.49,
+   "end": 10.79
+  },
+  {
+   "w": "Necesitas",
+   "line": 3,
+   "start": 11.17,
+   "end": 11.63
+  },
+  {
+   "w": "activar",
+   "line": 3,
+   "start": 11.66,
+   "end": 12.04
+  },
+  {
+   "w": "T3",
+   "line": 3,
+   "start": 12.07,
+   "end": 12.25
+  },
+  {
+   "w": "Connect",
+   "line": 3,
+   "start": 12.28,
+   "end": 12.66
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 12.69,
+   "end": 12.87
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 12.9,
+   "end": 13.08
+  },
+  {
+   "w": "ordenador",
+   "line": 3,
+   "start": 13.11,
+   "end": 13.57
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 13.6,
+   "end": 13.78
+  },
+  {
+   "w": "tus",
+   "line": 3,
+   "start": 13.81,
+   "end": 14.03
+  },
+  {
+   "w": "agentes.",
+   "line": 3,
+   "start": 14.06,
+   "end": 14.44
+  },
+  {
+   "w": "Abres",
+   "line": 4,
+   "start": 14.82,
+   "end": 15.12
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 15.15,
+   "end": 15.33
+  },
+  {
+   "w": "buscador",
+   "line": 4,
+   "start": 15.36,
+   "end": 15.78
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 15.81,
+   "end": 15.99
+  },
+  {
+   "w": "T3",
+   "line": 4,
+   "start": 16.02,
+   "end": 16.2
+  },
+  {
+   "w": "Code,",
+   "line": 4,
+   "start": 16.23,
+   "end": 16.49
+  },
+  {
+   "w": "escribes",
+   "line": 4,
+   "start": 16.67,
+   "end": 17.09
+  },
+  {
+   "w": "MCP",
+   "line": 4,
+   "start": 17.12,
+   "end": 17.34
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 17.37,
+   "end": 17.51
+  },
+  {
+   "w": "eliges",
+   "line": 4,
+   "start": 17.54,
+   "end": 17.88
+  },
+  {
+   "w": "usarlo",
+   "line": 4,
+   "start": 17.91,
+   "end": 18.25
+  },
+  {
+   "w": "desde",
+   "line": 4,
+   "start": 18.28,
+   "end": 18.58
+  },
+  {
+   "w": "otra",
+   "line": 4,
+   "start": 18.61,
+   "end": 18.87
+  },
+  {
+   "w": "app.",
+   "line": 4,
+   "start": 18.9,
+   "end": 19.12
+  },
+  {
+   "w": "Marcas",
+   "line": 5,
+   "start": 19.5,
+   "end": 19.84
+  },
+  {
+   "w": "Grok",
+   "line": 5,
+   "start": 19.87,
+   "end": 20.13
+  },
+  {
+   "w": "Bot",
+   "line": 5,
+   "start": 20.16,
+   "end": 20.38
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 20.41,
+   "end": 20.55
+  },
+  {
+   "w": "le",
+   "line": 5,
+   "start": 20.58,
+   "end": 20.76
+  },
+  {
+   "w": "mandas",
+   "line": 5,
+   "start": 20.79,
+   "end": 21.13
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 21.16,
+   "end": 21.34
+  },
+  {
+   "w": "mensaje",
+   "line": 5,
+   "start": 21.37,
+   "end": 21.75
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 21.78,
+   "end": 22.0
+  },
+  {
+   "w": "te",
+   "line": 5,
+   "start": 22.03,
+   "end": 22.21
+  },
+  {
+   "w": "prepara.",
+   "line": 5,
+   "start": 22.24,
+   "end": 22.62
+  },
+  {
+   "w": "Luego",
+   "line": 6,
+   "start": 23.0,
+   "end": 23.3
+  },
+  {
+   "w": "decides",
+   "line": 6,
+   "start": 23.33,
+   "end": 23.71
+  },
+  {
+   "w": "cuánto",
+   "line": 6,
+   "start": 23.74,
+   "end": 24.08
+  },
+  {
+   "w": "mando",
+   "line": 6,
+   "start": 24.11,
+   "end": 24.41
+  },
+  {
+   "w": "le",
+   "line": 6,
+   "start": 24.44,
+   "end": 24.62
+  },
+  {
+   "w": "das.",
+   "line": 6,
+   "start": 24.65,
+   "end": 24.87
+  },
+  {
+   "w": "En",
+   "line": 7,
+   "start": 25.25,
+   "end": 25.43
+  },
+  {
+   "w": "solo",
+   "line": 7,
+   "start": 25.46,
+   "end": 25.72
+  },
+  {
+   "w": "lectura",
+   "line": 7,
+   "start": 25.75,
+   "end": 26.13
+  },
+  {
+   "w": "mira",
+   "line": 7,
+   "start": 26.16,
+   "end": 26.42
+  },
+  {
+   "w": "tus",
+   "line": 7,
+   "start": 26.45,
+   "end": 26.67
+  },
+  {
+   "w": "proyectos.",
+   "line": 7,
+   "start": 26.7,
+   "end": 27.16
+  },
+  {
+   "w": "Con",
+   "line": 8,
+   "start": 27.54,
+   "end": 27.76
+  },
+  {
+   "w": "más",
+   "line": 8,
+   "start": 27.79,
+   "end": 28.01
+  },
+  {
+   "w": "permiso",
+   "line": 8,
+   "start": 28.04,
+   "end": 28.42
+  },
+  {
+   "w": "lanza",
+   "line": 8,
+   "start": 28.45,
+   "end": 28.75
+  },
+  {
+   "w": "tareas",
+   "line": 8,
+   "start": 28.78,
+   "end": 29.12
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 29.15,
+   "end": 29.29
+  },
+  {
+   "w": "elige",
+   "line": 8,
+   "start": 29.32,
+   "end": 29.62
+  },
+  {
+   "w": "agente,",
+   "line": 8,
+   "start": 29.65,
+   "end": 29.99
+  },
+  {
+   "w": "como",
+   "line": 8,
+   "start": 30.17,
+   "end": 30.43
+  },
+  {
+   "w": "Claude",
+   "line": 8,
+   "start": 30.46,
+   "end": 30.8
+  },
+  {
+   "w": "Code",
+   "line": 8,
+   "start": 30.83,
+   "end": 31.09
+  },
+  {
+   "w": "o",
+   "line": 8,
+   "start": 31.12,
+   "end": 31.26
+  },
+  {
+   "w": "Codex.",
+   "line": 8,
+   "start": 31.29,
+   "end": 31.59
+  },
+  {
+   "w": "Ese",
+   "line": 9,
+   "start": 31.97,
+   "end": 32.19
+  },
+  {
+   "w": "trabajo",
+   "line": 9,
+   "start": 32.22,
+   "end": 32.6
+  },
+  {
+   "w": "consume",
+   "line": 9,
+   "start": 32.63,
+   "end": 33.01
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 33.04,
+   "end": 33.22
+  },
+  {
+   "w": "tu",
+   "line": 9,
+   "start": 33.25,
+   "end": 33.43
+  },
+  {
+   "w": "cuenta",
+   "line": 9,
+   "start": 33.46,
+   "end": 33.8
+  },
+  {
+   "w": "con",
+   "line": 9,
+   "start": 33.83,
+   "end": 34.05
+  },
+  {
+   "w": "ese",
+   "line": 9,
+   "start": 34.08,
+   "end": 34.3
+  },
+  {
+   "w": "agente.",
+   "line": 9,
+   "start": 34.33,
+   "end": 34.67
+  },
+  {
+   "w": "¿Y",
+   "line": 10,
+   "start": 35.05,
+   "end": 35.19
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 35.22,
+   "end": 35.4
+  },
+  {
+   "w": "último",
+   "line": 10,
+   "start": 35.43,
+   "end": 35.77
+  },
+  {
+   "w": "permiso?",
+   "line": 10,
+   "start": 35.8,
+   "end": 36.18
+  },
+  {
+   "w": "Acceso",
+   "line": 11,
+   "start": 36.56,
+   "end": 36.9
+  },
+  {
+   "w": "total.",
+   "line": 11,
+   "start": 36.93,
+   "end": 37.23
+  },
+  {
+   "w": "Ahí",
+   "line": 12,
+   "start": 37.61,
+   "end": 37.83
+  },
+  {
+   "w": "el",
+   "line": 12,
+   "start": 37.86,
+   "end": 38.04
+  },
+  {
+   "w": "agente",
+   "line": 12,
+   "start": 38.07,
+   "end": 38.41
+  },
+  {
+   "w": "puede",
+   "line": 12,
+   "start": 38.44,
+   "end": 38.74
+  },
+  {
+   "w": "ejecutar",
+   "line": 12,
+   "start": 38.77,
+   "end": 39.19
+  },
+  {
+   "w": "comandos",
+   "line": 12,
+   "start": 39.22,
+   "end": 39.64
+  },
+  {
+   "w": "sin",
+   "line": 12,
+   "start": 39.67,
+   "end": 39.89
+  },
+  {
+   "w": "preguntarte.",
+   "line": 12,
+   "start": 39.92,
+   "end": 40.46
+  },
+  {
+   "w": "Empieza",
+   "line": 13,
+   "start": 40.84,
+   "end": 41.22
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 41.25,
+   "end": 41.43
+  },
+  {
+   "w": "modo",
+   "line": 13,
+   "start": 41.46,
+   "end": 41.72
+  },
+  {
+   "w": "supervisado,",
+   "line": 13,
+   "start": 41.75,
+   "end": 42.29
+  },
+  {
+   "w": "que",
+   "line": 13,
+   "start": 42.47,
+   "end": 42.69
+  },
+  {
+   "w": "sí",
+   "line": 13,
+   "start": 42.72,
+   "end": 42.9
+  },
+  {
+   "w": "pregunta.",
+   "line": 13,
+   "start": 42.93,
+   "end": 43.35
+  },
+  {
+   "w": "Si",
+   "line": 14,
+   "start": 43.73,
+   "end": 43.91
+  },
+  {
+   "w": "te",
+   "line": 14,
+   "start": 43.94,
+   "end": 44.12
+  },
+  {
+   "w": "arrepientes,",
+   "line": 14,
+   "start": 44.15,
+   "end": 44.69
+  },
+  {
+   "w": "cortas",
+   "line": 14,
+   "start": 44.87,
+   "end": 45.21
+  },
+  {
+   "w": "el",
+   "line": 14,
+   "start": 45.24,
+   "end": 45.42
+  },
+  {
+   "w": "acceso",
+   "line": 14,
+   "start": 45.45,
+   "end": 45.79
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 45.82,
+   "end": 46.0
+  },
+  {
+   "w": "los",
+   "line": 14,
+   "start": 46.03,
+   "end": 46.25
+  },
+  {
+   "w": "ajustes.",
+   "line": 14,
+   "start": 46.28,
+   "end": 46.66
+  },
+  {
+   "w": "Mándaselo",
+   "line": 15,
+   "start": 47.04,
+   "end": 47.5
+  },
+  {
+   "w": "a",
+   "line": 15,
+   "start": 47.53,
+   "end": 47.67
+  },
+  {
+   "w": "quien",
+   "line": 15,
+   "start": 47.7,
+   "end": 48.0
+  },
+  {
+   "w": "use",
+   "line": 15,
+   "start": 48.03,
+   "end": 48.25
+  },
+  {
+   "w": "Grok",
+   "line": 15,
+   "start": 48.28,
+   "end": 48.54
+  },
+  {
+   "w": "Bot",
+   "line": 15,
+   "start": 48.57,
+   "end": 48.79
+  },
+  {
+   "w": "y",
+   "line": 15,
+   "start": 48.82,
+   "end": 48.96
+  },
+  {
+   "w": "Claude",
+   "line": 15,
+   "start": 48.99,
+   "end": 49.33
+  },
+  {
+   "w": "Code.",
+   "line": 15,
+   "start": 49.36,
+   "end": 49.62
+  },
+  {
+   "w": "Sígueme",
+   "line": 16,
+   "start": 50.0,
+   "end": 50.38
+  },
+  {
+   "w": "en",
+   "line": 16,
+   "start": 50.41,
+   "end": 50.59
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 16,
+   "start": 50.62,
+   "end": 51.2
+  },
+  {
+   "w": "para",
+   "line": 16,
+   "start": 51.23,
+   "end": 51.49
+  },
+  {
+   "w": "no",
+   "line": 16,
+   "start": 51.52,
+   "end": 51.7
+  },
+  {
+   "w": "perderte",
+   "line": 16,
+   "start": 51.73,
+   "end": 52.15
+  },
+  {
+   "w": "más",
+   "line": 16,
+   "start": 52.18,
+   "end": 52.4
+  },
+  {
+   "w": "información",
+   "line": 16,
+   "start": 52.43,
+   "end": 52.97
+  },
+  {
+   "w": "útil.",
+   "line": 16,
+   "start": 53.0,
+   "end": 53.26
+  }
+ ]
+}
