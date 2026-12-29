@@ -1,0 +1,16 @@
+Grok Bot puede encargarle tareas a tu Claude Code.
+Lo conecta T3 Code, pero cuidado con el último permiso.
+Según Theo Browne, CEO de T3, se monta en unos cuatro clics.
+Necesitas activar T3 Connect en el ordenador de tus agentes.
+Abres el buscador de T3 Code, escribes MCP y eliges usarlo desde otra app.
+Marcas Grok Bot y le mandas el mensaje que te prepara.
+Luego decides cuánto mando le das.
+En solo lectura mira tus proyectos.
+Con más permiso lanza tareas y elige agente, como Claude Code o Codex.
+Ese trabajo consume de tu cuenta con ese agente.
+¿Y el último permiso? Acceso total.
+Ahí el agente puede ejecutar comandos sin preguntarte.
+Empieza en modo supervisado, que sí pregunta.
+Si te arrepientes, cortas el acceso en los ajustes.
+Mándaselo a quien use Grok Bot y Claude Code.
+Sígueme en noticiasde.ia para no perderte más información útil.

@@ -21,6 +21,7 @@ import { RemotionRoot as Iphonejuego } from "./reels/iphonejuego/Root";
 import { RemotionRoot as Laurenagentes } from "./reels/laurenagentes/Root";
 import { RemotionRoot as Claudecopyright } from "./reels/claudecopyright/Root";
 import { RemotionRoot as Historialclaude } from "./reels/historialclaude/Root";
+import { RemotionRoot as T3grokbot } from "./reels/t3grokbot/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -44,5 +45,6 @@ export const RemotionRoot: React.FC = () => (
     <Laurenagentes />
     <Claudecopyright />
     <Historialclaude />
+    <T3grokbot />
   </>
 );
