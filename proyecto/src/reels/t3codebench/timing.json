@@ -1,0 +1,840 @@
+{
+ "duration": 50.8,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Microsoft",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.86
+  },
+  {
+   "w": "pone",
+   "line": 0,
+   "start": 0.89,
+   "end": 1.15
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 1.18,
+   "end": 1.36
+  },
+  {
+   "w": "servidor",
+   "line": 0,
+   "start": 1.39,
+   "end": 1.81
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.02
+  },
+  {
+   "w": "T3",
+   "line": 0,
+   "start": 2.05,
+   "end": 2.23
+  },
+  {
+   "w": "Code",
+   "line": 0,
+   "start": 2.26,
+   "end": 2.52
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 2.55,
+   "end": 2.73
+  },
+  {
+   "w": "su",
+   "line": 0,
+   "start": 2.76,
+   "end": 2.94
+  },
+  {
+   "w": "tabla.",
+   "line": 0,
+   "start": 2.97,
+   "end": 3.27
+  },
+  {
+   "w": "Theo",
+   "line": 1,
+   "start": 3.65,
+   "end": 3.91
+  },
+  {
+   "w": "Browne,",
+   "line": 1,
+   "start": 3.94,
+   "end": 4.28
+  },
+  {
+   "w": "CEO",
+   "line": 1,
+   "start": 4.46,
+   "end": 4.68
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.71,
+   "end": 4.89
+  },
+  {
+   "w": "T3,",
+   "line": 1,
+   "start": 4.92,
+   "end": 5.1
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.46
+  },
+  {
+   "w": "ve",
+   "line": 1,
+   "start": 5.49,
+   "end": 5.67
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.7,
+   "end": 5.84
+  },
+  {
+   "w": "reacciona.",
+   "line": 1,
+   "start": 5.87,
+   "end": 6.33
+  },
+  {
+   "w": "Él",
+   "line": 2,
+   "start": 6.71,
+   "end": 6.89
+  },
+  {
+   "w": "dice",
+   "line": 2,
+   "start": 6.92,
+   "end": 7.18
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 7.21,
+   "end": 7.43
+  },
+  {
+   "w": "es",
+   "line": 2,
+   "start": 7.46,
+   "end": 7.64
+  },
+  {
+   "w": "un",
+   "line": 2,
+   "start": 7.67,
+   "end": 7.85
+  },
+  {
+   "w": "momento",
+   "line": 2,
+   "start": 7.88,
+   "end": 8.26
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 8.29,
+   "end": 8.47
+  },
+  {
+   "w": "círculo",
+   "line": 2,
+   "start": 8.5,
+   "end": 8.88
+  },
+  {
+   "w": "completo.",
+   "line": 2,
+   "start": 8.91,
+   "end": 9.33
+  },
+  {
+   "w": "Esa",
+   "line": 3,
+   "start": 9.71,
+   "end": 9.93
+  },
+  {
+   "w": "frase",
+   "line": 3,
+   "start": 9.96,
+   "end": 10.26
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 10.29,
+   "end": 10.47
+  },
+  {
+   "w": "solo",
+   "line": 3,
+   "start": 10.5,
+   "end": 10.76
+  },
+  {
+   "w": "suya.",
+   "line": 3,
+   "start": 10.79,
+   "end": 11.05
+  },
+  {
+   "w": "La",
+   "line": 4,
+   "start": 11.43,
+   "end": 11.61
+  },
+  {
+   "w": "tabla",
+   "line": 4,
+   "start": 11.64,
+   "end": 11.94
+  },
+  {
+   "w": "está",
+   "line": 4,
+   "start": 11.97,
+   "end": 12.23
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 12.26,
+   "end": 12.44
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 12.47,
+   "end": 12.65
+  },
+  {
+   "w": "anuncio",
+   "line": 4,
+   "start": 12.68,
+   "end": 13.06
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 13.09,
+   "end": 13.27
+  },
+  {
+   "w": "TypeScript",
+   "line": 4,
+   "start": 13.3,
+   "end": 13.8
+  },
+  {
+   "w": "7.1.",
+   "line": 4,
+   "start": 13.83,
+   "end": 14.01
+  },
+  {
+   "w": "Salió",
+   "line": 5,
+   "start": 14.39,
+   "end": 14.69
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 14.72,
+   "end": 14.9
+  },
+  {
+   "w": "17",
+   "line": 5,
+   "start": 14.93,
+   "end": 15.11
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 15.14,
+   "end": 15.32
+  },
+  {
+   "w": "diciembre.",
+   "line": 5,
+   "start": 15.35,
+   "end": 15.81
+  },
+  {
+   "w": "Microsoft",
+   "line": 6,
+   "start": 16.19,
+   "end": 16.65
+  },
+  {
+   "w": "mide",
+   "line": 6,
+   "start": 16.68,
+   "end": 16.94
+  },
+  {
+   "w": "cinco",
+   "line": 6,
+   "start": 16.97,
+   "end": 17.27
+  },
+  {
+   "w": "proyectos.",
+   "line": 6,
+   "start": 17.3,
+   "end": 17.76
+  },
+  {
+   "w": "Usa",
+   "line": 7,
+   "start": 18.14,
+   "end": 18.36
+  },
+  {
+   "w": "cuatro",
+   "line": 7,
+   "start": 18.39,
+   "end": 18.73
+  },
+  {
+   "w": "hilos",
+   "line": 7,
+   "start": 18.76,
+   "end": 19.06
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 19.09,
+   "end": 19.23
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 19.26,
+   "end": 19.44
+  },
+  {
+   "w": "genera",
+   "line": 7,
+   "start": 19.47,
+   "end": 19.81
+  },
+  {
+   "w": "archivos.",
+   "line": 7,
+   "start": 19.84,
+   "end": 20.26
+  },
+  {
+   "w": "En",
+   "line": 8,
+   "start": 20.64,
+   "end": 20.82
+  },
+  {
+   "w": "ese",
+   "line": 8,
+   "start": 20.85,
+   "end": 21.07
+  },
+  {
+   "w": "servidor,",
+   "line": 8,
+   "start": 21.1,
+   "end": 21.52
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 21.7,
+   "end": 21.88
+  },
+  {
+   "w": "comprobación",
+   "line": 8,
+   "start": 21.91,
+   "end": 22.49
+  },
+  {
+   "w": "baja",
+   "line": 8,
+   "start": 22.52,
+   "end": 22.78
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 22.81,
+   "end": 22.99
+  },
+  {
+   "w": "23",
+   "line": 8,
+   "start": 23.02,
+   "end": 23.2
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 23.23,
+   "end": 23.37
+  },
+  {
+   "w": "16,9",
+   "line": 8,
+   "start": 23.4,
+   "end": 23.62
+  },
+  {
+   "w": "segundos.",
+   "line": 8,
+   "start": 23.65,
+   "end": 24.07
+  },
+  {
+   "w": "Microsoft",
+   "line": 9,
+   "start": 24.45,
+   "end": 24.91
+  },
+  {
+   "w": "marca",
+   "line": 9,
+   "start": 24.94,
+   "end": 25.24
+  },
+  {
+   "w": "un",
+   "line": 9,
+   "start": 25.27,
+   "end": 25.45
+  },
+  {
+   "w": "26,5",
+   "line": 9,
+   "start": 25.48,
+   "end": 25.7
+  },
+  {
+   "w": "por",
+   "line": 9,
+   "start": 25.73,
+   "end": 25.95
+  },
+  {
+   "w": "ciento",
+   "line": 9,
+   "start": 25.98,
+   "end": 26.32
+  },
+  {
+   "w": "menos",
+   "line": 9,
+   "start": 26.35,
+   "end": 26.65
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 26.68,
+   "end": 26.86
+  },
+  {
+   "w": "tiempo.",
+   "line": 9,
+   "start": 26.89,
+   "end": 27.23
+  },
+  {
+   "w": "La",
+   "line": 10,
+   "start": 27.61,
+   "end": 27.79
+  },
+  {
+   "w": "memoria",
+   "line": 10,
+   "start": 27.82,
+   "end": 28.2
+  },
+  {
+   "w": "baja",
+   "line": 10,
+   "start": 28.23,
+   "end": 28.49
+  },
+  {
+   "w": "un",
+   "line": 10,
+   "start": 28.52,
+   "end": 28.7
+  },
+  {
+   "w": "29",
+   "line": 10,
+   "start": 28.73,
+   "end": 28.91
+  },
+  {
+   "w": "por",
+   "line": 10,
+   "start": 28.94,
+   "end": 29.16
+  },
+  {
+   "w": "ciento.",
+   "line": 10,
+   "start": 29.19,
+   "end": 29.53
+  },
+  {
+   "w": "En",
+   "line": 11,
+   "start": 29.91,
+   "end": 30.09
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 30.12,
+   "end": 30.3
+  },
+  {
+   "w": "anuncio,",
+   "line": 11,
+   "start": 30.33,
+   "end": 30.71
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 30.89,
+   "end": 31.07
+  },
+  {
+   "w": "gráfica",
+   "line": 11,
+   "start": 31.1,
+   "end": 31.48
+  },
+  {
+   "w": "dice",
+   "line": 11,
+   "start": 31.51,
+   "end": 31.77
+  },
+  {
+   "w": "tiempo",
+   "line": 11,
+   "start": 31.8,
+   "end": 32.14
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 32.17,
+   "end": 32.35
+  },
+  {
+   "w": "build.",
+   "line": 11,
+   "start": 32.38,
+   "end": 32.68
+  },
+  {
+   "w": "La",
+   "line": 12,
+   "start": 33.06,
+   "end": 33.24
+  },
+  {
+   "w": "frase",
+   "line": 12,
+   "start": 33.27,
+   "end": 33.57
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 33.6,
+   "end": 33.78
+  },
+  {
+   "w": "encima",
+   "line": 12,
+   "start": 33.81,
+   "end": 34.15
+  },
+  {
+   "w": "mide",
+   "line": 12,
+   "start": 34.18,
+   "end": 34.44
+  },
+  {
+   "w": "sin",
+   "line": 12,
+   "start": 34.47,
+   "end": 34.69
+  },
+  {
+   "w": "generar",
+   "line": 12,
+   "start": 34.72,
+   "end": 35.1
+  },
+  {
+   "w": "archivos.",
+   "line": 12,
+   "start": 35.13,
+   "end": 35.55
+  },
+  {
+   "w": "El",
+   "line": 13,
+   "start": 35.93,
+   "end": 36.11
+  },
+  {
+   "w": "caso",
+   "line": 13,
+   "start": 36.14,
+   "end": 36.4
+  },
+  {
+   "w": "clona",
+   "line": 13,
+   "start": 36.43,
+   "end": 36.73
+  },
+  {
+   "w": "el",
+   "line": 13,
+   "start": 36.76,
+   "end": 36.94
+  },
+  {
+   "w": "repositorio",
+   "line": 13,
+   "start": 36.97,
+   "end": 37.51
+  },
+  {
+   "w": "público",
+   "line": 13,
+   "start": 37.54,
+   "end": 37.92
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 37.95,
+   "end": 38.13
+  },
+  {
+   "w": "T3",
+   "line": 13,
+   "start": 38.16,
+   "end": 38.34
+  },
+  {
+   "w": "Code.",
+   "line": 13,
+   "start": 38.37,
+   "end": 38.63
+  },
+  {
+   "w": "Si",
+   "line": 14,
+   "start": 39.01,
+   "end": 39.19
+  },
+  {
+   "w": "usas",
+   "line": 14,
+   "start": 39.22,
+   "end": 39.48
+  },
+  {
+   "w": "TypeScript,",
+   "line": 14,
+   "start": 39.51,
+   "end": 40.01
+  },
+  {
+   "w": "mide",
+   "line": 14,
+   "start": 40.19,
+   "end": 40.45
+  },
+  {
+   "w": "tu",
+   "line": 14,
+   "start": 40.48,
+   "end": 40.66
+  },
+  {
+   "w": "proyecto:",
+   "line": 14,
+   "start": 40.69,
+   "end": 41.11
+  },
+  {
+   "w": "cada",
+   "line": 15,
+   "start": 41.49,
+   "end": 41.75
+  },
+  {
+   "w": "fila",
+   "line": 15,
+   "start": 41.78,
+   "end": 42.04
+  },
+  {
+   "w": "cambia.",
+   "line": 15,
+   "start": 42.07,
+   "end": 42.41
+  },
+  {
+   "w": "Mándaselo",
+   "line": 16,
+   "start": 42.79,
+   "end": 43.25
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 43.28,
+   "end": 43.42
+  },
+  {
+   "w": "quien",
+   "line": 16,
+   "start": 43.45,
+   "end": 43.75
+  },
+  {
+   "w": "espera",
+   "line": 16,
+   "start": 43.78,
+   "end": 44.12
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 44.15,
+   "end": 44.29
+  },
+  {
+   "w": "que",
+   "line": 16,
+   "start": 44.32,
+   "end": 44.54
+  },
+  {
+   "w": "TypeScript",
+   "line": 16,
+   "start": 44.57,
+   "end": 45.07
+  },
+  {
+   "w": "termine",
+   "line": 16,
+   "start": 45.1,
+   "end": 45.48
+  },
+  {
+   "w": "de",
+   "line": 16,
+   "start": 45.51,
+   "end": 45.69
+  },
+  {
+   "w": "comprobar.",
+   "line": 16,
+   "start": 45.72,
+   "end": 46.18
+  },
+  {
+   "w": "Sígueme",
+   "line": 17,
+   "start": 46.56,
+   "end": 46.94
+  },
+  {
+   "w": "en",
+   "line": 17,
+   "start": 46.97,
+   "end": 47.15
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 17,
+   "start": 47.18,
+   "end": 47.76
+  },
+  {
+   "w": "para",
+   "line": 17,
+   "start": 47.79,
+   "end": 48.05
+  },
+  {
+   "w": "no",
+   "line": 17,
+   "start": 48.08,
+   "end": 48.26
+  },
+  {
+   "w": "perderte",
+   "line": 17,
+   "start": 48.29,
+   "end": 48.71
+  },
+  {
+   "w": "más",
+   "line": 17,
+   "start": 48.74,
+   "end": 48.96
+  },
+  {
+   "w": "información",
+   "line": 17,
+   "start": 48.99,
+   "end": 49.53
+  },
+  {
+   "w": "útil.",
+   "line": 17,
+   "start": 49.56,
+   "end": 49.82
+  }
+ ]
+}
