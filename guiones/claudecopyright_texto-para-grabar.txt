@@ -1,0 +1,14 @@
+Una captura atribuida a Claude limita cada cita a 14 palabras.
+Theo Browne, CEO de T3, la comparte y culpa a las leyes de copyright estadounidenses.
+Según él, así empeoran los modelos.
+La captura admite además una sola cita por fuente.
+Pero ese texto falta en las instrucciones que publica Anthropic.
+Con sus modelos actuales enseña una sola versión, y deja fuera otras como la de búsqueda web.
+Fíjate en la que sí publica para Claude Opus 5.6.
+Le prohíbe copiar letras de canciones y poemas.
+La excepción son las obras publicadas antes de 1929, como un soneto de Shakespeare.
+Tampoco le deja dibujar personajes conocidos aunque cambies la pose o los colores.
+Entonces, ¿qué le pides?
+Que analice la obra o invente algo original.
+Mándaselo a quien intenta sacarle a Claude letras de canciones.
+Sígueme en noticiasde.ia para no perderte más información útil.

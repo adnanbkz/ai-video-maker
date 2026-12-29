@@ -1,0 +1,870 @@
+{
+ "duration": 53.16,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Una",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.62
+  },
+  {
+   "w": "captura",
+   "line": 0,
+   "start": 0.65,
+   "end": 1.03
+  },
+  {
+   "w": "atribuida",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.52
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 1.55,
+   "end": 1.69
+  },
+  {
+   "w": "Claude",
+   "line": 0,
+   "start": 1.72,
+   "end": 2.06
+  },
+  {
+   "w": "limita",
+   "line": 0,
+   "start": 2.09,
+   "end": 2.43
+  },
+  {
+   "w": "cada",
+   "line": 0,
+   "start": 2.46,
+   "end": 2.72
+  },
+  {
+   "w": "cita",
+   "line": 0,
+   "start": 2.75,
+   "end": 3.01
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 3.04,
+   "end": 3.18
+  },
+  {
+   "w": "14",
+   "line": 0,
+   "start": 3.21,
+   "end": 3.39
+  },
+  {
+   "w": "palabras.",
+   "line": 0,
+   "start": 3.42,
+   "end": 3.84
+  },
+  {
+   "w": "Theo",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.48
+  },
+  {
+   "w": "Browne,",
+   "line": 1,
+   "start": 4.51,
+   "end": 4.85
+  },
+  {
+   "w": "CEO",
+   "line": 1,
+   "start": 5.03,
+   "end": 5.25
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 5.28,
+   "end": 5.46
+  },
+  {
+   "w": "T3,",
+   "line": 1,
+   "start": 5.49,
+   "end": 5.67
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 5.85,
+   "end": 6.03
+  },
+  {
+   "w": "comparte",
+   "line": 1,
+   "start": 6.06,
+   "end": 6.48
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 6.51,
+   "end": 6.65
+  },
+  {
+   "w": "culpa",
+   "line": 1,
+   "start": 6.68,
+   "end": 6.98
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 7.01,
+   "end": 7.15
+  },
+  {
+   "w": "las",
+   "line": 1,
+   "start": 7.18,
+   "end": 7.4
+  },
+  {
+   "w": "leyes",
+   "line": 1,
+   "start": 7.43,
+   "end": 7.73
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 7.76,
+   "end": 7.94
+  },
+  {
+   "w": "copyright",
+   "line": 1,
+   "start": 7.97,
+   "end": 8.43
+  },
+  {
+   "w": "estadounidenses.",
+   "line": 1,
+   "start": 8.46,
+   "end": 9.16
+  },
+  {
+   "w": "Según",
+   "line": 2,
+   "start": 9.54,
+   "end": 9.84
+  },
+  {
+   "w": "él,",
+   "line": 2,
+   "start": 9.87,
+   "end": 10.05
+  },
+  {
+   "w": "así",
+   "line": 2,
+   "start": 10.23,
+   "end": 10.45
+  },
+  {
+   "w": "empeoran",
+   "line": 2,
+   "start": 10.48,
+   "end": 10.9
+  },
+  {
+   "w": "los",
+   "line": 2,
+   "start": 10.93,
+   "end": 11.15
+  },
+  {
+   "w": "modelos.",
+   "line": 2,
+   "start": 11.18,
+   "end": 11.56
+  },
+  {
+   "w": "La",
+   "line": 3,
+   "start": 11.94,
+   "end": 12.12
+  },
+  {
+   "w": "captura",
+   "line": 3,
+   "start": 12.15,
+   "end": 12.53
+  },
+  {
+   "w": "admite",
+   "line": 3,
+   "start": 12.56,
+   "end": 12.9
+  },
+  {
+   "w": "además",
+   "line": 3,
+   "start": 12.93,
+   "end": 13.27
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 13.3,
+   "end": 13.52
+  },
+  {
+   "w": "sola",
+   "line": 3,
+   "start": 13.55,
+   "end": 13.81
+  },
+  {
+   "w": "cita",
+   "line": 3,
+   "start": 13.84,
+   "end": 14.1
+  },
+  {
+   "w": "por",
+   "line": 3,
+   "start": 14.13,
+   "end": 14.35
+  },
+  {
+   "w": "fuente.",
+   "line": 3,
+   "start": 14.38,
+   "end": 14.72
+  },
+  {
+   "w": "Pero",
+   "line": 4,
+   "start": 15.1,
+   "end": 15.36
+  },
+  {
+   "w": "ese",
+   "line": 4,
+   "start": 15.39,
+   "end": 15.61
+  },
+  {
+   "w": "texto",
+   "line": 4,
+   "start": 15.64,
+   "end": 15.94
+  },
+  {
+   "w": "falta",
+   "line": 4,
+   "start": 15.97,
+   "end": 16.27
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 16.3,
+   "end": 16.48
+  },
+  {
+   "w": "las",
+   "line": 4,
+   "start": 16.51,
+   "end": 16.73
+  },
+  {
+   "w": "instrucciones",
+   "line": 4,
+   "start": 16.76,
+   "end": 17.38
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 17.41,
+   "end": 17.63
+  },
+  {
+   "w": "publica",
+   "line": 4,
+   "start": 17.66,
+   "end": 18.04
+  },
+  {
+   "w": "Anthropic.",
+   "line": 4,
+   "start": 18.07,
+   "end": 18.53
+  },
+  {
+   "w": "Con",
+   "line": 5,
+   "start": 18.91,
+   "end": 19.13
+  },
+  {
+   "w": "sus",
+   "line": 5,
+   "start": 19.16,
+   "end": 19.38
+  },
+  {
+   "w": "modelos",
+   "line": 5,
+   "start": 19.41,
+   "end": 19.79
+  },
+  {
+   "w": "actuales",
+   "line": 5,
+   "start": 19.82,
+   "end": 20.24
+  },
+  {
+   "w": "enseña",
+   "line": 5,
+   "start": 20.27,
+   "end": 20.61
+  },
+  {
+   "w": "una",
+   "line": 5,
+   "start": 20.64,
+   "end": 20.86
+  },
+  {
+   "w": "sola",
+   "line": 5,
+   "start": 20.89,
+   "end": 21.15
+  },
+  {
+   "w": "versión,",
+   "line": 5,
+   "start": 21.18,
+   "end": 21.56
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 21.74,
+   "end": 21.88
+  },
+  {
+   "w": "deja",
+   "line": 5,
+   "start": 21.91,
+   "end": 22.17
+  },
+  {
+   "w": "fuera",
+   "line": 5,
+   "start": 22.2,
+   "end": 22.5
+  },
+  {
+   "w": "otras",
+   "line": 5,
+   "start": 22.53,
+   "end": 22.83
+  },
+  {
+   "w": "como",
+   "line": 5,
+   "start": 22.86,
+   "end": 23.12
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 23.15,
+   "end": 23.33
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 23.36,
+   "end": 23.54
+  },
+  {
+   "w": "búsqueda",
+   "line": 5,
+   "start": 23.57,
+   "end": 23.99
+  },
+  {
+   "w": "web.",
+   "line": 5,
+   "start": 24.02,
+   "end": 24.24
+  },
+  {
+   "w": "Fíjate",
+   "line": 6,
+   "start": 24.62,
+   "end": 24.96
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 24.99,
+   "end": 25.17
+  },
+  {
+   "w": "la",
+   "line": 6,
+   "start": 25.2,
+   "end": 25.38
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 25.41,
+   "end": 25.63
+  },
+  {
+   "w": "sí",
+   "line": 6,
+   "start": 25.66,
+   "end": 25.84
+  },
+  {
+   "w": "publica",
+   "line": 6,
+   "start": 25.87,
+   "end": 26.25
+  },
+  {
+   "w": "para",
+   "line": 6,
+   "start": 26.28,
+   "end": 26.54
+  },
+  {
+   "w": "Claude",
+   "line": 6,
+   "start": 26.57,
+   "end": 26.91
+  },
+  {
+   "w": "Opus",
+   "line": 6,
+   "start": 26.94,
+   "end": 27.2
+  },
+  {
+   "w": "5.6.",
+   "line": 6,
+   "start": 27.23,
+   "end": 27.41
+  },
+  {
+   "w": "Le",
+   "line": 7,
+   "start": 27.79,
+   "end": 27.97
+  },
+  {
+   "w": "prohíbe",
+   "line": 7,
+   "start": 28.0,
+   "end": 28.38
+  },
+  {
+   "w": "copiar",
+   "line": 7,
+   "start": 28.41,
+   "end": 28.75
+  },
+  {
+   "w": "letras",
+   "line": 7,
+   "start": 28.78,
+   "end": 29.12
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 29.15,
+   "end": 29.33
+  },
+  {
+   "w": "canciones",
+   "line": 7,
+   "start": 29.36,
+   "end": 29.82
+  },
+  {
+   "w": "y",
+   "line": 7,
+   "start": 29.85,
+   "end": 29.99
+  },
+  {
+   "w": "poemas.",
+   "line": 7,
+   "start": 30.02,
+   "end": 30.36
+  },
+  {
+   "w": "La",
+   "line": 8,
+   "start": 30.74,
+   "end": 30.92
+  },
+  {
+   "w": "excepción",
+   "line": 8,
+   "start": 30.95,
+   "end": 31.41
+  },
+  {
+   "w": "son",
+   "line": 8,
+   "start": 31.44,
+   "end": 31.66
+  },
+  {
+   "w": "las",
+   "line": 8,
+   "start": 31.69,
+   "end": 31.91
+  },
+  {
+   "w": "obras",
+   "line": 8,
+   "start": 31.94,
+   "end": 32.24
+  },
+  {
+   "w": "publicadas",
+   "line": 8,
+   "start": 32.27,
+   "end": 32.77
+  },
+  {
+   "w": "antes",
+   "line": 8,
+   "start": 32.8,
+   "end": 33.1
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 33.13,
+   "end": 33.31
+  },
+  {
+   "w": "1929,",
+   "line": 8,
+   "start": 33.34,
+   "end": 33.6
+  },
+  {
+   "w": "como",
+   "line": 8,
+   "start": 33.78,
+   "end": 34.04
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 34.07,
+   "end": 34.25
+  },
+  {
+   "w": "soneto",
+   "line": 8,
+   "start": 34.28,
+   "end": 34.62
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 34.65,
+   "end": 34.83
+  },
+  {
+   "w": "Shakespeare.",
+   "line": 8,
+   "start": 34.86,
+   "end": 35.4
+  },
+  {
+   "w": "Tampoco",
+   "line": 9,
+   "start": 35.78,
+   "end": 36.16
+  },
+  {
+   "w": "le",
+   "line": 9,
+   "start": 36.19,
+   "end": 36.37
+  },
+  {
+   "w": "deja",
+   "line": 9,
+   "start": 36.4,
+   "end": 36.66
+  },
+  {
+   "w": "dibujar",
+   "line": 9,
+   "start": 36.69,
+   "end": 37.07
+  },
+  {
+   "w": "personajes",
+   "line": 9,
+   "start": 37.1,
+   "end": 37.6
+  },
+  {
+   "w": "conocidos",
+   "line": 9,
+   "start": 37.63,
+   "end": 38.09
+  },
+  {
+   "w": "aunque",
+   "line": 9,
+   "start": 38.12,
+   "end": 38.46
+  },
+  {
+   "w": "cambies",
+   "line": 9,
+   "start": 38.49,
+   "end": 38.87
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 38.9,
+   "end": 39.08
+  },
+  {
+   "w": "pose",
+   "line": 9,
+   "start": 39.11,
+   "end": 39.37
+  },
+  {
+   "w": "o",
+   "line": 9,
+   "start": 39.4,
+   "end": 39.54
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 39.57,
+   "end": 39.79
+  },
+  {
+   "w": "colores.",
+   "line": 9,
+   "start": 39.82,
+   "end": 40.2
+  },
+  {
+   "w": "Entonces,",
+   "line": 10,
+   "start": 40.58,
+   "end": 41.0
+  },
+  {
+   "w": "¿qué",
+   "line": 10,
+   "start": 41.18,
+   "end": 41.4
+  },
+  {
+   "w": "le",
+   "line": 10,
+   "start": 41.43,
+   "end": 41.61
+  },
+  {
+   "w": "pides?",
+   "line": 10,
+   "start": 41.64,
+   "end": 41.94
+  },
+  {
+   "w": "Que",
+   "line": 11,
+   "start": 42.32,
+   "end": 42.54
+  },
+  {
+   "w": "analice",
+   "line": 11,
+   "start": 42.57,
+   "end": 42.95
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 42.98,
+   "end": 43.16
+  },
+  {
+   "w": "obra",
+   "line": 11,
+   "start": 43.19,
+   "end": 43.45
+  },
+  {
+   "w": "o",
+   "line": 11,
+   "start": 43.48,
+   "end": 43.62
+  },
+  {
+   "w": "invente",
+   "line": 11,
+   "start": 43.65,
+   "end": 44.03
+  },
+  {
+   "w": "algo",
+   "line": 11,
+   "start": 44.06,
+   "end": 44.32
+  },
+  {
+   "w": "original.",
+   "line": 11,
+   "start": 44.35,
+   "end": 44.77
+  },
+  {
+   "w": "Mándaselo",
+   "line": 12,
+   "start": 45.15,
+   "end": 45.61
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "start": 45.64,
+   "end": 45.78
+  },
+  {
+   "w": "quien",
+   "line": 12,
+   "start": 45.81,
+   "end": 46.11
+  },
+  {
+   "w": "intenta",
+   "line": 12,
+   "start": 46.14,
+   "end": 46.52
+  },
+  {
+   "w": "sacarle",
+   "line": 12,
+   "start": 46.55,
+   "end": 46.93
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "start": 46.96,
+   "end": 47.1
+  },
+  {
+   "w": "Claude",
+   "line": 12,
+   "start": 47.13,
+   "end": 47.47
+  },
+  {
+   "w": "letras",
+   "line": 12,
+   "start": 47.5,
+   "end": 47.84
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 47.87,
+   "end": 48.05
+  },
+  {
+   "w": "canciones.",
+   "line": 12,
+   "start": 48.08,
+   "end": 48.54
+  },
+  {
+   "w": "Sígueme",
+   "line": 13,
+   "start": 48.92,
+   "end": 49.3
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 49.33,
+   "end": 49.51
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 13,
+   "start": 49.54,
+   "end": 50.12
+  },
+  {
+   "w": "para",
+   "line": 13,
+   "start": 50.15,
+   "end": 50.41
+  },
+  {
+   "w": "no",
+   "line": 13,
+   "start": 50.44,
+   "end": 50.62
+  },
+  {
+   "w": "perderte",
+   "line": 13,
+   "start": 50.65,
+   "end": 51.07
+  },
+  {
+   "w": "más",
+   "line": 13,
+   "start": 51.1,
+   "end": 51.32
+  },
+  {
+   "w": "información",
+   "line": 13,
+   "start": 51.35,
+   "end": 51.89
+  },
+  {
+   "w": "útil.",
+   "line": 13,
+   "start": 51.92,
+   "end": 52.18
+  }
+ ]
+}
