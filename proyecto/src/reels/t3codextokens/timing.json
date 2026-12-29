@@ -1,0 +1,894 @@
+{
+ "duration": 52.18,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "¿T3",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "w": "Code",
+   "line": 0,
+   "start": 0.61,
+   "end": 0.87
+  },
+  {
+   "w": "gasta",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "w": "más",
+   "line": 0,
+   "start": 1.23,
+   "end": 1.45
+  },
+  {
+   "w": "tokens",
+   "line": 0,
+   "start": 1.48,
+   "end": 1.82
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.85,
+   "end": 2.07
+  },
+  {
+   "w": "Codex",
+   "line": 0,
+   "start": 2.1,
+   "end": 2.4
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 2.43,
+   "end": 2.57
+  },
+  {
+   "w": "secas?",
+   "line": 0,
+   "start": 2.6,
+   "end": 2.9
+  },
+  {
+   "w": "Theo",
+   "line": 1,
+   "start": 3.28,
+   "end": 3.54
+  },
+  {
+   "w": "Browne,",
+   "line": 1,
+   "start": 3.57,
+   "end": 3.91
+  },
+  {
+   "w": "CEO",
+   "line": 1,
+   "start": 4.09,
+   "end": 4.31
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.34,
+   "end": 4.52
+  },
+  {
+   "w": "T3,",
+   "line": 1,
+   "start": 4.55,
+   "end": 4.73
+  },
+  {
+   "w": "da",
+   "line": 1,
+   "start": 4.91,
+   "end": 5.09
+  },
+  {
+   "w": "sus",
+   "line": 1,
+   "start": 5.12,
+   "end": 5.34
+  },
+  {
+   "w": "cifras.",
+   "line": 1,
+   "start": 5.37,
+   "end": 5.71
+  },
+  {
+   "w": "Según",
+   "line": 2,
+   "start": 6.09,
+   "end": 6.39
+  },
+  {
+   "w": "él,",
+   "line": 2,
+   "start": 6.42,
+   "end": 6.6
+  },
+  {
+   "w": "Codex",
+   "line": 2,
+   "start": 6.78,
+   "end": 7.08
+  },
+  {
+   "w": "gastaba",
+   "line": 2,
+   "start": 7.11,
+   "end": 7.49
+  },
+  {
+   "w": "unos",
+   "line": 2,
+   "start": 7.52,
+   "end": 7.78
+  },
+  {
+   "w": "10.000",
+   "line": 2,
+   "start": 7.81,
+   "end": 8.11
+  },
+  {
+   "w": "por",
+   "line": 2,
+   "start": 8.14,
+   "end": 8.36
+  },
+  {
+   "w": "tarea",
+   "line": 2,
+   "start": 8.39,
+   "end": 8.69
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 8.72,
+   "end": 8.86
+  },
+  {
+   "w": "T3",
+   "line": 2,
+   "start": 8.89,
+   "end": 9.07
+  },
+  {
+   "w": "Code,",
+   "line": 2,
+   "start": 9.1,
+   "end": 9.36
+  },
+  {
+   "w": "unos",
+   "line": 2,
+   "start": 9.54,
+   "end": 9.8
+  },
+  {
+   "w": "11.000.",
+   "line": 2,
+   "start": 9.83,
+   "end": 10.13
+  },
+  {
+   "w": "Eran",
+   "line": 3,
+   "start": 10.51,
+   "end": 10.77
+  },
+  {
+   "w": "cuatro",
+   "line": 3,
+   "start": 10.8,
+   "end": 11.14
+  },
+  {
+   "w": "casos",
+   "line": 3,
+   "start": 11.17,
+   "end": 11.47
+  },
+  {
+   "w": "con",
+   "line": 3,
+   "start": 11.5,
+   "end": 11.72
+  },
+  {
+   "w": "menos",
+   "line": 3,
+   "start": 11.75,
+   "end": 12.05
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 12.08,
+   "end": 12.26
+  },
+  {
+   "w": "90.000",
+   "line": 3,
+   "start": 12.29,
+   "end": 12.59
+  },
+  {
+   "w": "tokens",
+   "line": 3,
+   "start": 12.62,
+   "end": 12.96
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 12.99,
+   "end": 13.17
+  },
+  {
+   "w": "total.",
+   "line": 3,
+   "start": 13.2,
+   "end": 13.5
+  },
+  {
+   "w": "No",
+   "line": 4,
+   "start": 13.88,
+   "end": 14.06
+  },
+  {
+   "w": "publica",
+   "line": 4,
+   "start": 14.09,
+   "end": 14.47
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 14.5,
+   "end": 14.68
+  },
+  {
+   "w": "medición,",
+   "line": 4,
+   "start": 14.71,
+   "end": 15.13
+  },
+  {
+   "w": "solo",
+   "line": 4,
+   "start": 15.31,
+   "end": 15.57
+  },
+  {
+   "w": "su",
+   "line": 4,
+   "start": 15.6,
+   "end": 15.78
+  },
+  {
+   "w": "versión.",
+   "line": 4,
+   "start": 15.81,
+   "end": 16.19
+  },
+  {
+   "w": "T3",
+   "line": 5,
+   "start": 16.57,
+   "end": 16.75
+  },
+  {
+   "w": "Code",
+   "line": 5,
+   "start": 16.78,
+   "end": 17.04
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 17.07,
+   "end": 17.25
+  },
+  {
+   "w": "sustituye",
+   "line": 5,
+   "start": 17.28,
+   "end": 17.74
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 17.77,
+   "end": 17.91
+  },
+  {
+   "w": "Codex,",
+   "line": 5,
+   "start": 17.94,
+   "end": 18.24
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 18.42,
+   "end": 18.6
+  },
+  {
+   "w": "pone",
+   "line": 5,
+   "start": 18.63,
+   "end": 18.89
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 18.92,
+   "end": 19.06
+  },
+  {
+   "w": "trabajar",
+   "line": 5,
+   "start": 19.09,
+   "end": 19.51
+  },
+  {
+   "w": "por",
+   "line": 5,
+   "start": 19.54,
+   "end": 19.76
+  },
+  {
+   "w": "ti.",
+   "line": 5,
+   "start": 19.79,
+   "end": 19.97
+  },
+  {
+   "w": "Con",
+   "line": 6,
+   "start": 20.35,
+   "end": 20.57
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 20.6,
+   "end": 20.78
+  },
+  {
+   "w": "misma",
+   "line": 6,
+   "start": 20.81,
+   "end": 21.11
+  },
+  {
+   "w": "cuenta,",
+   "line": 6,
+   "start": 21.14,
+   "end": 21.48
+  },
+  {
+   "w": "pagas",
+   "line": 6,
+   "start": 21.66,
+   "end": 21.96
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 21.99,
+   "end": 22.17
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 22.2,
+   "end": 22.42
+  },
+  {
+   "w": "consuma",
+   "line": 6,
+   "start": 22.45,
+   "end": 22.83
+  },
+  {
+   "w": "tu",
+   "line": 6,
+   "start": 22.86,
+   "end": 23.04
+  },
+  {
+   "w": "proveedor.",
+   "line": 6,
+   "start": 23.07,
+   "end": 23.53
+  },
+  {
+   "w": "Para",
+   "line": 7,
+   "start": 23.91,
+   "end": 24.17
+  },
+  {
+   "w": "salir",
+   "line": 7,
+   "start": 24.2,
+   "end": 24.5
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 24.53,
+   "end": 24.71
+  },
+  {
+   "w": "dudas,",
+   "line": 7,
+   "start": 24.74,
+   "end": 25.04
+  },
+  {
+   "w": "mira",
+   "line": 7,
+   "start": 25.22,
+   "end": 25.48
+  },
+  {
+   "w": "tu",
+   "line": 7,
+   "start": 25.51,
+   "end": 25.69
+  },
+  {
+   "w": "propio",
+   "line": 7,
+   "start": 25.72,
+   "end": 26.06
+  },
+  {
+   "w": "consumo.",
+   "line": 7,
+   "start": 26.09,
+   "end": 26.47
+  },
+  {
+   "w": "En",
+   "line": 8,
+   "start": 26.85,
+   "end": 27.03
+  },
+  {
+   "w": "T3",
+   "line": 8,
+   "start": 27.06,
+   "end": 27.24
+  },
+  {
+   "w": "Code,",
+   "line": 8,
+   "start": 27.27,
+   "end": 27.53
+  },
+  {
+   "w": "Uso",
+   "line": 8,
+   "start": 27.71,
+   "end": 27.93
+  },
+  {
+   "w": "enseña",
+   "line": 8,
+   "start": 27.96,
+   "end": 28.3
+  },
+  {
+   "w": "tokens",
+   "line": 8,
+   "start": 28.33,
+   "end": 28.67
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 28.7,
+   "end": 28.84
+  },
+  {
+   "w": "aciertos",
+   "line": 8,
+   "start": 28.87,
+   "end": 29.29
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 29.32,
+   "end": 29.5
+  },
+  {
+   "w": "caché.",
+   "line": 8,
+   "start": 29.53,
+   "end": 29.83
+  },
+  {
+   "w": "La",
+   "line": 9,
+   "start": 30.21,
+   "end": 30.39
+  },
+  {
+   "w": "caché",
+   "line": 9,
+   "start": 30.42,
+   "end": 30.72
+  },
+  {
+   "w": "también",
+   "line": 9,
+   "start": 30.75,
+   "end": 31.13
+  },
+  {
+   "w": "cambia",
+   "line": 9,
+   "start": 31.16,
+   "end": 31.5
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 31.53,
+   "end": 31.71
+  },
+  {
+   "w": "cuenta.",
+   "line": 9,
+   "start": 31.74,
+   "end": 32.08
+  },
+  {
+   "w": "Si",
+   "line": 10,
+   "start": 32.46,
+   "end": 32.64
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 32.67,
+   "end": 32.85
+  },
+  {
+   "w": "modelo",
+   "line": 10,
+   "start": 32.88,
+   "end": 33.22
+  },
+  {
+   "w": "reutiliza",
+   "line": 10,
+   "start": 33.25,
+   "end": 33.71
+  },
+  {
+   "w": "lo",
+   "line": 10,
+   "start": 33.74,
+   "end": 33.92
+  },
+  {
+   "w": "ya",
+   "line": 10,
+   "start": 33.95,
+   "end": 34.13
+  },
+  {
+   "w": "leído,",
+   "line": 10,
+   "start": 34.16,
+   "end": 34.46
+  },
+  {
+   "w": "OpenAI",
+   "line": 10,
+   "start": 34.64,
+   "end": 34.98
+  },
+  {
+   "w": "lo",
+   "line": 10,
+   "start": 35.01,
+   "end": 35.19
+  },
+  {
+   "w": "cobra",
+   "line": 10,
+   "start": 35.22,
+   "end": 35.52
+  },
+  {
+   "w": "más",
+   "line": 10,
+   "start": 35.55,
+   "end": 35.77
+  },
+  {
+   "w": "barato.",
+   "line": 10,
+   "start": 35.8,
+   "end": 36.14
+  },
+  {
+   "w": "Su",
+   "line": 11,
+   "start": 36.52,
+   "end": 36.7
+  },
+  {
+   "w": "documentación",
+   "line": 11,
+   "start": 36.73,
+   "end": 37.35
+  },
+  {
+   "w": "habla",
+   "line": 11,
+   "start": 37.38,
+   "end": 37.68
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 37.71,
+   "end": 37.89
+  },
+  {
+   "w": "hasta",
+   "line": 11,
+   "start": 37.92,
+   "end": 38.22
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 38.25,
+   "end": 38.43
+  },
+  {
+   "w": "95",
+   "line": 11,
+   "start": 38.46,
+   "end": 38.64
+  },
+  {
+   "w": "%",
+   "line": 11,
+   "start": 38.67,
+   "end": 38.77
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 38.8,
+   "end": 38.98
+  },
+  {
+   "w": "descuento.",
+   "line": 11,
+   "start": 39.01,
+   "end": 39.47
+  },
+  {
+   "w": "Repite",
+   "line": 12,
+   "start": 39.85,
+   "end": 40.19
+  },
+  {
+   "w": "una",
+   "line": 12,
+   "start": 40.22,
+   "end": 40.44
+  },
+  {
+   "w": "prueba",
+   "line": 12,
+   "start": 40.47,
+   "end": 40.81
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 40.84,
+   "end": 41.02
+  },
+  {
+   "w": "Codex",
+   "line": 12,
+   "start": 41.05,
+   "end": 41.35
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 41.38,
+   "end": 41.52
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 41.55,
+   "end": 41.73
+  },
+  {
+   "w": "T3",
+   "line": 12,
+   "start": 41.76,
+   "end": 41.94
+  },
+  {
+   "w": "Code.",
+   "line": 12,
+   "start": 41.97,
+   "end": 42.23
+  },
+  {
+   "w": "Compara",
+   "line": 13,
+   "start": 42.61,
+   "end": 42.99
+  },
+  {
+   "w": "tokens",
+   "line": 13,
+   "start": 43.02,
+   "end": 43.36
+  },
+  {
+   "w": "y",
+   "line": 13,
+   "start": 43.39,
+   "end": 43.53
+  },
+  {
+   "w": "la",
+   "line": 13,
+   "start": 43.56,
+   "end": 43.74
+  },
+  {
+   "w": "parte",
+   "line": 13,
+   "start": 43.77,
+   "end": 44.07
+  },
+  {
+   "w": "cacheada.",
+   "line": 13,
+   "start": 44.1,
+   "end": 44.52
+  },
+  {
+   "w": "Mándaselo",
+   "line": 14,
+   "start": 44.9,
+   "end": 45.36
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 45.39,
+   "end": 45.53
+  },
+  {
+   "w": "quien",
+   "line": 14,
+   "start": 45.56,
+   "end": 45.86
+  },
+  {
+   "w": "mide",
+   "line": 14,
+   "start": 45.89,
+   "end": 46.15
+  },
+  {
+   "w": "el",
+   "line": 14,
+   "start": 46.18,
+   "end": 46.36
+  },
+  {
+   "w": "gasto",
+   "line": 14,
+   "start": 46.39,
+   "end": 46.69
+  },
+  {
+   "w": "de",
+   "line": 14,
+   "start": 46.72,
+   "end": 46.9
+  },
+  {
+   "w": "sus",
+   "line": 14,
+   "start": 46.93,
+   "end": 47.15
+  },
+  {
+   "w": "agentes.",
+   "line": 14,
+   "start": 47.18,
+   "end": 47.56
+  },
+  {
+   "w": "Sígueme",
+   "line": 15,
+   "start": 47.94,
+   "end": 48.32
+  },
+  {
+   "w": "en",
+   "line": 15,
+   "start": 48.35,
+   "end": 48.53
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 15,
+   "start": 48.56,
+   "end": 49.14
+  },
+  {
+   "w": "para",
+   "line": 15,
+   "start": 49.17,
+   "end": 49.43
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 49.46,
+   "end": 49.64
+  },
+  {
+   "w": "perderte",
+   "line": 15,
+   "start": 49.67,
+   "end": 50.09
+  },
+  {
+   "w": "más",
+   "line": 15,
+   "start": 50.12,
+   "end": 50.34
+  },
+  {
+   "w": "información",
+   "line": 15,
+   "start": 50.37,
+   "end": 50.91
+  },
+  {
+   "w": "útil.",
+   "line": 15,
+   "start": 50.94,
+   "end": 51.2
+  }
+ ]
+}
