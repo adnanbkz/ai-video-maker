@@ -16,6 +16,7 @@ Cada una tiene su `README.md`. Lee solo la del paso en el que estés.
 | [produccion/entrega/](produccion/entrega/README.md) | Nombres y Drive | Al entregar |
 | [produccion/publicacion/](produccion/publicacion/README.md) | Redes y web | Solo con su sí |
 | [proyecto/](proyecto/README.md) | Código y comandos: voz, transcripción, mezcla, render | Al trabajar en el ordenador |
+| [snacksde-ia/](snacksde-ia/README.md) | La cuenta hermana snacksde.ia: su flujo, su voz, su plantilla y sus herramientas | En los vídeos de snacksde.ia |
 
 `herdr-video/` y `solitario/` son proyectos aparte.
 
