@@ -244,12 +244,13 @@ const inAt = (i: number) => (i === SCENES_SETUP ? T.setup : SC[i].at);
 const panelGeo = (tex: THREE.Texture, i: number, t: number) => {
   const s = SC[i];
   const { w, h } = fit(tex, s.box!);
-  const kin = i === 0 ? 1 : ease(t, inAt(i) - 0.05, 0.5);
-  const kout = ease(t, endOf(i) - 0.08, 0.35, Easing.in(Easing.cubic));
-  // Las pantallas suben por un raíl vertical: entran desde abajo y salen por arriba.
-  const pos: V3 = [0, s.box![2] - (1 - kin) * 3.2 + kout * 3.6, (1 - kin) * -1.2];
-  const rot: V3 = [(1 - kin) * 0.7 - kout * 0.5, (s.rot ?? 0) + Math.sin(t * 0.5) * 0.03, 0];
-  return { w, h, pos, rot, on: t > inAt(i) - 0.05 && kout < 1 };
+  const start = inAt(i) + (i === SCENES_SETUP ? 0.2 : -0.05);
+  const kin = ease(t, start, 0.45);
+  const kout = ease(t, endOf(i) - 0.2, 0.25, Easing.in(Easing.cubic));
+  // Las pantallas recorren el pasillo: entran por la derecha y salen por la izquierda.
+  const pos: V3 = [(1 - kin) * 3 + -kout * 3, s.box![2], -(1 - kin + kout) * 1.5];
+  const rot: V3 = [0, (s.rot ?? 0) - (1 - kin) * 1.1 + kout * 1.1 + Math.sin(t * 0.5) * 0.03, 0];
+  return { w, h, pos, rot, on: t > start && kout < 1 };
 };
 const onPanel = (i: number, x: number, y: number, t: number, texs: Texs): V3 => {
   const g = panelGeo(texs[SC[i].img!], i, t);
@@ -522,6 +523,7 @@ const World: React.FC<{ texs: Texs }> = ({ texs }) => {
   const duo = enter(t, 11);
   const [da, db] = duoPos(t);
   const split = ease(t, T.setup - 0.25, 0.6);
+  const second = ease(t, T.setup + 0.3, 0.4);
   const ped = Math.max(1 - ease(t, T.post - 0.2, 0.4), ease(t, T.cta, 0.6));
   return (
     <>
@@ -567,9 +569,9 @@ const World: React.FC<{ texs: Texs }> = ({ texs }) => {
           )}
           {split > 0.01 && (
             <>
-              <Link a={da} b={db} col={GREEN} r={0.015} o={duo} />
-              <Pill p={mix3(da, db, (t * 0.9) % 1)} col={GREEN} s={1.6 * duo} />
-              <Core t={t + 1} pos={db} s={0.48 * split * duo} col={GREEN} />
+              <Link a={da} b={db} col={GREEN} r={0.015} o={duo * second} />
+              <Pill p={mix3(da, db, (t * 0.9) % 1)} col={GREEN} s={1.6 * duo * second} />
+              <Core t={t + 1} pos={db} s={0.48 * second * duo} col={GREEN} />
             </>
           )}
         </group>
@@ -606,7 +608,7 @@ const Labels: React.FC<{ texs: Texs }> = ({ texs }) => {
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       {LABELS.map((l, i) => {
-        const o = win(t, l.a, l.b - 0.1, 0.15);
+        const o = win(t, l.a, l.b - 0.2, 0.15);
         if (o <= 0.01) return null;
         const [ax, ay] = toPx(l.at(t, texs), t);
         const line = ease(t, l.a + 0.05, 0.2), txt = ease(t, l.a + 0.2, 0.2);
@@ -639,7 +641,7 @@ const Counter: React.FC = () => {
   return (
     <>
       {items.map((c) => {
-        const o = win(t, c.a, c.b, 0.15);
+        const o = win(t, c.a, c.b - 0.05, 0.12);
         if (o <= 0.01) return null;
         const v = c.from === null ? c.n : c.n * ease(t, c.from, 0.8, Easing.out(Easing.quad));
         return (
