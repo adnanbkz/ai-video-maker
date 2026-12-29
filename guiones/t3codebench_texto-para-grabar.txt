@@ -1,0 +1,17 @@
+Microsoft pone el servidor de T3 Code en su tabla.
+Theo Browne, CEO de T3, lo ve y reacciona.
+Él dice que es un momento de círculo completo.
+Esa frase es solo suya.
+La tabla está en el anuncio de TypeScript 7.1.
+Salió el 17 de diciembre.
+Microsoft mide cinco proyectos.
+Usa cuatro hilos y no genera archivos.
+En ese servidor, la comprobación baja de 23 a 16,9 segundos.
+Microsoft marca un 26,5 por ciento menos de tiempo.
+La memoria baja un 29 por ciento.
+En el anuncio, la gráfica dice tiempo de build.
+La frase de encima mide sin generar archivos.
+El caso clona el repositorio público de T3 Code.
+Si usas TypeScript, mide tu proyecto: cada fila cambia.
+Mándaselo a quien espera a que TypeScript termine de comprobar.
+Sígueme en noticiasde.ia para no perderte más información útil.

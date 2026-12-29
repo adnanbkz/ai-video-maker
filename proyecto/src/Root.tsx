@@ -24,6 +24,7 @@ import { RemotionRoot as Historialclaude } from "./reels/historialclaude/Root";
 import { RemotionRoot as T3grokbot } from "./reels/t3grokbot/Root";
 import { RemotionRoot as T3codextokens } from "./reels/t3codextokens/Root";
 import { RemotionRoot as T3appleplazo } from "./reels/t3appleplazo/Root";
+import { RemotionRoot as T3codebench } from "./reels/t3codebench/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -50,5 +51,6 @@ export const RemotionRoot: React.FC = () => (
     <T3grokbot />
     <T3codextokens />
     <T3appleplazo />
+    <T3codebench />
   </>
 );
