@@ -1,0 +1,16 @@
+¿T3 Code gasta más tokens que Codex a secas?
+Theo Browne, CEO de T3, da sus cifras.
+Según él, Codex gastaba unos 10.000 por tarea y T3 Code, unos 11.000.
+Eran cuatro casos con menos de 90.000 tokens en total.
+No publica la medición, solo su versión.
+T3 Code no sustituye a Codex, lo pone a trabajar por ti.
+Con tu misma cuenta, pagas lo que consuma tu proveedor.
+Para salir de dudas, mira tu propio consumo.
+En T3 Code, Uso enseña tokens y aciertos de caché.
+La caché también cambia la cuenta.
+Si el modelo reutiliza lo ya leído, OpenAI lo cobra más barato.
+Su documentación habla de hasta un 95 % de descuento.
+Repite una prueba en Codex y en T3 Code.
+Compara tokens y la parte cacheada.
+Mándaselo a quien mide el gasto de sus agentes.
+Sígueme en noticiasde.ia para no perderte más información útil.
