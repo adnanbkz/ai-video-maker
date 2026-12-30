@@ -1,0 +1,15 @@
+Bindu habla de un rumor sobre Gemini.
+Dice que alguien habría robado los pesos.
+Ella añade que no es para tanto.
+Su post no enseña ninguna prueba.
+Google publicó una nota el 29 de diciembre.
+Dice que un atacante entró en un entorno de pruebas.
+Se llevó copias de código de dos modelos.
+Esos modelos son Gemini 4 Hydrogen y Gemini 4 Carbon.
+La nota de Google no habla de los pesos.
+Dice que no hay señales de manipulación del modelo.
+Tampoco menciona acceso a datos de clientes ni de entrenamiento.
+Que la nota no nombre los pesos no prueba que estén a salvo.
+Solo prueba que Google no lo ha escrito en esa nota.
+Mándaselo a quien haya oído que se filtró Gemini.
+Sígueme en noticiasde.ia para no perderte más información útil.
