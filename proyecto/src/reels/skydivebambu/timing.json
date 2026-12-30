@@ -1,0 +1,894 @@
+{
+ "duration": 52.65,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Simon",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 0.73,
+   "end": 0.99
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.24
+  },
+  {
+   "w": "controló",
+   "line": 0,
+   "start": 1.27,
+   "end": 1.69
+  },
+  {
+   "w": "Bambu",
+   "line": 0,
+   "start": 1.72,
+   "end": 2.02
+  },
+  {
+   "w": "Studio",
+   "line": 0,
+   "start": 2.05,
+   "end": 2.39
+  },
+  {
+   "w": "con",
+   "line": 0,
+   "start": 2.42,
+   "end": 2.64
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 2.67,
+   "end": 2.85
+  },
+  {
+   "w": "voz.",
+   "line": 0,
+   "start": 2.88,
+   "end": 3.1
+  },
+  {
+   "w": "Adjunta",
+   "line": 1,
+   "start": 3.48,
+   "end": 3.86
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 3.89,
+   "end": 4.07
+  },
+  {
+   "w": "clip",
+   "line": 1,
+   "start": 4.1,
+   "end": 4.36
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.39,
+   "end": 4.57
+  },
+  {
+   "w": "Iron",
+   "line": 1,
+   "start": 4.6,
+   "end": 4.86
+  },
+  {
+   "w": "Man.",
+   "line": 1,
+   "start": 4.89,
+   "end": 5.11
+  },
+  {
+   "w": "Dice",
+   "line": 2,
+   "start": 5.49,
+   "end": 5.75
+  },
+  {
+   "w": "que",
+   "line": 2,
+   "start": 5.78,
+   "end": 6.0
+  },
+  {
+   "w": "usó",
+   "line": 2,
+   "start": 6.03,
+   "end": 6.25
+  },
+  {
+   "w": "Skydive",
+   "line": 2,
+   "start": 6.28,
+   "end": 6.66
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 6.69,
+   "end": 6.87
+  },
+  {
+   "w": "OpenAI",
+   "line": 2,
+   "start": 6.9,
+   "end": 7.24
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 7.27,
+   "end": 7.45
+  },
+  {
+   "w": "su",
+   "line": 2,
+   "start": 7.48,
+   "end": 7.66
+  },
+  {
+   "w": "Mac.",
+   "line": 2,
+   "start": 7.69,
+   "end": 7.91
+  },
+  {
+   "w": "Dice",
+   "line": 3,
+   "start": 8.29,
+   "end": 8.55
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 8.58,
+   "end": 8.8
+  },
+  {
+   "w": "describió",
+   "line": 3,
+   "start": 8.83,
+   "end": 9.29
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 9.32,
+   "end": 9.5
+  },
+  {
+   "w": "voz",
+   "line": 3,
+   "start": 9.53,
+   "end": 9.75
+  },
+  {
+   "w": "alta",
+   "line": 3,
+   "start": 9.78,
+   "end": 10.04
+  },
+  {
+   "w": "un",
+   "line": 3,
+   "start": 10.07,
+   "end": 10.25
+  },
+  {
+   "w": "objeto",
+   "line": 3,
+   "start": 10.28,
+   "end": 10.62
+  },
+  {
+   "w": "3D",
+   "line": 3,
+   "start": 10.65,
+   "end": 10.83
+  },
+  {
+   "w": "sencillo.",
+   "line": 3,
+   "start": 10.86,
+   "end": 11.28
+  },
+  {
+   "w": "Según",
+   "line": 4,
+   "start": 11.66,
+   "end": 11.96
+  },
+  {
+   "w": "él,",
+   "line": 4,
+   "start": 11.99,
+   "end": 12.17
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 12.35,
+   "end": 12.53
+  },
+  {
+   "w": "modeló",
+   "line": 4,
+   "start": 12.56,
+   "end": 12.9
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 12.93,
+   "end": 13.07
+  },
+  {
+   "w": "lo",
+   "line": 4,
+   "start": 13.1,
+   "end": 13.28
+  },
+  {
+   "w": "mandó",
+   "line": 4,
+   "start": 13.31,
+   "end": 13.61
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 13.64,
+   "end": 13.78
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 13.81,
+   "end": 13.99
+  },
+  {
+   "w": "impresora.",
+   "line": 4,
+   "start": 14.02,
+   "end": 14.48
+  },
+  {
+   "w": "El",
+   "line": 5,
+   "start": 14.86,
+   "end": 15.04
+  },
+  {
+   "w": "clip",
+   "line": 5,
+   "start": 15.07,
+   "end": 15.33
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 15.36,
+   "end": 15.54
+  },
+  {
+   "w": "enseña",
+   "line": 5,
+   "start": 15.57,
+   "end": 15.91
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 15.94,
+   "end": 16.12
+  },
+  {
+   "w": "pantalla:",
+   "line": 5,
+   "start": 16.15,
+   "end": 16.57
+  },
+  {
+   "w": "es",
+   "line": 6,
+   "start": 16.95,
+   "end": 17.13
+  },
+  {
+   "w": "una",
+   "line": 6,
+   "start": 17.16,
+   "end": 17.38
+  },
+  {
+   "w": "escena",
+   "line": 6,
+   "start": 17.41,
+   "end": 17.75
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 17.78,
+   "end": 17.96
+  },
+  {
+   "w": "Iron",
+   "line": 6,
+   "start": 17.99,
+   "end": 18.25
+  },
+  {
+   "w": "Man.",
+   "line": 6,
+   "start": 18.28,
+   "end": 18.5
+  },
+  {
+   "w": "OpenAI",
+   "line": 7,
+   "start": 18.88,
+   "end": 19.22
+  },
+  {
+   "w": "presenta",
+   "line": 7,
+   "start": 19.25,
+   "end": 19.67
+  },
+  {
+   "w": "Skydive",
+   "line": 7,
+   "start": 19.7,
+   "end": 20.08
+  },
+  {
+   "w": "como",
+   "line": 7,
+   "start": 20.11,
+   "end": 20.37
+  },
+  {
+   "w": "una",
+   "line": 7,
+   "start": 20.4,
+   "end": 20.62
+  },
+  {
+   "w": "interfaz",
+   "line": 7,
+   "start": 20.65,
+   "end": 21.07
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 21.1,
+   "end": 21.32
+  },
+  {
+   "w": "convierte",
+   "line": 7,
+   "start": 21.35,
+   "end": 21.81
+  },
+  {
+   "w": "palabras",
+   "line": 7,
+   "start": 21.84,
+   "end": 22.26
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 22.29,
+   "end": 22.47
+  },
+  {
+   "w": "acciones.",
+   "line": 7,
+   "start": 22.5,
+   "end": 22.92
+  },
+  {
+   "w": "En",
+   "line": 8,
+   "start": 23.3,
+   "end": 23.48
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 23.51,
+   "end": 23.69
+  },
+  {
+   "w": "página",
+   "line": 8,
+   "start": 23.72,
+   "end": 24.06
+  },
+  {
+   "w": "oficial",
+   "line": 8,
+   "start": 24.09,
+   "end": 24.47
+  },
+  {
+   "w": "ve",
+   "line": 8,
+   "start": 24.5,
+   "end": 24.68
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 24.71,
+   "end": 24.89
+  },
+  {
+   "w": "pantalla,",
+   "line": 8,
+   "start": 24.92,
+   "end": 25.34
+  },
+  {
+   "w": "hace",
+   "line": 8,
+   "start": 25.52,
+   "end": 25.78
+  },
+  {
+   "w": "clic",
+   "line": 8,
+   "start": 25.81,
+   "end": 26.07
+  },
+  {
+   "w": "y",
+   "line": 8,
+   "start": 26.1,
+   "end": 26.24
+  },
+  {
+   "w": "escribe",
+   "line": 8,
+   "start": 26.27,
+   "end": 26.65
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 26.68,
+   "end": 26.86
+  },
+  {
+   "w": "las",
+   "line": 8,
+   "start": 26.89,
+   "end": 27.11
+  },
+  {
+   "w": "apps.",
+   "line": 8,
+   "start": 27.14,
+   "end": 27.4
+  },
+  {
+   "w": "También",
+   "line": 9,
+   "start": 27.78,
+   "end": 28.16
+  },
+  {
+   "w": "se",
+   "line": 9,
+   "start": 28.19,
+   "end": 28.37
+  },
+  {
+   "w": "le",
+   "line": 9,
+   "start": 28.4,
+   "end": 28.58
+  },
+  {
+   "w": "puede",
+   "line": 9,
+   "start": 28.61,
+   "end": 28.91
+  },
+  {
+   "w": "hablar",
+   "line": 9,
+   "start": 28.94,
+   "end": 29.28
+  },
+  {
+   "w": "para",
+   "line": 9,
+   "start": 29.31,
+   "end": 29.57
+  },
+  {
+   "w": "pedirle",
+   "line": 9,
+   "start": 29.6,
+   "end": 29.98
+  },
+  {
+   "w": "una",
+   "line": 9,
+   "start": 30.01,
+   "end": 30.23
+  },
+  {
+   "w": "tarea.",
+   "line": 9,
+   "start": 30.26,
+   "end": 30.56
+  },
+  {
+   "w": "El",
+   "line": 10,
+   "start": 30.94,
+   "end": 31.12
+  },
+  {
+   "w": "centro",
+   "line": 10,
+   "start": 31.15,
+   "end": 31.49
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 31.52,
+   "end": 31.7
+  },
+  {
+   "w": "ayuda",
+   "line": 10,
+   "start": 31.73,
+   "end": 32.03
+  },
+  {
+   "w": "pide",
+   "line": 10,
+   "start": 32.06,
+   "end": 32.32
+  },
+  {
+   "w": "macOS",
+   "line": 10,
+   "start": 32.35,
+   "end": 32.65
+  },
+  {
+   "w": "26",
+   "line": 10,
+   "start": 32.68,
+   "end": 32.86
+  },
+  {
+   "w": "o",
+   "line": 10,
+   "start": 32.89,
+   "end": 33.03
+  },
+  {
+   "w": "posterior.",
+   "line": 10,
+   "start": 33.06,
+   "end": 33.52
+  },
+  {
+   "w": "Los",
+   "line": 11,
+   "start": 33.9,
+   "end": 34.12
+  },
+  {
+   "w": "planes",
+   "line": 11,
+   "start": 34.15,
+   "end": 34.49
+  },
+  {
+   "w": "Pro",
+   "line": 11,
+   "start": 34.52,
+   "end": 34.74
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 34.77,
+   "end": 34.95
+  },
+  {
+   "w": "incluyen",
+   "line": 11,
+   "start": 34.98,
+   "end": 35.4
+  },
+  {
+   "w": "fuera",
+   "line": 11,
+   "start": 35.43,
+   "end": 35.73
+  },
+  {
+   "w": "del",
+   "line": 11,
+   "start": 35.76,
+   "end": 35.98
+  },
+  {
+   "w": "Espacio",
+   "line": 11,
+   "start": 36.01,
+   "end": 36.39
+  },
+  {
+   "w": "Económico",
+   "line": 11,
+   "start": 36.42,
+   "end": 36.88
+  },
+  {
+   "w": "Europeo,",
+   "line": 11,
+   "start": 36.91,
+   "end": 37.29
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 37.47,
+   "end": 37.65
+  },
+  {
+   "w": "Reino",
+   "line": 11,
+   "start": 37.68,
+   "end": 37.98
+  },
+  {
+   "w": "Unido",
+   "line": 11,
+   "start": 38.01,
+   "end": 38.31
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 38.34,
+   "end": 38.48
+  },
+  {
+   "w": "Suiza.",
+   "line": 11,
+   "start": 38.51,
+   "end": 38.81
+  },
+  {
+   "w": "Un",
+   "line": 12,
+   "start": 39.19,
+   "end": 39.37
+  },
+  {
+   "w": "asiento",
+   "line": 12,
+   "start": 39.4,
+   "end": 39.78
+  },
+  {
+   "w": "Premium",
+   "line": 12,
+   "start": 39.81,
+   "end": 40.19
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 40.22,
+   "end": 40.4
+  },
+  {
+   "w": "ChatGPT",
+   "line": 12,
+   "start": 40.43,
+   "end": 40.81
+  },
+  {
+   "w": "Business",
+   "line": 12,
+   "start": 40.84,
+   "end": 41.26
+  },
+  {
+   "w": "puede",
+   "line": 12,
+   "start": 41.29,
+   "end": 41.59
+  },
+  {
+   "w": "usarlo",
+   "line": 12,
+   "start": 41.62,
+   "end": 41.96
+  },
+  {
+   "w": "también",
+   "line": 12,
+   "start": 41.99,
+   "end": 42.37
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 42.4,
+   "end": 42.58
+  },
+  {
+   "w": "esas",
+   "line": 12,
+   "start": 42.61,
+   "end": 42.87
+  },
+  {
+   "w": "regiones.",
+   "line": 12,
+   "start": 42.9,
+   "end": 43.32
+  },
+  {
+   "w": "Bambu",
+   "line": 13,
+   "start": 43.7,
+   "end": 44.0
+  },
+  {
+   "w": "Studio",
+   "line": 13,
+   "start": 44.03,
+   "end": 44.37
+  },
+  {
+   "w": "no",
+   "line": 13,
+   "start": 44.4,
+   "end": 44.58
+  },
+  {
+   "w": "aparece",
+   "line": 13,
+   "start": 44.61,
+   "end": 44.99
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 45.02,
+   "end": 45.2
+  },
+  {
+   "w": "esas",
+   "line": 13,
+   "start": 45.23,
+   "end": 45.49
+  },
+  {
+   "w": "páginas.",
+   "line": 13,
+   "start": 45.52,
+   "end": 45.9
+  },
+  {
+   "w": "Mándaselo",
+   "line": 14,
+   "start": 46.28,
+   "end": 46.74
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 46.77,
+   "end": 46.91
+  },
+  {
+   "w": "quien",
+   "line": 14,
+   "start": 46.94,
+   "end": 47.24
+  },
+  {
+   "w": "modela",
+   "line": 14,
+   "start": 47.27,
+   "end": 47.61
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 47.64,
+   "end": 47.82
+  },
+  {
+   "w": "3D.",
+   "line": 14,
+   "start": 47.85,
+   "end": 48.03
+  },
+  {
+   "w": "Sígueme",
+   "line": 15,
+   "start": 48.41,
+   "end": 48.79
+  },
+  {
+   "w": "en",
+   "line": 15,
+   "start": 48.82,
+   "end": 49.0
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 15,
+   "start": 49.03,
+   "end": 49.61
+  },
+  {
+   "w": "para",
+   "line": 15,
+   "start": 49.64,
+   "end": 49.9
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 49.93,
+   "end": 50.11
+  },
+  {
+   "w": "perderte",
+   "line": 15,
+   "start": 50.14,
+   "end": 50.56
+  },
+  {
+   "w": "más",
+   "line": 15,
+   "start": 50.59,
+   "end": 50.81
+  },
+  {
+   "w": "información",
+   "line": 15,
+   "start": 50.84,
+   "end": 51.38
+  },
+  {
+   "w": "útil.",
+   "line": 15,
+   "start": 51.41,
+   "end": 51.67
+  }
+ ]
+}
