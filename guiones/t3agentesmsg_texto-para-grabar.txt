@@ -1,0 +1,15 @@
+Theo enseña un gráfico de T3 Code.
+Dice que desde el 23 de diciembre la mayoría de prompts los mandan agentes.
+El gráfico dice que los agentes ya se escriben más que las personas.
+Mide mensajes por día.
+Llama mensajes de agentes a las llamadas t3_thread_send.
+Al final, entre agentes marca 13,2 millones.
+Los prompts de personas marcan 10,1 millones.
+Esas dos cifras se leen en el propio gráfico.
+Una línea vertical marca el primer día completo de Opus 5.6.
+El gráfico no explica cómo se contó cada mensaje.
+Luego Theo dice que en diciembre se procesaron más de 1,5 mil billones de tokens.
+Esa cifra solo la da él.
+En la web oficial de T3 Code no aparecen estos totales.
+Mándaselo a quien mide el uso de sus agentes.
+Sígueme en noticiasde.ia para no perderte más información útil.
