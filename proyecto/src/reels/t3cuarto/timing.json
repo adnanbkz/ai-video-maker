@@ -1,0 +1,624 @@
+{
+ "duration": 36.92,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Theo",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.66
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 0.69,
+   "end": 0.95
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.98,
+   "end": 1.2
+  },
+  {
+   "w": "T3",
+   "line": 0,
+   "start": 1.23,
+   "end": 1.41
+  },
+  {
+   "w": "Code",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.7
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 1.73,
+   "end": 1.91
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 1.94,
+   "end": 2.12
+  },
+  {
+   "w": "cuarta.",
+   "line": 0,
+   "start": 2.15,
+   "end": 2.49
+  },
+  {
+   "w": "Enseña",
+   "line": 1,
+   "start": 2.87,
+   "end": 3.21
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 3.24,
+   "end": 3.42
+  },
+  {
+   "w": "lista",
+   "line": 1,
+   "start": 3.45,
+   "end": 3.75
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.78,
+   "end": 3.96
+  },
+  {
+   "w": "herramientas",
+   "line": 1,
+   "start": 3.99,
+   "end": 4.57
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.6,
+   "end": 4.78
+  },
+  {
+   "w": "desarrollo.",
+   "line": 1,
+   "start": 4.81,
+   "end": 5.31
+  },
+  {
+   "w": "En",
+   "line": 2,
+   "start": 5.69,
+   "end": 5.87
+  },
+  {
+   "w": "esa",
+   "line": 2,
+   "start": 5.9,
+   "end": 6.12
+  },
+  {
+   "w": "lista,",
+   "line": 2,
+   "start": 6.15,
+   "end": 6.45
+  },
+  {
+   "w": "T3",
+   "line": 2,
+   "start": 6.63,
+   "end": 6.81
+  },
+  {
+   "w": "Code",
+   "line": 2,
+   "start": 6.84,
+   "end": 7.1
+  },
+  {
+   "w": "sale",
+   "line": 2,
+   "start": 7.13,
+   "end": 7.39
+  },
+  {
+   "w": "cuarta.",
+   "line": 2,
+   "start": 7.42,
+   "end": 7.76
+  },
+  {
+   "w": "Delante",
+   "line": 3,
+   "start": 8.14,
+   "end": 8.52
+  },
+  {
+   "w": "van",
+   "line": 3,
+   "start": 8.55,
+   "end": 8.77
+  },
+  {
+   "w": "TestFlight,",
+   "line": 3,
+   "start": 8.8,
+   "end": 9.3
+  },
+  {
+   "w": "GitHub",
+   "line": 3,
+   "start": 9.48,
+   "end": 9.82
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 9.85,
+   "end": 9.99
+  },
+  {
+   "w": "Sekai.",
+   "line": 3,
+   "start": 10.02,
+   "end": 10.32
+  },
+  {
+   "w": "Detrás",
+   "line": 4,
+   "start": 10.7,
+   "end": 11.04
+  },
+  {
+   "w": "salen",
+   "line": 4,
+   "start": 11.07,
+   "end": 11.37
+  },
+  {
+   "w": "a-Shell",
+   "line": 4,
+   "start": 11.4,
+   "end": 11.74
+  },
+  {
+   "w": "mini",
+   "line": 4,
+   "start": 11.77,
+   "end": 12.03
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 12.06,
+   "end": 12.2
+  },
+  {
+   "w": "Grok",
+   "line": 4,
+   "start": 12.23,
+   "end": 12.49
+  },
+  {
+   "w": "Build.",
+   "line": 4,
+   "start": 12.52,
+   "end": 12.82
+  },
+  {
+   "w": "Apple",
+   "line": 5,
+   "start": 13.2,
+   "end": 13.5
+  },
+  {
+   "w": "la",
+   "line": 5,
+   "start": 13.53,
+   "end": 13.71
+  },
+  {
+   "w": "pone",
+   "line": 5,
+   "start": 13.74,
+   "end": 14.0
+  },
+  {
+   "w": "cuarta",
+   "line": 5,
+   "start": 14.03,
+   "end": 14.37
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 14.4,
+   "end": 14.58
+  },
+  {
+   "w": "su",
+   "line": 5,
+   "start": 14.61,
+   "end": 14.79
+  },
+  {
+   "w": "lista",
+   "line": 5,
+   "start": 14.82,
+   "end": 15.12
+  },
+  {
+   "w": "oficial.",
+   "line": 5,
+   "start": 15.15,
+   "end": 15.53
+  },
+  {
+   "w": "Esa",
+   "line": 6,
+   "start": 15.91,
+   "end": 16.13
+  },
+  {
+   "w": "lista",
+   "line": 6,
+   "start": 16.16,
+   "end": 16.46
+  },
+  {
+   "w": "es",
+   "line": 6,
+   "start": 16.49,
+   "end": 16.67
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 16.7,
+   "end": 16.88
+  },
+  {
+   "w": "apps",
+   "line": 6,
+   "start": 16.91,
+   "end": 17.17
+  },
+  {
+   "w": "gratis",
+   "line": 6,
+   "start": 17.2,
+   "end": 17.54
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 17.57,
+   "end": 17.75
+  },
+  {
+   "w": "Estados",
+   "line": 6,
+   "start": 17.78,
+   "end": 18.16
+  },
+  {
+   "w": "Unidos.",
+   "line": 6,
+   "start": 18.19,
+   "end": 18.53
+  },
+  {
+   "w": "La",
+   "line": 7,
+   "start": 18.91,
+   "end": 19.09
+  },
+  {
+   "w": "ficha",
+   "line": 7,
+   "start": 19.12,
+   "end": 19.42
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 19.45,
+   "end": 19.63
+  },
+  {
+   "w": "T3",
+   "line": 7,
+   "start": 19.66,
+   "end": 19.84
+  },
+  {
+   "w": "Code",
+   "line": 7,
+   "start": 19.87,
+   "end": 20.13
+  },
+  {
+   "w": "también",
+   "line": 7,
+   "start": 20.16,
+   "end": 20.54
+  },
+  {
+   "w": "marca",
+   "line": 7,
+   "start": 20.57,
+   "end": 20.87
+  },
+  {
+   "w": "el",
+   "line": 7,
+   "start": 20.9,
+   "end": 21.08
+  },
+  {
+   "w": "cuarto.",
+   "line": 7,
+   "start": 21.11,
+   "end": 21.45
+  },
+  {
+   "w": "La",
+   "line": 8,
+   "start": 21.83,
+   "end": 22.01
+  },
+  {
+   "w": "ficha",
+   "line": 8,
+   "start": 22.04,
+   "end": 22.34
+  },
+  {
+   "w": "está",
+   "line": 8,
+   "start": 22.37,
+   "end": 22.63
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 22.66,
+   "end": 22.84
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 22.87,
+   "end": 23.05
+  },
+  {
+   "w": "versión",
+   "line": 8,
+   "start": 23.08,
+   "end": 23.46
+  },
+  {
+   "w": "2.6.3.",
+   "line": 8,
+   "start": 23.49,
+   "end": 23.71
+  },
+  {
+   "w": "El",
+   "line": 9,
+   "start": 24.09,
+   "end": 24.27
+  },
+  {
+   "w": "nombre",
+   "line": 9,
+   "start": 24.3,
+   "end": 24.64
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 24.67,
+   "end": 24.85
+  },
+  {
+   "w": "la",
+   "line": 9,
+   "start": 24.88,
+   "end": 25.06
+  },
+  {
+   "w": "ficha",
+   "line": 9,
+   "start": 25.09,
+   "end": 25.39
+  },
+  {
+   "w": "dice",
+   "line": 9,
+   "start": 25.42,
+   "end": 25.68
+  },
+  {
+   "w": "Coding",
+   "line": 9,
+   "start": 25.71,
+   "end": 26.05
+  },
+  {
+   "w": "Agents.",
+   "line": 9,
+   "start": 26.08,
+   "end": 26.42
+  },
+  {
+   "w": "Que",
+   "line": 10,
+   "start": 26.8,
+   "end": 27.02
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 27.05,
+   "end": 27.23
+  },
+  {
+   "w": "puesto",
+   "line": 10,
+   "start": 27.26,
+   "end": 27.6
+  },
+  {
+   "w": "sea",
+   "line": 10,
+   "start": 27.63,
+   "end": 27.85
+  },
+  {
+   "w": "de",
+   "line": 10,
+   "start": 27.88,
+   "end": 28.06
+  },
+  {
+   "w": "ahora",
+   "line": 10,
+   "start": 28.09,
+   "end": 28.39
+  },
+  {
+   "w": "solo",
+   "line": 10,
+   "start": 28.42,
+   "end": 28.68
+  },
+  {
+   "w": "lo",
+   "line": 10,
+   "start": 28.71,
+   "end": 28.89
+  },
+  {
+   "w": "dice",
+   "line": 10,
+   "start": 28.92,
+   "end": 29.18
+  },
+  {
+   "w": "Theo.",
+   "line": 10,
+   "start": 29.21,
+   "end": 29.47
+  },
+  {
+   "w": "Mándaselo",
+   "line": 11,
+   "start": 29.85,
+   "end": 30.31
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 30.34,
+   "end": 30.48
+  },
+  {
+   "w": "quien",
+   "line": 11,
+   "start": 30.51,
+   "end": 30.81
+  },
+  {
+   "w": "mira",
+   "line": 11,
+   "start": 30.84,
+   "end": 31.1
+  },
+  {
+   "w": "listas",
+   "line": 11,
+   "start": 31.13,
+   "end": 31.47
+  },
+  {
+   "w": "del",
+   "line": 11,
+   "start": 31.5,
+   "end": 31.72
+  },
+  {
+   "w": "App",
+   "line": 11,
+   "start": 31.75,
+   "end": 31.97
+  },
+  {
+   "w": "Store.",
+   "line": 11,
+   "start": 32.0,
+   "end": 32.3
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 32.68,
+   "end": 33.06
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 33.09,
+   "end": 33.27
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 12,
+   "start": 33.3,
+   "end": 33.88
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 33.91,
+   "end": 34.17
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 34.2,
+   "end": 34.38
+  },
+  {
+   "w": "perderte",
+   "line": 12,
+   "start": 34.41,
+   "end": 34.83
+  },
+  {
+   "w": "más",
+   "line": 12,
+   "start": 34.86,
+   "end": 35.08
+  },
+  {
+   "w": "información",
+   "line": 12,
+   "start": 35.11,
+   "end": 35.65
+  },
+  {
+   "w": "útil.",
+   "line": 12,
+   "start": 35.68,
+   "end": 35.94
+  }
+ ]
+}
