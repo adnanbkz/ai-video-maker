@@ -1,0 +1,17 @@
+Lauren dice que han contratado a un engineering manager.
+Le preguntan el nombre y ella responde Grok Build.
+La web oficial presenta Grok Build como agentes de código.
+En ese gráfico, ella aprueba el diseño y las decisiones.
+El engineering manager construye, revisa los PR y aterriza cambios.
+El Lander es el único que escribe en main.
+Los colaboradores humanos reclaman primero un issue.
+Debajo hay enjambres de agentes.
+Otro gráfico marca 5.386 commits en main en 7 días.
+También marca 3 reversiones.
+Esas cifras diarias suman 5.386.
+Un tercer gráfico dice que 22 minutos de comprobaciones se repiten en menos de 3.
+Antes marca 22 minutos y 18 segundos. Después, 2 minutos y 38 segundos.
+Esas cifras solo están en sus gráficos.
+La web oficial no anuncia esta contratación.
+Mándaselo a quien reparte el trabajo con agentes.
+Sígueme en noticiasde.ia para no perderte más información útil.

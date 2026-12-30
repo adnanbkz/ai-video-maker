@@ -1,0 +1,888 @@
+{
+ "duration": 55.54,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Lauren",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.74
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 0.77,
+   "end": 1.03
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.28
+  },
+  {
+   "w": "han",
+   "line": 0,
+   "start": 1.31,
+   "end": 1.53
+  },
+  {
+   "w": "contratado",
+   "line": 0,
+   "start": 1.56,
+   "end": 2.06
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 2.09,
+   "end": 2.23
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 2.26,
+   "end": 2.44
+  },
+  {
+   "w": "engineering",
+   "line": 0,
+   "start": 2.47,
+   "end": 3.01
+  },
+  {
+   "w": "manager.",
+   "line": 0,
+   "start": 3.04,
+   "end": 3.42
+  },
+  {
+   "w": "Le",
+   "line": 1,
+   "start": 3.8,
+   "end": 3.98
+  },
+  {
+   "w": "preguntan",
+   "line": 1,
+   "start": 4.01,
+   "end": 4.47
+  },
+  {
+   "w": "el",
+   "line": 1,
+   "start": 4.5,
+   "end": 4.68
+  },
+  {
+   "w": "nombre",
+   "line": 1,
+   "start": 4.71,
+   "end": 5.05
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.08,
+   "end": 5.22
+  },
+  {
+   "w": "ella",
+   "line": 1,
+   "start": 5.25,
+   "end": 5.51
+  },
+  {
+   "w": "responde",
+   "line": 1,
+   "start": 5.54,
+   "end": 5.96
+  },
+  {
+   "w": "Grok",
+   "line": 1,
+   "start": 5.99,
+   "end": 6.25
+  },
+  {
+   "w": "Build.",
+   "line": 1,
+   "start": 6.28,
+   "end": 6.58
+  },
+  {
+   "w": "La",
+   "line": 2,
+   "start": 6.96,
+   "end": 7.14
+  },
+  {
+   "w": "web",
+   "line": 2,
+   "start": 7.17,
+   "end": 7.39
+  },
+  {
+   "w": "oficial",
+   "line": 2,
+   "start": 7.42,
+   "end": 7.8
+  },
+  {
+   "w": "presenta",
+   "line": 2,
+   "start": 7.83,
+   "end": 8.25
+  },
+  {
+   "w": "Grok",
+   "line": 2,
+   "start": 8.28,
+   "end": 8.54
+  },
+  {
+   "w": "Build",
+   "line": 2,
+   "start": 8.57,
+   "end": 8.87
+  },
+  {
+   "w": "como",
+   "line": 2,
+   "start": 8.9,
+   "end": 9.16
+  },
+  {
+   "w": "agentes",
+   "line": 2,
+   "start": 9.19,
+   "end": 9.57
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 9.6,
+   "end": 9.78
+  },
+  {
+   "w": "código.",
+   "line": 2,
+   "start": 9.81,
+   "end": 10.15
+  },
+  {
+   "w": "En",
+   "line": 3,
+   "start": 10.53,
+   "end": 10.71
+  },
+  {
+   "w": "ese",
+   "line": 3,
+   "start": 10.74,
+   "end": 10.96
+  },
+  {
+   "w": "gráfico,",
+   "line": 3,
+   "start": 10.99,
+   "end": 11.37
+  },
+  {
+   "w": "ella",
+   "line": 3,
+   "start": 11.55,
+   "end": 11.81
+  },
+  {
+   "w": "aprueba",
+   "line": 3,
+   "start": 11.84,
+   "end": 12.22
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 12.25,
+   "end": 12.43
+  },
+  {
+   "w": "diseño",
+   "line": 3,
+   "start": 12.46,
+   "end": 12.8
+  },
+  {
+   "w": "y",
+   "line": 3,
+   "start": 12.83,
+   "end": 12.97
+  },
+  {
+   "w": "las",
+   "line": 3,
+   "start": 13.0,
+   "end": 13.22
+  },
+  {
+   "w": "decisiones.",
+   "line": 3,
+   "start": 13.25,
+   "end": 13.75
+  },
+  {
+   "w": "El",
+   "line": 4,
+   "start": 14.13,
+   "end": 14.31
+  },
+  {
+   "w": "engineering",
+   "line": 4,
+   "start": 14.34,
+   "end": 14.88
+  },
+  {
+   "w": "manager",
+   "line": 4,
+   "start": 14.91,
+   "end": 15.29
+  },
+  {
+   "w": "construye,",
+   "line": 4,
+   "start": 15.32,
+   "end": 15.78
+  },
+  {
+   "w": "revisa",
+   "line": 4,
+   "start": 15.96,
+   "end": 16.3
+  },
+  {
+   "w": "los",
+   "line": 4,
+   "start": 16.33,
+   "end": 16.55
+  },
+  {
+   "w": "PR",
+   "line": 4,
+   "start": 16.58,
+   "end": 16.76
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 16.79,
+   "end": 16.93
+  },
+  {
+   "w": "aterriza",
+   "line": 4,
+   "start": 16.96,
+   "end": 17.38
+  },
+  {
+   "w": "cambios.",
+   "line": 4,
+   "start": 17.41,
+   "end": 17.79
+  },
+  {
+   "w": "El",
+   "line": 5,
+   "start": 18.17,
+   "end": 18.35
+  },
+  {
+   "w": "Lander",
+   "line": 5,
+   "start": 18.38,
+   "end": 18.72
+  },
+  {
+   "w": "es",
+   "line": 5,
+   "start": 18.75,
+   "end": 18.93
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 18.96,
+   "end": 19.14
+  },
+  {
+   "w": "único",
+   "line": 5,
+   "start": 19.17,
+   "end": 19.47
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 19.5,
+   "end": 19.72
+  },
+  {
+   "w": "escribe",
+   "line": 5,
+   "start": 19.75,
+   "end": 20.13
+  },
+  {
+   "w": "en",
+   "line": 5,
+   "start": 20.16,
+   "end": 20.34
+  },
+  {
+   "w": "main.",
+   "line": 5,
+   "start": 20.37,
+   "end": 20.63
+  },
+  {
+   "w": "Los",
+   "line": 6,
+   "start": 21.01,
+   "end": 21.23
+  },
+  {
+   "w": "colaboradores",
+   "line": 6,
+   "start": 21.26,
+   "end": 21.88
+  },
+  {
+   "w": "humanos",
+   "line": 6,
+   "start": 21.91,
+   "end": 22.29
+  },
+  {
+   "w": "reclaman",
+   "line": 6,
+   "start": 22.32,
+   "end": 22.74
+  },
+  {
+   "w": "primero",
+   "line": 6,
+   "start": 22.77,
+   "end": 23.15
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 23.18,
+   "end": 23.36
+  },
+  {
+   "w": "issue.",
+   "line": 6,
+   "start": 23.39,
+   "end": 23.69
+  },
+  {
+   "w": "Debajo",
+   "line": 7,
+   "start": 24.07,
+   "end": 24.41
+  },
+  {
+   "w": "hay",
+   "line": 7,
+   "start": 24.44,
+   "end": 24.66
+  },
+  {
+   "w": "enjambres",
+   "line": 7,
+   "start": 24.69,
+   "end": 25.15
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 25.18,
+   "end": 25.36
+  },
+  {
+   "w": "agentes.",
+   "line": 7,
+   "start": 25.39,
+   "end": 25.77
+  },
+  {
+   "w": "Otro",
+   "line": 8,
+   "start": 26.15,
+   "end": 26.41
+  },
+  {
+   "w": "gráfico",
+   "line": 8,
+   "start": 26.44,
+   "end": 26.82
+  },
+  {
+   "w": "marca",
+   "line": 8,
+   "start": 26.85,
+   "end": 27.15
+  },
+  {
+   "w": "5.386",
+   "line": 8,
+   "start": 27.18,
+   "end": 27.44
+  },
+  {
+   "w": "commits",
+   "line": 8,
+   "start": 27.47,
+   "end": 27.85
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 27.88,
+   "end": 28.06
+  },
+  {
+   "w": "main",
+   "line": 8,
+   "start": 28.09,
+   "end": 28.35
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 28.38,
+   "end": 28.56
+  },
+  {
+   "w": "7",
+   "line": 8,
+   "start": 28.59,
+   "end": 28.73
+  },
+  {
+   "w": "días.",
+   "line": 8,
+   "start": 28.76,
+   "end": 29.02
+  },
+  {
+   "w": "También",
+   "line": 9,
+   "start": 29.4,
+   "end": 29.78
+  },
+  {
+   "w": "marca",
+   "line": 9,
+   "start": 29.81,
+   "end": 30.11
+  },
+  {
+   "w": "3",
+   "line": 9,
+   "start": 30.14,
+   "end": 30.28
+  },
+  {
+   "w": "reversiones.",
+   "line": 9,
+   "start": 30.31,
+   "end": 30.85
+  },
+  {
+   "w": "Esas",
+   "line": 10,
+   "start": 31.23,
+   "end": 31.49
+  },
+  {
+   "w": "cifras",
+   "line": 10,
+   "start": 31.52,
+   "end": 31.86
+  },
+  {
+   "w": "diarias",
+   "line": 10,
+   "start": 31.89,
+   "end": 32.27
+  },
+  {
+   "w": "suman",
+   "line": 10,
+   "start": 32.3,
+   "end": 32.6
+  },
+  {
+   "w": "5.386.",
+   "line": 10,
+   "start": 32.63,
+   "end": 32.89
+  },
+  {
+   "w": "Un",
+   "line": 11,
+   "start": 33.27,
+   "end": 33.45
+  },
+  {
+   "w": "tercer",
+   "line": 11,
+   "start": 33.48,
+   "end": 33.82
+  },
+  {
+   "w": "gráfico",
+   "line": 11,
+   "start": 33.85,
+   "end": 34.23
+  },
+  {
+   "w": "dice",
+   "line": 11,
+   "start": 34.26,
+   "end": 34.52
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 34.55,
+   "end": 34.77
+  },
+  {
+   "w": "22",
+   "line": 11,
+   "start": 34.8,
+   "end": 34.98
+  },
+  {
+   "w": "minutos",
+   "line": 11,
+   "start": 35.01,
+   "end": 35.39
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 35.42,
+   "end": 35.6
+  },
+  {
+   "w": "comprobaciones",
+   "line": 11,
+   "start": 35.63,
+   "end": 36.29
+  },
+  {
+   "w": "se",
+   "line": 11,
+   "start": 36.32,
+   "end": 36.5
+  },
+  {
+   "w": "repiten",
+   "line": 11,
+   "start": 36.53,
+   "end": 36.91
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 36.94,
+   "end": 37.12
+  },
+  {
+   "w": "menos",
+   "line": 11,
+   "start": 37.15,
+   "end": 37.45
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 37.48,
+   "end": 37.66
+  },
+  {
+   "w": "3.",
+   "line": 11,
+   "start": 37.69,
+   "end": 37.83
+  },
+  {
+   "w": "Antes",
+   "line": 12,
+   "start": 38.21,
+   "end": 38.51
+  },
+  {
+   "w": "marca",
+   "line": 12,
+   "start": 38.54,
+   "end": 38.84
+  },
+  {
+   "w": "22",
+   "line": 12,
+   "start": 38.87,
+   "end": 39.05
+  },
+  {
+   "w": "minutos",
+   "line": 12,
+   "start": 39.08,
+   "end": 39.46
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 39.49,
+   "end": 39.63
+  },
+  {
+   "w": "18",
+   "line": 12,
+   "start": 39.66,
+   "end": 39.84
+  },
+  {
+   "w": "segundos.",
+   "line": 12,
+   "start": 39.87,
+   "end": 40.29
+  },
+  {
+   "w": "Después,",
+   "line": 13,
+   "start": 40.67,
+   "end": 41.05
+  },
+  {
+   "w": "2",
+   "line": 13,
+   "start": 41.23,
+   "end": 41.37
+  },
+  {
+   "w": "minutos",
+   "line": 13,
+   "start": 41.4,
+   "end": 41.78
+  },
+  {
+   "w": "y",
+   "line": 13,
+   "start": 41.81,
+   "end": 41.95
+  },
+  {
+   "w": "38",
+   "line": 13,
+   "start": 41.98,
+   "end": 42.16
+  },
+  {
+   "w": "segundos.",
+   "line": 13,
+   "start": 42.19,
+   "end": 42.61
+  },
+  {
+   "w": "Esas",
+   "line": 14,
+   "start": 42.99,
+   "end": 43.25
+  },
+  {
+   "w": "cifras",
+   "line": 14,
+   "start": 43.28,
+   "end": 43.62
+  },
+  {
+   "w": "solo",
+   "line": 14,
+   "start": 43.65,
+   "end": 43.91
+  },
+  {
+   "w": "están",
+   "line": 14,
+   "start": 43.94,
+   "end": 44.24
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 44.27,
+   "end": 44.45
+  },
+  {
+   "w": "sus",
+   "line": 14,
+   "start": 44.48,
+   "end": 44.7
+  },
+  {
+   "w": "gráficos.",
+   "line": 14,
+   "start": 44.73,
+   "end": 45.15
+  },
+  {
+   "w": "La",
+   "line": 15,
+   "start": 45.53,
+   "end": 45.71
+  },
+  {
+   "w": "web",
+   "line": 15,
+   "start": 45.74,
+   "end": 45.96
+  },
+  {
+   "w": "oficial",
+   "line": 15,
+   "start": 45.99,
+   "end": 46.37
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 46.4,
+   "end": 46.58
+  },
+  {
+   "w": "anuncia",
+   "line": 15,
+   "start": 46.61,
+   "end": 46.99
+  },
+  {
+   "w": "esta",
+   "line": 15,
+   "start": 47.02,
+   "end": 47.28
+  },
+  {
+   "w": "contratación.",
+   "line": 15,
+   "start": 47.31,
+   "end": 47.89
+  },
+  {
+   "w": "Mándaselo",
+   "line": 16,
+   "start": 48.27,
+   "end": 48.73
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 48.76,
+   "end": 48.9
+  },
+  {
+   "w": "quien",
+   "line": 16,
+   "start": 48.93,
+   "end": 49.23
+  },
+  {
+   "w": "reparte",
+   "line": 16,
+   "start": 49.26,
+   "end": 49.64
+  },
+  {
+   "w": "el",
+   "line": 16,
+   "start": 49.67,
+   "end": 49.85
+  },
+  {
+   "w": "trabajo",
+   "line": 16,
+   "start": 49.88,
+   "end": 50.26
+  },
+  {
+   "w": "con",
+   "line": 16,
+   "start": 50.29,
+   "end": 50.51
+  },
+  {
+   "w": "agentes.",
+   "line": 16,
+   "start": 50.54,
+   "end": 50.92
+  },
+  {
+   "w": "Sígueme",
+   "line": 17,
+   "start": 51.3,
+   "end": 51.68
+  },
+  {
+   "w": "en",
+   "line": 17,
+   "start": 51.71,
+   "end": 51.89
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 17,
+   "start": 51.92,
+   "end": 52.5
+  },
+  {
+   "w": "para",
+   "line": 17,
+   "start": 52.53,
+   "end": 52.79
+  },
+  {
+   "w": "no",
+   "line": 17,
+   "start": 52.82,
+   "end": 53.0
+  },
+  {
+   "w": "perderte",
+   "line": 17,
+   "start": 53.03,
+   "end": 53.45
+  },
+  {
+   "w": "más",
+   "line": 17,
+   "start": 53.48,
+   "end": 53.7
+  },
+  {
+   "w": "información",
+   "line": 17,
+   "start": 53.73,
+   "end": 54.27
+  },
+  {
+   "w": "útil.",
+   "line": 17,
+   "start": 54.3,
+   "end": 54.56
+  }
+ ]
+}
