@@ -1,0 +1,882 @@
+{
+ "duration": 53.91,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Rauch",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 0.73,
+   "end": 0.99
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.24
+  },
+  {
+   "w": "el",
+   "line": 0,
+   "start": 1.27,
+   "end": 1.45
+  },
+  {
+   "w": "software",
+   "line": 0,
+   "start": 1.48,
+   "end": 1.9
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 1.93,
+   "end": 2.11
+  },
+  {
+   "w": "parece",
+   "line": 0,
+   "start": 2.14,
+   "end": 2.48
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 2.51,
+   "end": 2.65
+  },
+  {
+   "w": "Gentoo.",
+   "line": 0,
+   "start": 2.68,
+   "end": 3.02
+  },
+  {
+   "w": "Dice",
+   "line": 1,
+   "start": 3.4,
+   "end": 3.66
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 3.69,
+   "end": 3.91
+  },
+  {
+   "w": "hace",
+   "line": 1,
+   "start": 3.94,
+   "end": 4.2
+  },
+  {
+   "w": "más",
+   "line": 1,
+   "start": 4.23,
+   "end": 4.45
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.48,
+   "end": 4.66
+  },
+  {
+   "w": "20",
+   "line": 1,
+   "start": 4.69,
+   "end": 4.87
+  },
+  {
+   "w": "años",
+   "line": 1,
+   "start": 4.9,
+   "end": 5.16
+  },
+  {
+   "w": "se",
+   "line": 1,
+   "start": 5.19,
+   "end": 5.37
+  },
+  {
+   "w": "pasó",
+   "line": 1,
+   "start": 5.4,
+   "end": 5.66
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 5.69,
+   "end": 5.83
+  },
+  {
+   "w": "esa",
+   "line": 1,
+   "start": 5.86,
+   "end": 6.08
+  },
+  {
+   "w": "distribución.",
+   "line": 1,
+   "start": 6.11,
+   "end": 6.69
+  },
+  {
+   "w": "Según",
+   "line": 2,
+   "start": 7.07,
+   "end": 7.37
+  },
+  {
+   "w": "él,",
+   "line": 2,
+   "start": 7.4,
+   "end": 7.58
+  },
+  {
+   "w": "Portage",
+   "line": 2,
+   "start": 7.76,
+   "end": 8.14
+  },
+  {
+   "w": "compilaba",
+   "line": 2,
+   "start": 8.17,
+   "end": 8.63
+  },
+  {
+   "w": "todo",
+   "line": 2,
+   "start": 8.66,
+   "end": 8.92
+  },
+  {
+   "w": "desde",
+   "line": 2,
+   "start": 8.95,
+   "end": 9.25
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 9.28,
+   "end": 9.46
+  },
+  {
+   "w": "código",
+   "line": 2,
+   "start": 9.49,
+   "end": 9.83
+  },
+  {
+   "w": "fuente.",
+   "line": 2,
+   "start": 9.86,
+   "end": 10.2
+  },
+  {
+   "w": "La",
+   "line": 3,
+   "start": 10.58,
+   "end": 10.76
+  },
+  {
+   "w": "portada",
+   "line": 3,
+   "start": 10.79,
+   "end": 11.17
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 11.2,
+   "end": 11.38
+  },
+  {
+   "w": "Gentoo",
+   "line": 3,
+   "start": 11.41,
+   "end": 11.75
+  },
+  {
+   "w": "la",
+   "line": 3,
+   "start": 11.78,
+   "end": 11.96
+  },
+  {
+   "w": "llama",
+   "line": 3,
+   "start": 11.99,
+   "end": 12.29
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 12.32,
+   "end": 12.54
+  },
+  {
+   "w": "distribución",
+   "line": 3,
+   "start": 12.57,
+   "end": 13.15
+  },
+  {
+   "w": "basada",
+   "line": 3,
+   "start": 13.18,
+   "end": 13.52
+  },
+  {
+   "w": "en",
+   "line": 3,
+   "start": 13.55,
+   "end": 13.73
+  },
+  {
+   "w": "código",
+   "line": 3,
+   "start": 13.76,
+   "end": 14.1
+  },
+  {
+   "w": "fuente.",
+   "line": 3,
+   "start": 14.13,
+   "end": 14.47
+  },
+  {
+   "w": "Su",
+   "line": 4,
+   "start": 14.85,
+   "end": 15.03
+  },
+  {
+   "w": "manual",
+   "line": 4,
+   "start": 15.06,
+   "end": 15.4
+  },
+  {
+   "w": "dice",
+   "line": 4,
+   "start": 15.43,
+   "end": 15.69
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 15.72,
+   "end": 15.94
+  },
+  {
+   "w": "los",
+   "line": 4,
+   "start": 15.97,
+   "end": 16.19
+  },
+  {
+   "w": "paquetes",
+   "line": 4,
+   "start": 16.22,
+   "end": 16.64
+  },
+  {
+   "w": "se",
+   "line": 4,
+   "start": 16.67,
+   "end": 16.85
+  },
+  {
+   "w": "instalan",
+   "line": 4,
+   "start": 16.88,
+   "end": 17.3
+  },
+  {
+   "w": "compilando",
+   "line": 4,
+   "start": 17.33,
+   "end": 17.83
+  },
+  {
+   "w": "ese",
+   "line": 4,
+   "start": 17.86,
+   "end": 18.08
+  },
+  {
+   "w": "código.",
+   "line": 4,
+   "start": 18.11,
+   "end": 18.45
+  },
+  {
+   "w": "El",
+   "line": 5,
+   "start": 18.83,
+   "end": 19.01
+  },
+  {
+   "w": "mismo",
+   "line": 5,
+   "start": 19.04,
+   "end": 19.34
+  },
+  {
+   "w": "manual",
+   "line": 5,
+   "start": 19.37,
+   "end": 19.71
+  },
+  {
+   "w": "admite",
+   "line": 5,
+   "start": 19.74,
+   "end": 20.08
+  },
+  {
+   "w": "paquetes",
+   "line": 5,
+   "start": 20.11,
+   "end": 20.53
+  },
+  {
+   "w": "binarios",
+   "line": 5,
+   "start": 20.56,
+   "end": 20.98
+  },
+  {
+   "w": "compilados.",
+   "line": 5,
+   "start": 21.01,
+   "end": 21.51
+  },
+  {
+   "w": "Por",
+   "line": 6,
+   "start": 21.89,
+   "end": 22.11
+  },
+  {
+   "w": "defecto,",
+   "line": 6,
+   "start": 22.14,
+   "end": 22.52
+  },
+  {
+   "w": "Portage",
+   "line": 6,
+   "start": 22.7,
+   "end": 23.08
+  },
+  {
+   "w": "sigue",
+   "line": 6,
+   "start": 23.11,
+   "end": 23.41
+  },
+  {
+   "w": "compilando",
+   "line": 6,
+   "start": 23.44,
+   "end": 23.94
+  },
+  {
+   "w": "desde",
+   "line": 6,
+   "start": 23.97,
+   "end": 24.27
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 24.3,
+   "end": 24.48
+  },
+  {
+   "w": "código",
+   "line": 6,
+   "start": 24.51,
+   "end": 24.85
+  },
+  {
+   "w": "fuente.",
+   "line": 6,
+   "start": 24.88,
+   "end": 25.22
+  },
+  {
+   "w": "Rauch",
+   "line": 7,
+   "start": 25.6,
+   "end": 25.9
+  },
+  {
+   "w": "dice",
+   "line": 7,
+   "start": 25.93,
+   "end": 26.19
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 26.22,
+   "end": 26.44
+  },
+  {
+   "w": "Gentoo",
+   "line": 7,
+   "start": 26.47,
+   "end": 26.81
+  },
+  {
+   "w": "se",
+   "line": 7,
+   "start": 26.84,
+   "end": 27.02
+  },
+  {
+   "w": "quedó",
+   "line": 7,
+   "start": 27.05,
+   "end": 27.35
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 27.38,
+   "end": 27.56
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 27.59,
+   "end": 27.77
+  },
+  {
+   "w": "grupo",
+   "line": 7,
+   "start": 27.8,
+   "end": 28.1
+  },
+  {
+   "w": "pequeño.",
+   "line": 7,
+   "start": 28.13,
+   "end": 28.51
+  },
+  {
+   "w": "Dice",
+   "line": 8,
+   "start": 28.89,
+   "end": 29.15
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 29.18,
+   "end": 29.4
+  },
+  {
+   "w": "él",
+   "line": 8,
+   "start": 29.43,
+   "end": 29.61
+  },
+  {
+   "w": "volvió",
+   "line": 8,
+   "start": 29.64,
+   "end": 29.98
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 30.01,
+   "end": 30.15
+  },
+  {
+   "w": "Debian.",
+   "line": 8,
+   "start": 30.18,
+   "end": 30.52
+  },
+  {
+   "w": "Debian",
+   "line": 9,
+   "start": 30.9,
+   "end": 31.24
+  },
+  {
+   "w": "describe",
+   "line": 9,
+   "start": 31.27,
+   "end": 31.69
+  },
+  {
+   "w": "sus",
+   "line": 9,
+   "start": 31.72,
+   "end": 31.94
+  },
+  {
+   "w": "paquetes",
+   "line": 9,
+   "start": 31.97,
+   "end": 32.39
+  },
+  {
+   "w": "como",
+   "line": 9,
+   "start": 32.42,
+   "end": 32.68
+  },
+  {
+   "w": "software",
+   "line": 9,
+   "start": 32.71,
+   "end": 33.13
+  },
+  {
+   "w": "compilado.",
+   "line": 9,
+   "start": 33.16,
+   "end": 33.62
+  },
+  {
+   "w": "Ahora",
+   "line": 10,
+   "start": 34.0,
+   "end": 34.3
+  },
+  {
+   "w": "Rauch",
+   "line": 10,
+   "start": 34.33,
+   "end": 34.63
+  },
+  {
+   "w": "dice",
+   "line": 10,
+   "start": 34.66,
+   "end": 34.92
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 34.95,
+   "end": 35.17
+  },
+  {
+   "w": "los",
+   "line": 10,
+   "start": 35.2,
+   "end": 35.42
+  },
+  {
+   "w": "agentes",
+   "line": 10,
+   "start": 35.45,
+   "end": 35.83
+  },
+  {
+   "w": "pueden",
+   "line": 10,
+   "start": 35.86,
+   "end": 36.2
+  },
+  {
+   "w": "hacer",
+   "line": 10,
+   "start": 36.23,
+   "end": 36.53
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 36.56,
+   "end": 36.74
+  },
+  {
+   "w": "software",
+   "line": 10,
+   "start": 36.77,
+   "end": 37.19
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 37.22,
+   "end": 37.36
+  },
+  {
+   "w": "tu",
+   "line": 10,
+   "start": 37.39,
+   "end": 37.57
+  },
+  {
+   "w": "medida.",
+   "line": 10,
+   "start": 37.6,
+   "end": 37.94
+  },
+  {
+   "w": "Dice",
+   "line": 11,
+   "start": 38.32,
+   "end": 38.58
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 38.61,
+   "end": 38.83
+  },
+  {
+   "w": "esos",
+   "line": 11,
+   "start": 38.86,
+   "end": 39.12
+  },
+  {
+   "w": "agentes",
+   "line": 11,
+   "start": 39.15,
+   "end": 39.53
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 39.56,
+   "end": 39.74
+  },
+  {
+   "w": "construyen,",
+   "line": 11,
+   "start": 39.77,
+   "end": 40.27
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 40.45,
+   "end": 40.63
+  },
+  {
+   "w": "aseguran",
+   "line": 11,
+   "start": 40.66,
+   "end": 41.08
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 41.11,
+   "end": 41.25
+  },
+  {
+   "w": "lo",
+   "line": 11,
+   "start": 41.28,
+   "end": 41.46
+  },
+  {
+   "w": "comprueban.",
+   "line": 11,
+   "start": 41.49,
+   "end": 41.99
+  },
+  {
+   "w": "Esa",
+   "line": 12,
+   "start": 42.37,
+   "end": 42.59
+  },
+  {
+   "w": "idea",
+   "line": 12,
+   "start": 42.62,
+   "end": 42.88
+  },
+  {
+   "w": "solo",
+   "line": 12,
+   "start": 42.91,
+   "end": 43.17
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 43.2,
+   "end": 43.38
+  },
+  {
+   "w": "cuenta",
+   "line": 12,
+   "start": 43.41,
+   "end": 43.75
+  },
+  {
+   "w": "él.",
+   "line": 12,
+   "start": 43.78,
+   "end": 43.96
+  },
+  {
+   "w": "En",
+   "line": 13,
+   "start": 44.34,
+   "end": 44.52
+  },
+  {
+   "w": "la",
+   "line": 13,
+   "start": 44.55,
+   "end": 44.73
+  },
+  {
+   "w": "portada",
+   "line": 13,
+   "start": 44.76,
+   "end": 45.14
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 45.17,
+   "end": 45.35
+  },
+  {
+   "w": "Gentoo",
+   "line": 13,
+   "start": 45.38,
+   "end": 45.72
+  },
+  {
+   "w": "no",
+   "line": 13,
+   "start": 45.75,
+   "end": 45.93
+  },
+  {
+   "w": "aparece",
+   "line": 13,
+   "start": 45.96,
+   "end": 46.34
+  },
+  {
+   "w": "esa",
+   "line": 13,
+   "start": 46.37,
+   "end": 46.59
+  },
+  {
+   "w": "era.",
+   "line": 13,
+   "start": 46.62,
+   "end": 46.84
+  },
+  {
+   "w": "Mándaselo",
+   "line": 14,
+   "start": 47.22,
+   "end": 47.68
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 47.71,
+   "end": 47.85
+  },
+  {
+   "w": "quien",
+   "line": 14,
+   "start": 47.88,
+   "end": 48.18
+  },
+  {
+   "w": "programa",
+   "line": 14,
+   "start": 48.21,
+   "end": 48.63
+  },
+  {
+   "w": "con",
+   "line": 14,
+   "start": 48.66,
+   "end": 48.88
+  },
+  {
+   "w": "agentes.",
+   "line": 14,
+   "start": 48.91,
+   "end": 49.29
+  },
+  {
+   "w": "Sígueme",
+   "line": 15,
+   "start": 49.67,
+   "end": 50.05
+  },
+  {
+   "w": "en",
+   "line": 15,
+   "start": 50.08,
+   "end": 50.26
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 15,
+   "start": 50.29,
+   "end": 50.87
+  },
+  {
+   "w": "para",
+   "line": 15,
+   "start": 50.9,
+   "end": 51.16
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 51.19,
+   "end": 51.37
+  },
+  {
+   "w": "perderte",
+   "line": 15,
+   "start": 51.4,
+   "end": 51.82
+  },
+  {
+   "w": "más",
+   "line": 15,
+   "start": 51.85,
+   "end": 52.07
+  },
+  {
+   "w": "información",
+   "line": 15,
+   "start": 52.1,
+   "end": 52.64
+  },
+  {
+   "w": "útil.",
+   "line": 15,
+   "start": 52.67,
+   "end": 52.93
+  }
+ ]
+}
