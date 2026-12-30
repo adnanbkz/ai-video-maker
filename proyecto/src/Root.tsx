@@ -36,6 +36,7 @@ import { RemotionRoot as GeminiPesos } from "./reels/gemini-pesos/Root";
 import { RemotionRoot as BinduReembolso } from "./reels/bindureembolso/Root";
 import { RemotionRoot as T3millon } from "./reels/t3millon/Root";
 import { RemotionRoot as T3sinrespuesta } from "./reels/t3sinrespuesta/Root";
+import { RemotionRoot as Swyxlimites } from "./reels/swyxlimites/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -74,5 +75,6 @@ export const RemotionRoot: React.FC = () => (
     <BinduReembolso />
     <T3millon />
     <T3sinrespuesta />
+    <Swyxlimites />
   </>
 );
