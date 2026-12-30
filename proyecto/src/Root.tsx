@@ -27,6 +27,7 @@ import { RemotionRoot as T3appleplazo } from "./reels/t3appleplazo/Root";
 import { RemotionRoot as T3codebench } from "./reels/t3codebench/Root";
 import { RemotionRoot as T3applereenvio } from "./reels/t3applereenvio/Root";
 import { RemotionRoot as T3sshvuelo } from "./reels/t3sshvuelo/Root";
+import { RemotionRoot as T3agentesmsg } from "./reels/t3agentesmsg/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -56,5 +57,6 @@ export const RemotionRoot: React.FC = () => (
     <T3codebench />
     <T3applereenvio />
     <T3sshvuelo />
+    <T3agentesmsg />
   </>
 );
