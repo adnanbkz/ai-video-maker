@@ -1,0 +1,16 @@
+Rauch dice que el software se parece a Gentoo.
+Dice que hace más de 20 años se pasó a esa distribución.
+Según él, Portage compilaba todo desde el código fuente.
+La portada de Gentoo la llama una distribución basada en código fuente.
+Su manual dice que los paquetes se instalan compilando ese código.
+El mismo manual admite paquetes binarios compilados.
+Por defecto, Portage sigue compilando desde el código fuente.
+Rauch dice que Gentoo se quedó en un grupo pequeño.
+Dice que él volvió a Debian.
+Debian describe sus paquetes como software compilado.
+Ahora Rauch dice que los agentes pueden hacer el software a tu medida.
+Dice que esos agentes lo construyen, lo aseguran y lo comprueban.
+Esa idea solo la cuenta él.
+En la portada de Gentoo no aparece esa era.
+Mándaselo a quien programa con agentes.
+Sígueme en noticiasde.ia para no perderte más información útil.
