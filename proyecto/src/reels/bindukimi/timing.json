@@ -1,0 +1,546 @@
+{
+ "duration": 34.27,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Bindu",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 0.73,
+   "end": 0.99
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.24
+  },
+  {
+   "w": "Kimi",
+   "line": 0,
+   "start": 1.27,
+   "end": 1.53
+  },
+  {
+   "w": "lidera",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.9
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 1.93,
+   "end": 2.11
+  },
+  {
+   "w": "abierto.",
+   "line": 0,
+   "start": 2.14,
+   "end": 2.52
+  },
+  {
+   "w": "Enseña",
+   "line": 1,
+   "start": 2.9,
+   "end": 3.24
+  },
+  {
+   "w": "una",
+   "line": 1,
+   "start": 3.27,
+   "end": 3.49
+  },
+  {
+   "w": "tabla",
+   "line": 1,
+   "start": 3.52,
+   "end": 3.82
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 3.85,
+   "end": 4.03
+  },
+  {
+   "w": "LiveBench.",
+   "line": 1,
+   "start": 4.06,
+   "end": 4.52
+  },
+  {
+   "w": "Kimi",
+   "line": 2,
+   "start": 4.9,
+   "end": 5.16
+  },
+  {
+   "w": "marca",
+   "line": 2,
+   "start": 5.19,
+   "end": 5.49
+  },
+  {
+   "w": "70,3",
+   "line": 2,
+   "start": 5.52,
+   "end": 5.74
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 5.77,
+   "end": 5.95
+  },
+  {
+   "w": "esa",
+   "line": 2,
+   "start": 5.98,
+   "end": 6.2
+  },
+  {
+   "w": "tabla.",
+   "line": 2,
+   "start": 6.23,
+   "end": 6.53
+  },
+  {
+   "w": "DeepSeek",
+   "line": 3,
+   "start": 6.91,
+   "end": 7.33
+  },
+  {
+   "w": "marca",
+   "line": 3,
+   "start": 7.36,
+   "end": 7.66
+  },
+  {
+   "w": "70,2.",
+   "line": 3,
+   "start": 7.69,
+   "end": 7.91
+  },
+  {
+   "w": "Mistral",
+   "line": 4,
+   "start": 8.29,
+   "end": 8.67
+  },
+  {
+   "w": "marca",
+   "line": 4,
+   "start": 8.7,
+   "end": 9.0
+  },
+  {
+   "w": "70,0.",
+   "line": 4,
+   "start": 9.03,
+   "end": 9.25
+  },
+  {
+   "w": "Los",
+   "line": 5,
+   "start": 9.63,
+   "end": 9.85
+  },
+  {
+   "w": "tres",
+   "line": 5,
+   "start": 9.88,
+   "end": 10.14
+  },
+  {
+   "w": "primeros",
+   "line": 5,
+   "start": 10.17,
+   "end": 10.59
+  },
+  {
+   "w": "abiertos",
+   "line": 5,
+   "start": 10.62,
+   "end": 11.04
+  },
+  {
+   "w": "van",
+   "line": 5,
+   "start": 11.07,
+   "end": 11.29
+  },
+  {
+   "w": "casi",
+   "line": 5,
+   "start": 11.32,
+   "end": 11.58
+  },
+  {
+   "w": "juntos.",
+   "line": 5,
+   "start": 11.61,
+   "end": 11.95
+  },
+  {
+   "w": "LiveBench",
+   "line": 6,
+   "start": 12.33,
+   "end": 12.79
+  },
+  {
+   "w": "actualizó",
+   "line": 6,
+   "start": 12.82,
+   "end": 13.28
+  },
+  {
+   "w": "esa",
+   "line": 6,
+   "start": 13.31,
+   "end": 13.53
+  },
+  {
+   "w": "tabla",
+   "line": 6,
+   "start": 13.56,
+   "end": 13.86
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 13.89,
+   "end": 14.07
+  },
+  {
+   "w": "16",
+   "line": 6,
+   "start": 14.1,
+   "end": 14.28
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 14.31,
+   "end": 14.49
+  },
+  {
+   "w": "diciembre.",
+   "line": 6,
+   "start": 14.52,
+   "end": 14.98
+  },
+  {
+   "w": "En",
+   "line": 7,
+   "start": 15.36,
+   "end": 15.54
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 15.57,
+   "end": 15.75
+  },
+  {
+   "w": "tabla,",
+   "line": 7,
+   "start": 15.78,
+   "end": 16.08
+  },
+  {
+   "w": "Kimi",
+   "line": 7,
+   "start": 16.26,
+   "end": 16.52
+  },
+  {
+   "w": "figura",
+   "line": 7,
+   "start": 16.55,
+   "end": 16.89
+  },
+  {
+   "w": "como",
+   "line": 7,
+   "start": 16.92,
+   "end": 17.18
+  },
+  {
+   "w": "abierto.",
+   "line": 7,
+   "start": 17.21,
+   "end": 17.59
+  },
+  {
+   "w": "El",
+   "line": 8,
+   "start": 17.97,
+   "end": 18.15
+  },
+  {
+   "w": "25",
+   "line": 8,
+   "start": 18.18,
+   "end": 18.36
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 18.39,
+   "end": 18.57
+  },
+  {
+   "w": "diciembre,",
+   "line": 8,
+   "start": 18.6,
+   "end": 19.06
+  },
+  {
+   "w": "Kimi",
+   "line": 8,
+   "start": 19.24,
+   "end": 19.5
+  },
+  {
+   "w": "dijo",
+   "line": 8,
+   "start": 19.53,
+   "end": 19.79
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 19.82,
+   "end": 20.04
+  },
+  {
+   "w": "abriría",
+   "line": 8,
+   "start": 20.07,
+   "end": 20.45
+  },
+  {
+   "w": "los",
+   "line": 8,
+   "start": 20.48,
+   "end": 20.7
+  },
+  {
+   "w": "pesos.",
+   "line": 8,
+   "start": 20.73,
+   "end": 21.03
+  },
+  {
+   "w": "Su",
+   "line": 9,
+   "start": 21.41,
+   "end": 21.59
+  },
+  {
+   "w": "cuenta",
+   "line": 9,
+   "start": 21.62,
+   "end": 21.96
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 21.99,
+   "end": 22.17
+  },
+  {
+   "w": "Hugging",
+   "line": 9,
+   "start": 22.2,
+   "end": 22.58
+  },
+  {
+   "w": "Face",
+   "line": 9,
+   "start": 22.61,
+   "end": 22.87
+  },
+  {
+   "w": "no",
+   "line": 9,
+   "start": 22.9,
+   "end": 23.08
+  },
+  {
+   "w": "publica",
+   "line": 9,
+   "start": 23.11,
+   "end": 23.49
+  },
+  {
+   "w": "K3.2.",
+   "line": 9,
+   "start": 23.52,
+   "end": 23.74
+  },
+  {
+   "w": "Que",
+   "line": 10,
+   "start": 24.12,
+   "end": 24.34
+  },
+  {
+   "w": "sea",
+   "line": 10,
+   "start": 24.37,
+   "end": 24.59
+  },
+  {
+   "w": "veinte",
+   "line": 10,
+   "start": 24.62,
+   "end": 24.96
+  },
+  {
+   "w": "veces",
+   "line": 10,
+   "start": 24.99,
+   "end": 25.29
+  },
+  {
+   "w": "más",
+   "line": 10,
+   "start": 25.32,
+   "end": 25.54
+  },
+  {
+   "w": "barato",
+   "line": 10,
+   "start": 25.57,
+   "end": 25.91
+  },
+  {
+   "w": "solo",
+   "line": 10,
+   "start": 25.94,
+   "end": 26.2
+  },
+  {
+   "w": "lo",
+   "line": 10,
+   "start": 26.23,
+   "end": 26.41
+  },
+  {
+   "w": "dice",
+   "line": 10,
+   "start": 26.44,
+   "end": 26.7
+  },
+  {
+   "w": "Bindu.",
+   "line": 10,
+   "start": 26.73,
+   "end": 27.03
+  },
+  {
+   "w": "Mándaselo",
+   "line": 11,
+   "start": 27.41,
+   "end": 27.87
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 27.9,
+   "end": 28.04
+  },
+  {
+   "w": "quien",
+   "line": 11,
+   "start": 28.07,
+   "end": 28.37
+  },
+  {
+   "w": "mira",
+   "line": 11,
+   "start": 28.4,
+   "end": 28.66
+  },
+  {
+   "w": "tablas",
+   "line": 11,
+   "start": 28.69,
+   "end": 29.03
+  },
+  {
+   "w": "de",
+   "line": 11,
+   "start": 29.06,
+   "end": 29.24
+  },
+  {
+   "w": "modelos.",
+   "line": 11,
+   "start": 29.27,
+   "end": 29.65
+  },
+  {
+   "w": "Sígueme",
+   "line": 12,
+   "start": 30.03,
+   "end": 30.41
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 30.44,
+   "end": 30.62
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 12,
+   "start": 30.65,
+   "end": 31.23
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 31.26,
+   "end": 31.52
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 31.55,
+   "end": 31.73
+  },
+  {
+   "w": "perderte",
+   "line": 12,
+   "start": 31.76,
+   "end": 32.18
+  },
+  {
+   "w": "más",
+   "line": 12,
+   "start": 32.21,
+   "end": 32.43
+  },
+  {
+   "w": "información",
+   "line": 12,
+   "start": 32.46,
+   "end": 33.0
+  },
+  {
+   "w": "útil.",
+   "line": 12,
+   "start": 33.03,
+   "end": 33.29
+  }
+ ]
+}
