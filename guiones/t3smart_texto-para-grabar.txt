@@ -1,0 +1,13 @@
+Windows te avisa en azul al abrir la app de Theo.
+La captura dice: Windows protected your PC.
+SmartScreen paró una app que no reconoce.
+Theo la cita y anuncia un millón de usuarios.
+Esa cifra es suya. La web dice más de quinientos mil devs.
+Él dice que firman en Azure, como pide Microsoft.
+Y pide que arreglen esos avisos.
+Pero Microsoft escribe otra cosa.
+Firmada o no, una app puede avisar hasta ganar reputación.
+El aviso no demuestra que la app sea falsa.
+Si bajas algo en Windows, mira quién lo firma.
+Si un amigo instala apps fuera de la tienda, mándaselo.
+Sígueme en noticiasde.ia para no perderte más información útil.

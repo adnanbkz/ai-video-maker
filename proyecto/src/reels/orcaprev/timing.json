@@ -1,0 +1,774 @@
+{
+ "duration": 64.15,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Theo",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "w": "dice",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.9
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.35
+  },
+  {
+   "w": "Orca",
+   "line": 0,
+   "start": 1.41,
+   "end": 1.83
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 1.89,
+   "end": 2.23
+  },
+  {
+   "w": "ve",
+   "line": 0,
+   "start": 2.29,
+   "end": 2.65
+  },
+  {
+   "w": "genial.",
+   "line": 0,
+   "start": 2.71,
+   "end": 3.21
+  },
+  {
+   "w": "Orca",
+   "line": 1,
+   "start": 3.43,
+   "end": 3.85
+  },
+  {
+   "w": "enseña",
+   "line": 1,
+   "start": 3.91,
+   "end": 4.4
+  },
+  {
+   "w": "un",
+   "line": 1,
+   "start": 4.46,
+   "end": 4.8
+  },
+  {
+   "w": "avance:",
+   "line": 1,
+   "start": 4.87,
+   "end": 5.37
+  },
+  {
+   "w": "dice",
+   "line": 1,
+   "start": 5.43,
+   "end": 5.85
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 5.91,
+   "end": 6.29
+  },
+  {
+   "w": "llega",
+   "line": 1,
+   "start": 6.35,
+   "end": 6.81
+  },
+  {
+   "w": "esta",
+   "line": 1,
+   "start": 6.87,
+   "end": 7.29
+  },
+  {
+   "w": "semana.",
+   "line": 1,
+   "start": 7.35,
+   "end": 7.85
+  },
+  {
+   "w": "Pero",
+   "line": 2,
+   "start": 8.07,
+   "end": 8.49
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 8.55,
+   "end": 8.9
+  },
+  {
+   "w": "vídeo",
+   "line": 2,
+   "start": 8.96,
+   "end": 9.41
+  },
+  {
+   "w": "cierra:",
+   "line": 2,
+   "start": 9.47,
+   "end": 9.97
+  },
+  {
+   "w": "llega",
+   "line": 2,
+   "start": 10.03,
+   "end": 10.49
+  },
+  {
+   "w": "en",
+   "line": 2,
+   "start": 10.55,
+   "end": 10.9
+  },
+  {
+   "w": "la",
+   "line": 2,
+   "start": 10.96,
+   "end": 11.31
+  },
+  {
+   "w": "próxima",
+   "line": 2,
+   "start": 11.37,
+   "end": 11.87
+  },
+  {
+   "w": "versión.",
+   "line": 2,
+   "start": 11.93,
+   "end": 12.43
+  },
+  {
+   "w": "Orca",
+   "line": 3,
+   "start": 12.65,
+   "end": 13.07
+  },
+  {
+   "w": "dice",
+   "line": 3,
+   "start": 13.13,
+   "end": 13.55
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 13.61,
+   "end": 13.99
+  },
+  {
+   "w": "podrás",
+   "line": 3,
+   "start": 14.05,
+   "end": 14.54
+  },
+  {
+   "w": "chatear",
+   "line": 3,
+   "start": 14.6,
+   "end": 15.1
+  },
+  {
+   "w": "sin",
+   "line": 3,
+   "start": 15.16,
+   "end": 15.55
+  },
+  {
+   "w": "proyecto.",
+   "line": 3,
+   "start": 15.61,
+   "end": 16.11
+  },
+  {
+   "w": "Dice",
+   "line": 4,
+   "start": 16.33,
+   "end": 16.75
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 16.81,
+   "end": 17.19
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 17.25,
+   "end": 17.6
+  },
+  {
+   "w": "barra",
+   "line": 4,
+   "start": 17.66,
+   "end": 18.12
+  },
+  {
+   "w": "lateral",
+   "line": 4,
+   "start": 18.18,
+   "end": 18.68
+  },
+  {
+   "w": "será",
+   "line": 4,
+   "start": 18.74,
+   "end": 19.16
+  },
+  {
+   "w": "más",
+   "line": 4,
+   "start": 19.22,
+   "end": 19.6
+  },
+  {
+   "w": "limpia.",
+   "line": 4,
+   "start": 19.66,
+   "end": 20.16
+  },
+  {
+   "w": "Y",
+   "line": 5,
+   "start": 20.38,
+   "end": 20.7
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 20.76,
+   "end": 21.14
+  },
+  {
+   "w": "podrás",
+   "line": 5,
+   "start": 21.2,
+   "end": 21.69
+  },
+  {
+   "w": "apagar",
+   "line": 5,
+   "start": 21.75,
+   "end": 22.24
+  },
+  {
+   "w": "los",
+   "line": 5,
+   "start": 22.3,
+   "end": 22.69
+  },
+  {
+   "w": "trabajadores",
+   "line": 5,
+   "start": 22.75,
+   "end": 23.25
+  },
+  {
+   "w": "y",
+   "line": 5,
+   "start": 23.31,
+   "end": 23.62
+  },
+  {
+   "w": "las",
+   "line": 5,
+   "start": 23.68,
+   "end": 24.07
+  },
+  {
+   "w": "tareas.",
+   "line": 5,
+   "start": 24.13,
+   "end": 24.63
+  },
+  {
+   "w": "Dice",
+   "line": 6,
+   "start": 24.85,
+   "end": 25.27
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 25.33,
+   "end": 25.71
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 25.77,
+   "end": 26.12
+  },
+  {
+   "w": "bot",
+   "line": 6,
+   "start": 26.18,
+   "end": 26.57
+  },
+  {
+   "w": "responderá",
+   "line": 6,
+   "start": 26.63,
+   "end": 27.13
+  },
+  {
+   "w": "al",
+   "line": 6,
+   "start": 27.19,
+   "end": 27.54
+  },
+  {
+   "w": "momento",
+   "line": 6,
+   "start": 27.6,
+   "end": 28.1
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 28.16,
+   "end": 28.47
+  },
+  {
+   "w": "hará",
+   "line": 6,
+   "start": 28.53,
+   "end": 28.95
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 29.01,
+   "end": 29.36
+  },
+  {
+   "w": "trabajo.",
+   "line": 6,
+   "start": 29.42,
+   "end": 29.92
+  },
+  {
+   "w": "Hoy",
+   "line": 7,
+   "start": 30.14,
+   "end": 30.53
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 30.59,
+   "end": 30.94
+  },
+  {
+   "w": "ayuda",
+   "line": 7,
+   "start": 31.0,
+   "end": 31.45
+  },
+  {
+   "w": "oficial",
+   "line": 7,
+   "start": 31.51,
+   "end": 32.01
+  },
+  {
+   "w": "dice",
+   "line": 7,
+   "start": 32.07,
+   "end": 32.49
+  },
+  {
+   "w": "otra",
+   "line": 7,
+   "start": 32.55,
+   "end": 32.97
+  },
+  {
+   "w": "cosa.",
+   "line": 7,
+   "start": 33.03,
+   "end": 33.48
+  },
+  {
+   "w": "Si",
+   "line": 8,
+   "start": 33.7,
+   "end": 34.05
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 34.11,
+   "end": 34.46
+  },
+  {
+   "w": "código",
+   "line": 8,
+   "start": 34.52,
+   "end": 35.01
+  },
+  {
+   "w": "cambia,",
+   "line": 8,
+   "start": 35.07,
+   "end": 35.57
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 35.63,
+   "end": 35.98
+  },
+  {
+   "w": "bot",
+   "line": 8,
+   "start": 36.04,
+   "end": 36.43
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 36.49,
+   "end": 36.84
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 36.9,
+   "end": 37.25
+  },
+  {
+   "w": "pasa",
+   "line": 8,
+   "start": 37.31,
+   "end": 37.73
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 37.79,
+   "end": 38.1
+  },
+  {
+   "w": "un",
+   "line": 8,
+   "start": 38.16,
+   "end": 38.51
+  },
+  {
+   "w": "trabajador.",
+   "line": 8,
+   "start": 38.57,
+   "end": 39.07
+  },
+  {
+   "w": "El",
+   "line": 9,
+   "start": 39.29,
+   "end": 39.64
+  },
+  {
+   "w": "registro",
+   "line": 9,
+   "start": 39.7,
+   "end": 40.2
+  },
+  {
+   "w": "oficial",
+   "line": 9,
+   "start": 40.26,
+   "end": 40.76
+  },
+  {
+   "w": "se",
+   "line": 9,
+   "start": 40.82,
+   "end": 41.17
+  },
+  {
+   "w": "quedó",
+   "line": 9,
+   "start": 41.23,
+   "end": 41.69
+  },
+  {
+   "w": "el",
+   "line": 9,
+   "start": 41.75,
+   "end": 42.1
+  },
+  {
+   "w": "27",
+   "line": 9,
+   "start": 42.16,
+   "end": 42.51
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "start": 42.57,
+   "end": 42.92
+  },
+  {
+   "w": "diciembre.",
+   "line": 9,
+   "start": 42.98,
+   "end": 43.48
+  },
+  {
+   "w": "Esos",
+   "line": 10,
+   "start": 43.7,
+   "end": 44.12
+  },
+  {
+   "w": "cambios",
+   "line": 10,
+   "start": 44.18,
+   "end": 44.68
+  },
+  {
+   "w": "no",
+   "line": 10,
+   "start": 44.74,
+   "end": 45.09
+  },
+  {
+   "w": "aparecen.",
+   "line": 10,
+   "start": 45.15,
+   "end": 45.65
+  },
+  {
+   "w": "En",
+   "line": 11,
+   "start": 45.87,
+   "end": 46.22
+  },
+  {
+   "w": "GitHub,",
+   "line": 11,
+   "start": 46.28,
+   "end": 46.78
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 46.84,
+   "end": 47.19
+  },
+  {
+   "w": "licencia",
+   "line": 11,
+   "start": 47.25,
+   "end": 47.75
+  },
+  {
+   "w": "es",
+   "line": 11,
+   "start": 47.81,
+   "end": 48.16
+  },
+  {
+   "w": "MIT.",
+   "line": 11,
+   "start": 48.22,
+   "end": 48.64
+  },
+  {
+   "w": "Theo",
+   "line": 12,
+   "start": 48.86,
+   "end": 49.28
+  },
+  {
+   "w": "no",
+   "line": 12,
+   "start": 49.34,
+   "end": 49.69
+  },
+  {
+   "w": "dice",
+   "line": 12,
+   "start": 49.75,
+   "end": 50.17
+  },
+  {
+   "w": "que",
+   "line": 12,
+   "start": 50.23,
+   "end": 50.61
+  },
+  {
+   "w": "lo",
+   "line": 12,
+   "start": 50.67,
+   "end": 51.02
+  },
+  {
+   "w": "haya",
+   "line": 12,
+   "start": 51.08,
+   "end": 51.5
+  },
+  {
+   "w": "probado.",
+   "line": 12,
+   "start": 51.56,
+   "end": 52.06
+  },
+  {
+   "w": "Pide",
+   "line": 13,
+   "start": 52.28,
+   "end": 52.7
+  },
+  {
+   "w": "más",
+   "line": 13,
+   "start": 52.76,
+   "end": 53.15
+  },
+  {
+   "w": "software",
+   "line": 13,
+   "start": 53.21,
+   "end": 53.71
+  },
+  {
+   "w": "abierto",
+   "line": 13,
+   "start": 53.77,
+   "end": 54.27
+  },
+  {
+   "w": "para",
+   "line": 13,
+   "start": 54.33,
+   "end": 54.75
+  },
+  {
+   "w": "construir",
+   "line": 13,
+   "start": 54.81,
+   "end": 55.31
+  },
+  {
+   "w": "con",
+   "line": 13,
+   "start": 55.37,
+   "end": 55.75
+  },
+  {
+   "w": "agentes.",
+   "line": 13,
+   "start": 55.81,
+   "end": 56.31
+  },
+  {
+   "w": "Mándaselo",
+   "line": 14,
+   "start": 56.53,
+   "end": 57.03
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 57.09,
+   "end": 57.41
+  },
+  {
+   "w": "quien",
+   "line": 14,
+   "start": 57.47,
+   "end": 57.92
+  },
+  {
+   "w": "programa",
+   "line": 14,
+   "start": 57.98,
+   "end": 58.48
+  },
+  {
+   "w": "con",
+   "line": 14,
+   "start": 58.54,
+   "end": 58.93
+  },
+  {
+   "w": "agentes.",
+   "line": 14,
+   "start": 58.99,
+   "end": 59.49
+  },
+  {
+   "w": "Sígueme",
+   "line": 15,
+   "start": 59.71,
+   "end": 60.21
+  },
+  {
+   "w": "en",
+   "line": 15,
+   "start": 60.27,
+   "end": 60.62
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 15,
+   "start": 60.68,
+   "end": 61.18
+  },
+  {
+   "w": "para",
+   "line": 15,
+   "start": 61.24,
+   "end": 61.66
+  },
+  {
+   "w": "no",
+   "line": 15,
+   "start": 61.72,
+   "end": 62.07
+  },
+  {
+   "w": "perderte",
+   "line": 15,
+   "start": 62.13,
+   "end": 62.63
+  },
+  {
+   "w": "más",
+   "line": 15,
+   "start": 62.69,
+   "end": 63.07
+  },
+  {
+   "w": "información",
+   "line": 15,
+   "start": 63.13,
+   "end": 63.63
+  },
+  {
+   "w": "útil.",
+   "line": 15,
+   "start": 63.69,
+   "end": 64.15
+  }
+ ]
+}

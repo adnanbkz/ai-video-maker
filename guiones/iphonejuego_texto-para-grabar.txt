@@ -1,0 +1,17 @@
+Hacer el juego no basta para el iPhone.
+Theo escribe un chat inventado con ChatGPT.
+En ese chat, el juego queda listo en hora y media.
+Eso solo lo cuenta su diálogo.
+Luego quiere que sus amigos lo instalen.
+El diálogo pone la cuota en 100 dólares.
+La página de Apple dice 99 dólares al año.
+El diálogo pide esperar tres días.
+En la ayuda de inscripción no aparece ese plazo.
+Si en 24 horas no llega la confirmación, pide contactar.
+El diálogo dice que la revisión puede tardar un mes.
+Apple dice que revisa el 90 por ciento en menos de 48 horas.
+Algunas revisiones tardan más.
+El diálogo también pide un Mac.
+Xcode se usa en macOS para construir y subir la app.
+Mándaselo a quien quiere publicar un juego en el iPhone.
+Sígueme en noticiasde.ia para no perderte más información útil.

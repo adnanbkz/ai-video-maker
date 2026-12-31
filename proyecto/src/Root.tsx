@@ -12,6 +12,15 @@ import { Root as UniversalBrain } from "./reels/universalbrain/Root";
 import { Root as Explore } from "./reels/explore/Root";
 import { Root as Roc } from "./reels/roc/Root";
 import { XPRoot } from "./reels/xp/Root";
+import { RemotionRoot as T3smart } from "./reels/t3smart/Root";
+import { RemotionRoot as T3cierres } from "./reels/t3cierres/Root";
+import { RemotionRoot as Codexiphone } from "./reels/codexiphone/Root";
+import { RemotionRoot as Orcaprev } from "./reels/orcaprev/Root";
+import { RemotionRoot as T3apple } from "./reels/t3apple/Root";
+import { RemotionRoot as Iphonejuego } from "./reels/iphonejuego/Root";
+import { RemotionRoot as Laurenagentes } from "./reels/laurenagentes/Root";
+import { RemotionRoot as Claudecopyright } from "./reels/claudecopyright/Root";
+import { RemotionRoot as Historialclaude } from "./reels/historialclaude/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -26,5 +35,14 @@ export const RemotionRoot: React.FC = () => (
     <Explore />
     <Roc />
     <XPRoot />
+    <T3smart />
+    <T3cierres />
+    <Codexiphone />
+    <Orcaprev />
+    <T3apple />
+    <Iphonejuego />
+    <Laurenagentes />
+    <Claudecopyright />
+    <Historialclaude />
   </>
 );

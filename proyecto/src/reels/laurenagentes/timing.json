@@ -1,0 +1,864 @@
+{
+ "duration": 52.96,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Según",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "w": "Lauren",
+   "line": 0,
+   "start": 0.73,
+   "end": 1.07
+  },
+  {
+   "w": "Tan,",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.32
+  },
+  {
+   "w": "su",
+   "line": 0,
+   "start": 1.5,
+   "end": 1.68
+  },
+  {
+   "w": "proyecto",
+   "line": 0,
+   "start": 1.71,
+   "end": 2.13
+  },
+  {
+   "w": "lanzó",
+   "line": 0,
+   "start": 2.16,
+   "end": 2.46
+  },
+  {
+   "w": "67.223",
+   "line": 0,
+   "start": 2.49,
+   "end": 2.79
+  },
+  {
+   "w": "agentes",
+   "line": 0,
+   "start": 2.82,
+   "end": 3.2
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 3.23,
+   "end": 3.41
+  },
+  {
+   "w": "siete",
+   "line": 0,
+   "start": 3.44,
+   "end": 3.74
+  },
+  {
+   "w": "días.",
+   "line": 0,
+   "start": 3.77,
+   "end": 4.03
+  },
+  {
+   "w": "Dirige",
+   "line": 1,
+   "start": 4.41,
+   "end": 4.75
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 4.78,
+   "end": 4.96
+  },
+  {
+   "w": "ingeniería",
+   "line": 1,
+   "start": 4.99,
+   "end": 5.49
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 5.52,
+   "end": 5.7
+  },
+  {
+   "w": "Grok",
+   "line": 1,
+   "start": 5.73,
+   "end": 5.99
+  },
+  {
+   "w": "Bot",
+   "line": 1,
+   "start": 6.02,
+   "end": 6.24
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 6.27,
+   "end": 6.41
+  },
+  {
+   "w": "no",
+   "line": 1,
+   "start": 6.44,
+   "end": 6.62
+  },
+  {
+   "w": "dice",
+   "line": 1,
+   "start": 6.65,
+   "end": 6.91
+  },
+  {
+   "w": "qué",
+   "line": 1,
+   "start": 6.94,
+   "end": 7.16
+  },
+  {
+   "w": "construyen.",
+   "line": 1,
+   "start": 7.19,
+   "end": 7.69
+  },
+  {
+   "w": "Pero",
+   "line": 2,
+   "start": 8.07,
+   "end": 8.33
+  },
+  {
+   "w": "enseña",
+   "line": 2,
+   "start": 8.36,
+   "end": 8.7
+  },
+  {
+   "w": "sus",
+   "line": 2,
+   "start": 8.73,
+   "end": 8.95
+  },
+  {
+   "w": "filtros.",
+   "line": 2,
+   "start": 8.98,
+   "end": 9.36
+  },
+  {
+   "w": "Usan",
+   "line": 3,
+   "start": 9.74,
+   "end": 10.0
+  },
+  {
+   "w": "Projects",
+   "line": 3,
+   "start": 10.03,
+   "end": 10.45
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.48,
+   "end": 10.66
+  },
+  {
+   "w": "Grok",
+   "line": 3,
+   "start": 10.69,
+   "end": 10.95
+  },
+  {
+   "w": "Build.",
+   "line": 3,
+   "start": 10.98,
+   "end": 11.28
+  },
+  {
+   "w": "Según",
+   "line": 4,
+   "start": 11.66,
+   "end": 11.96
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 11.99,
+   "end": 12.17
+  },
+  {
+   "w": "documentación,",
+   "line": 4,
+   "start": 12.2,
+   "end": 12.82
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 13.0,
+   "end": 13.18
+  },
+  {
+   "w": "coordinador",
+   "line": 4,
+   "start": 13.21,
+   "end": 13.75
+  },
+  {
+   "w": "reparte",
+   "line": 4,
+   "start": 13.78,
+   "end": 14.16
+  },
+  {
+   "w": "tareas",
+   "line": 4,
+   "start": 14.19,
+   "end": 14.53
+  },
+  {
+   "w": "entre",
+   "line": 4,
+   "start": 14.56,
+   "end": 14.86
+  },
+  {
+   "w": "agentes",
+   "line": 4,
+   "start": 14.89,
+   "end": 15.27
+  },
+  {
+   "w": "en",
+   "line": 4,
+   "start": 15.3,
+   "end": 15.48
+  },
+  {
+   "w": "paralelo.",
+   "line": 4,
+   "start": 15.51,
+   "end": 15.93
+  },
+  {
+   "w": "Ella",
+   "line": 5,
+   "start": 16.31,
+   "end": 16.57
+  },
+  {
+   "w": "cuenta",
+   "line": 5,
+   "start": 16.6,
+   "end": 16.94
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 16.97,
+   "end": 17.19
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 17.22,
+   "end": 17.4
+  },
+  {
+   "w": "proyecto",
+   "line": 5,
+   "start": 17.43,
+   "end": 17.85
+  },
+  {
+   "w": "principal",
+   "line": 5,
+   "start": 17.88,
+   "end": 18.34
+  },
+  {
+   "w": "dirige",
+   "line": 5,
+   "start": 18.37,
+   "end": 18.71
+  },
+  {
+   "w": "otros",
+   "line": 5,
+   "start": 18.74,
+   "end": 19.04
+  },
+  {
+   "w": "dos.",
+   "line": 5,
+   "start": 19.07,
+   "end": 19.29
+  },
+  {
+   "w": "Sus",
+   "line": 6,
+   "start": 19.67,
+   "end": 19.89
+  },
+  {
+   "w": "láminas",
+   "line": 6,
+   "start": 19.92,
+   "end": 20.3
+  },
+  {
+   "w": "dejan",
+   "line": 6,
+   "start": 20.33,
+   "end": 20.63
+  },
+  {
+   "w": "las",
+   "line": 6,
+   "start": 20.66,
+   "end": 20.88
+  },
+  {
+   "w": "reglas",
+   "line": 6,
+   "start": 20.91,
+   "end": 21.25
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 21.28,
+   "end": 21.46
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 21.49,
+   "end": 21.67
+  },
+  {
+   "w": "código",
+   "line": 6,
+   "start": 21.7,
+   "end": 22.04
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 22.07,
+   "end": 22.21
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 22.24,
+   "end": 22.42
+  },
+  {
+   "w": "las",
+   "line": 6,
+   "start": 22.45,
+   "end": 22.67
+  },
+  {
+   "w": "pruebas.",
+   "line": 6,
+   "start": 22.7,
+   "end": 23.08
+  },
+  {
+   "w": "Su",
+   "line": 7,
+   "start": 23.46,
+   "end": 23.64
+  },
+  {
+   "w": "diagrama",
+   "line": 7,
+   "start": 23.67,
+   "end": 24.09
+  },
+  {
+   "w": "pone",
+   "line": 7,
+   "start": 24.12,
+   "end": 24.38
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 24.41,
+   "end": 24.55
+  },
+  {
+   "w": "dos",
+   "line": 7,
+   "start": 24.58,
+   "end": 24.8
+  },
+  {
+   "w": "modelos",
+   "line": 7,
+   "start": 24.83,
+   "end": 25.21
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 25.24,
+   "end": 25.38
+  },
+  {
+   "w": "programar",
+   "line": 7,
+   "start": 25.41,
+   "end": 25.87
+  },
+  {
+   "w": "la",
+   "line": 7,
+   "start": 25.9,
+   "end": 26.08
+  },
+  {
+   "w": "misma",
+   "line": 7,
+   "start": 26.11,
+   "end": 26.41
+  },
+  {
+   "w": "tarea.",
+   "line": 7,
+   "start": 26.44,
+   "end": 26.74
+  },
+  {
+   "w": "Otros",
+   "line": 8,
+   "start": 27.12,
+   "end": 27.42
+  },
+  {
+   "w": "dos",
+   "line": 8,
+   "start": 27.45,
+   "end": 27.67
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 27.7,
+   "end": 27.88
+  },
+  {
+   "w": "revisan.",
+   "line": 8,
+   "start": 27.91,
+   "end": 28.29
+  },
+  {
+   "w": "Luego",
+   "line": 9,
+   "start": 28.67,
+   "end": 28.97
+  },
+  {
+   "w": "los",
+   "line": 9,
+   "start": 29.0,
+   "end": 29.22
+  },
+  {
+   "w": "cambios",
+   "line": 9,
+   "start": 29.25,
+   "end": 29.63
+  },
+  {
+   "w": "pasan",
+   "line": 9,
+   "start": 29.66,
+   "end": 29.96
+  },
+  {
+   "w": "por",
+   "line": 9,
+   "start": 29.99,
+   "end": 30.21
+  },
+  {
+   "w": "Linux,",
+   "line": 9,
+   "start": 30.24,
+   "end": 30.54
+  },
+  {
+   "w": "macOS",
+   "line": 9,
+   "start": 30.72,
+   "end": 31.02
+  },
+  {
+   "w": "y",
+   "line": 9,
+   "start": 31.05,
+   "end": 31.19
+  },
+  {
+   "w": "Windows.",
+   "line": 9,
+   "start": 31.22,
+   "end": 31.6
+  },
+  {
+   "w": "Sus",
+   "line": 10,
+   "start": 31.98,
+   "end": 32.2
+  },
+  {
+   "w": "gráficos",
+   "line": 10,
+   "start": 32.23,
+   "end": 32.65
+  },
+  {
+   "w": "cuentan",
+   "line": 10,
+   "start": 32.68,
+   "end": 33.06
+  },
+  {
+   "w": "227",
+   "line": 10,
+   "start": 33.09,
+   "end": 33.31
+  },
+  {
+   "w": "fallos",
+   "line": 10,
+   "start": 33.34,
+   "end": 33.68
+  },
+  {
+   "w": "bloqueados.",
+   "line": 10,
+   "start": 33.71,
+   "end": 34.21
+  },
+  {
+   "w": "De",
+   "line": 11,
+   "start": 34.59,
+   "end": 34.77
+  },
+  {
+   "w": "4.654",
+   "line": 11,
+   "start": 34.8,
+   "end": 35.06
+  },
+  {
+   "w": "commits,",
+   "line": 11,
+   "start": 35.09,
+   "end": 35.47
+  },
+  {
+   "w": "solo",
+   "line": 11,
+   "start": 35.65,
+   "end": 35.91
+  },
+  {
+   "w": "deshicieron",
+   "line": 11,
+   "start": 35.94,
+   "end": 36.48
+  },
+  {
+   "w": "uno.",
+   "line": 11,
+   "start": 36.51,
+   "end": 36.73
+  },
+  {
+   "w": "Eso",
+   "line": 12,
+   "start": 37.11,
+   "end": 37.33
+  },
+  {
+   "w": "sí,",
+   "line": 12,
+   "start": 37.36,
+   "end": 37.54
+  },
+  {
+   "w": "cada",
+   "line": 12,
+   "start": 37.72,
+   "end": 37.98
+  },
+  {
+   "w": "agente",
+   "line": 12,
+   "start": 38.01,
+   "end": 38.35
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 38.38,
+   "end": 38.56
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 38.59,
+   "end": 38.77
+  },
+  {
+   "w": "nube",
+   "line": 12,
+   "start": 38.8,
+   "end": 39.06
+  },
+  {
+   "w": "gasta",
+   "line": 12,
+   "start": 39.09,
+   "end": 39.39
+  },
+  {
+   "w": "uso",
+   "line": 12,
+   "start": 39.42,
+   "end": 39.64
+  },
+  {
+   "w": "de",
+   "line": 12,
+   "start": 39.67,
+   "end": 39.85
+  },
+  {
+   "w": "tu",
+   "line": 12,
+   "start": 39.88,
+   "end": 40.06
+  },
+  {
+   "w": "plan.",
+   "line": 12,
+   "start": 40.09,
+   "end": 40.35
+  },
+  {
+   "w": "Entonces,",
+   "line": 13,
+   "start": 40.73,
+   "end": 41.15
+  },
+  {
+   "w": "¿qué",
+   "line": 13,
+   "start": 41.33,
+   "end": 41.55
+  },
+  {
+   "w": "puedes",
+   "line": 13,
+   "start": 41.58,
+   "end": 41.92
+  },
+  {
+   "w": "copiar",
+   "line": 13,
+   "start": 41.95,
+   "end": 42.29
+  },
+  {
+   "w": "tú?",
+   "line": 13,
+   "start": 42.32,
+   "end": 42.5
+  },
+  {
+   "w": "Que",
+   "line": 14,
+   "start": 42.88,
+   "end": 43.1
+  },
+  {
+   "w": "ningún",
+   "line": 14,
+   "start": 43.13,
+   "end": 43.47
+  },
+  {
+   "w": "modelo",
+   "line": 14,
+   "start": 43.5,
+   "end": 43.84
+  },
+  {
+   "w": "se",
+   "line": 14,
+   "start": 43.87,
+   "end": 44.05
+  },
+  {
+   "w": "revise",
+   "line": 14,
+   "start": 44.08,
+   "end": 44.42
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 44.45,
+   "end": 44.59
+  },
+  {
+   "w": "sí",
+   "line": 14,
+   "start": 44.62,
+   "end": 44.8
+  },
+  {
+   "w": "mismo.",
+   "line": 14,
+   "start": 44.83,
+   "end": 45.13
+  },
+  {
+   "w": "Mándaselo",
+   "line": 15,
+   "start": 45.51,
+   "end": 45.97
+  },
+  {
+   "w": "a",
+   "line": 15,
+   "start": 46.0,
+   "end": 46.14
+  },
+  {
+   "w": "quien",
+   "line": 15,
+   "start": 46.17,
+   "end": 46.47
+  },
+  {
+   "w": "deja",
+   "line": 15,
+   "start": 46.5,
+   "end": 46.76
+  },
+  {
+   "w": "que",
+   "line": 15,
+   "start": 46.79,
+   "end": 47.01
+  },
+  {
+   "w": "su",
+   "line": 15,
+   "start": 47.04,
+   "end": 47.22
+  },
+  {
+   "w": "IA",
+   "line": 15,
+   "start": 47.25,
+   "end": 47.43
+  },
+  {
+   "w": "se",
+   "line": 15,
+   "start": 47.46,
+   "end": 47.64
+  },
+  {
+   "w": "corrija",
+   "line": 15,
+   "start": 47.67,
+   "end": 48.05
+  },
+  {
+   "w": "sola.",
+   "line": 15,
+   "start": 48.08,
+   "end": 48.34
+  },
+  {
+   "w": "Sígueme",
+   "line": 16,
+   "start": 48.72,
+   "end": 49.1
+  },
+  {
+   "w": "en",
+   "line": 16,
+   "start": 49.13,
+   "end": 49.31
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 16,
+   "start": 49.34,
+   "end": 49.92
+  },
+  {
+   "w": "para",
+   "line": 16,
+   "start": 49.95,
+   "end": 50.21
+  },
+  {
+   "w": "no",
+   "line": 16,
+   "start": 50.24,
+   "end": 50.42
+  },
+  {
+   "w": "perderte",
+   "line": 16,
+   "start": 50.45,
+   "end": 50.87
+  },
+  {
+   "w": "más",
+   "line": 16,
+   "start": 50.9,
+   "end": 51.12
+  },
+  {
+   "w": "información",
+   "line": 16,
+   "start": 51.15,
+   "end": 51.69
+  },
+  {
+   "w": "útil.",
+   "line": 16,
+   "start": 51.72,
+   "end": 51.98
+  }
+ ]
+}
