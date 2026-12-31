@@ -1,0 +1,762 @@
+{
+ "duration": 45.56,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Amjad",
+   "line": 0,
+   "start": 0.02,
+   "end": 0.32
+  },
+  {
+   "w": "celebra",
+   "line": 0,
+   "start": 0.35,
+   "end": 0.73
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 0.76,
+   "end": 0.94
+  },
+  {
+   "w": "modelo",
+   "line": 0,
+   "start": 0.97,
+   "end": 1.31
+  },
+  {
+   "w": "abierto",
+   "line": 0,
+   "start": 1.34,
+   "end": 1.72
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.75,
+   "end": 1.93
+  },
+  {
+   "w": "Estados",
+   "line": 0,
+   "start": 1.96,
+   "end": 2.34
+  },
+  {
+   "w": "Unidos.",
+   "line": 0,
+   "start": 2.37,
+   "end": 2.71
+  },
+  {
+   "w": "Lo",
+   "line": 1,
+   "start": 3.09,
+   "end": 3.27
+  },
+  {
+   "w": "escribe",
+   "line": 1,
+   "start": 3.3,
+   "end": 3.68
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 3.71,
+   "end": 3.85
+  },
+  {
+   "w": "las",
+   "line": 1,
+   "start": 3.88,
+   "end": 4.1
+  },
+  {
+   "w": "siete",
+   "line": 1,
+   "start": 4.13,
+   "end": 4.43
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 4.46,
+   "end": 4.6
+  },
+  {
+   "w": "media",
+   "line": 1,
+   "start": 4.63,
+   "end": 4.93
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.96,
+   "end": 5.14
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 5.17,
+   "end": 5.35
+  },
+  {
+   "w": "tarde.",
+   "line": 1,
+   "start": 5.38,
+   "end": 5.68
+  },
+  {
+   "w": "River",
+   "line": 2,
+   "start": 6.06,
+   "end": 6.36
+  },
+  {
+   "w": "AI",
+   "line": 2,
+   "start": 6.39,
+   "end": 6.57
+  },
+  {
+   "w": "publica",
+   "line": 2,
+   "start": 6.6,
+   "end": 6.98
+  },
+  {
+   "w": "hoy",
+   "line": 2,
+   "start": 7.01,
+   "end": 7.23
+  },
+  {
+   "w": "River-1-Base.",
+   "line": 2,
+   "start": 7.26,
+   "end": 7.76
+  },
+  {
+   "w": "Tiene",
+   "line": 3,
+   "start": 8.14,
+   "end": 8.44
+  },
+  {
+   "w": "dos",
+   "line": 3,
+   "start": 8.47,
+   "end": 8.69
+  },
+  {
+   "w": "coma",
+   "line": 3,
+   "start": 8.72,
+   "end": 8.98
+  },
+  {
+   "w": "seis",
+   "line": 3,
+   "start": 9.01,
+   "end": 9.27
+  },
+  {
+   "w": "seis",
+   "line": 3,
+   "start": 9.3,
+   "end": 9.56
+  },
+  {
+   "w": "billones",
+   "line": 3,
+   "start": 9.59,
+   "end": 10.01
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.04,
+   "end": 10.22
+  },
+  {
+   "w": "parámetros.",
+   "line": 3,
+   "start": 10.25,
+   "end": 10.75
+  },
+  {
+   "w": "En",
+   "line": 4,
+   "start": 11.13,
+   "end": 11.31
+  },
+  {
+   "w": "cada",
+   "line": 4,
+   "start": 11.34,
+   "end": 11.6
+  },
+  {
+   "w": "token",
+   "line": 4,
+   "start": 11.63,
+   "end": 11.93
+  },
+  {
+   "w": "solo",
+   "line": 4,
+   "start": 11.96,
+   "end": 12.22
+  },
+  {
+   "w": "activa",
+   "line": 4,
+   "start": 12.25,
+   "end": 12.59
+  },
+  {
+   "w": "cincuenta",
+   "line": 4,
+   "start": 12.62,
+   "end": 13.08
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 13.11,
+   "end": 13.25
+  },
+  {
+   "w": "dos",
+   "line": 4,
+   "start": 13.28,
+   "end": 13.5
+  },
+  {
+   "w": "mil",
+   "line": 4,
+   "start": 13.53,
+   "end": 13.75
+  },
+  {
+   "w": "ochocientos",
+   "line": 4,
+   "start": 13.78,
+   "end": 14.32
+  },
+  {
+   "w": "millones.",
+   "line": 4,
+   "start": 14.35,
+   "end": 14.77
+  },
+  {
+   "w": "La",
+   "line": 5,
+   "start": 15.15,
+   "end": 15.33
+  },
+  {
+   "w": "ventana",
+   "line": 5,
+   "start": 15.36,
+   "end": 15.74
+  },
+  {
+   "w": "llega",
+   "line": 5,
+   "start": 15.77,
+   "end": 16.07
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 16.1,
+   "end": 16.24
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 16.27,
+   "end": 16.45
+  },
+  {
+   "w": "millón",
+   "line": 5,
+   "start": 16.48,
+   "end": 16.82
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 16.85,
+   "end": 17.03
+  },
+  {
+   "w": "tokens.",
+   "line": 5,
+   "start": 17.06,
+   "end": 17.4
+  },
+  {
+   "w": "River",
+   "line": 6,
+   "start": 17.78,
+   "end": 18.08
+  },
+  {
+   "w": "dice",
+   "line": 6,
+   "start": 18.11,
+   "end": 18.37
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 18.4,
+   "end": 18.62
+  },
+  {
+   "w": "lo",
+   "line": 6,
+   "start": 18.65,
+   "end": 18.83
+  },
+  {
+   "w": "hizo",
+   "line": 6,
+   "start": 18.86,
+   "end": 19.12
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 19.15,
+   "end": 19.33
+  },
+  {
+   "w": "equipo",
+   "line": 6,
+   "start": 19.36,
+   "end": 19.7
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 19.73,
+   "end": 19.91
+  },
+  {
+   "w": "cuatro,",
+   "line": 6,
+   "start": 19.94,
+   "end": 20.28
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 20.46,
+   "end": 20.64
+  },
+  {
+   "w": "unos",
+   "line": 6,
+   "start": 20.67,
+   "end": 20.93
+  },
+  {
+   "w": "sesenta",
+   "line": 6,
+   "start": 20.96,
+   "end": 21.34
+  },
+  {
+   "w": "días.",
+   "line": 6,
+   "start": 21.37,
+   "end": 21.63
+  },
+  {
+   "w": "Entrenaron",
+   "line": 7,
+   "start": 22.01,
+   "end": 22.51
+  },
+  {
+   "w": "con",
+   "line": 7,
+   "start": 22.54,
+   "end": 22.76
+  },
+  {
+   "w": "dos",
+   "line": 7,
+   "start": 22.79,
+   "end": 23.01
+  },
+  {
+   "w": "mil",
+   "line": 7,
+   "start": 23.04,
+   "end": 23.26
+  },
+  {
+   "w": "trescientas",
+   "line": 7,
+   "start": 23.29,
+   "end": 23.83
+  },
+  {
+   "w": "cuatro",
+   "line": 7,
+   "start": 23.86,
+   "end": 24.2
+  },
+  {
+   "w": "GPU",
+   "line": 7,
+   "start": 24.23,
+   "end": 24.45
+  },
+  {
+   "w": "GB300.",
+   "line": 7,
+   "start": 24.48,
+   "end": 24.78
+  },
+  {
+   "w": "Los",
+   "line": 8,
+   "start": 25.16,
+   "end": 25.38
+  },
+  {
+   "w": "pesos",
+   "line": 8,
+   "start": 25.41,
+   "end": 25.71
+  },
+  {
+   "w": "están",
+   "line": 8,
+   "start": 25.74,
+   "end": 26.04
+  },
+  {
+   "w": "publicados",
+   "line": 8,
+   "start": 26.07,
+   "end": 26.57
+  },
+  {
+   "w": "en",
+   "line": 8,
+   "start": 26.6,
+   "end": 26.78
+  },
+  {
+   "w": "Hugging",
+   "line": 8,
+   "start": 26.81,
+   "end": 27.19
+  },
+  {
+   "w": "Face.",
+   "line": 8,
+   "start": 27.22,
+   "end": 27.48
+  },
+  {
+   "w": "Es",
+   "line": 9,
+   "start": 27.86,
+   "end": 28.04
+  },
+  {
+   "w": "un",
+   "line": 9,
+   "start": 28.07,
+   "end": 28.25
+  },
+  {
+   "w": "modelo",
+   "line": 9,
+   "start": 28.28,
+   "end": 28.62
+  },
+  {
+   "w": "base.",
+   "line": 9,
+   "start": 28.65,
+   "end": 28.91
+  },
+  {
+   "w": "No",
+   "line": 10,
+   "start": 29.29,
+   "end": 29.47
+  },
+  {
+   "w": "es",
+   "line": 10,
+   "start": 29.5,
+   "end": 29.68
+  },
+  {
+   "w": "un",
+   "line": 10,
+   "start": 29.71,
+   "end": 29.89
+  },
+  {
+   "w": "chat.",
+   "line": 10,
+   "start": 29.92,
+   "end": 30.18
+  },
+  {
+   "w": "La",
+   "line": 11,
+   "start": 30.56,
+   "end": 30.74
+  },
+  {
+   "w": "licencia",
+   "line": 11,
+   "start": 30.77,
+   "end": 31.19
+  },
+  {
+   "w": "pide",
+   "line": 11,
+   "start": 31.22,
+   "end": 31.48
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 31.51,
+   "end": 31.73
+  },
+  {
+   "w": "los",
+   "line": 11,
+   "start": 31.76,
+   "end": 31.98
+  },
+  {
+   "w": "modelos",
+   "line": 11,
+   "start": 32.01,
+   "end": 32.39
+  },
+  {
+   "w": "derivados",
+   "line": 11,
+   "start": 32.42,
+   "end": 32.88
+  },
+  {
+   "w": "lleven",
+   "line": 11,
+   "start": 32.91,
+   "end": 33.25
+  },
+  {
+   "w": "River",
+   "line": 11,
+   "start": 33.28,
+   "end": 33.58
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 33.61,
+   "end": 33.79
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 33.82,
+   "end": 34.0
+  },
+  {
+   "w": "nombre.",
+   "line": 11,
+   "start": 34.03,
+   "end": 34.37
+  },
+  {
+   "w": "Que",
+   "line": 12,
+   "start": 34.75,
+   "end": 34.97
+  },
+  {
+   "w": "tenga",
+   "line": 12,
+   "start": 35.0,
+   "end": 35.3
+  },
+  {
+   "w": "la",
+   "line": 12,
+   "start": 35.33,
+   "end": 35.51
+  },
+  {
+   "w": "menor",
+   "line": 12,
+   "start": 35.54,
+   "end": 35.84
+  },
+  {
+   "w": "pérdida",
+   "line": 12,
+   "start": 35.87,
+   "end": 36.25
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 36.28,
+   "end": 36.46
+  },
+  {
+   "w": "su",
+   "line": 12,
+   "start": 36.49,
+   "end": 36.67
+  },
+  {
+   "w": "prueba",
+   "line": 12,
+   "start": 36.7,
+   "end": 37.04
+  },
+  {
+   "w": "solo",
+   "line": 12,
+   "start": 37.07,
+   "end": 37.33
+  },
+  {
+   "w": "lo",
+   "line": 12,
+   "start": 37.36,
+   "end": 37.54
+  },
+  {
+   "w": "dice",
+   "line": 12,
+   "start": 37.57,
+   "end": 37.83
+  },
+  {
+   "w": "River.",
+   "line": 12,
+   "start": 37.86,
+   "end": 38.16
+  },
+  {
+   "w": "Mándaselo",
+   "line": 13,
+   "start": 38.54,
+   "end": 39.0
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 39.03,
+   "end": 39.17
+  },
+  {
+   "w": "quien",
+   "line": 13,
+   "start": 39.2,
+   "end": 39.5
+  },
+  {
+   "w": "quiere",
+   "line": 13,
+   "start": 39.53,
+   "end": 39.87
+  },
+  {
+   "w": "descargar",
+   "line": 13,
+   "start": 39.9,
+   "end": 40.36
+  },
+  {
+   "w": "un",
+   "line": 13,
+   "start": 40.39,
+   "end": 40.57
+  },
+  {
+   "w": "modelo.",
+   "line": 13,
+   "start": 40.6,
+   "end": 40.94
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 41.32,
+   "end": 41.7
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 41.73,
+   "end": 41.91
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 14,
+   "start": 41.94,
+   "end": 42.52
+  },
+  {
+   "w": "para",
+   "line": 14,
+   "start": 42.55,
+   "end": 42.81
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 42.84,
+   "end": 43.02
+  },
+  {
+   "w": "perderte",
+   "line": 14,
+   "start": 43.05,
+   "end": 43.47
+  },
+  {
+   "w": "más",
+   "line": 14,
+   "start": 43.5,
+   "end": 43.72
+  },
+  {
+   "w": "información",
+   "line": 14,
+   "start": 43.75,
+   "end": 44.29
+  },
+  {
+   "w": "útil.",
+   "line": 14,
+   "start": 44.32,
+   "end": 44.58
+  }
+ ]
+}

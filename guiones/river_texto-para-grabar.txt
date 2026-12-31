@@ -1,0 +1,14 @@
+Amjad celebra un modelo abierto de Estados Unidos.
+Lo escribe a las siete y media de la tarde.
+River AI publica hoy River-1-Base.
+Tiene dos coma seis seis billones de parámetros.
+En cada token solo activa cincuenta y dos mil ochocientos millones.
+La ventana llega a un millón de tokens.
+River dice que lo hizo un equipo de cuatro, en unos sesenta días.
+Entrenaron con dos mil trescientas cuatro GPU GB300.
+Los pesos están publicados en Hugging Face.
+Es un modelo base. No es un chat.
+La licencia pide que los modelos derivados lleven River en el nombre.
+Que tenga la menor pérdida en su prueba solo lo dice River.
+Mándaselo a quien quiere descargar un modelo.
+Sígueme en noticiasde.ia para no perderte más información útil.

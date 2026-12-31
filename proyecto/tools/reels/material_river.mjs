@@ -1,0 +1,106 @@
+// Material real para el reel river (2026-12-31).
+// Captura el post de Amjad, el anuncio de River AI, la página oficial y Hugging Face.
+// Uso (desde proyecto/): node tools/reels/material_river.mjs
+import fs from "node:fs";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
+import { chromium } from "playwright";
+
+const OUT = "public/river";
+fs.mkdirSync(OUT, { recursive: true });
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+const SCALE = 2;
+
+function ffmpeg(args) {
+  const run = spawnSync("ffmpeg", ["-y", "-v", "error", ...args], { stdio: "inherit" });
+  if (run.status !== 0) throw new Error(`ffmpeg falló: ${args.join(" ")}`);
+}
+
+function crop(src, dest, vf) {
+  ffmpeg(["-i", path.join(OUT, src), "-vf", vf, "-frames:v", "1", "-update", "1", path.join(OUT, dest)]);
+}
+
+async function tweetShot(browser, user, id, dest) {
+  const page = await browser.newPage({ viewport: { width: 520, height: 2400 }, deviceScaleFactor: 2, colorScheme: "dark" });
+  await page.goto(`https://www.teapaw.org/${user}/status/${id}`, { waitUntil: "domcontentloaded", timeout: 60000 });
+  await page.locator(".main-tweet").first().waitFor({ timeout: 20000 });
+  await page.waitForTimeout(900);
+  await page.locator(".main-tweet .tweet-date, .main-tweet .tweet-published").evaluateAll((els) => {
+    for (const e of els) e.remove();
+  }).catch(() => {});
+  const box = await page.locator(".main-tweet").first().evaluate((e) => {
+    const b = e.getBoundingClientRect();
+    return { x: b.x, y: b.y + window.scrollY, w: b.width, h: b.height };
+  });
+  await page.screenshot({
+    path: path.join(OUT, dest),
+    fullPage: true,
+    animations: "disabled",
+    clip: { x: Math.max(0, box.x - 8), y: Math.max(0, box.y - 8), width: box.w + 16, height: Math.min(box.h + 16, 2200) },
+  });
+  await page.close();
+}
+
+async function sentenceShot(page, needle, dest) {
+  const found = await page.evaluate((text) => {
+    const nodes = [...document.querySelectorAll("p, li, h1, h2, h3, td, figcaption, div, span")];
+    let best = null;
+    for (const el of nodes) {
+      const own = (el.innerText || "").replace(/\s+/g, " ");
+      if (!own.includes(text)) continue;
+      const r = el.getBoundingClientRect();
+      if (r.width < 40 || r.height < 12 || r.height > 420) continue;
+      const area = r.width * r.height;
+      if (!best || area < best.area) best = { el, area };
+    }
+    if (!best) return false;
+    let el = best.el;
+    if (el.tagName === "SPAN" && el.parentElement) el = el.parentElement;
+    el.setAttribute("data-shot", "1");
+    el.scrollIntoView({ block: "center" });
+    return true;
+  }, needle);
+  if (!found) throw new Error(`No está el texto: ${needle}`);
+  await page.waitForTimeout(400);
+  const loc = page.locator("[data-shot='1']").first();
+  await loc.screenshot({ path: path.join(OUT, dest), animations: "disabled" });
+  await page.evaluate(() => document.querySelector("[data-shot='1']")?.removeAttribute("data-shot"));
+  console.log(dest, "ok");
+}
+
+const browser = await chromium.launch();
+await tweetShot(browser, "amasad", "2138704288365101503", "post-raw.png");
+await tweetShot(browser, "river_ai_inc", "2138699333369495631", "anuncio-raw.png");
+
+const docs = await browser.newPage({ viewport: { width: 1280, height: 1500 }, deviceScaleFactor: SCALE, colorScheme: "light", userAgent: UA });
+await docs.goto("https://river.ai/river-1-base", { waitUntil: "networkidle", timeout: 90000 });
+await docs.getByRole("heading", { name: /Introducing River-1-Base/ }).waitFor({ timeout: 30000 });
+await docs.waitForTimeout(800);
+await docs.screenshot({ path: path.join(OUT, "docs-raw.png"), animations: "disabled" });
+await sentenceShot(docs, "2.66-trillion-parameter open-weight foundation model", "intro.png");
+await sentenceShot(docs, "2,304 GB300s", "gpus.png");
+await sentenceShot(docs, "pure base model", "base.png");
+await sentenceShot(docs, "keep “River” in their name", "licencia.png");
+await sentenceShot(docs, "lowest held-out code and scientific loss", "perdida.png");
+await docs.close();
+
+const hf = await browser.newPage({ viewport: { width: 1280, height: 1400 }, deviceScaleFactor: SCALE, colorScheme: "light", userAgent: UA });
+await hf.goto("https://huggingface.co/riverai-org/River-1-Base", { waitUntil: "domcontentloaded", timeout: 60000 });
+await hf.getByRole("heading", { name: /River-1 Base/ }).waitFor({ timeout: 30000 });
+await hf.waitForTimeout(1200);
+await hf.screenshot({ path: path.join(OUT, "hf-raw.png"), animations: "disabled" });
+await hf.close();
+await browser.close();
+
+crop("docs-raw.png", "cabecera.png", "crop=1900:860:300:180");
+crop("hf-raw.png", "hf.png", "crop=1900:1280:0:120");
+crop("post-raw.png", "post.png", "crop=iw:ih-220:0:90");
+crop("anuncio-raw.png", "anuncio.png", "crop=iw:ih-150:0:90");
+
+for (const sec of [2, 4, 11, 16, 25, 29]) {
+  ffmpeg(["-ss", String(sec), "-i", path.join(OUT, "river-video.mp4"), "-frames:v", "1", "-update", "1", path.join(OUT, `video-${sec}.png`)]);
+}
+
+for (const name of ["post-raw", "anuncio-raw", "cabecera", "intro", "gpus", "base", "licencia", "perdida", "hf"]) {
+  console.log(name, fs.statSync(path.join(OUT, `${name}.png`)).size);
+}
