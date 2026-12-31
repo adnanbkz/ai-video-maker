@@ -16,7 +16,7 @@ Ojo: son sus propios datos y no dice cuánto ha costado.
 
 La idea que te puedes llevar: la IA que escribe no puede ser la que revisa. ¿Tú lo haces así?
 
-Fuente: Lauren Tan (@poteto) en X, 29 de diciembre de 2026.
+Fuente: Lauren Tan («poteto» en X), 29 de diciembre de 2026.
 
 #agentesdeia #programacion #grok #inteligenciaartificial #desarrollo
 
