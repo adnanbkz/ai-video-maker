@@ -2,18 +2,19 @@
 // Tiempos provisionales hasta que Adnan grabe. Sin mezcla de audio.
 // Material: node tools/reels/material_historialclaude.mjs
 import React, { useEffect, useMemo, useState } from "react";
-import { AbsoluteFill, Easing, cancelRender, continueRender, delayRender, staticFile } from "remotion";
+import { AbsoluteFill, Audio, Easing, cancelRender, continueRender, delayRender, staticFile } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { Abs, MONO, SANS, clamp01, ease, makeA, norm, useT } from "../../kit/motion";
+import { Captions as Subs, Over } from "../../kit/speedy3d";
 import timingJson from "./timing.json";
 
 type Wd = { w: string; start: number; end: number; line: number };
 type V3 = [number, number, number];
 const timing = timingJson as { duration: number; placeholder?: boolean; words: Wd[] };
-export const DURATION = timing.duration + 1.2;
+export const DURATION = timing.duration + 1.0;
 
 // Anclas por palabra. `S(palabra, atrás)` devuelve el inicio de la frase: `atrás` palabras antes del ancla.
 const A = makeA(timing.words);
@@ -97,20 +98,20 @@ const useAssets = () => {
 // n = discos máximos de la escena, max = escala máxima, x = desplazamiento, foot = límite inferior.
 type Sc = { at: number; img?: Name | "config"; box?: V3; rot?: number; top?: number; foot?: number; n: number; max: number; x?: number; cam: V3; cam2: V3 };
 const SC: Sc[] = [
-  { at: -1, top: 0.62, foot: -1.6, n: 12, max: 1.3, cam: [-0.15, 1.3, 7.9], cam2: [0.1, 1.5, 8.4] },
-  { at: T.aviso, img: "aviso", box: [2.6, 1.65, 1.47], rot: 0.14, n: 8, max: 0.8, cam: [-0.1, 0.3, 8.3], cam2: [-0.04, 0.3, 8.1] },
-  { at: T.post, img: "post", box: [2.8, 1, 1.42], rot: -0.14, n: 6, max: 1.15, cam: [0, 0.3, 8.1], cam2: [0.1, 0.4, 8.1] },
-  { at: T.prompt, img: "prompt", box: [2.7, 1.5, 1.47], rot: 0.14, n: 6, max: 1, cam: [-0.08, 0.3, 8.35], cam2: [-0.02, 0.3, 8.05] },
-  { at: T.mejora, top: 1.35, n: 10, max: 1.35, cam: [-0.15, 1.2, 8.1], cam2: [0.3, 1.6, 8.1] },
-  { at: T.ajuste, img: "defecto", box: [2.7, 1.15, 1.47], rot: 0.14, n: 7, max: 1.05, cam: [0.1, 0.4, 8.05], cam2: [0.06, 0.2, 8.2] },
-  { at: T.ejemplo, img: "config", box: [2.75, 0.65, 0.86], rot: -0.08, foot: -1.62, n: 11, max: 1.1, cam: [-0.06, 0.3, 8.25], cam2: [-0.02, 0.4, 8.05] },
-  { at: T.cero, img: "cero", box: [2.8, 1.05, 1.47], rot: 0.14, n: 9, max: 1.1, cam: [0.02, 0.3, 8.1], cam2: [-0.1, 0.3, 8.1] },
-  { at: T.escritorio, img: "escritorio", box: [2.8, 1.3, 1.47], rot: -0.12, n: 8, max: 1.1, cam: [0.06, 0.3, 8.3], cam2: [0, 0.3, 8.1] },
-  { at: T.riesgo, top: 1.45, n: 8, max: 1.3, cam: [-0.1, 1.0, 6.9], cam2: [0, 1.5, 8.5] },
-  { at: T.cifra, img: "cifrado", box: [2.9, 1.7, 1.47], rot: 0.12, n: 8, max: 0.9, cam: [-0.08, 0.3, 8.2], cam2: [0.06, 0.3, 8.05] },
-  { at: T.comando, top: 1.3, n: 8, max: 0.9, x: -0.6, cam: [0, 1.2, 8.5], cam2: [-0.1, 1.5, 8.4] },
-  { at: T.pregunta, top: 1.4, n: 12, max: 1.3, cam: [0.15, 1.5, 8.5], cam2: [0.05, 1.3, 8.05] },
-  { at: T.cta, top: 1.4, n: 11, max: 1.35, cam: [-0.2, 1.3, 8.1], cam2: [0.25, 1.6, 8.3] },
+  { at: -1, top: 0.45, foot: -1.6, n: 8, max: 1.3, cam: [-0.15, 1.3, 7.9], cam2: [0.1, 1.5, 8.4] },
+  { at: T.aviso, img: "aviso", box: [2.6, 1.65, 1.47], rot: 0.14, n: 6, max: 0.8, cam: [-0.1, 0.3, 8.3], cam2: [-0.04, 0.3, 8.1] },
+  { at: T.post, img: "post", box: [2.8, 1, 1.42], rot: -0.14, n: 5, max: 1.15, cam: [0, 0.3, 8.1], cam2: [0.1, 0.4, 8.1] },
+  { at: T.prompt, img: "prompt", box: [2.7, 1.5, 1.47], rot: 0.14, n: 5, max: 1, cam: [-0.08, 0.3, 8.35], cam2: [-0.02, 0.3, 8.05] },
+  { at: T.mejora, top: 1.35, n: 7, max: 1.35, cam: [-0.15, 1.2, 8.1], cam2: [0.3, 1.6, 8.1] },
+  { at: T.ajuste, img: "defecto", box: [2.7, 1.15, 1.47], rot: 0.14, n: 5, max: 1.05, cam: [0.1, 0.4, 8.05], cam2: [0.06, 0.2, 8.2] },
+  { at: T.ejemplo, img: "config", box: [2.75, 0.65, 0.86], rot: -0.08, foot: -1.62, n: 8, max: 1.1, cam: [-0.06, 0.3, 8.25], cam2: [-0.02, 0.4, 8.05] },
+  { at: T.cero, img: "cero", box: [2.8, 1.05, 1.47], rot: 0.14, n: 6, max: 1.1, cam: [0.02, 0.3, 8.1], cam2: [-0.1, 0.3, 8.1] },
+  { at: T.escritorio, img: "escritorio", box: [2.8, 1.3, 1.47], rot: -0.12, n: 6, max: 1.1, cam: [0.06, 0.3, 8.3], cam2: [0, 0.3, 8.1] },
+  { at: T.riesgo, top: 1.45, n: 6, max: 1.3, cam: [-0.1, 1.0, 6.9], cam2: [0, 1.5, 8.5] },
+  { at: T.cifra, img: "cifrado", box: [2.9, 1.7, 1.47], rot: 0.12, n: 6, max: 0.9, cam: [-0.08, 0.3, 8.2], cam2: [0.06, 0.3, 8.05] },
+  { at: T.comando, top: 1.3, n: 6, max: 0.9, x: -0.6, cam: [0, 1.2, 8.5], cam2: [-0.1, 1.5, 8.4] },
+  { at: T.pregunta, top: 1.4, n: 8, max: 1.3, cam: [0.15, 1.5, 8.5], cam2: [0.05, 1.3, 8.05] },
+  { at: T.cta, top: 1.4, n: 8, max: 1.35, cam: [-0.2, 1.3, 8.1], cam2: [0.25, 1.6, 8.3] },
 ];
 const idx = (t: number) => SC.reduce((acc, s, i) => (t >= s.at ? i : acc), 0);
 const endOf = (i: number) => SC[i + 1]?.at ?? DURATION;
@@ -236,10 +237,13 @@ const Panel: React.FC<{ i: number; t: number; tex: THREE.Texture; box?: V3 }> = 
 
 // ---------- el objeto: torre de sesiones ----------
 const metal = { color: "#9FB2C3", roughness: 0.3, metalness: 0.45, emissive: "#16242F" };
-const MAX = 14;
-type Disc = { col: string; out?: number; hot?: boolean };
+const MAX = 9;
+// Cada disco es una sesión con su nombre (inventados).
+const NAMES_S = ["arreglar el login", "migrar la base de datos", "aquel fallo tan raro", "tests del carrito", "subir a producción", "limpiar el CSS", "webhook de pagos", "bug del calendario", "refactor de la API"];
+const sideTex = (name: string) => { const x = canvasTex(1800, 124, (c) => { c.fillStyle = "#1B3348"; c.fillRect(0, 0, 1800, 124); c.font = "700 74px 'JetBrains Mono'"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#fff"; c.fillText(name, 900, 64); }); x.wrapS = THREE.RepeatWrapping; x.repeat.set(2, 1); x.offset.set(0.5, 0); x.anisotropy = 8; return x; };
+type Disc = { col: string; out?: number; hot?: boolean; fly?: boolean };
 
-const STEP = 0.135;
+const STEP = 0.21;
 const OPEN = 0.1; // separación extra de la vista explotada
 const TILT = 0.24; // la torre se inclina hacia la cámara para que se vean las caras de los discos
 const discY = (k: number, gap = 0) => 0.12 + k * (STEP + gap);
@@ -265,15 +269,16 @@ const tilt = ([x, y, s]: V3, lx: number, ly: number, lz: number): V3 => {
 };
 
 // n = número de discos (puede ser fraccionario); cada disco es una sesión.
-const Tower: React.FC<{ t: number; at: V3; n: number; disc: (k: number) => Disc; gap?: number; scan?: number; scanCol?: string }> = ({ t, at, n, disc, gap = 0, scan = -1, scanCol = BLUE }) => {
+export const Tower: React.FC<{ t: number; at: V3; n: number; disc: (k: number) => Disc; gap?: number; scan?: number; scanCol?: string }> = ({ t, at, n, disc, gap = 0, scan = -1, scanCol = BLUE }) => {
   const base = useMemo(() => new THREE.LatheGeometry([[0, -0.14], [0.82, -0.14], [0.9, -0.08], [0.9, -0.02], [0.84, 0.02], [0, 0.02]].map(([x, y]) => new THREE.Vector2(x, y)), 64), []);
   const shadow = useMemo(() => radial("rgba(0,0,0,0.85)"), []);
   const geo = useMemo(() => ({
-    body: new THREE.CylinderGeometry(0.72, 0.72, 0.075, 48),
+    body: new THREE.CylinderGeometry(0.72, 0.72, 0.155, 72),
     rim: new THREE.TorusGeometry(0.72, 0.016, 8, 64),
     arc: new THREE.RingGeometry(0.4, 0.6, 32, 1, 0, Math.PI * 1.2),
   }), []);
   const step = STEP + gap;
+  const sides = useMemo(() => NAMES_S.map(sideTex), []);
   return (
     <group position={[at[0], at[1], 0]} scale={at[2]} rotation={[TILT, 0, 0]}>
       <mesh geometry={base}><meshStandardMaterial color="#2B4155" roughness={0.4} metalness={0.3} /></mesh>
@@ -286,10 +291,10 @@ const Tower: React.FC<{ t: number; at: V3; n: number; disc: (k: number) => Disc;
         const y = 0.12 + k * step;
         const lit = scan >= 0 ? clamp01(1 - Math.abs(y - scan) / 0.2) : 0;
         return (
-          <group key={k} position={[d.out ?? 0, y + (1 - v) * 0.25, (d.out ?? 0) * 0.2]} rotation={[0, t * 0.5 + k * 1.7, 0]} scale={[0.4 + 0.6 * v, 1, 0.4 + 0.6 * v]}>
-            <mesh geometry={geo.body}><meshStandardMaterial color={lit > 0.3 ? (scanCol === RED ? "#D9606C" : "#6FA6DE") : d.hot ? d.col : "#3B5670"} roughness={0.32} metalness={0.35} emissive={d.col} emissiveIntensity={(d.hot ? 0.35 : 0.08) + lit * 0.25} /></mesh>
-            <mesh geometry={geo.rim} rotation={[-Math.PI / 2, 0, 0]}><meshBasicMaterial color={d.col} toneMapped={false} /></mesh>
-            <mesh geometry={geo.arc} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.04, 0]}><meshBasicMaterial color={d.col} transparent opacity={0.55} /></mesh>
+          <group key={k} position={[(d.out ?? 0) + (d.fly ? (1 - v) * 2.4 : 0), y + (1 - v) * (d.fly ? 0.7 : 0.25), (d.out ?? 0) * 0.2]} rotation={[0, Math.sin(t * 0.6 + k * 0.5) * 0.12, 0]} scale={[0.4 + 0.6 * v, 1, 0.4 + 0.6 * v]}>
+            <mesh geometry={geo.body}><meshStandardMaterial attach="material-0" map={sides[k]} emissiveMap={sides[k]} emissive="#ffffff" emissiveIntensity={0.55} color={d.hot ? d.col : "#ffffff"} roughness={0.5} /><meshStandardMaterial attach="material-2" color="#1B3348" /><meshStandardMaterial attach="material-1" color={lit > 0.3 ? (scanCol === RED ? "#D9606C" : "#6FA6DE") : d.hot ? d.col : "#3B5670"} roughness={0.32} metalness={0.35} emissive={d.col} emissiveIntensity={(d.hot ? 0.35 : 0.08) + lit * 0.25} /></mesh>
+            <mesh geometry={geo.rim} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.078, 0]}><meshBasicMaterial color={d.col} toneMapped={false} /></mesh>
+            <mesh geometry={geo.arc} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.082, 0]}><meshBasicMaterial color={d.col} transparent opacity={0.55} /></mesh>
           </group>
         );
       })}
@@ -307,20 +312,20 @@ const towerAt = (L: Lay, t: number): V3 => {
   const i = idx(t);
   return i === 0 ? L[0] : mix3(L[i - 1], L[i], io(t, SC[i].at - 0.15, 0.55));
 };
-const LEAK = 4;
+const LEAK = 2;
 const OUT = 1.25;
 // Cuántas sesiones quedan en cada momento.
 const count = (t: number) => {
-  if (t < T.post) return mix(12, 6, clamp01((t - 0.3) / (T.post - 0.8)));
-  if (t < T.mejora) return 6;
-  if (t < T.ajuste) return mix(6, 10, ease(t, T.mejora + 0.1, 0.8));
-  if (t < T.ejemplo) return mix(10, 7, io(t, T.ajuste - 0.3, 0.5));
-  if (t < T.cero - 0.3) return mix(7, 11, io(t, N365 - 0.8, 0.9));
-  if (t < T.escritorio - 0.2) return mix(11, 5, io(t, T.cero - 0.3, 0.6));
-  if (t < T.riesgo) return mix(5, 8, ease(t, T.escritorio + 0.5, 0.9));
-  if (t < T.pregunta) return 8;
-  if (t < T.cta - 0.2) return t < T.justo - 0.3 ? mix(8, 12, io(t, T.pregunta, 0.7)) : mix(12, 7, io(t, T.justo - 0.3, 0.8));
-  return mix(7, 11, io(t, T.cta, 1.2));
+  if (t < T.post) return mix(8, 4, clamp01((t - 0.3) / (T.post - 0.8)));
+  if (t < T.mejora) return 5;
+  if (t < T.ajuste) return mix(5, 7, ease(t, T.mejora + 0.1, 0.8));
+  if (t < T.ejemplo) return mix(7, 5, io(t, T.ajuste - 0.3, 0.5));
+  if (t < T.cero - 0.3) return mix(5, 8, io(t, N365 - 0.8, 0.9));
+  if (t < T.escritorio - 0.2) return mix(8, 4, io(t, T.cero - 0.3, 0.6));
+  if (t < T.riesgo) return mix(4, 6, ease(t, T.escritorio + 0.5, 0.9));
+  if (t < T.pregunta) return 6;
+  if (t < T.cta - 0.2) return t < T.justo - 0.3 ? mix(6, 8, io(t, T.pregunta, 0.7)) : mix(8, 5, io(t, T.justo - 0.3, 0.8));
+  return mix(5, 8, io(t, T.cta, 1.2));
 };
 
 const configTex = () => canvasTex(1200, 280, (c) => {
@@ -347,10 +352,10 @@ const World: React.FC<Assets> = ({ texs, cfg, L }) => {
   const i = idx(t), at = towerAt(L, t), n = count(t);
   const risky = t >= T.riesgo && t < T.pregunta;
   const disc = (k: number): Disc => {
-    if (i <= 1 && k >= Math.floor(n) - 1) return { col: RED };
+    if (i <= 1 && k >= Math.floor(n) - 1) return { col: RED, fly: true, hot: true };
     if (i === 3 && t > T.prompt + 1.5) return { col: GREEN };
-    if (i === 6 && k >= 7) return { col: GREEN };
-    if (i === 7 && t > T.cero - 0.3) return { col: RED };
+    if (i === 6 && k >= 5) return { col: GREEN };
+    if (i === 7 && t > T.cero - 0.3) return { col: RED, fly: true };
     if (i === 8 && t > T.escritorio + 0.5) return { col: GREEN };
     if (risky && k === LEAK && t > T.riesgo + 0.9) return { col: AMBER, out: outAt(t), hot: true };
     if (t < T.cta && t > T.justo) return { col: GREEN };
@@ -425,7 +430,7 @@ const Labels: React.FC<{ L: Lay }> = ({ L }) => {
 const Counter: React.FC = () => {
   const { t } = useT();
   const items = [
-    { a: -1, b: T.aviso, n: 30, cap: "días sin usar una sesión", note: "valor por defecto en Claude Code", col: RED, size: 180 },
+    { a: -1, b: T.aviso, n: 30, cap: "días sin abrirla y desaparece", note: "", col: RED, size: 130 },
     { a: T.ejemplo, b: T.cero, n: mix(30, 365, ease(t, N365 - 0.7, 0.7)), cap: "días · ejemplo de un año", note: "", col: GREEN, size: 140 },
   ];
   return (
@@ -434,7 +439,7 @@ const Counter: React.FC = () => {
         const o = win(t, c.a, c.b - 0.05, 0.12);
         if (o <= 0.01) return null;
         return (
-          <Abs key={c.cap} style={{ top: 440, width: 1080, textAlign: "center", opacity: o, textShadow: "0 6px 30px rgba(0,0,0,0.8)" }}>
+          <Abs key={c.cap} style={{ top: c.a < 0 ? 525 : 440, width: 1080, textAlign: "center", opacity: o, textShadow: "0 6px 30px rgba(0,0,0,0.8)" }}>
             <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: c.size, lineHeight: 1, letterSpacing: -4, color: "#fff", fontVariantNumeric: "tabular-nums" }}>{Math.round(c.n)}</div>
             <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 32, color: c.col, marginTop: 10 }}>{c.cap}</div>
             {c.note && <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 28, color: "rgba(225,235,245,0.85)", marginTop: 6 }}>{c.note}</div>}
@@ -442,61 +447,6 @@ const Counter: React.FC = () => {
         );
       })}
     </>
-  );
-};
-
-// ---------- subtítulos ----------
-const chunks = (() => {
-  const out: Wd[][] = [];
-  const lines: Wd[][] = [[]];
-  timing.words.forEach((w, i) => {
-    if (i > 0 && w.line !== timing.words[i - 1].line && lines[lines.length - 1].length) lines.push([]);
-    lines[lines.length - 1].push(w);
-    if (/[.?!…]$/.test(w.w)) lines.push([]);
-  });
-  // Cada frase se reparte en trozos de tamaño parecido para no dejar una palabra suelta.
-  for (const ws of lines) {
-    const len = ws.reduce((n, w) => n + w.w.length + 1, 0);
-    const parts = Math.ceil(len / 32);
-    let acc = 0, part = 0, cur: Wd[] = [];
-    for (const w of ws) {
-      const mid = Math.min(parts - 1, Math.floor(((acc + w.w.length / 2) * parts) / len));
-      if (mid > part && cur.length) {
-        out.push(cur);
-        cur = [];
-        part = mid;
-      }
-      cur.push(w);
-      acc += w.w.length + 1;
-    }
-    if (cur.length) out.push(cur);
-  }
-  return out;
-})();
-
-const Corner: React.FC<{ x: string; y: string; col: string }> = ({ x, y, col }) => (
-  <div style={{ position: "absolute", [x]: -7, [y]: -7, width: 11, height: 11, borderRadius: 6, background: "#fff", border: `2.5px solid ${col}` } as React.CSSProperties} />
-);
-
-const Captions: React.FC = () => {
-  const { t } = useT();
-  const i = chunks.findIndex((c, k) => t >= c[0].start - 0.04 && t < (chunks[k + 1]?.[0].start ?? c[c.length - 1].end + 0.6) - 0.04);
-  if (i < 0) return null;
-  const c = chunks[i];
-  return (
-    <Abs key={i} style={{ top: 285, left: 80, width: 920, display: "flex", flexWrap: "wrap", justifyContent: "center", rowGap: 10, columnGap: 14 }}>
-      {c.map((w, k) => {
-        const shown = t >= w.start - 0.03;
-        const curr = k === c.length - 1 || t < (c[k + 1]?.start ?? 1e9) - 0.03;
-        const key = KEY[norm(w.w)];
-        return (
-          <span key={k} style={{ visibility: shown ? "visible" : "hidden", position: "relative", fontFamily: SANS, fontWeight: curr || key ? 800 : 600, fontSize: 54, letterSpacing: -0.5, color: curr || key ? "#FFFFFF" : "rgba(235,240,248,0.6)", padding: key ? "0 10px" : 0, background: key ? `${key}30` : "transparent", outline: key ? `2.5px solid ${key}` : "none", textShadow: "0 3px 14px rgba(0,0,0,0.9)", whiteSpace: "nowrap" }}>
-            {w.w.replace(/[,:;¿?¡!…"«»]+/g, "").replace(/\.+$/, "")}
-            {key ? ["left", "right"].flatMap((x) => ["top", "bottom"].map((y) => <Corner key={x + y} x={x} y={y} col={key} />)) : null}
-          </span>
-        );
-      })}
-    </Abs>
   );
 };
 
@@ -508,7 +458,7 @@ export const HistorialclaudeReel: React.FC = () => {
     return { texs, cfg, L: layout(texs, cfg) };
   }, [texs]);
   const { t, frame } = useT();
-  const fade = clamp01((t - (timing.words[timing.words.length - 1].end + 1)) / 0.7) * 0.6;
+  const fade = clamp01((t - (DURATION - 0.35)) / 0.35);
   return (
     <AbsoluteFill style={{ background: BG, overflow: "hidden" }}>
       {assets ? (
@@ -517,11 +467,13 @@ export const HistorialclaudeReel: React.FC = () => {
             <World {...assets} />
           </ThreeCanvas>
           <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(5,14,20,0.9) 0%, rgba(5,14,20,0.7) 18%, rgba(5,14,20,0) 25%, rgba(5,14,20,0) 74%, rgba(5,14,20,0.7) 100%)" }} />
-          <Labels L={assets.L} />
-          <Counter />
         </>
       ) : null}
-      <Captions />
+      <Audio src={staticFile("mix/historialclaude.wav")} />
+      <Over>
+        {assets ? <><Labels L={assets.L} /><Counter /></> : null}
+        <Subs words={timing.words} keys={{ _hook: RED, ...KEY, "noticiasde.ia": BLUE }} hook={["Claude Code", "*borra tus sesiones*"]} hookEnd={T.aviso - 0.02} />
+      </Over>
       <svg width={1080} height={1920} style={{ position: "absolute", opacity: 0.07, mixBlendMode: "overlay" }}>
         <filter id="gr-historialclaude"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={frame % 30} /></filter>
         <rect width="1080" height="1920" filter="url(#gr-historialclaude)" />

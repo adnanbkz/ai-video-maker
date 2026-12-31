@@ -1,16 +1,17 @@
-Claude Code suele borrar tus sesiones tras 30 días sin usarlas.
+Claude Code borra tus sesiones si pasas 30 días sin abrirlas.
 Y lo hace sin avisar.
-Por eso ayuda este prompt de Theo Browne, CEO de T3.
-Le pide a su agente que guarde el historial al menos seis meses.
-Otros prompts suyos usan ese historial para mejorar el código.
+Adiós a cómo arreglaste aquel fallo tan raro.
+Por eso ayuda este prompt de Theo Browne.
+Le pide a su agente que guarde el historial seis meses, como mínimo.
+Otros prompts suyos lo leen para gastar menos.
 En Claude Code se cambia con un ajuste en tu archivo de configuración.
-Por ejemplo, 365 días para conservar un año.
-Y no pongas cero, porque da error.
-Las sesiones de la app de escritorio normalmente se salvan de ese límite.
+Por ejemplo, 365 días para guardar un año entero.
+Y no pongas cero, que da error.
+Las sesiones de la app de escritorio se suelen salvar.
 Eso sí, guardar más tiene un riesgo.
-La documentación avisa de que ese historial va sin cifrar.
-Si un comando mostró una clave, se queda escrita ahí.
-Entonces, ¿cuánto lo alargas?
-Solo lo que vayas a usar.
-Mándaselo a quien programa con Claude Code en la terminal.
-Sígueme en noticiasde.ia para no perderte más información útil.
+La documentación avisa de que va todo sin cifrar.
+Si un comando enseñó una clave, ahí se queda escrita.
+Entonces, ¿cuánto guardas?
+Solo lo que vayas a necesitar.
+Mándaselo a quien programe con Claude Code.
+Sígueme en noticiasde.ia.

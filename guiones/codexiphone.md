@@ -2,7 +2,7 @@
 
 Fecha de la investigación: 2026-12-29.
 Estilo: speedy.
-El guion no lo escribió Claude Opus 5.6: el lanzamiento falló porque la cuenta no incluye Opus 5.6 en el uso semanal. Este texto sigue `guion/README.md` y queda pendiente de que Adnan lo lea.
+El guion lo ha escrito Claude Opus 5.6 el 31-12-2026 y sustituye al del bot de Grok. Voz: IA (Emilio). Montaje nuevo con modelos 3D de Sketchfab.
 
 ## Ángulo
 
@@ -73,23 +73,22 @@ Notas: gancho 4, bucle 4, concreción 4, utilidad 4, voz alta 4, CTA 4. El ganch
 
 Elegida: A.
 
-## Texto elegido
+## Guion final
 
-Theo dice que ya no hace falta un Mac.
-OpenAI deja probar una app de iPhone desde el iPhone.
-Él todavía no la ha probado.
-Describes la app en Codex Cloud y aparece una vista previa.
-Tocas los controles y le pides cambios.
-En el móvil abres el enlace privado del chat.
-Ese enlace no instala la app.
-Para instalarla, la ayuda oficial pide un Mac con Xcode.
-Sirve para iPhone y para iPad.
-Android y Apple Watch quedan fuera.
-Hace falta Codex Cloud en Plus, Pro o Business.
-Mándaselo a quien quiera hacer una app de iPhone.
-Sígueme en noticiasde.ia para no perderte más información útil.
+Ya puedes probar tu app de iPhone sin tener un Mac.
+OpenAI lo ha metido en Codex Cloud.
+Describes tu app en el chat y aparece una vista previa.
+Tocas los botones y pides cambios sobre la marcha.
+Desde el móvil, abres el enlace privado y ahí la tienes.
+Pero ese enlace no instala nada.
+Para instalarla de verdad, sigues necesitando un Mac con Xcode.
+Funciona para iPhone y para iPad.
+Android y Apple Watch, de momento, se quedan fuera.
+Y necesitas Codex Cloud con un plan Plus, Pro o Business.
+Mándaselo a quien tenga una app en la cabeza.
+Sígueme en noticiasde.ia.
 
-107 palabras. La hora del post de Theo es la de Madrid: 23:45 UTC del 28 de diciembre son las 00:45 del 29.
+Las versiones de arriba son las del bot, no se usan. El post de Theo ya no existe (comprobado el 31-12-2026), así que no se le cita.
 
 ## Fuentes
 
@@ -99,15 +98,6 @@ Sígueme en noticiasde.ia para no perderte más información útil.
 - Ayuda oficial, Using Codex Cloud, sección Preview an iPhone or iPad app: con Codex Cloud en ChatGPT Plus, Pro o Business se puede probar una app de iPhone o iPad en el navegador sin configurar Xcode. Abrir el enlace no instala la app. Para construir, firmar e instalar la app nativa hace falta un Mac con Xcode. Android y Apple Watch no están soportados. https://help.openai.com/en/articles/20001545-using-codex-cloud
 - Theo, 28 dic 2026 23:48 UTC, escribe «Wait they’re compiling SwiftUI to wasm to get around the tos???» y cita a @muvaff, que afirma que es SwiftUI compilado a WebAssembly. Ni el post de OpenAI ni la ayuda oficial lo confirman, así que no entra en el texto hablado. https://x.com/theo/status/2137697265825272095 . Releído en https://nitter.gq/theo/status/2137697265825272095 .
 
-## Escenas
+## Montaje
 
-1. Post de Theo: no Mac required, y Haven't tried yet. Etiqueta POST.
-2. Post de OpenAI Developers con el vídeo de la demo. Etiqueta OPENAI.
-3. Vuelve el post de Theo: aún no la ha probado.
-4. Fotograma de la demo: el prompt y la vista previa en el chat.
-5. Fotograma de la demo: los controles de la vista previa.
-6. Ayuda oficial, párrafo del enlace privado: se describe la app, se prueban los controles y se abre el enlace privado del chat.
-7. Ayuda oficial: abrir el enlace no instala la app; hace falta un Mac con Xcode.
-8. Ayuda oficial: la vista previa es para iPhone e iPad; Android y Apple Watch no.
-9. Respuesta de OpenAI Developers: Plus, Pro o Business.
-10. Fotograma final de la demo, para el CTA y el cierre.
+Estilo speedy, `proyecto/src/reels/codexiphone`. La demo de la pantalla son fotogramas del vídeo de OpenAI Developers. Mezcla: `tools/reels/mix_grok3.py codexiphone`. Modelos de Sketchfab (iPhone 18 Pro Max con licencia Sketchfab Standard, el resto CC-BY), no incluidos en el repo.

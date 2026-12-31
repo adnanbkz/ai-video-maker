@@ -8,7 +8,7 @@ import { chromium } from "playwright";
 const OUT = "public/historialclaude";
 const DOCS = "https://code.claude.com/docs/en";
 fs.mkdirSync(OUT, { recursive: true });
-const browser = await chromium.launch();
+const browser = await chromium.launch({ executablePath: process.env.CHROMIUM || undefined });
 
 async function open(url, width = 420) {
   const page = await browser.newPage({ viewport: { width, height: 1600 }, deviceScaleFactor: 3, colorScheme: "dark" });

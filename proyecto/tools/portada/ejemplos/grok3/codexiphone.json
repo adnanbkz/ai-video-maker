@@ -1,0 +1,2 @@
+{"comun":{"paleta":"dusk","visual":{"tipo":"objeto","src":"iphone.png","x":330,"y":640,"h":1010,"rot":3,"flecha":false},"texto":{"lineas":[[{"t":"APP DE IPHONE"}],[{"t":"SIN"},{"t":"MAC","caja":"amarillo"}]]},"pegatina":{"t":"para probarla","x":80,"y":1560}},
+"16x9":{"texto":{"pos":{"x":50,"y":150}},"visual":{"tipo":"objeto","src":"iphone.png","x":930,"y":40,"h":640,"rot":5,"flecha":false},"pegatina":{"t":"para probarla","x":120,"y":540}}}

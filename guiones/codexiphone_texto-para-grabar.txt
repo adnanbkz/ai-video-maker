@@ -1,13 +1,12 @@
-Theo dice que ya no hace falta un Mac.
-OpenAI deja probar una app de iPhone desde el iPhone.
-Él todavía no la ha probado.
-Describes la app en Codex Cloud y aparece una vista previa.
-Tocas los controles y le pides cambios.
-En el móvil abres el enlace privado del chat.
-Ese enlace no instala la app.
-Para instalarla, la ayuda oficial pide un Mac con Xcode.
-Sirve para iPhone y para iPad.
-Android y Apple Watch quedan fuera.
-Hace falta Codex Cloud en Plus, Pro o Business.
-Mándaselo a quien quiera hacer una app de iPhone.
-Sígueme en noticiasde.ia para no perderte más información útil.
+Ya puedes probar tu app de iPhone sin tener un Mac.
+OpenAI lo ha metido en Codex Cloud.
+Describes tu app en el chat y aparece una vista previa.
+Tocas los botones y pides cambios sobre la marcha.
+Desde el móvil, abres el enlace privado y ahí la tienes.
+Pero ese enlace no instala nada.
+Para instalarla de verdad, sigues necesitando un Mac con Xcode.
+Funciona para iPhone y para iPad.
+Android y Apple Watch, de momento, se quedan fuera.
+Y necesitas Codex Cloud con un plan Plus, Pro o Business.
+Mándaselo a quien tenga una app en la cabeza.
+Sígueme en noticiasde.ia.

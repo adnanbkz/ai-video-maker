@@ -1,0 +1,12 @@
+Alguien ha entrado en Google y se ha llevado código de Gemini.
+Fue en plena Navidad, entre el 24 y el 25 de diciembre.
+¿Por dónde entró? Por un fallo con la credencial de un empleado.
+Con ella llegó a un entorno de pruebas en la nube.
+Y ahí copió código de dos modelos: Gemini 4 Hydrogen y Gemini 4 Carbon.
+Vale, ¿y tus datos? Google dice que no hay señales de que los tocaran.
+Pero su nota se calla una cosa: si también se llevaron los pesos.
+Los pesos son el cerebro de la IA, todo lo que ha aprendido.
+Y todavía no se sabe quién ha sido.
+Si a Google se le cuelan por una cuenta, imagina en la tuya.
+Activa la verificación en dos pasos y mándaselo a quien usa la misma contraseña para todo.
+Sígueme en noticiasde.ia.

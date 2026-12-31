@@ -2,7 +2,7 @@
 
 Fecha de la investigación: 2026-12-29.
 Estilo: speedy.
-El guion no lo escribió Claude Opus 5.6: esta pasada no gasta créditos. Este texto sigue `guion/README.md` y queda pendiente de que Adnan lo lea.
+El guion lo ha escrito Claude Opus 5.6 el 31-12-2026 y sustituye al del bot de Grok. Voz: IA (Emilio). Montaje nuevo con modelos 3D de Sketchfab.
 
 ## Ángulo
 
@@ -85,24 +85,27 @@ Notas: gancho 4, bucle 4, concreción 4, utilidad 4, voz alta 4, CTA 4. Termina 
 
 Elegida: A.
 
-## Guion
+## Guion final
 
-Claude Code suele borrar tus sesiones tras 30 días sin usarlas.
+Claude Code borra tus sesiones si pasas 30 días sin abrirlas.
 Y lo hace sin avisar.
-Por eso ayuda este prompt de Theo Browne, CEO de T3.
-Le pide a su agente que guarde el historial al menos seis meses.
-Otros prompts suyos usan ese historial para mejorar el código.
+Adiós a cómo arreglaste aquel fallo tan raro.
+Por eso ayuda este prompt de Theo Browne.
+Le pide a su agente que guarde el historial seis meses, como mínimo.
+Otros prompts suyos lo leen para gastar menos.
 En Claude Code se cambia con un ajuste en tu archivo de configuración.
-Por ejemplo, 365 días para conservar un año.
-Y no pongas cero, porque da error.
-Las sesiones de la app de escritorio normalmente se salvan de ese límite.
+Por ejemplo, 365 días para guardar un año entero.
+Y no pongas cero, que da error.
+Las sesiones de la app de escritorio se suelen salvar.
 Eso sí, guardar más tiene un riesgo.
-La documentación avisa de que ese historial va sin cifrar.
-Si un comando mostró una clave, se queda escrita ahí.
-Entonces, ¿cuánto lo alargas?
-Solo lo que vayas a usar.
-Mándaselo a quien programa con Claude Code en la terminal.
-Sígueme en noticiasde.ia para no perderte más información útil.
+La documentación avisa de que va todo sin cifrar.
+Si un comando enseñó una clave, ahí se queda escrita.
+Entonces, ¿cuánto guardas?
+Solo lo que vayas a necesitar.
+Mándaselo a quien programe con Claude Code.
+Sígueme en noticiasde.ia.
+
+Las versiones de arriba son las del bot, no se usan.
 
 ## Fuentes
 
@@ -114,28 +117,6 @@ Sígueme en noticiasde.ia para no perderte más información útil.
 - Claude Desktop: por defecto se conservan sin límite; hay excepciones, como la configuración gestionada por una organización. https://code.claude.com/docs/en/claude-directory#cleaned-up-automatically
 - Historial sin cifrar y credenciales guardadas: https://code.claude.com/docs/en/claude-directory#plaintext-storage . La documentación propone reducir el plazo y bloquear con permisos la lectura de archivos de credenciales. «Solo lo que vayas a usar» es la recomendación del vídeo.
 
-## Idea visual
+## Montaje
 
-El objeto es un archivo vertical de discos: cada disco es una sesión. Una pasada roja borra los de arriba. Por dentro, al separar los discos en el giro, aparece uno ámbar que guarda una clave. Al ampliar el plazo, la torre vuelve a crecer. Color de acento azul; rojo, ámbar y verde solo para estados. Planos estrella: el gancho, el giro del riesgo y el final.
-
-## Escenas
-
-| Frase | Ancla | Qué se ve | Plano y cámara | Qué cambia dentro |
-|---|---|---|---|---|
-| 30 días | inicio | Cifra 30 y torre de sesiones (estrella) | Retroceso | Los discos de arriba se vuelven rojos y desaparecen |
-| Sin avisar | avisar | Documentación resaltada | Medio | Siguen desapareciendo discos |
-| Prompt de Theo | prompt | Post de Theo | Medio | La torre deja de menguar |
-| Seis meses | pide | Prompt original | Empuje | Los discos se vuelven verdes |
-| Mejorar el código | Otros | Torre sola | Órbita corta | La torre crece y un barrido azul recorre los discos |
-| Ajuste | ajuste | Valor por defecto en la documentación | Medio | Etiqueta con la ruta del archivo |
-| 365 días | ejemplo | Contador de 30 a 365 y línea de ajuste escrita en pantalla | Medio | Crecen discos verdes |
-| No pongas cero | pongas | Aviso oficial | Sacudida | La torre se tiñe de rojo y encoge |
-| App de escritorio | escritorio | Párrafo oficial | Medio | La torre se llena en verde |
-| Riesgo (giro) | riesgo | Torre sola (estrella) | Retroceso | Vista explotada: los discos se separan y uno se ilumina en ámbar |
-| Sin cifrar | documentación | Página «Plaintext storage» | Medio | Etiqueta SIN CIFRAR |
-| Una clave | comando | Torre sola | Órbita corta | El disco ámbar sale de la torre |
-| ¿Cuánto lo alargas? | Entonces | Torre sola | Empuje lento | Pausa |
-| Lo que vayas a usar | Solo | Torre sola | Mismo plano | Baja a media altura y se vuelve verde |
-| CTA y cierre | Mándaselo | Vuelve la torre (estrella) | Órbita lenta | Todos los discos en azul y fundido corto |
-
-Sin mezcla de audio y con tiempos provisionales. Las capturas se regeneran con `node tools/reels/material_historialclaude.mjs` desde `proyecto/`.
+Estilo speedy, `proyecto/src/reels/historialclaude`. Cada disco es una sesión con nombre inventado; los borrados salen volando. Mezcla: `tools/reels/mix_grok3.py historialclaude`.

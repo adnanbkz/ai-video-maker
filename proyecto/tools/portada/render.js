@@ -6,7 +6,7 @@ const fs = require("fs"), path = require("path");
   const cfgPath = path.resolve(process.argv[2]); const out = process.argv[3] || "portada";
   const all = JSON.parse(fs.readFileSync(cfgPath, "utf8"));
   const base = path.dirname(cfgPath);
-  const b = await chromium.launch();
+  const b = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
   for (const [fmt, suf, W, H] of [["9x16", "_miniatura.png", 1080, 1920], ["16x9", "_miniatura-youtube.png", 1280, 720]]) {
     // mezcla por elemento: un ajuste en "16x9"/"9x16" (p. ej. solo x/y) conserva el resto de "comun"
     const over = all[fmt] || {}, cfg = { ...all.comun, ...over, formato: fmt };
