@@ -1,0 +1,684 @@
+{
+ "duration": 41.34,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Windows",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.78
+  },
+  {
+   "w": "te",
+   "line": 0,
+   "start": 0.81,
+   "end": 0.99
+  },
+  {
+   "w": "avisa",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.32
+  },
+  {
+   "w": "en",
+   "line": 0,
+   "start": 1.35,
+   "end": 1.53
+  },
+  {
+   "w": "azul",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.82
+  },
+  {
+   "w": "al",
+   "line": 0,
+   "start": 1.85,
+   "end": 2.03
+  },
+  {
+   "w": "abrir",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.36
+  },
+  {
+   "w": "la",
+   "line": 0,
+   "start": 2.39,
+   "end": 2.57
+  },
+  {
+   "w": "app",
+   "line": 0,
+   "start": 2.6,
+   "end": 2.82
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.85,
+   "end": 3.03
+  },
+  {
+   "w": "Theo.",
+   "line": 0,
+   "start": 3.06,
+   "end": 3.32
+  },
+  {
+   "w": "La",
+   "line": 1,
+   "start": 3.7,
+   "end": 3.88
+  },
+  {
+   "w": "captura",
+   "line": 1,
+   "start": 3.91,
+   "end": 4.29
+  },
+  {
+   "w": "dice:",
+   "line": 1,
+   "start": 4.32,
+   "end": 4.58
+  },
+  {
+   "w": "Windows",
+   "line": 2,
+   "start": 4.96,
+   "end": 5.34
+  },
+  {
+   "w": "protected",
+   "line": 2,
+   "start": 5.37,
+   "end": 5.83
+  },
+  {
+   "w": "your",
+   "line": 2,
+   "start": 5.86,
+   "end": 6.12
+  },
+  {
+   "w": "PC.",
+   "line": 2,
+   "start": 6.15,
+   "end": 6.33
+  },
+  {
+   "w": "SmartScreen",
+   "line": 3,
+   "start": 6.71,
+   "end": 7.25
+  },
+  {
+   "w": "paró",
+   "line": 3,
+   "start": 7.28,
+   "end": 7.54
+  },
+  {
+   "w": "una",
+   "line": 3,
+   "start": 7.57,
+   "end": 7.79
+  },
+  {
+   "w": "app",
+   "line": 3,
+   "start": 7.82,
+   "end": 8.04
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 8.07,
+   "end": 8.29
+  },
+  {
+   "w": "no",
+   "line": 3,
+   "start": 8.32,
+   "end": 8.5
+  },
+  {
+   "w": "reconoce.",
+   "line": 3,
+   "start": 8.53,
+   "end": 8.95
+  },
+  {
+   "w": "Theo",
+   "line": 4,
+   "start": 9.33,
+   "end": 9.59
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 9.62,
+   "end": 9.8
+  },
+  {
+   "w": "cita",
+   "line": 4,
+   "start": 9.83,
+   "end": 10.09
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 10.12,
+   "end": 10.26
+  },
+  {
+   "w": "anuncia",
+   "line": 4,
+   "start": 10.29,
+   "end": 10.67
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 10.7,
+   "end": 10.88
+  },
+  {
+   "w": "millón",
+   "line": 4,
+   "start": 10.91,
+   "end": 11.25
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 11.28,
+   "end": 11.46
+  },
+  {
+   "w": "usuarios.",
+   "line": 4,
+   "start": 11.49,
+   "end": 11.91
+  },
+  {
+   "w": "Esa",
+   "line": 5,
+   "start": 12.29,
+   "end": 12.51
+  },
+  {
+   "w": "cifra",
+   "line": 5,
+   "start": 12.54,
+   "end": 12.84
+  },
+  {
+   "w": "es",
+   "line": 5,
+   "start": 12.87,
+   "end": 13.05
+  },
+  {
+   "w": "suya.",
+   "line": 5,
+   "start": 13.08,
+   "end": 13.34
+  },
+  {
+   "w": "La",
+   "line": 6,
+   "start": 13.72,
+   "end": 13.9
+  },
+  {
+   "w": "web",
+   "line": 6,
+   "start": 13.93,
+   "end": 14.15
+  },
+  {
+   "w": "dice",
+   "line": 6,
+   "start": 14.18,
+   "end": 14.44
+  },
+  {
+   "w": "más",
+   "line": 6,
+   "start": 14.47,
+   "end": 14.69
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 14.72,
+   "end": 14.9
+  },
+  {
+   "w": "quinientos",
+   "line": 6,
+   "start": 14.93,
+   "end": 15.43
+  },
+  {
+   "w": "mil",
+   "line": 6,
+   "start": 15.46,
+   "end": 15.68
+  },
+  {
+   "w": "devs.",
+   "line": 6,
+   "start": 15.71,
+   "end": 15.97
+  },
+  {
+   "w": "Él",
+   "line": 7,
+   "start": 16.35,
+   "end": 16.53
+  },
+  {
+   "w": "dice",
+   "line": 7,
+   "start": 16.56,
+   "end": 16.82
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 16.85,
+   "end": 17.07
+  },
+  {
+   "w": "firman",
+   "line": 7,
+   "start": 17.1,
+   "end": 17.44
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 17.47,
+   "end": 17.65
+  },
+  {
+   "w": "Azure,",
+   "line": 7,
+   "start": 17.68,
+   "end": 17.98
+  },
+  {
+   "w": "como",
+   "line": 7,
+   "start": 18.16,
+   "end": 18.42
+  },
+  {
+   "w": "pide",
+   "line": 7,
+   "start": 18.45,
+   "end": 18.71
+  },
+  {
+   "w": "Microsoft.",
+   "line": 7,
+   "start": 18.74,
+   "end": 19.2
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 19.58,
+   "end": 19.72
+  },
+  {
+   "w": "pide",
+   "line": 8,
+   "start": 19.75,
+   "end": 20.01
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 20.04,
+   "end": 20.26
+  },
+  {
+   "w": "arreglen",
+   "line": 8,
+   "start": 20.29,
+   "end": 20.71
+  },
+  {
+   "w": "esos",
+   "line": 8,
+   "start": 20.74,
+   "end": 21.0
+  },
+  {
+   "w": "avisos.",
+   "line": 8,
+   "start": 21.03,
+   "end": 21.37
+  },
+  {
+   "w": "Pero",
+   "line": 9,
+   "start": 21.75,
+   "end": 22.01
+  },
+  {
+   "w": "Microsoft",
+   "line": 9,
+   "start": 22.04,
+   "end": 22.5
+  },
+  {
+   "w": "escribe",
+   "line": 9,
+   "start": 22.53,
+   "end": 22.91
+  },
+  {
+   "w": "otra",
+   "line": 9,
+   "start": 22.94,
+   "end": 23.2
+  },
+  {
+   "w": "cosa.",
+   "line": 9,
+   "start": 23.23,
+   "end": 23.49
+  },
+  {
+   "w": "Firmada",
+   "line": 10,
+   "start": 23.87,
+   "end": 24.25
+  },
+  {
+   "w": "o",
+   "line": 10,
+   "start": 24.28,
+   "end": 24.42
+  },
+  {
+   "w": "no,",
+   "line": 10,
+   "start": 24.45,
+   "end": 24.63
+  },
+  {
+   "w": "una",
+   "line": 10,
+   "start": 24.81,
+   "end": 25.03
+  },
+  {
+   "w": "app",
+   "line": 10,
+   "start": 25.06,
+   "end": 25.28
+  },
+  {
+   "w": "puede",
+   "line": 10,
+   "start": 25.31,
+   "end": 25.61
+  },
+  {
+   "w": "avisar",
+   "line": 10,
+   "start": 25.64,
+   "end": 25.98
+  },
+  {
+   "w": "hasta",
+   "line": 10,
+   "start": 26.01,
+   "end": 26.31
+  },
+  {
+   "w": "ganar",
+   "line": 10,
+   "start": 26.34,
+   "end": 26.64
+  },
+  {
+   "w": "reputación.",
+   "line": 10,
+   "start": 26.67,
+   "end": 27.17
+  },
+  {
+   "w": "El",
+   "line": 11,
+   "start": 27.55,
+   "end": 27.73
+  },
+  {
+   "w": "aviso",
+   "line": 11,
+   "start": 27.76,
+   "end": 28.06
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 28.09,
+   "end": 28.27
+  },
+  {
+   "w": "demuestra",
+   "line": 11,
+   "start": 28.3,
+   "end": 28.76
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 28.79,
+   "end": 29.01
+  },
+  {
+   "w": "la",
+   "line": 11,
+   "start": 29.04,
+   "end": 29.22
+  },
+  {
+   "w": "app",
+   "line": 11,
+   "start": 29.25,
+   "end": 29.47
+  },
+  {
+   "w": "sea",
+   "line": 11,
+   "start": 29.5,
+   "end": 29.72
+  },
+  {
+   "w": "falsa.",
+   "line": 11,
+   "start": 29.75,
+   "end": 30.05
+  },
+  {
+   "w": "Si",
+   "line": 12,
+   "start": 30.43,
+   "end": 30.61
+  },
+  {
+   "w": "bajas",
+   "line": 12,
+   "start": 30.64,
+   "end": 30.94
+  },
+  {
+   "w": "algo",
+   "line": 12,
+   "start": 30.97,
+   "end": 31.23
+  },
+  {
+   "w": "en",
+   "line": 12,
+   "start": 31.26,
+   "end": 31.44
+  },
+  {
+   "w": "Windows,",
+   "line": 12,
+   "start": 31.47,
+   "end": 31.85
+  },
+  {
+   "w": "mira",
+   "line": 12,
+   "start": 32.03,
+   "end": 32.29
+  },
+  {
+   "w": "quién",
+   "line": 12,
+   "start": 32.32,
+   "end": 32.62
+  },
+  {
+   "w": "lo",
+   "line": 12,
+   "start": 32.65,
+   "end": 32.83
+  },
+  {
+   "w": "firma.",
+   "line": 12,
+   "start": 32.86,
+   "end": 33.16
+  },
+  {
+   "w": "Si",
+   "line": 13,
+   "start": 33.54,
+   "end": 33.72
+  },
+  {
+   "w": "un",
+   "line": 13,
+   "start": 33.75,
+   "end": 33.93
+  },
+  {
+   "w": "amigo",
+   "line": 13,
+   "start": 33.96,
+   "end": 34.26
+  },
+  {
+   "w": "instala",
+   "line": 13,
+   "start": 34.29,
+   "end": 34.67
+  },
+  {
+   "w": "apps",
+   "line": 13,
+   "start": 34.7,
+   "end": 34.96
+  },
+  {
+   "w": "fuera",
+   "line": 13,
+   "start": 34.99,
+   "end": 35.29
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 35.32,
+   "end": 35.5
+  },
+  {
+   "w": "la",
+   "line": 13,
+   "start": 35.53,
+   "end": 35.71
+  },
+  {
+   "w": "tienda,",
+   "line": 13,
+   "start": 35.74,
+   "end": 36.08
+  },
+  {
+   "w": "mándaselo.",
+   "line": 13,
+   "start": 36.26,
+   "end": 36.72
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 37.1,
+   "end": 37.48
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 37.51,
+   "end": 37.69
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 14,
+   "start": 37.72,
+   "end": 38.3
+  },
+  {
+   "w": "para",
+   "line": 14,
+   "start": 38.33,
+   "end": 38.59
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 38.62,
+   "end": 38.8
+  },
+  {
+   "w": "perderte",
+   "line": 14,
+   "start": 38.83,
+   "end": 39.25
+  },
+  {
+   "w": "más",
+   "line": 14,
+   "start": 39.28,
+   "end": 39.5
+  },
+  {
+   "w": "información",
+   "line": 14,
+   "start": 39.53,
+   "end": 40.07
+  },
+  {
+   "w": "útil.",
+   "line": 14,
+   "start": 40.1,
+   "end": 40.36
+  }
+ ]
+}
