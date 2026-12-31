@@ -1,0 +1,12 @@
+Rauch cita un aviso de Vercel.
+Vercel dice que la NSA actualizó la guía.
+La página de NIST publica el comunicado.
+Ese comunicado es del 30 de diciembre.
+El texto nombra P-256 y Ed25519.
+El aviso pide migrar esas curvas.
+Vercel documenta TLS 1.3.
+Ese intercambio usa X25519MLKEM768.
+Los certificados nuevos usan P-384.
+Que Vercel ya cumpla solo lo dice Vercel.
+Mándaselo a quien publica en Vercel.
+Sígueme en noticiasde.ia para no perderte más información útil.
