@@ -31,6 +31,7 @@ import { RemotionRoot as T3agentesmsg } from "./reels/t3agentesmsg/Root";
 import { RemotionRoot as Skydivebambu } from "./reels/skydivebambu/Root";
 import { RemotionRoot as Rauchgentoo } from "./reels/rauchgentoo/Root";
 import { RemotionRoot as Laurenmanager } from "./reels/laurenmanager/Root";
+import { RemotionRoot as T3apple12h } from "./reels/t3apple12h/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -64,5 +65,6 @@ export const RemotionRoot: React.FC = () => (
     <Skydivebambu />
     <Rauchgentoo />
     <Laurenmanager />
+    <T3apple12h />
   </>
 );
