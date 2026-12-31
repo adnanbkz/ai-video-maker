@@ -22,7 +22,7 @@ Fuente: Lauren Tan («poteto» en X), 29 de diciembre de 2026.
 
 ## YouTube
 
-Título: 67.223 agentes de IA en 7 días y solo 1 error deshecho
+Título: 67.223 agentes de IA en 7 días y solo 1 cambio deshecho
 
 Etiquetas: agentes de ia, grok, grok bot, lauren tan, programar con ia, revision de codigo, multiagente, ia para programar, desarrollo de software, automatizacion, inteligencia artificial, noticias ia, noticiasde ia
 
