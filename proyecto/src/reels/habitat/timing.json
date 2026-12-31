@@ -1,0 +1,780 @@
+{
+ "duration": 45.97,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Si",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "w": "metes",
+   "line": 0,
+   "start": 0.61,
+   "end": 0.91
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 0.94,
+   "end": 1.12
+  },
+  {
+   "w": "agente,",
+   "line": 0,
+   "start": 1.15,
+   "end": 1.49
+  },
+  {
+   "w": "entra",
+   "line": 0,
+   "start": 1.67,
+   "end": 1.97
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 2.0,
+   "end": 2.18
+  },
+  {
+   "w": "empleado",
+   "line": 0,
+   "start": 2.21,
+   "end": 2.63
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.66,
+   "end": 2.84
+  },
+  {
+   "w": "otra.",
+   "line": 0,
+   "start": 2.87,
+   "end": 3.13
+  },
+  {
+   "w": "Lo",
+   "line": 1,
+   "start": 3.51,
+   "end": 3.69
+  },
+  {
+   "w": "dice",
+   "line": 1,
+   "start": 3.72,
+   "end": 3.98
+  },
+  {
+   "w": "Amjad",
+   "line": 1,
+   "start": 4.01,
+   "end": 4.31
+  },
+  {
+   "w": "Masad,",
+   "line": 1,
+   "start": 4.34,
+   "end": 4.64
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 4.82,
+   "end": 5.0
+  },
+  {
+   "w": "Replit,",
+   "line": 1,
+   "start": 5.03,
+   "end": 5.37
+  },
+  {
+   "w": "hoy",
+   "line": 1,
+   "start": 5.55,
+   "end": 5.77
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 5.8,
+   "end": 5.94
+  },
+  {
+   "w": "las",
+   "line": 1,
+   "start": 5.97,
+   "end": 6.19
+  },
+  {
+   "w": "seis",
+   "line": 1,
+   "start": 6.22,
+   "end": 6.48
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 6.51,
+   "end": 6.65
+  },
+  {
+   "w": "ocho",
+   "line": 1,
+   "start": 6.68,
+   "end": 6.94
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 6.97,
+   "end": 7.15
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 7.18,
+   "end": 7.36
+  },
+  {
+   "w": "tarde.",
+   "line": 1,
+   "start": 7.39,
+   "end": 7.69
+  },
+  {
+   "w": "Enlaza",
+   "line": 2,
+   "start": 8.07,
+   "end": 8.41
+  },
+  {
+   "w": "Agent",
+   "line": 2,
+   "start": 8.44,
+   "end": 8.74
+  },
+  {
+   "w": "Habitat.",
+   "line": 2,
+   "start": 8.77,
+   "end": 9.15
+  },
+  {
+   "w": "Replit",
+   "line": 3,
+   "start": 9.53,
+   "end": 9.87
+  },
+  {
+   "w": "lo",
+   "line": 3,
+   "start": 9.9,
+   "end": 10.08
+  },
+  {
+   "w": "publicó",
+   "line": 3,
+   "start": 10.11,
+   "end": 10.49
+  },
+  {
+   "w": "el",
+   "line": 3,
+   "start": 10.52,
+   "end": 10.7
+  },
+  {
+   "w": "28",
+   "line": 3,
+   "start": 10.73,
+   "end": 10.91
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 10.94,
+   "end": 11.12
+  },
+  {
+   "w": "octubre.",
+   "line": 3,
+   "start": 11.15,
+   "end": 11.53
+  },
+  {
+   "w": "Es",
+   "line": 4,
+   "start": 11.91,
+   "end": 12.09
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 12.12,
+   "end": 12.3
+  },
+  {
+   "w": "entorno",
+   "line": 4,
+   "start": 12.33,
+   "end": 12.71
+  },
+  {
+   "w": "donde",
+   "line": 4,
+   "start": 12.74,
+   "end": 13.04
+  },
+  {
+   "w": "el",
+   "line": 4,
+   "start": 13.07,
+   "end": 13.25
+  },
+  {
+   "w": "agente",
+   "line": 4,
+   "start": 13.28,
+   "end": 13.62
+  },
+  {
+   "w": "trabaja,",
+   "line": 4,
+   "start": 13.65,
+   "end": 14.03
+  },
+  {
+   "w": "con",
+   "line": 4,
+   "start": 14.21,
+   "end": 14.43
+  },
+  {
+   "w": "reglas",
+   "line": 4,
+   "start": 14.46,
+   "end": 14.8
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 14.83,
+   "end": 15.01
+  },
+  {
+   "w": "la",
+   "line": 4,
+   "start": 15.04,
+   "end": 15.22
+  },
+  {
+   "w": "empresa.",
+   "line": 4,
+   "start": 15.25,
+   "end": 15.63
+  },
+  {
+   "w": "Esos",
+   "line": 5,
+   "start": 16.01,
+   "end": 16.27
+  },
+  {
+   "w": "límites",
+   "line": 5,
+   "start": 16.3,
+   "end": 16.68
+  },
+  {
+   "w": "aguantan",
+   "line": 5,
+   "start": 16.71,
+   "end": 17.13
+  },
+  {
+   "w": "aunque",
+   "line": 5,
+   "start": 17.16,
+   "end": 17.5
+  },
+  {
+   "w": "el",
+   "line": 5,
+   "start": 17.53,
+   "end": 17.71
+  },
+  {
+   "w": "agente",
+   "line": 5,
+   "start": 17.74,
+   "end": 18.08
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 18.11,
+   "end": 18.29
+  },
+  {
+   "w": "coopere.",
+   "line": 5,
+   "start": 18.32,
+   "end": 18.7
+  },
+  {
+   "w": "Los",
+   "line": 6,
+   "start": 19.08,
+   "end": 19.3
+  },
+  {
+   "w": "permisos",
+   "line": 6,
+   "start": 19.33,
+   "end": 19.75
+  },
+  {
+   "w": "solo",
+   "line": 6,
+   "start": 19.78,
+   "end": 20.04
+  },
+  {
+   "w": "pueden",
+   "line": 6,
+   "start": 20.07,
+   "end": 20.41
+  },
+  {
+   "w": "bajar",
+   "line": 6,
+   "start": 20.44,
+   "end": 20.74
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 20.77,
+   "end": 20.95
+  },
+  {
+   "w": "cada",
+   "line": 6,
+   "start": 20.98,
+   "end": 21.24
+  },
+  {
+   "w": "tarea.",
+   "line": 6,
+   "start": 21.27,
+   "end": 21.57
+  },
+  {
+   "w": "Las",
+   "line": 7,
+   "start": 21.95,
+   "end": 22.17
+  },
+  {
+   "w": "credenciales",
+   "line": 7,
+   "start": 22.2,
+   "end": 22.78
+  },
+  {
+   "w": "nunca",
+   "line": 7,
+   "start": 22.81,
+   "end": 23.11
+  },
+  {
+   "w": "quedan",
+   "line": 7,
+   "start": 23.14,
+   "end": 23.48
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 23.51,
+   "end": 23.65
+  },
+  {
+   "w": "su",
+   "line": 7,
+   "start": 23.68,
+   "end": 23.86
+  },
+  {
+   "w": "alcance.",
+   "line": 7,
+   "start": 23.89,
+   "end": 24.27
+  },
+  {
+   "w": "Lo",
+   "line": 8,
+   "start": 24.65,
+   "end": 24.83
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 24.86,
+   "end": 25.08
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "start": 25.11,
+   "end": 25.29
+  },
+  {
+   "w": "se",
+   "line": 8,
+   "start": 25.32,
+   "end": 25.5
+  },
+  {
+   "w": "deshace",
+   "line": 8,
+   "start": 25.53,
+   "end": 25.91
+  },
+  {
+   "w": "lo",
+   "line": 8,
+   "start": 25.94,
+   "end": 26.12
+  },
+  {
+   "w": "aprueba",
+   "line": 8,
+   "start": 26.15,
+   "end": 26.53
+  },
+  {
+   "w": "una",
+   "line": 8,
+   "start": 26.56,
+   "end": 26.78
+  },
+  {
+   "w": "persona.",
+   "line": 8,
+   "start": 26.81,
+   "end": 27.19
+  },
+  {
+   "w": "La",
+   "line": 9,
+   "start": 27.57,
+   "end": 27.75
+  },
+  {
+   "w": "escala",
+   "line": 9,
+   "start": 27.78,
+   "end": 28.12
+  },
+  {
+   "w": "tiene",
+   "line": 9,
+   "start": 28.15,
+   "end": 28.45
+  },
+  {
+   "w": "once",
+   "line": 9,
+   "start": 28.48,
+   "end": 28.74
+  },
+  {
+   "w": "pistas,",
+   "line": 9,
+   "start": 28.77,
+   "end": 29.11
+  },
+  {
+   "w": "del",
+   "line": 9,
+   "start": 29.29,
+   "end": 29.51
+  },
+  {
+   "w": "0",
+   "line": 9,
+   "start": 29.54,
+   "end": 29.68
+  },
+  {
+   "w": "al",
+   "line": 9,
+   "start": 29.71,
+   "end": 29.89
+  },
+  {
+   "w": "3.",
+   "line": 9,
+   "start": 29.92,
+   "end": 30.06
+  },
+  {
+   "w": "Tu",
+   "line": 10,
+   "start": 30.44,
+   "end": 30.62
+  },
+  {
+   "w": "nota",
+   "line": 10,
+   "start": 30.65,
+   "end": 30.91
+  },
+  {
+   "w": "es",
+   "line": 10,
+   "start": 30.94,
+   "end": 31.12
+  },
+  {
+   "w": "siempre",
+   "line": 10,
+   "start": 31.15,
+   "end": 31.53
+  },
+  {
+   "w": "la",
+   "line": 10,
+   "start": 31.56,
+   "end": 31.74
+  },
+  {
+   "w": "más",
+   "line": 10,
+   "start": 31.77,
+   "end": 31.99
+  },
+  {
+   "w": "baja.",
+   "line": 10,
+   "start": 32.02,
+   "end": 32.28
+  },
+  {
+   "w": "El",
+   "line": 11,
+   "start": 32.66,
+   "end": 32.84
+  },
+  {
+   "w": "nivel",
+   "line": 11,
+   "start": 32.87,
+   "end": 33.17
+  },
+  {
+   "w": "3",
+   "line": 11,
+   "start": 33.2,
+   "end": 33.34
+  },
+  {
+   "w": "cuenta",
+   "line": 11,
+   "start": 33.37,
+   "end": 33.71
+  },
+  {
+   "w": "con",
+   "line": 11,
+   "start": 33.74,
+   "end": 33.96
+  },
+  {
+   "w": "un",
+   "line": 11,
+   "start": 33.99,
+   "end": 34.17
+  },
+  {
+   "w": "agente",
+   "line": 11,
+   "start": 34.2,
+   "end": 34.54
+  },
+  {
+   "w": "que",
+   "line": 11,
+   "start": 34.57,
+   "end": 34.79
+  },
+  {
+   "w": "busca",
+   "line": 11,
+   "start": 34.82,
+   "end": 35.12
+  },
+  {
+   "w": "escapar.",
+   "line": 11,
+   "start": 35.15,
+   "end": 35.53
+  },
+  {
+   "w": "Que",
+   "line": 12,
+   "start": 35.91,
+   "end": 36.13
+  },
+  {
+   "w": "ahora",
+   "line": 12,
+   "start": 36.16,
+   "end": 36.46
+  },
+  {
+   "w": "sea",
+   "line": 12,
+   "start": 36.49,
+   "end": 36.71
+  },
+  {
+   "w": "para",
+   "line": 12,
+   "start": 36.74,
+   "end": 37.0
+  },
+  {
+   "w": "empresas",
+   "line": 12,
+   "start": 37.03,
+   "end": 37.45
+  },
+  {
+   "w": "solo",
+   "line": 12,
+   "start": 37.48,
+   "end": 37.74
+  },
+  {
+   "w": "lo",
+   "line": 12,
+   "start": 37.77,
+   "end": 37.95
+  },
+  {
+   "w": "dice",
+   "line": 12,
+   "start": 37.98,
+   "end": 38.24
+  },
+  {
+   "w": "Amjad.",
+   "line": 12,
+   "start": 38.27,
+   "end": 38.57
+  },
+  {
+   "w": "Mándaselo",
+   "line": 13,
+   "start": 38.95,
+   "end": 39.41
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 39.44,
+   "end": 39.58
+  },
+  {
+   "w": "quien",
+   "line": 13,
+   "start": 39.61,
+   "end": 39.91
+  },
+  {
+   "w": "mete",
+   "line": 13,
+   "start": 39.94,
+   "end": 40.2
+  },
+  {
+   "w": "agentes",
+   "line": 13,
+   "start": 40.23,
+   "end": 40.61
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 40.64,
+   "end": 40.82
+  },
+  {
+   "w": "producción.",
+   "line": 13,
+   "start": 40.85,
+   "end": 41.35
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 41.73,
+   "end": 42.11
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 42.14,
+   "end": 42.32
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 14,
+   "start": 42.35,
+   "end": 42.93
+  },
+  {
+   "w": "para",
+   "line": 14,
+   "start": 42.96,
+   "end": 43.22
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 43.25,
+   "end": 43.43
+  },
+  {
+   "w": "perderte",
+   "line": 14,
+   "start": 43.46,
+   "end": 43.88
+  },
+  {
+   "w": "más",
+   "line": 14,
+   "start": 43.91,
+   "end": 44.13
+  },
+  {
+   "w": "información",
+   "line": 14,
+   "start": 44.16,
+   "end": 44.7
+  },
+  {
+   "w": "útil.",
+   "line": 14,
+   "start": 44.73,
+   "end": 44.99
+  }
+ ]
+}
