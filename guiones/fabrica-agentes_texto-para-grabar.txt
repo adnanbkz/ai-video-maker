@@ -1,0 +1,15 @@
+Cinco personas han lanzado 67.223 agentes de IA en siete días.
+Lo cuenta Lauren Tan, de Grok Bot.
+Y el caos que te imaginas no llegó.
+De 4.654 cambios en el código, solo tuvieron que deshacer uno.
+¿El truco? No se fían de ninguna IA.
+Cada tarea la programan dos modelos por separado.
+Y otros dos la revisan a ciegas.
+Aquí nadie corrige su propio examen.
+Después, cada cambio se prueba en Linux, en macOS y en Windows.
+Si falla, no entra.
+Así pararon 227 errores a tiempo.
+Eso sí, son sus propios datos, y no dice cuánto ha costado.
+Pero quédate con la idea: la IA que escribe no puede ser la que revisa.
+Mándaselo a quien programe con agentes.
+Sígueme en noticiasde.ia.

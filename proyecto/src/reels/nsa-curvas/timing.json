@@ -1,0 +1,863 @@
+{
+ "duration": 49.37,
+ "words": [
+  {
+   "w": "Estados",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "w": "Unidos",
+   "line": 0,
+   "start": 0.5,
+   "end": 0.82
+  },
+  {
+   "w": "le",
+   "line": 0,
+   "start": 0.82,
+   "end": 0.96
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 0.96,
+   "end": 1.06
+  },
+  {
+   "w": "puesto",
+   "line": 0,
+   "start": 1.06,
+   "end": 1.32
+  },
+  {
+   "w": "fecha",
+   "line": 0,
+   "start": 1.32,
+   "end": 1.62
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.62,
+   "end": 1.82
+  },
+  {
+   "w": "caducidad",
+   "line": 0,
+   "start": 1.82,
+   "end": 2.34
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 2.34,
+   "end": 2.62
+  },
+  {
+   "w": "parte",
+   "line": 0,
+   "start": 2.62,
+   "end": 2.82
+  },
+  {
+   "w": "del",
+   "line": 0,
+   "start": 2.82,
+   "end": 3.04
+  },
+  {
+   "w": "cifrado",
+   "line": 0,
+   "start": 3.04,
+   "end": 3.44
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 3.44,
+   "end": 3.72
+  },
+  {
+   "w": "internet.",
+   "line": 0,
+   "start": 3.72,
+   "end": 3.96
+  },
+  {
+   "w": "El",
+   "line": 1,
+   "start": 4.12,
+   "end": 4.26
+  },
+  {
+   "w": "aviso",
+   "line": 1,
+   "start": 4.26,
+   "end": 4.52
+  },
+  {
+   "w": "es",
+   "line": 1,
+   "start": 4.52,
+   "end": 4.66
+  },
+  {
+   "w": "del",
+   "line": 1,
+   "start": 4.66,
+   "end": 4.88
+  },
+  {
+   "w": "30",
+   "line": 1,
+   "start": 4.88,
+   "end": 5.22
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 5.22,
+   "end": 5.48
+  },
+  {
+   "w": "diciembre",
+   "line": 1,
+   "start": 5.48,
+   "end": 5.82
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 5.82,
+   "end": 6.04
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 6.04,
+   "end": 6.22
+  },
+  {
+   "w": "firman",
+   "line": 1,
+   "start": 6.22,
+   "end": 6.54
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 6.54,
+   "end": 7.0
+  },
+  {
+   "w": "NSA",
+   "line": 1,
+   "start": 7.0,
+   "end": 7.62
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 7.62,
+   "end": 8.08
+  },
+  {
+   "w": "otras",
+   "line": 1,
+   "start": 8.08,
+   "end": 8.34
+  },
+  {
+   "w": "cuatro",
+   "line": 1,
+   "start": 8.34,
+   "end": 8.66
+  },
+  {
+   "w": "agencias.",
+   "line": 1,
+   "start": 8.66,
+   "end": 9.26
+  },
+  {
+   "w": "Señalan",
+   "line": 2,
+   "start": 9.46,
+   "end": 9.8
+  },
+  {
+   "w": "dos",
+   "line": 2,
+   "start": 9.8,
+   "end": 10.06
+  },
+  {
+   "w": "nombres:",
+   "line": 2,
+   "start": 10.06,
+   "end": 10.52
+  },
+  {
+   "w": "P-256",
+   "line": 2,
+   "start": 10.64,
+   "end": 12.12
+  },
+  {
+   "w": "y",
+   "line": 2,
+   "start": 12.12,
+   "end": 12.56
+  },
+  {
+   "w": "Ed25519.",
+   "line": 2,
+   "start": 12.56,
+   "end": 14.62
+  },
+  {
+   "w": "Suenan",
+   "line": 3,
+   "start": 14.82,
+   "end": 15.14
+  },
+  {
+   "w": "raro,",
+   "line": 3,
+   "start": 15.14,
+   "end": 15.54
+  },
+  {
+   "w": "pero",
+   "line": 3,
+   "start": 15.64,
+   "end": 15.8
+  },
+  {
+   "w": "los",
+   "line": 3,
+   "start": 15.8,
+   "end": 16.02
+  },
+  {
+   "w": "usas",
+   "line": 3,
+   "start": 16.02,
+   "end": 16.3
+  },
+  {
+   "w": "casi",
+   "line": 3,
+   "start": 16.3,
+   "end": 16.62
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 16.62,
+   "end": 16.8
+  },
+  {
+   "w": "diario.",
+   "line": 3,
+   "start": 16.8,
+   "end": 17.1
+  },
+  {
+   "w": "El",
+   "line": 4,
+   "start": 17.24,
+   "end": 17.46
+  },
+  {
+   "w": "primero",
+   "line": 4,
+   "start": 17.46,
+   "end": 17.66
+  },
+  {
+   "w": "protege",
+   "line": 4,
+   "start": 17.66,
+   "end": 18.08
+  },
+  {
+   "w": "un",
+   "line": 4,
+   "start": 18.08,
+   "end": 18.28
+  },
+  {
+   "w": "montón",
+   "line": 4,
+   "start": 18.28,
+   "end": 18.64
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "start": 18.64,
+   "end": 18.9
+  },
+  {
+   "w": "webs",
+   "line": 4,
+   "start": 18.9,
+   "end": 19.08
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 19.08,
+   "end": 19.32
+  },
+  {
+   "w": "tus",
+   "line": 4,
+   "start": 19.32,
+   "end": 19.48
+  },
+  {
+   "w": "passkeys.",
+   "line": 4,
+   "start": 19.48,
+   "end": 19.86
+  },
+  {
+   "w": "El",
+   "line": 5,
+   "start": 19.98,
+   "end": 20.26
+  },
+  {
+   "w": "segundo,",
+   "line": 5,
+   "start": 20.26,
+   "end": 20.54
+  },
+  {
+   "w": "las",
+   "line": 5,
+   "start": 20.76,
+   "end": 21.04
+  },
+  {
+   "w": "claves",
+   "line": 5,
+   "start": 21.04,
+   "end": 21.26
+  },
+  {
+   "w": "con",
+   "line": 5,
+   "start": 21.26,
+   "end": 21.48
+  },
+  {
+   "w": "las",
+   "line": 5,
+   "start": 21.48,
+   "end": 21.62
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 21.62,
+   "end": 21.68
+  },
+  {
+   "w": "se",
+   "line": 5,
+   "start": 21.68,
+   "end": 21.98
+  },
+  {
+   "w": "entra",
+   "line": 5,
+   "start": 21.98,
+   "end": 22.12
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 22.12,
+   "end": 22.44
+  },
+  {
+   "w": "muchos",
+   "line": 5,
+   "start": 22.44,
+   "end": 22.66
+  },
+  {
+   "w": "servidores.",
+   "line": 5,
+   "start": 22.66,
+   "end": 23.2
+  },
+  {
+   "w": "¿Y",
+   "line": 6,
+   "start": 23.44,
+   "end": 23.74
+  },
+  {
+   "w": "por",
+   "line": 6,
+   "start": 23.74,
+   "end": 24.0
+  },
+  {
+   "w": "qué",
+   "line": 6,
+   "start": 24.0,
+   "end": 24.18
+  },
+  {
+   "w": "ahora?",
+   "line": 6,
+   "start": 24.18,
+   "end": 24.44
+  },
+  {
+   "w": "Porque",
+   "line": 7,
+   "start": 24.56,
+   "end": 24.84
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 24.84,
+   "end": 25.1
+  },
+  {
+   "w": "laboratorios",
+   "line": 7,
+   "start": 25.1,
+   "end": 25.6
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 25.6,
+   "end": 25.86
+  },
+  {
+   "w": "IA",
+   "line": 7,
+   "start": 25.86,
+   "end": 26.18
+  },
+  {
+   "w": "han",
+   "line": 7,
+   "start": 26.18,
+   "end": 26.46
+  },
+  {
+   "w": "descubierto",
+   "line": 7,
+   "start": 26.46,
+   "end": 26.96
+  },
+  {
+   "w": "matemáticas",
+   "line": 7,
+   "start": 26.96,
+   "end": 27.6
+  },
+  {
+   "w": "nuevas",
+   "line": 7,
+   "start": 27.6,
+   "end": 27.96
+  },
+  {
+   "w": "que",
+   "line": 7,
+   "start": 27.96,
+   "end": 28.18
+  },
+  {
+   "w": "ponen",
+   "line": 7,
+   "start": 28.18,
+   "end": 28.6
+  },
+  {
+   "w": "en",
+   "line": 7,
+   "start": 28.6,
+   "end": 28.64
+  },
+  {
+   "w": "riesgo",
+   "line": 7,
+   "start": 28.64,
+   "end": 29.04
+  },
+  {
+   "w": "parte",
+   "line": 7,
+   "start": 29.04,
+   "end": 29.32
+  },
+  {
+   "w": "del",
+   "line": 7,
+   "start": 29.32,
+   "end": 29.54
+  },
+  {
+   "w": "cifrado.",
+   "line": 7,
+   "start": 29.54,
+   "end": 29.94
+  },
+  {
+   "w": "El",
+   "line": 8,
+   "start": 30.1,
+   "end": 30.26
+  },
+  {
+   "w": "calendario",
+   "line": 8,
+   "start": 30.26,
+   "end": 30.76
+  },
+  {
+   "w": "ya",
+   "line": 8,
+   "start": 30.76,
+   "end": 31.02
+  },
+  {
+   "w": "ha",
+   "line": 8,
+   "start": 31.02,
+   "end": 31.24
+  },
+  {
+   "w": "cambiado:",
+   "line": 8,
+   "start": 31.24,
+   "end": 31.62
+  },
+  {
+   "w": "dejan",
+   "line": 8,
+   "start": 31.8,
+   "end": 32.08
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 32.08,
+   "end": 32.36
+  },
+  {
+   "w": "recomendarse",
+   "line": 8,
+   "start": 32.36,
+   "end": 33.04
+  },
+  {
+   "w": "hoy",
+   "line": 8,
+   "start": 33.04,
+   "end": 33.28
+  },
+  {
+   "w": "mismo.",
+   "line": 8,
+   "start": 33.28,
+   "end": 33.6
+  },
+  {
+   "w": "Y",
+   "line": 9,
+   "start": 33.8,
+   "end": 33.88
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 33.88,
+   "end": 34.02
+  },
+  {
+   "w": "2028,",
+   "line": 9,
+   "start": 34.02,
+   "end": 34.76
+  },
+  {
+   "w": "prohibidos",
+   "line": 9,
+   "start": 35.18,
+   "end": 35.52
+  },
+  {
+   "w": "en",
+   "line": 9,
+   "start": 35.52,
+   "end": 35.72
+  },
+  {
+   "w": "sus",
+   "line": 9,
+   "start": 35.72,
+   "end": 35.86
+  },
+  {
+   "w": "normas.",
+   "line": 9,
+   "start": 35.86,
+   "end": 36.32
+  },
+  {
+   "w": "Ojo,",
+   "line": 10,
+   "start": 36.48,
+   "end": 36.74
+  },
+  {
+   "w": "el",
+   "line": 10,
+   "start": 36.88,
+   "end": 37.0
+  },
+  {
+   "w": "aviso",
+   "line": 10,
+   "start": 37.0,
+   "end": 37.3
+  },
+  {
+   "w": "no",
+   "line": 10,
+   "start": 37.3,
+   "end": 37.48
+  },
+  {
+   "w": "dice",
+   "line": 10,
+   "start": 37.48,
+   "end": 37.74
+  },
+  {
+   "w": "que",
+   "line": 10,
+   "start": 37.74,
+   "end": 37.98
+  },
+  {
+   "w": "alguien",
+   "line": 10,
+   "start": 37.98,
+   "end": 38.2
+  },
+  {
+   "w": "los",
+   "line": 10,
+   "start": 38.2,
+   "end": 38.46
+  },
+  {
+   "w": "haya",
+   "line": 10,
+   "start": 38.46,
+   "end": 38.62
+  },
+  {
+   "w": "roto",
+   "line": 10,
+   "start": 38.62,
+   "end": 38.92
+  },
+  {
+   "w": "ya.",
+   "line": 10,
+   "start": 38.92,
+   "end": 39.06
+  },
+  {
+   "w": "Y",
+   "line": 11,
+   "start": 39.24,
+   "end": 39.36
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 39.36,
+   "end": 39.5
+  },
+  {
+   "w": "relevo",
+   "line": 11,
+   "start": 39.5,
+   "end": 39.84
+  },
+  {
+   "w": "existe:",
+   "line": 11,
+   "start": 39.84,
+   "end": 40.2
+  },
+  {
+   "w": "se",
+   "line": 11,
+   "start": 40.4,
+   "end": 40.58
+  },
+  {
+   "w": "llama",
+   "line": 11,
+   "start": 40.58,
+   "end": 40.8
+  },
+  {
+   "w": "criptografía",
+   "line": 11,
+   "start": 40.8,
+   "end": 41.66
+  },
+  {
+   "w": "poscuántica.",
+   "line": 11,
+   "start": 41.66,
+   "end": 42.4
+  },
+  {
+   "w": "Tú,",
+   "line": 12,
+   "start": 42.54,
+   "end": 42.72
+  },
+  {
+   "w": "ten",
+   "line": 12,
+   "start": 42.96,
+   "end": 43.0
+  },
+  {
+   "w": "el",
+   "line": 12,
+   "start": 43.0,
+   "end": 43.14
+  },
+  {
+   "w": "móvil",
+   "line": 12,
+   "start": 43.14,
+   "end": 43.42
+  },
+  {
+   "w": "y",
+   "line": 12,
+   "start": 43.42,
+   "end": 43.56
+  },
+  {
+   "w": "el",
+   "line": 12,
+   "start": 43.56,
+   "end": 43.7
+  },
+  {
+   "w": "navegador",
+   "line": 12,
+   "start": 43.7,
+   "end": 44.06
+  },
+  {
+   "w": "al",
+   "line": 12,
+   "start": 44.06,
+   "end": 44.24
+  },
+  {
+   "w": "día.",
+   "line": 12,
+   "start": 44.24,
+   "end": 44.42
+  },
+  {
+   "w": "Mándaselo",
+   "line": 13,
+   "start": 44.68,
+   "end": 45.1
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 45.1,
+   "end": 45.28
+  },
+  {
+   "w": "quien",
+   "line": 13,
+   "start": 45.28,
+   "end": 45.4
+  },
+  {
+   "w": "lleve",
+   "line": 13,
+   "start": 45.4,
+   "end": 45.66
+  },
+  {
+   "w": "los",
+   "line": 13,
+   "start": 45.66,
+   "end": 45.84
+  },
+  {
+   "w": "servidores",
+   "line": 13,
+   "start": 45.84,
+   "end": 46.22
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 46.22,
+   "end": 46.42
+  },
+  {
+   "w": "tu",
+   "line": 13,
+   "start": 46.42,
+   "end": 46.5
+  },
+  {
+   "w": "empresa.",
+   "line": 13,
+   "start": 46.5,
+   "end": 46.88
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 47.12,
+   "end": 47.54
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 47.54,
+   "end": 47.8
+  },
+  {
+   "w": "noticiasde.ia.",
+   "line": 14,
+   "start": 47.8,
+   "end": 49.22
+  }
+ ]
+}

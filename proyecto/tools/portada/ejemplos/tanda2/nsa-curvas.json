@@ -1,0 +1,59 @@
+{
+ "comun": {
+  "paleta": "dusk",
+  "visual": {
+   "tipo": "objeto",
+   "src": "candado.png",
+   "x": 130,
+   "y": 740,
+   "h": 670,
+   "rot": 0,
+   "flecha": false
+  },
+  "texto": {
+   "lineas": [
+    [
+     {
+      "t": "CIFRADO"
+     }
+    ],
+    [
+     {
+      "t": "CON FIN"
+     },
+     {
+      "t": "EN 2028",
+      "caja": "rojo"
+     }
+    ]
+   ]
+  },
+  "pegatina": {
+   "t": "lo firma la NSA",
+   "x": 90,
+   "y": 1570
+  }
+ },
+ "16x9": {
+  "texto": {
+   "pos": {
+    "x": 50,
+    "y": 150
+   }
+  },
+  "visual": {
+   "tipo": "objeto",
+   "src": "candado.png",
+   "x": 800,
+   "y": 240,
+   "h": 350,
+   "rot": 0,
+   "flecha": false
+  },
+  "pegatina": {
+   "t": "lo firma la NSA",
+   "x": 130,
+   "y": 540
+  }
+ }
+}

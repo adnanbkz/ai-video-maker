@@ -1,0 +1,59 @@
+{
+ "comun": {
+  "paleta": "dusk",
+  "visual": {
+   "tipo": "objeto",
+   "src": "t3.png",
+   "x": 190,
+   "y": 740,
+   "h": 800,
+   "rot": 0,
+   "flecha": false
+  },
+  "texto": {
+   "lineas": [
+    [
+     {
+      "t": "CASI FUERA"
+     }
+    ],
+    [
+     {
+      "t": "DE"
+     },
+     {
+      "t": "APPLE",
+      "caja": "rojo"
+     }
+    ]
+   ]
+  },
+  "pegatina": {
+   "t": "por decir Claude",
+   "x": 90,
+   "y": 1570
+  }
+ },
+ "16x9": {
+  "texto": {
+   "pos": {
+    "x": 50,
+    "y": 150
+   }
+  },
+  "visual": {
+   "tipo": "objeto",
+   "src": "t3.png",
+   "x": 740,
+   "y": 150,
+   "h": 520,
+   "rot": 0,
+   "flecha": false
+  },
+  "pegatina": {
+   "t": "por decir Claude",
+   "x": 130,
+   "y": 540
+  }
+ }
+}

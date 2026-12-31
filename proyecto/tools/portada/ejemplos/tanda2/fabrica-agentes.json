@@ -1,0 +1,56 @@
+{
+ "comun": {
+  "paleta": "dusk",
+  "visual": {
+   "tipo": "objeto",
+   "src": "robots.png",
+   "x": 130,
+   "y": 690,
+   "h": 860,
+   "rot": 0,
+   "flecha": false
+  },
+  "texto": {
+   "lineas": [
+    [
+     {
+      "t": "67.223"
+     }
+    ],
+    [
+     {
+      "t": "AGENTES DE IA",
+      "caja": "amarillo"
+     }
+    ]
+   ]
+  },
+  "pegatina": {
+   "t": "en 7 días",
+   "x": 90,
+   "y": 1570
+  }
+ },
+ "16x9": {
+  "texto": {
+   "pos": {
+    "x": 50,
+    "y": 150
+   }
+  },
+  "visual": {
+   "tipo": "objeto",
+   "src": "robots.png",
+   "x": 850,
+   "y": 190,
+   "h": 430,
+   "rot": 0,
+   "flecha": false
+  },
+  "pegatina": {
+   "t": "en 7 días",
+   "x": 130,
+   "y": 540
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "comun": {
+  "paleta": "dusk",
+  "visual": {
+   "tipo": "objeto",
+   "src": "stop.png",
+   "x": 170,
+   "y": 740,
+   "h": 790,
+   "rot": 0,
+   "flecha": false
+  },
+  "texto": {
+   "lineas": [
+    [
+     {
+      "t": "UN FRENO"
+     }
+    ],
+    [
+     {
+      "t": "PARA"
+     },
+     {
+      "t": "CADA IA",
+      "caja": "rojo"
+     }
+    ]
+   ]
+  },
+  "pegatina": {
+   "t": "lo pide Microsoft",
+   "x": 90,
+   "y": 1570
+  }
+ },
+ "16x9": {
+  "texto": {
+   "pos": {
+    "x": 50,
+    "y": 150
+   }
+  },
+  "visual": {
+   "tipo": "objeto",
+   "src": "stop.png",
+   "x": 800,
+   "y": 190,
+   "h": 480,
+   "rot": 0,
+   "flecha": false
+  },
+  "pegatina": {
+   "t": "lo pide Microsoft",
+   "x": 130,
+   "y": 540
+  }
+ }
+}

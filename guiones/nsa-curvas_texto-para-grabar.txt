@@ -1,0 +1,15 @@
+Estados Unidos le ha puesto fecha de caducidad a parte del cifrado de internet.
+El aviso es del 30 de diciembre y lo firman la NSA y otras cuatro agencias.
+Señalan dos nombres: P-256 y Ed25519.
+Suenan raro, pero los usas casi a diario.
+El primero protege un montón de webs y tus passkeys.
+El segundo, las claves con las que se entra a muchos servidores.
+¿Y por qué ahora?
+Porque los laboratorios de IA han descubierto matemáticas nuevas que ponen en riesgo parte del cifrado.
+El calendario ya ha cambiado: dejan de recomendarse hoy mismo.
+Y en 2028, prohibidos en sus normas.
+Ojo, el aviso no dice que alguien los haya roto ya.
+Y el relevo existe: se llama criptografía poscuántica.
+Tú, ten el móvil y el navegador al día.
+Mándaselo a quien lleve los servidores de tu empresa.
+Sígueme en noticiasde.ia.
