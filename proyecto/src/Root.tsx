@@ -33,6 +33,7 @@ import { RemotionRoot as Rauchgentoo } from "./reels/rauchgentoo/Root";
 import { RemotionRoot as Laurenmanager } from "./reels/laurenmanager/Root";
 import { RemotionRoot as T3apple12h } from "./reels/t3apple12h/Root";
 import { RemotionRoot as GeminiPesos } from "./reels/gemini-pesos/Root";
+import { RemotionRoot as BinduReembolso } from "./reels/bindureembolso/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -68,5 +69,6 @@ export const RemotionRoot: React.FC = () => (
     <Laurenmanager />
     <T3apple12h />
     <GeminiPesos />
+    <BinduReembolso />
   </>
 );
