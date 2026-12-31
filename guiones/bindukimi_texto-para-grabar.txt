@@ -1,0 +1,13 @@
+Bindu dice que Kimi lidera en abierto.
+Enseña una tabla de LiveBench.
+Kimi marca 70,3 en esa tabla.
+DeepSeek marca 70,2.
+Mistral marca 70,0.
+Los tres primeros abiertos van casi juntos.
+LiveBench actualizó esa tabla el 16 de diciembre.
+En la tabla, Kimi figura como abierto.
+El 25 de diciembre, Kimi dijo que abriría los pesos.
+Su cuenta de Hugging Face no publica K3.2.
+Que sea veinte veces más barato solo lo dice Bindu.
+Mándaselo a quien mira tablas de modelos.
+Sígueme en noticiasde.ia para no perderte más información útil.
