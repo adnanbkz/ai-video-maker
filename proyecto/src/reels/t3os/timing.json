@@ -1,0 +1,750 @@
+{
+ "duration": 42.69,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Theo",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.66
+  },
+  {
+   "w": "ha",
+   "line": 0,
+   "start": 0.69,
+   "end": 0.87
+  },
+  {
+   "w": "hecho",
+   "line": 0,
+   "start": 0.9,
+   "end": 1.2
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.23,
+   "end": 1.41
+  },
+  {
+   "w": "sistema",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.82
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "start": 1.85,
+   "end": 2.07
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "start": 2.1,
+   "end": 2.28
+  },
+  {
+   "w": "es",
+   "line": 0,
+   "start": 2.31,
+   "end": 2.49
+  },
+  {
+   "w": "para",
+   "line": 0,
+   "start": 2.52,
+   "end": 2.78
+  },
+  {
+   "w": "ti.",
+   "line": 0,
+   "start": 2.81,
+   "end": 2.99
+  },
+  {
+   "w": "Se",
+   "line": 1,
+   "start": 3.37,
+   "end": 3.55
+  },
+  {
+   "w": "llama",
+   "line": 1,
+   "start": 3.58,
+   "end": 3.88
+  },
+  {
+   "w": "t3os,",
+   "line": 1,
+   "start": 3.91,
+   "end": 4.17
+  },
+  {
+   "w": "y",
+   "line": 1,
+   "start": 4.35,
+   "end": 4.49
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 4.52,
+   "end": 4.7
+  },
+  {
+   "w": "web",
+   "line": 1,
+   "start": 4.73,
+   "end": 4.95
+  },
+  {
+   "w": "lo",
+   "line": 1,
+   "start": 4.98,
+   "end": 5.16
+  },
+  {
+   "w": "dice",
+   "line": 1,
+   "start": 5.19,
+   "end": 5.45
+  },
+  {
+   "w": "arriba.",
+   "line": 1,
+   "start": 5.48,
+   "end": 5.82
+  },
+  {
+   "w": "El",
+   "line": 2,
+   "start": 6.2,
+   "end": 6.38
+  },
+  {
+   "w": "usuario",
+   "line": 2,
+   "start": 6.41,
+   "end": 6.79
+  },
+  {
+   "w": "no",
+   "line": 2,
+   "start": 6.82,
+   "end": 7.0
+  },
+  {
+   "w": "eres",
+   "line": 2,
+   "start": 7.03,
+   "end": 7.29
+  },
+  {
+   "w": "tú.",
+   "line": 2,
+   "start": 7.32,
+   "end": 7.5
+  },
+  {
+   "w": "Es",
+   "line": 3,
+   "start": 7.88,
+   "end": 8.06
+  },
+  {
+   "w": "tu",
+   "line": 3,
+   "start": 8.09,
+   "end": 8.27
+  },
+  {
+   "w": "agente.",
+   "line": 3,
+   "start": 8.3,
+   "end": 8.64
+  },
+  {
+   "w": "Por",
+   "line": 4,
+   "start": 9.02,
+   "end": 9.24
+  },
+  {
+   "w": "debajo",
+   "line": 4,
+   "start": 9.27,
+   "end": 9.61
+  },
+  {
+   "w": "es",
+   "line": 4,
+   "start": 9.64,
+   "end": 9.82
+  },
+  {
+   "w": "Ubuntu",
+   "line": 4,
+   "start": 9.85,
+   "end": 10.19
+  },
+  {
+   "w": "26.04,",
+   "line": 4,
+   "start": 10.22,
+   "end": 10.48
+  },
+  {
+   "w": "según",
+   "line": 4,
+   "start": 10.66,
+   "end": 10.96
+  },
+  {
+   "w": "Theo.",
+   "line": 4,
+   "start": 10.99,
+   "end": 11.25
+  },
+  {
+   "w": "Si",
+   "line": 5,
+   "start": 11.63,
+   "end": 11.81
+  },
+  {
+   "w": "solo",
+   "line": 5,
+   "start": 11.84,
+   "end": 12.1
+  },
+  {
+   "w": "tienes",
+   "line": 5,
+   "start": 12.13,
+   "end": 12.47
+  },
+  {
+   "w": "un",
+   "line": 5,
+   "start": 12.5,
+   "end": 12.68
+  },
+  {
+   "w": "ordenador,",
+   "line": 5,
+   "start": 12.71,
+   "end": 13.17
+  },
+  {
+   "w": "no",
+   "line": 5,
+   "start": 13.35,
+   "end": 13.53
+  },
+  {
+   "w": "lo",
+   "line": 5,
+   "start": 13.56,
+   "end": 13.74
+  },
+  {
+   "w": "uses.",
+   "line": 5,
+   "start": 13.77,
+   "end": 14.03
+  },
+  {
+   "w": "Va",
+   "line": 6,
+   "start": 14.41,
+   "end": 14.59
+  },
+  {
+   "w": "en",
+   "line": 6,
+   "start": 14.62,
+   "end": 14.8
+  },
+  {
+   "w": "un",
+   "line": 6,
+   "start": 14.83,
+   "end": 15.01
+  },
+  {
+   "w": "PC",
+   "line": 6,
+   "start": 15.04,
+   "end": 15.22
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 15.25,
+   "end": 15.43
+  },
+  {
+   "w": "sobra,",
+   "line": 6,
+   "start": 15.46,
+   "end": 15.76
+  },
+  {
+   "w": "y",
+   "line": 6,
+   "start": 15.94,
+   "end": 16.08
+  },
+  {
+   "w": "se",
+   "line": 6,
+   "start": 16.11,
+   "end": 16.29
+  },
+  {
+   "w": "borra",
+   "line": 6,
+   "start": 16.32,
+   "end": 16.62
+  },
+  {
+   "w": "el",
+   "line": 6,
+   "start": 16.65,
+   "end": 16.83
+  },
+  {
+   "w": "disco.",
+   "line": 6,
+   "start": 16.86,
+   "end": 17.16
+  },
+  {
+   "w": "Él",
+   "line": 7,
+   "start": 17.54,
+   "end": 17.72
+  },
+  {
+   "w": "dice",
+   "line": 7,
+   "start": 17.75,
+   "end": 18.01
+  },
+  {
+   "w": "que,",
+   "line": 7,
+   "start": 18.04,
+   "end": 18.26
+  },
+  {
+   "w": "frente",
+   "line": 7,
+   "start": 18.44,
+   "end": 18.78
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 18.81,
+   "end": 18.95
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 18.98,
+   "end": 19.16
+  },
+  {
+   "w": "Mac,",
+   "line": 7,
+   "start": 19.19,
+   "end": 19.41
+  },
+  {
+   "w": "los",
+   "line": 7,
+   "start": 19.59,
+   "end": 19.81
+  },
+  {
+   "w": "errores",
+   "line": 7,
+   "start": 19.84,
+   "end": 20.22
+  },
+  {
+   "w": "bajan",
+   "line": 7,
+   "start": 20.25,
+   "end": 20.55
+  },
+  {
+   "w": "más",
+   "line": 7,
+   "start": 20.58,
+   "end": 20.8
+  },
+  {
+   "w": "de",
+   "line": 7,
+   "start": 20.83,
+   "end": 21.01
+  },
+  {
+   "w": "un",
+   "line": 7,
+   "start": 21.04,
+   "end": 21.22
+  },
+  {
+   "w": "70",
+   "line": 7,
+   "start": 21.25,
+   "end": 21.43
+  },
+  {
+   "w": "por",
+   "line": 7,
+   "start": 21.46,
+   "end": 21.68
+  },
+  {
+   "w": "ciento.",
+   "line": 7,
+   "start": 21.71,
+   "end": 22.05
+  },
+  {
+   "w": "Y",
+   "line": 8,
+   "start": 22.43,
+   "end": 22.57
+  },
+  {
+   "w": "que",
+   "line": 8,
+   "start": 22.6,
+   "end": 22.82
+  },
+  {
+   "w": "caben",
+   "line": 8,
+   "start": 22.85,
+   "end": 23.15
+  },
+  {
+   "w": "hasta",
+   "line": 8,
+   "start": 23.18,
+   "end": 23.48
+  },
+  {
+   "w": "el",
+   "line": 8,
+   "start": 23.51,
+   "end": 23.69
+  },
+  {
+   "w": "triple",
+   "line": 8,
+   "start": 23.72,
+   "end": 24.06
+  },
+  {
+   "w": "de",
+   "line": 8,
+   "start": 24.09,
+   "end": 24.27
+  },
+  {
+   "w": "agentes",
+   "line": 8,
+   "start": 24.3,
+   "end": 24.68
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 24.71,
+   "end": 24.85
+  },
+  {
+   "w": "la",
+   "line": 8,
+   "start": 24.88,
+   "end": 25.06
+  },
+  {
+   "w": "vez.",
+   "line": 8,
+   "start": 25.09,
+   "end": 25.31
+  },
+  {
+   "w": "Esas",
+   "line": 9,
+   "start": 25.69,
+   "end": 25.95
+  },
+  {
+   "w": "cifras",
+   "line": 9,
+   "start": 25.98,
+   "end": 26.32
+  },
+  {
+   "w": "son",
+   "line": 9,
+   "start": 26.35,
+   "end": 26.57
+  },
+  {
+   "w": "suyas.",
+   "line": 9,
+   "start": 26.6,
+   "end": 26.9
+  },
+  {
+   "w": "No",
+   "line": 10,
+   "start": 27.28,
+   "end": 27.46
+  },
+  {
+   "w": "he",
+   "line": 10,
+   "start": 27.49,
+   "end": 27.67
+  },
+  {
+   "w": "encontrado",
+   "line": 10,
+   "start": 27.7,
+   "end": 28.2
+  },
+  {
+   "w": "una",
+   "line": 10,
+   "start": 28.23,
+   "end": 28.45
+  },
+  {
+   "w": "prueba",
+   "line": 10,
+   "start": 28.48,
+   "end": 28.82
+  },
+  {
+   "w": "independiente.",
+   "line": 10,
+   "start": 28.85,
+   "end": 29.47
+  },
+  {
+   "w": "Es",
+   "line": 11,
+   "start": 29.85,
+   "end": 30.03
+  },
+  {
+   "w": "una",
+   "line": 11,
+   "start": 30.06,
+   "end": 30.28
+  },
+  {
+   "w": "alpha,",
+   "line": 11,
+   "start": 30.31,
+   "end": 30.61
+  },
+  {
+   "w": "y",
+   "line": 11,
+   "start": 30.79,
+   "end": 30.93
+  },
+  {
+   "w": "el",
+   "line": 11,
+   "start": 30.96,
+   "end": 31.14
+  },
+  {
+   "w": "disco",
+   "line": 11,
+   "start": 31.17,
+   "end": 31.47
+  },
+  {
+   "w": "va",
+   "line": 11,
+   "start": 31.5,
+   "end": 31.68
+  },
+  {
+   "w": "sin",
+   "line": 11,
+   "start": 31.71,
+   "end": 31.93
+  },
+  {
+   "w": "cifrar.",
+   "line": 11,
+   "start": 31.96,
+   "end": 32.3
+  },
+  {
+   "w": "Si",
+   "line": 12,
+   "start": 32.68,
+   "end": 32.86
+  },
+  {
+   "w": "un",
+   "line": 12,
+   "start": 32.89,
+   "end": 33.07
+  },
+  {
+   "w": "amigo",
+   "line": 12,
+   "start": 33.1,
+   "end": 33.4
+  },
+  {
+   "w": "tiene",
+   "line": 12,
+   "start": 33.43,
+   "end": 33.73
+  },
+  {
+   "w": "un",
+   "line": 12,
+   "start": 33.76,
+   "end": 33.94
+  },
+  {
+   "w": "PC",
+   "line": 12,
+   "start": 33.97,
+   "end": 34.15
+  },
+  {
+   "w": "viejo",
+   "line": 12,
+   "start": 34.18,
+   "end": 34.48
+  },
+  {
+   "w": "parado,",
+   "line": 12,
+   "start": 34.51,
+   "end": 34.85
+  },
+  {
+   "w": "mándaselo.",
+   "line": 12,
+   "start": 35.03,
+   "end": 35.49
+  },
+  {
+   "w": "¿Lo",
+   "line": 13,
+   "start": 35.87,
+   "end": 36.05
+  },
+  {
+   "w": "instalarías",
+   "line": 13,
+   "start": 36.08,
+   "end": 36.62
+  },
+  {
+   "w": "en",
+   "line": 13,
+   "start": 36.65,
+   "end": 36.83
+  },
+  {
+   "w": "un",
+   "line": 13,
+   "start": 36.86,
+   "end": 37.04
+  },
+  {
+   "w": "ordenador",
+   "line": 13,
+   "start": 37.07,
+   "end": 37.53
+  },
+  {
+   "w": "de",
+   "line": 13,
+   "start": 37.56,
+   "end": 37.74
+  },
+  {
+   "w": "sobra?",
+   "line": 13,
+   "start": 37.77,
+   "end": 38.07
+  },
+  {
+   "w": "Sígueme",
+   "line": 14,
+   "start": 38.45,
+   "end": 38.83
+  },
+  {
+   "w": "en",
+   "line": 14,
+   "start": 38.86,
+   "end": 39.04
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 14,
+   "start": 39.07,
+   "end": 39.65
+  },
+  {
+   "w": "para",
+   "line": 14,
+   "start": 39.68,
+   "end": 39.94
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 39.97,
+   "end": 40.15
+  },
+  {
+   "w": "perderte",
+   "line": 14,
+   "start": 40.18,
+   "end": 40.6
+  },
+  {
+   "w": "más",
+   "line": 14,
+   "start": 40.63,
+   "end": 40.85
+  },
+  {
+   "w": "información",
+   "line": 14,
+   "start": 40.88,
+   "end": 41.42
+  },
+  {
+   "w": "útil.",
+   "line": 14,
+   "start": 41.45,
+   "end": 41.71
+  }
+ ]
+}

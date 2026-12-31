@@ -12,6 +12,7 @@ import { Root as UniversalBrain } from "./reels/universalbrain/Root";
 import { Root as Explore } from "./reels/explore/Root";
 import { Root as Roc } from "./reels/roc/Root";
 import { XPRoot } from "./reels/xp/Root";
+import { RemotionRoot as T3os } from "./reels/t3os/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -26,5 +27,6 @@ export const RemotionRoot: React.FC = () => (
     <Explore />
     <Roc />
     <XPRoot />
+    <T3os />
   </>
 );
