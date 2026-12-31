@@ -44,6 +44,7 @@ import { RemotionRoot as Swyxtemas } from "./reels/swyxtemas/Root";
 import { RemotionRoot as Rauchpqc } from "./reels/rauchpqc/Root";
 import { RemotionRoot as T3feedback } from "./reels/t3feedback/Root";
 import { RemotionRoot as Habitat } from "./reels/habitat/Root";
+import { RemotionRoot as River } from "./reels/river/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -90,5 +91,6 @@ export const RemotionRoot: React.FC = () => (
     <Rauchpqc />
     <T3feedback />
     <Habitat />
+    <River />
   </>
 );
