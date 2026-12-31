@@ -1,0 +1,462 @@
+{
+ "duration": 29.84,
+ "placeholder": true,
+ "words": [
+  {
+   "w": "Rauch",
+   "line": 0,
+   "start": 0.4,
+   "end": 0.7
+  },
+  {
+   "w": "cita",
+   "line": 0,
+   "start": 0.73,
+   "end": 0.99
+  },
+  {
+   "w": "un",
+   "line": 0,
+   "start": 1.02,
+   "end": 1.2
+  },
+  {
+   "w": "aviso",
+   "line": 0,
+   "start": 1.23,
+   "end": 1.53
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.56,
+   "end": 1.74
+  },
+  {
+   "w": "Vercel.",
+   "line": 0,
+   "start": 1.77,
+   "end": 2.11
+  },
+  {
+   "w": "Vercel",
+   "line": 1,
+   "start": 2.49,
+   "end": 2.83
+  },
+  {
+   "w": "dice",
+   "line": 1,
+   "start": 2.86,
+   "end": 3.12
+  },
+  {
+   "w": "que",
+   "line": 1,
+   "start": 3.15,
+   "end": 3.37
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 3.4,
+   "end": 3.58
+  },
+  {
+   "w": "NSA",
+   "line": 1,
+   "start": 3.61,
+   "end": 3.83
+  },
+  {
+   "w": "actualizó",
+   "line": 1,
+   "start": 3.86,
+   "end": 4.32
+  },
+  {
+   "w": "la",
+   "line": 1,
+   "start": 4.35,
+   "end": 4.53
+  },
+  {
+   "w": "guía.",
+   "line": 1,
+   "start": 4.56,
+   "end": 4.82
+  },
+  {
+   "w": "La",
+   "line": 2,
+   "start": 5.2,
+   "end": 5.38
+  },
+  {
+   "w": "página",
+   "line": 2,
+   "start": 5.41,
+   "end": 5.75
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 5.78,
+   "end": 5.96
+  },
+  {
+   "w": "NIST",
+   "line": 2,
+   "start": 5.99,
+   "end": 6.25
+  },
+  {
+   "w": "publica",
+   "line": 2,
+   "start": 6.28,
+   "end": 6.66
+  },
+  {
+   "w": "el",
+   "line": 2,
+   "start": 6.69,
+   "end": 6.87
+  },
+  {
+   "w": "comunicado.",
+   "line": 2,
+   "start": 6.9,
+   "end": 7.4
+  },
+  {
+   "w": "Ese",
+   "line": 3,
+   "start": 7.78,
+   "end": 8.0
+  },
+  {
+   "w": "comunicado",
+   "line": 3,
+   "start": 8.03,
+   "end": 8.53
+  },
+  {
+   "w": "es",
+   "line": 3,
+   "start": 8.56,
+   "end": 8.74
+  },
+  {
+   "w": "del",
+   "line": 3,
+   "start": 8.77,
+   "end": 8.99
+  },
+  {
+   "w": "30",
+   "line": 3,
+   "start": 9.02,
+   "end": 9.2
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "start": 9.23,
+   "end": 9.41
+  },
+  {
+   "w": "diciembre.",
+   "line": 3,
+   "start": 9.44,
+   "end": 9.9
+  },
+  {
+   "w": "El",
+   "line": 4,
+   "start": 10.28,
+   "end": 10.46
+  },
+  {
+   "w": "texto",
+   "line": 4,
+   "start": 10.49,
+   "end": 10.79
+  },
+  {
+   "w": "nombra",
+   "line": 4,
+   "start": 10.82,
+   "end": 11.16
+  },
+  {
+   "w": "P-256",
+   "line": 4,
+   "start": 11.19,
+   "end": 11.45
+  },
+  {
+   "w": "y",
+   "line": 4,
+   "start": 11.48,
+   "end": 11.62
+  },
+  {
+   "w": "Ed25519.",
+   "line": 4,
+   "start": 11.65,
+   "end": 12.03
+  },
+  {
+   "w": "El",
+   "line": 5,
+   "start": 12.41,
+   "end": 12.59
+  },
+  {
+   "w": "aviso",
+   "line": 5,
+   "start": 12.62,
+   "end": 12.92
+  },
+  {
+   "w": "pide",
+   "line": 5,
+   "start": 12.95,
+   "end": 13.21
+  },
+  {
+   "w": "migrar",
+   "line": 5,
+   "start": 13.24,
+   "end": 13.58
+  },
+  {
+   "w": "esas",
+   "line": 5,
+   "start": 13.61,
+   "end": 13.87
+  },
+  {
+   "w": "curvas.",
+   "line": 5,
+   "start": 13.9,
+   "end": 14.24
+  },
+  {
+   "w": "Vercel",
+   "line": 6,
+   "start": 14.62,
+   "end": 14.96
+  },
+  {
+   "w": "documenta",
+   "line": 6,
+   "start": 14.99,
+   "end": 15.45
+  },
+  {
+   "w": "TLS",
+   "line": 6,
+   "start": 15.48,
+   "end": 15.7
+  },
+  {
+   "w": "1.3.",
+   "line": 6,
+   "start": 15.73,
+   "end": 15.91
+  },
+  {
+   "w": "Ese",
+   "line": 7,
+   "start": 16.29,
+   "end": 16.51
+  },
+  {
+   "w": "intercambio",
+   "line": 7,
+   "start": 16.54,
+   "end": 17.08
+  },
+  {
+   "w": "usa",
+   "line": 7,
+   "start": 17.11,
+   "end": 17.33
+  },
+  {
+   "w": "X25519MLKEM768.",
+   "line": 7,
+   "start": 17.36,
+   "end": 18.02
+  },
+  {
+   "w": "Los",
+   "line": 8,
+   "start": 18.4,
+   "end": 18.62
+  },
+  {
+   "w": "certificados",
+   "line": 8,
+   "start": 18.65,
+   "end": 19.23
+  },
+  {
+   "w": "nuevos",
+   "line": 8,
+   "start": 19.26,
+   "end": 19.6
+  },
+  {
+   "w": "usan",
+   "line": 8,
+   "start": 19.63,
+   "end": 19.89
+  },
+  {
+   "w": "P-384.",
+   "line": 8,
+   "start": 19.92,
+   "end": 20.18
+  },
+  {
+   "w": "Que",
+   "line": 9,
+   "start": 20.56,
+   "end": 20.78
+  },
+  {
+   "w": "Vercel",
+   "line": 9,
+   "start": 20.81,
+   "end": 21.15
+  },
+  {
+   "w": "ya",
+   "line": 9,
+   "start": 21.18,
+   "end": 21.36
+  },
+  {
+   "w": "cumpla",
+   "line": 9,
+   "start": 21.39,
+   "end": 21.73
+  },
+  {
+   "w": "solo",
+   "line": 9,
+   "start": 21.76,
+   "end": 22.02
+  },
+  {
+   "w": "lo",
+   "line": 9,
+   "start": 22.05,
+   "end": 22.23
+  },
+  {
+   "w": "dice",
+   "line": 9,
+   "start": 22.26,
+   "end": 22.52
+  },
+  {
+   "w": "Vercel.",
+   "line": 9,
+   "start": 22.55,
+   "end": 22.89
+  },
+  {
+   "w": "Mándaselo",
+   "line": 10,
+   "start": 23.27,
+   "end": 23.73
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 23.76,
+   "end": 23.9
+  },
+  {
+   "w": "quien",
+   "line": 10,
+   "start": 23.93,
+   "end": 24.23
+  },
+  {
+   "w": "publica",
+   "line": 10,
+   "start": 24.26,
+   "end": 24.64
+  },
+  {
+   "w": "en",
+   "line": 10,
+   "start": 24.67,
+   "end": 24.85
+  },
+  {
+   "w": "Vercel.",
+   "line": 10,
+   "start": 24.88,
+   "end": 25.22
+  },
+  {
+   "w": "Sígueme",
+   "line": 11,
+   "start": 25.6,
+   "end": 25.98
+  },
+  {
+   "w": "en",
+   "line": 11,
+   "start": 26.01,
+   "end": 26.19
+  },
+  {
+   "w": "noticiasde.ia",
+   "line": 11,
+   "start": 26.22,
+   "end": 26.8
+  },
+  {
+   "w": "para",
+   "line": 11,
+   "start": 26.83,
+   "end": 27.09
+  },
+  {
+   "w": "no",
+   "line": 11,
+   "start": 27.12,
+   "end": 27.3
+  },
+  {
+   "w": "perderte",
+   "line": 11,
+   "start": 27.33,
+   "end": 27.75
+  },
+  {
+   "w": "más",
+   "line": 11,
+   "start": 27.78,
+   "end": 28.0
+  },
+  {
+   "w": "información",
+   "line": 11,
+   "start": 28.03,
+   "end": 28.57
+  },
+  {
+   "w": "útil.",
+   "line": 11,
+   "start": 28.6,
+   "end": 28.86
+  }
+ ]
+}

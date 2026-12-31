@@ -41,6 +41,7 @@ import { RemotionRoot as Bindukimi } from "./reels/bindukimi/Root";
 import { RemotionRoot as T3cuarto } from "./reels/t3cuarto/Root";
 import { RemotionRoot as T3aprobada } from "./reels/t3aprobada/Root";
 import { RemotionRoot as Swyxtemas } from "./reels/swyxtemas/Root";
+import { RemotionRoot as Rauchpqc } from "./reels/rauchpqc/Root";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -84,5 +85,6 @@ export const RemotionRoot: React.FC = () => (
     <T3cuarto />
     <T3aprobada />
     <Swyxtemas />
+    <Rauchpqc />
   </>
 );
