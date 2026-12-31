@@ -8,7 +8,7 @@ River dice que lo hizo un equipo de cuatro, en unos sesenta días.
 Entrenaron con dos mil trescientas cuatro GPU GB300.
 Los pesos están publicados en Hugging Face.
 Es un modelo base. No es un chat.
-La licencia pide que los modelos derivados lleven River en el nombre.
+La licencia pide que el nombre empiece por River-1.
 Que tenga la menor pérdida en su prueba solo lo dice River.
 Mándaselo a quien quiere descargar un modelo.
 Sígueme en noticiasde.ia para no perderte más información útil.

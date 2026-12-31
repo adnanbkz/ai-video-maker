@@ -95,7 +95,7 @@ const SC: Sc[] = [
   { at: T.gpu, img: "perdida", screen: "perdida", box: [2.7, 0.95], rot: 0.03, pose: "low", hl: [0.16, 0.26, 0.42, 0.18], cam: [0.03, 0.12, 7.4], cam2: [-0.03, 0.08, 7.2] },
   { at: T.hugging, img: "hf", screen: "hf", box: [2.55, 1.45], rot: -0.03, pose: "low", hl: [0.04, 0.02, 0.42, 0.12], cam: [-0.03, 0.12, 7.4], cam2: [0.02, 0.08, 7.2] },
   { at: T.base, img: "hf", screen: "hf", box: [2.55, 1.45], rot: 0.03, pose: "low", hl: [0.03, 0.62, 0.72, 0.22], cam: [0.03, 0.12, 7.4], cam2: [-0.03, 0.08, 7.2] },
-  { at: T.licencia, img: "licencia", screen: "licencia", box: [2.7, 0.85], rot: -0.03, pose: "low", hl: [0.02, 0.28, 0.96, 0.42], cam: [-0.03, 0.12, 7.4], cam2: [0.02, 0.08, 7.2] },
+  { at: T.licencia, img: "licencia", screen: "licencia", box: [2.7, 1.15], rot: -0.03, pose: "low", hl: [0.05, 0.68, 0.90, 0.24], cam: [-0.03, 0.12, 7.4], cam2: [0.02, 0.08, 7.2] },
   { at: T.perdida, img: "perdida", screen: "perdida", box: [2.7, 0.95], rot: 0.03, pose: "low", hl: [0.02, 0.58, 0.96, 0.36], cam: [0.03, 0.12, 7.4], cam2: [-0.03, 0.08, 7.2] },
   { at: T.cta, screen: "cabecera", cam: [0.08, 0.1, 7.05], cam2: [-0.08, 0.06, 6.85] },
 ];
@@ -334,7 +334,7 @@ const LABELS: Lab[] = [
   { a: T.gpu + 0.25, b: T.hugging, txt: "2.304 GPU", sub: "NVIDIA GB300" },
   { a: T.hugging + 0.25, b: T.base, txt: "HUGGING FACE", sub: "ahí están los pesos" },
   { a: T.base + 0.25, b: T.licencia, txt: "MODELO BASE", sub: "no es un chat" },
-  { a: T.licencia + 0.25, b: T.perdida, txt: "LICENCIA", sub: "el derivado lleva River" },
+  { a: T.licencia + 0.25, b: T.perdida, txt: "LICENCIA", sub: "el nombre empieza por River-1" },
   { a: T.perdida + 0.25, b: T.cta, txt: "SU PRUEBA", sub: "la menor pérdida, dice River" },
   { a: T.cta + 0.35, b: T.cierre + 2.2, txt: "MÁNDASELO", sub: "a quien descarga modelos" },
 ].map((l) => ({ ...l, at: onLaptop }));

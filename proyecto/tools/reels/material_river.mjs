@@ -80,9 +80,32 @@ await docs.screenshot({ path: path.join(OUT, "docs-raw.png"), animations: "disab
 await sentenceShot(docs, "2.66-trillion-parameter open-weight foundation model", "intro.png");
 await sentenceShot(docs, "2,304 GB300s", "gpus.png");
 await sentenceShot(docs, "pure base model", "base.png");
-await sentenceShot(docs, "keep “River” in their name", "licencia.png");
 await sentenceShot(docs, "lowest held-out code and scientific loss", "perdida.png");
 await docs.close();
+
+const lic = await browser.newPage({ viewport: { width: 980, height: 1400 }, deviceScaleFactor: SCALE, colorScheme: "light", userAgent: UA });
+await lic.goto("https://huggingface.co/riverai-org/River-1-Base/raw/main/LICENSE", { waitUntil: "domcontentloaded", timeout: 60000 });
+await lic.getByText(/River-1 Open Model License Agreement/).waitFor({ timeout: 20000 });
+await lic.evaluate(() => {
+  const needle = "You shall include";
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let node = null;
+  while (walker.nextNode()) {
+    if ((walker.currentNode.textContent || "").includes(needle)) { node = walker.currentNode; break; }
+  }
+  if (!node || !node.parentElement) return;
+  const mark = document.createElement("pre");
+  mark.setAttribute("data-shot", "1");
+  mark.style.cssText = "white-space:pre-wrap;font:26px/1.5 ui-sans-serif,system-ui,sans-serif;padding:36px 40px;margin:0;background:#fff;color:#111;width:640px";
+  const text = (document.body.innerText || "").replace(/\s+/g, " ");
+  const i = text.indexOf("2.2.1");
+  const j = text.indexOf("2.2.2");
+  mark.textContent = text.slice(i, j).trim();
+  document.body.innerHTML = "";
+  document.body.appendChild(mark);
+});
+await lic.locator("[data-shot='1']").screenshot({ path: path.join(OUT, "licencia.png"), animations: "disabled" });
+await lic.close();
 
 const hf = await browser.newPage({ viewport: { width: 1280, height: 1400 }, deviceScaleFactor: SCALE, colorScheme: "light", userAgent: UA });
 await hf.goto("https://huggingface.co/riverai-org/River-1-Base", { waitUntil: "domcontentloaded", timeout: 60000 });
