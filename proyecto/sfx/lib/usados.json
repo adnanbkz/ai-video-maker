@@ -43,14 +43,18 @@
 ],
 "boom/boom_005.wav": [
 "pentest",
-"cali"
+"cali",
+"bizum-150",
+"factura-aws-b"
 ],
 "boom/boom_006.wav": [
-"huggingbay"
+"huggingbay",
+"factura-aws-b"
 ],
 "boom/boom_007.wav": [
 "top5db",
-"inversa"
+"inversa",
+"factura-aws-b"
 ],
 "boom/boom_008.wav": [
 "switch",
@@ -108,21 +112,25 @@
 ],
 "cash/cash_002.wav": [
 "switch",
-"openworks"
+"openworks",
+"factura-aws-b"
 ],
 "cash/cash_003.wav": [
 "todo-a-rust",
-"negocios"
+"negocios",
+"factura-aws-b"
 ],
 "cash/cash_004.wav": [
 "fzero",
 "huggingbay",
-"claude_oauth"
+"claude_oauth",
+"factura-aws-b"
 ],
 "cash/cash_005.wav": [
 "pentest",
 "negocios",
-"claude_oauth"
+"claude_oauth",
+"factura-aws-b"
 ],
 "cash/cash_006.wav": [
 "ram",
@@ -131,12 +139,14 @@
 ],
 "cash/cash_007.wav": [
 "fone",
-"openworks"
+"openworks",
+"bizum-150"
 ],
 "cash/cash_008.wav": [
 "fone",
 "rmrf",
-"cheat-engine"
+"cheat-engine",
+"factura-aws-b"
 ],
 "cash/cash_009.wav": [
 "gta6",
@@ -146,11 +156,13 @@
 "cash/cash_010.wav": [
 "oficina",
 "gaming",
-"t3code"
+"t3code",
+"videollamada-falsa"
 ],
 "cash/cash_011.wav": [
 "ram",
-"negocios"
+"negocios",
+"factura-aws-b"
 ],
 "cash/cash_012.wav": [
 "fone",
@@ -160,6 +172,31 @@
 "click/asus-kbd-hard_01.wav": [
 "pc",
 "guardia-3am"
+],
+"click/asus-kbd-hard_02.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_04.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-hard_05.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_01.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_02.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_03.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-medium_04.wav": [
+"guardia-3am",
+"factura-aws-b"
 ],
 "click/asus-kbd-medium_05.wav": [
 "pc",
@@ -171,14 +208,65 @@
 ],
 "click/asus-kbd-soft_01.wav": [
 "nombre-procesador",
-"guardia-3am"
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/asus-kbd-soft_02.wav": [
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa",
+"factura-aws-b"
+],
+"click/asus-kbd-soft_03.wav": [
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/asus-kbd-soft_04.wav": [
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa"
 ],
 "click/asus-kbd-soft_05.wav": [
 "determinista",
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa",
+"factura-aws-b"
+],
+"click/asus-kbd-soft_06.wav": [
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/asus-kbd-soft_07.wav": [
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa",
+"factura-aws-b"
+],
+"click/asus-kbd-soft_08.wav": [
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/asus-kbd-space_01.wav": [
 "guardia-3am"
 ],
 "click/asus-kbd-space_02.wav": [
-"nombre-procesador"
+"nombre-procesador",
+"factura-aws-b"
+],
+"click/asus-kbd-space_03.wav": [
+"guardia-3am",
+"factura-aws-b"
+],
+"click/asus-kbd-space_04.wav": [
+"guardia-3am"
+],
+"click/asus-kbd-space_05.wav": [
+"guardia-3am"
 ],
 "click/asus-mouse_01.wav": [
 "freehand"
@@ -195,6 +283,9 @@
 "click/halo-hard_01.wav": [
 "pc"
 ],
+"click/halo-hard_02.wav": [
+"whatsapp-oficina"
+],
 "click/halo-hard_05.wav": [
 "pc"
 ],
@@ -202,16 +293,56 @@
 "pc"
 ],
 "click/halo-soft_01.wav": [
-"claude_oauth"
+"claude_oauth",
+"bizum-150",
+"whatsapp-madre",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
+],
+"click/halo-soft_02.wav": [
+"bizum-150",
+"whatsapp-madre",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
 ],
 "click/halo-soft_03.wav": [
-"ytcarpetas"
+"ytcarpetas",
+"bizum-150",
+"whatsapp-madre",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
+],
+"click/halo-soft_04.wav": [
+"bizum-150",
+"whatsapp-madre",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
 ],
 "click/halo-soft_05.wav": [
-"pc"
+"pc",
+"bizum-150",
+"whatsapp-madre",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
 ],
 "click/halo-soft_06.wav": [
-"pc"
+"pc",
+"bizum-150",
+"whatsapp-madre",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
 ],
 "click/halo-space_03.wav": [
 "pc"
@@ -228,8 +359,30 @@
 "click/hi75-hard_05.wav": [
 "nanobanana"
 ],
+"click/hi75-medium_01.wav": [
+"whatsapp-oficina"
+],
+"click/hi75-medium_02.wav": [
+"whatsapp-oficina"
+],
+"click/hi75-medium_03.wav": [
+"whatsapp-oficina"
+],
+"click/hi75-medium_04.wav": [
+"whatsapp-oficina"
+],
 "click/hi75-medium_05.wav": [
-"pc"
+"pc",
+"whatsapp-oficina"
+],
+"click/hi75-medium_06.wav": [
+"whatsapp-oficina"
+],
+"click/hi75-medium_07.wav": [
+"whatsapp-oficina"
+],
+"click/hi75-medium_08.wav": [
+"whatsapp-oficina"
 ],
 "click/hi75-soft_01.wav": [
 "cpp3d"
@@ -255,11 +408,29 @@
 "claude-apple-watch",
 "cpp3d"
 ],
+"click/hi75-space_01.wav": [
+"whatsapp-oficina"
+],
+"click/hi75-space_02.wav": [
+"whatsapp-oficina"
+],
+"click/hi75-space_04.wav": [
+"whatsapp-oficina"
+],
+"click/hi75-space_05.wav": [
+"whatsapp-oficina"
+],
 "click/hi75-space_06.wav": [
 "pc"
 ],
+"click/kvm-switch_01.wav": [
+"guardia-3am"
+],
 "click/kvm-switch_04.wav": [
 "pc",
+"guardia-3am"
+],
+"click/kvm-switch_05.wav": [
 "guardia-3am"
 ],
 "click/ps5-clicky_02.wav": [
@@ -274,8 +445,25 @@
 "click/ps5-snappy_06.wav": [
 "claude_oauth"
 ],
+"click/raddy-low_01.wav": [
+"whatsapp-madre",
+"factura-aws-b"
+],
 "click/raddy-low_02.wav": [
-"pc"
+"pc",
+"movil-robado"
+],
+"click/raddy-low_03.wav": [
+"movil-robado",
+"factura-aws-b"
+],
+"click/raddy-low_04.wav": [
+"movil-robado",
+"factura-aws-b"
+],
+"click/raddy-low_05.wav": [
+"movil-robado",
+"factura-aws-b"
 ],
 "click/raddy-medium_02.wav": [
 "claude_oauth"
@@ -292,17 +480,55 @@
 "click/sd-clicky_01.wav": [
 "nanobanana"
 ],
+"click/uhk-medium_01.wav": [
+"jefe-chatgpt"
+],
 "click/uhk-medium_02.wav": [
-"explore"
+"explore",
+"jefe-chatgpt"
+],
+"click/uhk-medium_03.wav": [
+"jefe-chatgpt"
 ],
 "click/uhk-medium_04.wav": [
-"pc"
+"pc",
+"jefe-chatgpt"
+],
+"click/uhk-medium_05.wav": [
+"jefe-chatgpt"
 ],
 "click/uhk-medium_06.wav": [
-"pc"
+"pc",
+"jefe-chatgpt"
 ],
 "click/uhk-medium_07.wav": [
-"claude_oauth"
+"claude_oauth",
+"jefe-chatgpt"
+],
+"click/uhk-soft_01.wav": [
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/uhk-soft_02.wav": [
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/uhk-soft_03.wav": [
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/uhk-soft_04.wav": [
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/uhk-soft_05.wav": [
+"jefe-chatgpt",
+"videollamada-falsa"
+],
+"click/uhk-soft_06.wav": [
+"guardia-3am",
+"jefe-chatgpt",
+"videollamada-falsa"
 ],
 "click/uhk-space_03.wav": [
 "pc"
@@ -673,12 +899,14 @@
 "glitch/glitch_004.wav": [
 "fable",
 "gtaleak",
-"determinista"
+"determinista",
+"videollamada-falsa"
 ],
 "glitch/glitch_005.wav": [
 "fable",
 "gtaleak",
-"ag2"
+"ag2",
+"videollamada-falsa"
 ],
 "glitch/glitch_006.wav": [
 "gta6",
@@ -687,7 +915,8 @@
 "glitch/glitch_007.wav": [
 "pentest",
 "mal",
-"claude-apple-watch"
+"claude-apple-watch",
+"videollamada-falsa"
 ],
 "glitch/glitch_008.wav": [
 "fzero",
@@ -815,6 +1044,9 @@
 "impact/impact_014.wav": [
 "fone"
 ],
+"impact/impact_015.wav": [
+"appiamultas"
+],
 "impact/impact_016.wav": [
 "fone"
 ],
@@ -860,6 +1092,9 @@
 "impact/impact_030.wav": [
 "fable"
 ],
+"impact/impact_031.wav": [
+"appiamultas"
+],
 "impact/impact_032.wav": [
 "nombre-procesador"
 ],
@@ -896,6 +1131,9 @@
 "impact/impact_043.wav": [
 "cali"
 ],
+"impact/impact_044.wav": [
+"appiamultas"
+],
 "impact/impact_045.wav": [
 "gta6"
 ],
@@ -916,6 +1154,12 @@
 ],
 "impact/impact_052.wav": [
 "fable"
+],
+"impact/impact_053.wav": [
+"appiamultas"
+],
+"impact/impact_054.wav": [
+"appiamultas"
 ],
 "impact/impact_055.wav": [
 "pc"
@@ -944,6 +1188,9 @@
 "impact/impact_063.wav": [
 "rsa-2048"
 ],
+"impact/impact_064.wav": [
+"appiamultas"
+],
 "impact/impact_065.wav": [
 "cali",
 "guardia-3am"
@@ -962,6 +1209,9 @@
 ],
 "impact/impact_070.wav": [
 "todo-a-rust"
+],
+"impact/impact_071.wav": [
+"appiamultas"
 ],
 "impact/impact_072.wav": [
 "nombre-procesador"
@@ -1008,6 +1258,9 @@
 "impact/impact_086.wav": [
 "roblox"
 ],
+"impact/impact_087.wav": [
+"appiamultas"
+],
 "impact/impact_088.wav": [
 "rtx"
 ],
@@ -1044,6 +1297,9 @@
 "impact/impact_099.wav": [
 "explore"
 ],
+"impact/impact_100.wav": [
+"appiamultas"
+],
 "impact/impact_101.wav": [
 "claude-apps"
 ],
@@ -1056,8 +1312,15 @@
 "impact/impact_104.wav": [
 "ag2"
 ],
+"impact/impact_105.wav": [
+"appiamultas"
+],
+"impact/impact_106.wav": [
+"appiamultas"
+],
 "impact/impact_107.wav": [
-"fable"
+"fable",
+"jefe-chatgpt"
 ],
 "impact/impact_108.wav": [
 "claude_oauth"
@@ -1081,11 +1344,15 @@
 "impact/impact_114.wav": [
 "roblox"
 ],
+"impact/impact_115.wav": [
+"appiamultas"
+],
 "impact/impact_116.wav": [
 "xcode"
 ],
 "impact/impact_117.wav": [
-"huggingbay"
+"huggingbay",
+"videollamada-falsa"
 ],
 "impact/impact_118.wav": [
 "ram-baja-2028",
@@ -1121,17 +1388,28 @@
 "impact/impact_127.wav": [
 "gtaleak"
 ],
+"impact/impact_128.wav": [
+"appiamultas"
+],
+"impact/impact_129.wav": [
+"appiamultas"
+],
 "impact/impact_130.wav": [
 "fable"
 ],
 "impact/impact_131.wav": [
-"gp"
+"gp",
+"jefe-chatgpt",
+"videollamada-falsa"
 ],
 "impact/impact_132.wav": [
 "top5db"
 ],
 "impact/impact_133.wav": [
-"fone"
+"fone",
+"whatsapp-oficina",
+"jefe-chatgpt",
+"videollamada-falsa"
 ],
 "impact/impact_134.wav": [
 "ag2"
@@ -1263,7 +1541,8 @@
 "rtx",
 "claude_oauth",
 "claude-apple-watch",
-"pc"
+"pc",
+"appiamultas"
 ],
 "pop/pop_002.wav": [
 "fone",
@@ -1277,7 +1556,8 @@
 "t3code",
 "rtx",
 "sonnet56",
-"freehand"
+"freehand",
+"appiamultas"
 ],
 "pop/pop_003.wav": [
 "fone",
@@ -1291,7 +1571,8 @@
 "cheat-engine",
 "gemma",
 "ram-baja-2028",
-"carpetas"
+"carpetas",
+"appiamultas"
 ],
 "pop/pop_004.wav": [
 "osi",
@@ -1321,7 +1602,8 @@
 "claude_oauth",
 "sonnet56",
 "pc",
-"cpp3d"
+"cpp3d",
+"appiamultas"
 ],
 "pop/pop_006.wav": [
 "fone",
@@ -1335,7 +1617,12 @@
 "nemotron",
 "gemma",
 "ram-baja-2028",
-"nombre-procesador"
+"nombre-procesador",
+"appiamultas",
+"bizum-150",
+"whatsapp-oficina",
+"movil-robado",
+"factura-aws-b"
 ],
 "pop/pop_007.wav": [
 "fzero",
@@ -1349,7 +1636,8 @@
 "claude-apps",
 "claude_oauth",
 "sonnet56",
-"explore"
+"explore",
+"appiamultas"
 ],
 "pop/pop_008.wav": [
 "bubble",
@@ -1363,7 +1651,9 @@
 "claude-apps",
 "claude_oauth",
 "sonnet56",
-"explore"
+"explore",
+"appiamultas",
+"jefe-chatgpt"
 ],
 "pop/pop_009.wav": [
 "switch",
@@ -1422,7 +1712,8 @@
 "t3code",
 "gemma",
 "sonnet56",
-"explore"
+"explore",
+"appiamultas"
 ],
 "pop/pop_013.wav": [
 "fone",
@@ -1436,7 +1727,8 @@
 "ag2",
 "claude_oauth",
 "claude-apple-watch",
-"nombre-procesador"
+"nombre-procesador",
+"appiamultas"
 ],
 "pop/pop_014.wav": [
 "fone",
@@ -1480,7 +1772,8 @@
 "t3code",
 "claude_oauth",
 "claude-apple-watch",
-"nanobanana"
+"nanobanana",
+"appiamultas"
 ],
 "pop/pop_017.wav": [
 "switch",
@@ -1509,7 +1802,8 @@
 "openworks",
 "rtx",
 "sonnet56",
-"nombre-procesador"
+"nombre-procesador",
+"appiamultas"
 ],
 "pop/pop_019.wav": [
 "fzero",
@@ -1523,7 +1817,8 @@
 "t3code",
 "claude_oauth",
 "sonnet56",
-"explore"
+"explore",
+"appiamultas"
 ],
 "pop/pop_020.wav": [
 "fzero",
@@ -1537,7 +1832,8 @@
 "nemotron",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"appiamultas"
 ],
 "pop/pop_021.wav": [
 "fzero",
@@ -1566,7 +1862,8 @@
 "t3code",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"appiamultas"
 ],
 "pop/pop_023.wav": [
 "fone",
@@ -1625,7 +1922,8 @@
 "rtx",
 "claude_oauth",
 "sonnet56",
-"pc"
+"pc",
+"appiamultas"
 ],
 "riser/riser_001.wav": [
 "todo-a-rust",
@@ -1764,14 +2062,19 @@
 "inversa",
 "cali",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
 ],
 "stamp/stamp_005.wav": [
 "fone",
 "negocios",
 "caidas",
 "repos",
-"claude_oauth"
+"claude_oauth",
+"factura-aws-b"
 ],
 "stamp/stamp_006.wav": [
 "fone",
@@ -1814,42 +2117,63 @@
 "inversa",
 "repos",
 "t3code",
-"gemma"
+"gemma",
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
 ],
 "stamp/stamp_012.wav": [
 "fone",
 "ram",
 "gtaleak",
 "ianr",
-"claude_oauth"
+"claude_oauth",
+"jefe-chatgpt"
 ],
 "stamp/stamp_013.wav": [
 "fone",
 "gaming",
 "gp",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
 ],
 "stamp/stamp_014.wav": [
 "fzero",
 "rmrf",
 "tortugas",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"bizum-150",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
 ],
 "stamp/stamp_015.wav": [
 "switch",
 "xcode",
 "gtaleak",
 "openworks",
-"rtx"
+"rtx",
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
 ],
 "stamp/stamp_016.wav": [
 "fone",
 "chmod",
 "enter",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"bizum-150",
+"movil-robado",
+"factura-aws-b"
 ],
 "stamp/stamp_017.wav": [
 "osi",
@@ -1864,14 +2188,16 @@
 "nsa",
 "t3code",
 "explore",
-"guardia-3am"
+"guardia-3am",
+"whatsapp-oficina"
 ],
 "stamp/stamp_019.wav": [
 "pentest",
 "huggingbay",
 "cali",
 "cheat-engine",
-"explore"
+"explore",
+"factura-aws-b"
 ],
 "stamp/stamp_020.wav": [
 "fable",
@@ -1886,7 +2212,10 @@
 "todo-a-rust",
 "ianr",
 "t3code",
-"claude_oauth"
+"claude_oauth",
+"whatsapp-oficina",
+"jefe-chatgpt",
+"videollamada-falsa"
 ],
 "stamp/stamp_022.wav": [
 "fable",
@@ -1894,7 +2223,8 @@
 "gtaleak",
 "t3code",
 "gemma",
-"guardia-3am"
+"guardia-3am",
+"whatsapp-oficina"
 ],
 "stamp/stamp_023.wav": [
 "osi",
@@ -2256,7 +2586,13 @@
 "claude-apple-watch",
 "sonnet56",
 "freehand",
-"cpp3d"
+"cpp3d",
+"bizum-150",
+"whatsapp-madre",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
 ],
 "swipe/swipe_014.wav": [
 "fone",
@@ -2372,7 +2708,8 @@
 "rmrf",
 "caidas",
 "repos",
-"guardia-3am"
+"guardia-3am",
+"whatsapp-oficina"
 ],
 "tap/tap_002.wav": [
 "xcode",
@@ -2400,26 +2737,39 @@
 ],
 "tap/tap_008.wav": [
 "xcode",
-"gp"
+"gp",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
 ],
 "tap/tap_009.wav": [
-"chmod"
+"chmod",
+"appiamultas"
 ],
 "tap/tap_010.wav": [
 "xcode",
 "claude-apple-watch"
 ],
 "tap/tap_011.wav": [
-"oficina"
+"oficina",
+"appiamultas"
 ],
 "tap/tap_012.wav": [
-"bubble"
+"bubble",
+"bizum-150",
+"whatsapp-madre",
+"jefe-chatgpt",
+"videollamada-falsa",
+"movil-robado",
+"factura-aws-b"
 ],
 "tap/tap_013.wav": [
-"todo-a-rust"
+"todo-a-rust",
+"appiamultas"
 ],
 "tap/tap_014.wav": [
-"fable"
+"fable",
+"appiamultas"
 ],
 "tap/tap_015.wav": [
 "rmrf"
@@ -2460,17 +2810,21 @@
 "ag2"
 ],
 "tap/tap_025.wav": [
-"chmod"
+"chmod",
+"appiamultas"
 ],
 "tap/tap_026.wav": [
 "pentest"
 ],
 "tap/tap_027.wav": [
-"rmrf"
+"rmrf",
+"appiamultas"
 ],
 "tap/tap_028.wav": [
 "fone",
-"enter"
+"enter",
+"jefe-chatgpt",
+"videollamada-falsa"
 ],
 "tap/tap_029.wav": [
 "fable",
@@ -2485,7 +2839,8 @@
 "cpp3d"
 ],
 "tap/tap_032.wav": [
-"oficina"
+"oficina",
+"appiamultas"
 ],
 "tap/tap_033.wav": [
 "rmrf",
@@ -2516,10 +2871,12 @@
 "claude_oauth"
 ],
 "tap/tap_040.wav": [
-"fone"
+"fone",
+"appiamultas"
 ],
 "tap/tap_041.wav": [
-"top5db"
+"top5db",
+"appiamultas"
 ],
 "tap/tap_042.wav": [
 "pentest",
@@ -2562,7 +2919,8 @@
 "universalbrain"
 ],
 "tap/tap_052.wav": [
-"fone"
+"fone",
+"appiamultas"
 ],
 "tap/tap_053.wav": [
 "ram",
@@ -2593,7 +2951,8 @@
 "pc"
 ],
 "tap/tap_060.wav": [
-"fable"
+"fable",
+"appiamultas"
 ],
 "tap/tap_061.wav": [
 "oficina",
@@ -2611,10 +2970,12 @@
 "ag2"
 ],
 "tap/tap_065.wav": [
-"fzero"
+"fzero",
+"appiamultas"
 ],
 "tap/tap_066.wav": [
-"fone"
+"fone",
+"appiamultas"
 ],
 "tap/tap_067.wav": [
 "inversa",
@@ -2629,7 +2990,8 @@
 "gtaleak"
 ],
 "tap/tap_070.wav": [
-"fzero"
+"fzero",
+"appiamultas"
 ],
 "tap/tap_071.wav": [
 "roblox",
@@ -2644,10 +3006,12 @@
 "claude_oauth"
 ],
 "tap/tap_074.wav": [
-"rmrf"
+"rmrf",
+"appiamultas"
 ],
 "tap/tap_075.wav": [
-"xcode"
+"xcode",
+"appiamultas"
 ],
 "tap/tap_076.wav": [
 "todo-a-rust",
@@ -2673,7 +3037,8 @@
 "cpp3d"
 ],
 "tap/tap_082.wav": [
-"bubble"
+"bubble",
+"appiamultas"
 ],
 "tap/tap_083.wav": [
 "oficina",
@@ -2759,7 +3124,8 @@
 "cali"
 ],
 "tap/tap_104.wav": [
-"fable"
+"fable",
+"appiamultas"
 ],
 "tap/tap_105.wav": [
 "todo-a-rust",
@@ -2794,7 +3160,8 @@
 "claude_oauth"
 ],
 "tap/tap_113.wav": [
-"rmrf"
+"rmrf",
+"appiamultas"
 ],
 "tap/tap_114.wav": [
 "roblox"
@@ -2858,14 +3225,16 @@
 "karpathy"
 ],
 "tap/tap_130.wav": [
-"roblox"
+"roblox",
+"appiamultas"
 ],
 "tap/tap_131.wav": [
 "xcode",
 "ag2"
 ],
 "tap/tap_132.wav": [
-"roblox"
+"roblox",
+"appiamultas"
 ],
 "tap/tap_133.wav": [
 "fable",
@@ -2896,7 +3265,8 @@
 "cpp3d"
 ],
 "tap/tap_140.wav": [
-"switch"
+"switch",
+"appiamultas"
 ],
 "tap/tap_141.wav": [
 "osi",
@@ -2918,8 +3288,36 @@
 "bubble",
 "pc"
 ],
+"toggle/camera-latch_01.wav": [
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
+],
 "toggle/camera-latch_02.wav": [
-"nombre-procesador"
+"nombre-procesador",
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
+],
+"toggle/camera-latch_03.wav": [
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
+],
+"toggle/camera-latch_04.wav": [
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
+],
+"toggle/camera-latch_05.wav": [
+"bizum-150",
+"whatsapp-madre",
+"movil-robado",
+"factura-aws-b"
 ],
 "toggle/guitar-toggle-off_04.wav": [
 "carpetas"
@@ -2927,19 +3325,86 @@
 "toggle/guitar-toggle-on_01.wav": [
 "nombre-procesador"
 ],
+"toggle/heated-blanket_01.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_02.wav": [
+"guardia-3am"
+],
+"toggle/heated-blanket_03.wav": [
+"guardia-3am",
+"whatsapp-oficina",
+"videollamada-falsa"
+],
+"toggle/heated-blanket_04.wav": [
+"guardia-3am",
+"whatsapp-oficina",
+"jefe-chatgpt"
+],
+"toggle/heated-blanket_05.wav": [
+"guardia-3am",
+"whatsapp-oficina",
+"jefe-chatgpt"
+],
+"toggle/heated-blanket_06.wav": [
+"guardia-3am",
+"whatsapp-oficina"
+],
+"toggle/heated-blanket_07.wav": [
+"guardia-3am",
+"whatsapp-oficina"
+],
+"toggle/led-blacklight_01.wav": [
+"guardia-3am"
+],
 "toggle/lock-closed_01.wav": [
 "nombre-procesador"
 ],
+"toggle/lock-closed_02.wav": [
+"movil-robado"
+],
+"toggle/lock-closed_03.wav": [
+"movil-robado"
+],
 "toggle/low-thumps_01.wav": [
-"carpetas"
+"carpetas",
+"bizum-150",
+"whatsapp-oficina",
+"movil-robado"
+],
+"toggle/low-thumps_02.wav": [
+"guardia-3am",
+"bizum-150",
+"whatsapp-oficina",
+"whatsapp-madre",
+"movil-robado"
+],
+"toggle/low-thumps_03.wav": [
+"guardia-3am",
+"bizum-150",
+"whatsapp-oficina",
+"whatsapp-madre",
+"movil-robado"
+],
+"toggle/low-thumps_04.wav": [
+"guardia-3am",
+"bizum-150",
+"whatsapp-oficina",
+"movil-robado",
+"factura-aws-b"
 ],
 "toggle/low-thumps_05.wav": [
 "explore",
-"guardia-3am"
+"guardia-3am",
+"whatsapp-oficina",
+"whatsapp-madre",
+"movil-robado"
 ],
 "toggle/low-thumps_06.wav": [
 "nombre-procesador",
-"guardia-3am"
+"guardia-3am",
+"whatsapp-oficina",
+"movil-robado"
 ],
 "toggle/popper-dice_01.wav": [
 "pc"
@@ -2956,11 +3421,22 @@
 "toggle/ps5-double_02.wav": [
 "pc"
 ],
+"toggle/ps5-double_04.wav": [
+"whatsapp-oficina",
+"jefe-chatgpt",
+"videollamada-falsa"
+],
 "toggle/ps5-double_05.wav": [
 "nombre-procesador"
 ],
 "toggle/ps5-double_06.wav": [
 "nombre-procesador"
+],
+"toggle/ps5-dull_02.wav": [
+"guardia-3am"
+],
+"toggle/ps5-dull_03.wav": [
+"whatsapp-oficina"
 ],
 "toggle/ps5-dull_06.wav": [
 "nombre-procesador"
@@ -2985,6 +3461,11 @@
 ],
 "toggle/sd-resonant_04.wav": [
 "carpetas"
+],
+"toggle/sd-squelchy_03.wav": [
+"whatsapp-oficina",
+"jefe-chatgpt",
+"videollamada-falsa"
 ],
 "toggle/synth-on_03.wav": [
 "explore"
@@ -3142,7 +3623,8 @@
 "negocios",
 "ag2",
 "claude-apple-watch",
-"explore"
+"explore",
+"appiamultas"
 ],
 "whoosh/whoosh_002.wav": [
 "switch",
@@ -3158,7 +3640,8 @@
 "rmrf",
 "mal",
 "claude-apple-watch",
-"nombre-procesador"
+"nombre-procesador",
+"appiamultas"
 ],
 "whoosh/whoosh_004.wav": [
 "todo-a-rust",
@@ -3174,7 +3657,8 @@
 "negocios",
 "ag2",
 "ram-baja-2028",
-"universalbrain"
+"universalbrain",
+"appiamultas"
 ],
 "whoosh/whoosh_006.wav": [
 "switch",
@@ -3213,7 +3697,8 @@
 "xcode",
 "inversa",
 "openworks",
-"claude_oauth"
+"claude_oauth",
+"appiamultas"
 ],
 "whoosh/whoosh_011.wav": [
 "todo-a-rust",
@@ -3229,7 +3714,8 @@
 "repos",
 "rtx",
 "claude_oauth",
-"pc"
+"pc",
+"appiamultas"
 ],
 "whoosh/whoosh_013.wav": [
 "fable",
@@ -3260,7 +3746,8 @@
 "roblox",
 "gaming",
 "claude-apps",
-"freehand"
+"freehand",
+"appiamultas"
 ],
 "whoosh/whoosh_017.wav": [
 "fone",
@@ -3275,7 +3762,8 @@
 "huggingbay",
 "chmod",
 "openworks",
-"freehand"
+"freehand",
+"appiamultas"
 ],
 "whoosh/whoosh_019.wav": [
 "pentest",
@@ -3299,7 +3787,8 @@
 "tortugas",
 "ianr",
 "rtx",
-"cpp3d"
+"cpp3d",
+"appiamultas"
 ],
 "whoosh/whoosh_022.wav": [
 "fone",
@@ -3331,7 +3820,8 @@
 "g61",
 "ianr",
 "gemma",
-"explore"
+"explore",
+"appiamultas"
 ],
 "whoosh/whoosh_026.wav": [
 "fone",
@@ -3347,7 +3837,8 @@
 "gp",
 "ag2",
 "ram-baja-2028",
-"freehand"
+"freehand",
+"appiamultas"
 ],
 "whoosh/whoosh_028.wav": [
 "fone",
@@ -3363,7 +3854,8 @@
 "mal",
 "t3code",
 "ram-baja-2028",
-"cpp3d"
+"cpp3d",
+"appiamultas"
 ],
 "whoosh/whoosh_030.wav": [
 "pentest",
@@ -3371,7 +3863,8 @@
 "inversa",
 "claude-apps",
 "rtx",
-"pc"
+"pc",
+"appiamultas"
 ],
 "whoosh/whoosh_031.wav": [
 "todo-a-rust",
@@ -3379,7 +3872,8 @@
 "rmrf",
 "t3code",
 "gemma",
-"pc"
+"pc",
+"appiamultas"
 ],
 "whoosh/whoosh_032.wav": [
 "fzero",
@@ -3394,7 +3888,8 @@
 "xcode",
 "mal",
 "nemotron",
-"nanobanana"
+"nanobanana",
+"appiamultas"
 ],
 "whoosh/whoosh_034.wav": [
 "fone",
@@ -3409,7 +3904,8 @@
 "ram",
 "g61",
 "cali",
-"claude_oauth"
+"claude_oauth",
+"appiamultas"
 ],
 "whoosh/whoosh_036.wav": [
 "fable",
@@ -3433,7 +3929,8 @@
 "hackeo",
 "nemotron",
 "karpathy",
-"nombre-procesador"
+"nombre-procesador",
+"appiamultas"
 ],
 "whoosh/whoosh_s03.wav": [
 "switch",
@@ -3504,7 +4001,8 @@
 "top5db",
 "chmod",
 "cali",
-"karpathy"
+"karpathy",
+"appiamultas"
 ],
 "whoosh/whoosh_s12.wav": [
 "fone",
@@ -3536,7 +4034,8 @@
 "gaming",
 "cali",
 "nanobanana",
-"universalbrain"
+"universalbrain",
+"appiamultas"
 ],
 "whoosh/whoosh_s16.wav": [
 "fzero",
@@ -3544,7 +4043,8 @@
 "rmrf",
 "mal",
 "karpathy",
-"cpp3d"
+"cpp3d",
+"appiamultas"
 ],
 "whoosh/whoosh_s17.wav": [
 "fone",
@@ -3568,7 +4068,8 @@
 "gtaleak",
 "ag2",
 "claude_oauth",
-"carpetas"
+"carpetas",
+"appiamultas"
 ],
 "whoosh/whoosh_s20.wav": [
 "osi",
@@ -3608,105 +4109,7 @@
 "gtaleak",
 "cali",
 "claude-apple-watch",
-"pc"
-],
-"click/asus-kbd-hard_02.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-hard_03.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-hard_04.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-hard_05.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-medium_01.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-medium_02.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-medium_03.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-medium_04.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_02.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_03.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_04.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_06.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_07.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-soft_08.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-space_01.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-space_03.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-space_04.wav": [
-"guardia-3am"
-],
-"click/asus-kbd-space_05.wav": [
-"guardia-3am"
-],
-"click/kvm-switch_01.wav": [
-"guardia-3am"
-],
-"click/kvm-switch_05.wav": [
-"guardia-3am"
-],
-"click/uhk-soft_06.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_01.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_02.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_03.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_04.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_05.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_06.wav": [
-"guardia-3am"
-],
-"toggle/heated-blanket_07.wav": [
-"guardia-3am"
-],
-"toggle/led-blacklight_01.wav": [
-"guardia-3am"
-],
-"toggle/low-thumps_02.wav": [
-"guardia-3am"
-],
-"toggle/low-thumps_03.wav": [
-"guardia-3am"
-],
-"toggle/low-thumps_04.wav": [
-"guardia-3am"
-],
-"toggle/ps5-dull_02.wav": [
-"guardia-3am"
+"pc",
+"appiamultas"
 ]
 }

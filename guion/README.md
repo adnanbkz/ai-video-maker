@@ -38,9 +38,9 @@ o comenten.
 
 ## Cierre
 
-La última frase es **siempre** esta, literal (2026-12-23):
+La última frase es **siempre** esta, literal y sin añadir nada detrás (2026-12-27):
 
-> Sígueme en noticiasde.ia para no perderte más información útil.
+> Sígueme en noticiasde.ia
 
 Justo antes, **un solo CTA:** palabra clave si hay algo que dar, "mándaselo a…" si es para un tipo de persona, o pregunta
 binaria. Si se puede, la frase anterior a la despedida engancha con la primera del vídeo. Si hay artículo en la web, se

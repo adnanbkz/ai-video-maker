@@ -59,6 +59,9 @@ blanco al 28 % (Adnan, 2026-12-27: "ahora sí, perfecto"). Código: `Opciones.ts
   una sombra difusa detrás.
 - **En el plano del chiste, sin etiqueta:** se quita cuando la cámara llega (las gafas de José con las dos calaveras).
 - **Nada de jerga sin aclarar** en las opciones: "para forense" pasó a "para investigar el ataque". Tras la respuesta, dos frases de por qué.
+- **Cuenta atrás de 5 s** (Adnan, 2026-12-27, para los vídeos nuevos; `guardia-3am` lleva 10 y no se toca). Para que dé tiempo a leer:
+  opciones cortas (unas 8 palabras, dos líneas) y las cuatro ya en pantalla cuando arranca el contador. Al copiar `tiempos.py`:
+  `respuesta = crono + 5.0`, y recolocar lo que caía dentro de los 10 s (mensaje del jefe, puntos de `tension`, latido final).
 - **Datos delicados tapados:** direcciones de Bitcoin, claves, nombres de empresas.
 - **A Adnan se le enseñan las escenas ya con sus textos encima**, nunca la capa de textos sobre un fondo de prueba.
 - **Orden:** fotogramas de prueba → voces → borrador entero a 540×960 con sonido → su visto bueno → render final.
