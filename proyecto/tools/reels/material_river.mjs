@@ -68,6 +68,14 @@ async function sentenceShot(page, needle, dest) {
   console.log(dest, "ok");
 }
 
+const VIDEO = "https://video.twimg.com/amplify_video/2138698315344859136/vid/avc1/1280x720/l6LGDUEkczc1UHUn.mp4?tag=29";
+const videoPath = path.join(OUT, "river-video.mp4");
+if (!fs.existsSync(videoPath)) {
+  const res = await fetch(VIDEO);
+  if (!res.ok) throw new Error(`No baja el vídeo del anuncio: ${res.status}`);
+  fs.writeFileSync(videoPath, Buffer.from(await res.arrayBuffer()));
+}
+
 const browser = await chromium.launch();
 await tweetShot(browser, "amasad", "2138704288365101503", "post-raw.png");
 await tweetShot(browser, "river_ai_inc", "2138699333369495631", "anuncio-raw.png");
@@ -78,7 +86,7 @@ await docs.getByRole("heading", { name: /Introducing River-1-Base/ }).waitFor({ 
 await docs.waitForTimeout(800);
 await docs.screenshot({ path: path.join(OUT, "docs-raw.png"), animations: "disabled" });
 await sentenceShot(docs, "2.66-trillion-parameter open-weight foundation model", "intro.png");
-await sentenceShot(docs, "2,304 GB300s", "gpus.png");
+await sentenceShot(docs, "2,304 NVIDIA GB300 GPUs", "gpus.png");
 await sentenceShot(docs, "pure base model", "base.png");
 await sentenceShot(docs, "lowest held-out code and scientific loss", "perdida.png");
 await docs.close();
@@ -119,10 +127,6 @@ crop("docs-raw.png", "cabecera.png", "crop=1900:860:300:180");
 crop("hf-raw.png", "hf.png", "crop=1900:1280:0:120");
 crop("post-raw.png", "post.png", "crop=iw:ih-220:0:90");
 crop("anuncio-raw.png", "anuncio.png", "crop=iw:ih-150:0:90");
-
-for (const sec of [2, 4, 11, 16, 25, 29]) {
-  ffmpeg(["-ss", String(sec), "-i", path.join(OUT, "river-video.mp4"), "-frames:v", "1", "-update", "1", path.join(OUT, `video-${sec}.png`)]);
-}
 
 for (const name of ["post-raw", "anuncio-raw", "cabecera", "intro", "gpus", "base", "licencia", "perdida", "hf"]) {
   console.log(name, fs.statSync(path.join(OUT, `${name}.png`)).size);

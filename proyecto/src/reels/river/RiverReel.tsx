@@ -92,7 +92,7 @@ const SC: Sc[] = [
   { at: T.activa, img: "intro", screen: "intro", box: [2.7, 0.7], rot: -0.03, pose: "low", hl: [0.07, 0.26, 0.34, 0.16], cam: [-0.03, 0.12, 7.4], cam2: [0.02, 0.08, 7.2] },
   { at: T.ventana, img: "intro", screen: "intro", box: [2.7, 0.7], rot: 0.03, pose: "low", hl: [0.455, 0.26, 0.34, 0.16], cam: [0.02, 0.12, 7.4], cam2: [-0.02, 0.08, 7.2] },
   { at: T.equipo, img: "intro", screen: "intro", box: [2.7, 0.7], rot: -0.03, pose: "low", hl: [0.075, 0.44, 0.33, 0.15], cam: [-0.03, 0.12, 7.4], cam2: [0.03, 0.08, 7.2] },
-  { at: T.gpu, img: "perdida", screen: "perdida", box: [2.7, 0.95], rot: 0.03, pose: "low", hl: [0.16, 0.26, 0.42, 0.18], cam: [0.03, 0.12, 7.4], cam2: [-0.03, 0.08, 7.2] },
+  { at: T.gpu, img: "gpus", screen: "gpus", box: [2.7, 0.95], rot: 0.03, pose: "low", hl: [0.16, 0.26, 0.42, 0.18], cam: [0.03, 0.12, 7.4], cam2: [-0.03, 0.08, 7.2] },
   { at: T.hugging, img: "hf", screen: "hf", box: [2.55, 1.45], rot: -0.03, pose: "low", hl: [0.04, 0.02, 0.42, 0.12], cam: [-0.03, 0.12, 7.4], cam2: [0.02, 0.08, 7.2] },
   { at: T.base, img: "hf", screen: "hf", box: [2.55, 1.45], rot: 0.03, pose: "low", hl: [0.03, 0.62, 0.72, 0.22], cam: [0.03, 0.12, 7.4], cam2: [-0.03, 0.08, 7.2] },
   { at: T.licencia, img: "licencia", screen: "licencia", box: [2.7, 1.15], rot: -0.03, pose: "low", hl: [0.05, 0.68, 0.90, 0.24], cam: [-0.03, 0.12, 7.4], cam2: [0.02, 0.08, 7.2] },
