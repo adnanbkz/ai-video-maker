@@ -31,8 +31,8 @@ const CAM: number[][] = [
   [T.ahi - 0.25, 0.7, 0.6, 0.6, 9.6, 0, 0.2, 0], [T.hyd - 0.2, 0.9, -0.6, 0.3, 8.9, 0, 0.15, 0], [T.car - 0.2, 0.9, 0.6, 0.3, 8.9, 0, 0.15, 0],
   [T.vale - 0.25, 0.6, -0.5, 0.4, 9.3, 0, 0.2, 0], [T.senales, 1.2, 0.5, 0.2, 8.9, 0, 0.2, 0],
   [T.pero - 0.25, 0.7, -0.8, 0.6, 9.6, 0, 0.1, 0], [T.llevaron - 0.3, 1.0, 0.4, 0.3, 8.3, 0, 0.1, 0], [T.cerebro - 0.2, 0.9, -0.9, 0.5, 8.7, 0, 0.1, 0], [T.aprendido - 0.3, 1.1, 0.7, 0.3, 8.0, 0, 0.1, 0],
-  [T.quien - 0.3, 0.8, 0.4, 5.6, 9.8, 2.4, 7.6, -10], [T.quien + 0.6, 1.5, 0.9, 6.0, 9.0, 2.5, 8.4, -10],
-  [T.si - 0.25, 0.7, 3.0, 3.0, 5, 0, 7.0, -14], [T.tuya - 0.3, 0.6, -0.6, 0.3, 9.4, 0, 0.1, 0],
+  [T.quien - 0.3, 0.55, 0.4, 5.6, 9.8, 2.4, 7.6, -10], [T.quien + 0.6, 1.5, 0.9, 6.0, 9.0, 2.5, 8.4, -10],
+  [T.si - 0.25, 0.7, 3.0, 3.0, 6.2, 0, 9.0, -14], [T.tuya - 0.3, 0.6, -0.6, 0.3, 9.4, 0, 0.1, 0],
   [T.activa - 0.1, 0.8, 0.6, 0.2, 8.8, 0, 0.1, 0], [T.pasos - 0.2, 0.8, -0.4, 0.2, 8.6, 0, 0.1, 0], [T.manda - 0.2, 0.9, 0.5, 0.2, 8.8, 0, 0.1, 0],
   [T.sigue - 0.2, 0.9, -2.5, 4.5, 8, 0, 6.6, -14], [T.sigue + 0.6, 2.4, 2, 6.5, 11, 0, 7.4, -14],
 ];
@@ -206,7 +206,7 @@ const World: React.FC<{ g: Gl }> = ({ g }) => {
         {lit > 0 ? Array.from({ length: 70 }, (_, i) => { const a = rnd(i) * 6.28, b = Math.acos(2 * rnd(i + 99) - 1), f = (t * (0.5 + rnd(i + 4) * 0.5) + rnd(i + 7)) % 1, R = lerp(3.0, 1.15, f); return <mesh key={i} position={[Math.sin(b) * Math.cos(a) * R, Math.cos(b) * R * 0.85, Math.sin(b) * Math.sin(a) * R]}><sphereGeometry args={[0.028, 8, 8]} /><meshBasicMaterial color={i % 3 ? CYAN : "#fff"} transparent opacity={lit * Math.sin(f * Math.PI)} toneMapped={false} /></mesh>; }) : null}
       </group> : null}
 
-      {between(t, T.quien, T.si) ? <group position={[0.8, 4.3, 2.0]}><GLB scene={g.cloak2} size={3.4} rotation={[0, Math.PI + 0.12 + Math.sin(t) * 0.04, 0]} tweak={dkTweak} /><mesh position={[0, -2.75, 0.2]}><boxGeometry args={[5.4, 2.1, 2.2]} /><meshStandardMaterial color="#0A111C" roughness={0.9} /></mesh><pointLight position={[2.0, 2.6, -2.2]} intensity={50} color="#FFE9BC" /><pointLight position={[-2.2, 1.2, -1.6]} intensity={26} color={CYAN} /></group> : null}
+      {t > T.quien + 0.02 && between(t, T.quien, T.si) ? <group position={[0.8, 4.3 - 5 * (1 - out(t, T.quien + 0.05, 0.6)), 2.0]}><GLB scene={g.cloak2} size={3.4} rotation={[0, Math.PI + 0.12 + Math.sin(t) * 0.04, 0]} tweak={dkTweak} /><mesh position={[0, -2.75, 0.2]}><boxGeometry args={[5.4, 2.1, 2.2]} /><meshStandardMaterial color="#0A111C" roughness={0.9} /></mesh><pointLight position={[2.0, 2.6, -2.2]} intensity={50} color="#FFE9BC" /><pointLight position={[-2.2, 1.2, -1.6]} intensity={26} color={CYAN} /></group> : null}
 
       {between(t, T.tuya, T.sigue) ? <group position={[0, slide(t, T.tuya, T.sigue) - 0.5, 0]} rotation={[0, keyed([[0, 0, -0.4], [T.tuya, 1.6, 0.25], [T.activa - 0.1, 0.8, -0.25], [T.pasos, 1.0, 0.2], [T.manda, 1.5, -0.22]], t)[0], 0.02]}><GLB scene={g.iphone18promax} size={4.1} tweak={phTweak} /></group> : null}
     </>
