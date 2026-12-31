@@ -1,0 +1,11 @@
+Theo cita una tarjeta de T3 Code.
+Un agente abre un informe de feedback.
+La tarjeta pregunta si enviarlo al equipo.
+La documentación pone el ajuste en Mantenimiento.
+Por defecto el modo es When I ask.
+En ese modo revisas las redacciones antes de aprobar.
+Incluir la conversación añade hasta 16 KB.
+Si apagas la telemetría, el informe no sale.
+Que cueste encontrarlo solo lo dice Theo.
+Mándaselo a quien usa T3 Code.
+Sígueme en noticiasde.ia para no perderte más información útil.
