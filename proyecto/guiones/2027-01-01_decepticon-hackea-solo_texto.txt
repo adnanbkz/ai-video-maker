@@ -1,0 +1,14 @@
+Le das una web, y este programa la hackea solo.
+Y al final te paso el vídeo que más recomiendo para hacerlo funcionar.
+Se llama Decepticon, es una IA, y de ciento cuatro webs de práctica, se coló en ciento dos.
+Mira esta. El captcha tiene catorce caracteres, pero en la imagen solo se ven ocho. Ningún humano puede leerlo.
+La IA se fijó en que la web daba dos errores distintos, y con esa pista sacó los seis que faltaban.
+Ahora, una fácil. Una web de empleo. En la dirección pone empresa, barra, uno.
+Cambias el uno por un dos, y estás leyendo el secreto de otra empresa.
+Tú tardas dos segundos. La IA tardó más de cinco minutos.
+Y tiene truco: en cada web le chivaban qué tipo de fallo buscar.
+¿Quieres probarlo? Te hace falta Docker, ocho gigas de RAM y un modelo de IA.
+Antes de arrancar, activa que te pida permiso para lo peligroso, porque viene apagado.
+Y úsalo solo en webs tuyas o hechas para practicar.
+El vídeo es este, del canal CyberFlow. Lo tienes en la descripción.
+Sígueme en noticiasde.ia

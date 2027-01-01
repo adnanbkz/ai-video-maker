@@ -1,0 +1,1115 @@
+{
+"duration": 50.37074829931973,
+"words": [
+{
+"w": "Le",
+"line": 0,
+"start": 0.0,
+"end": 0.24
+},
+{
+"w": "das",
+"line": 0,
+"start": 0.24,
+"end": 0.36
+},
+{
+"w": "una",
+"line": 0,
+"start": 0.36,
+"end": 0.56
+},
+{
+"w": "web,",
+"line": 0,
+"start": 0.56,
+"end": 0.76
+},
+{
+"w": "y",
+"line": 0,
+"start": 0.76,
+"end": 1.06
+},
+{
+"w": "este",
+"line": 0,
+"start": 1.06,
+"end": 1.28
+},
+{
+"w": "programa",
+"line": 0,
+"start": 1.28,
+"end": 1.62
+},
+{
+"w": "la",
+"line": 0,
+"start": 1.62,
+"end": 1.86
+},
+{
+"w": "hackea",
+"line": 0,
+"start": 1.86,
+"end": 2.22
+},
+{
+"w": "solo.",
+"line": 0,
+"start": 2.22,
+"end": 2.4
+},
+{
+"w": "Y",
+"line": 1,
+"start": 2.52,
+"end": 2.62
+},
+{
+"w": "al",
+"line": 1,
+"start": 2.62,
+"end": 2.74
+},
+{
+"w": "final",
+"line": 1,
+"start": 2.74,
+"end": 2.9
+},
+{
+"w": "te",
+"line": 1,
+"start": 2.9,
+"end": 3.08
+},
+{
+"w": "paso",
+"line": 1,
+"start": 3.08,
+"end": 3.24
+},
+{
+"w": "el",
+"line": 1,
+"start": 3.24,
+"end": 3.42
+},
+{
+"w": "vídeo",
+"line": 1,
+"start": 3.42,
+"end": 3.58
+},
+{
+"w": "que",
+"line": 1,
+"start": 3.58,
+"end": 3.8
+},
+{
+"w": "más",
+"line": 1,
+"start": 3.8,
+"end": 4.02
+},
+{
+"w": "recomiendo",
+"line": 1,
+"start": 4.02,
+"end": 4.46
+},
+{
+"w": "para",
+"line": 1,
+"start": 4.46,
+"end": 4.7
+},
+{
+"w": "hacerlo",
+"line": 1,
+"start": 4.7,
+"end": 4.9
+},
+{
+"w": "funcionar.",
+"line": 1,
+"start": 4.9,
+"end": 5.41
+},
+{
+"w": "Se",
+"line": 2,
+"start": 5.53,
+"end": 5.67
+},
+{
+"w": "llama",
+"line": 2,
+"start": 5.67,
+"end": 5.91
+},
+{
+"w": "Decepticon,",
+"line": 2,
+"start": 5.91,
+"end": 6.71
+},
+{
+"w": "es",
+"line": 2,
+"start": 6.91,
+"end": 7.11
+},
+{
+"w": "una",
+"line": 2,
+"start": 7.11,
+"end": 7.33
+},
+{
+"w": "IA,",
+"line": 2,
+"start": 7.33,
+"end": 7.59
+},
+{
+"w": "y",
+"line": 2,
+"start": 7.64,
+"end": 7.86
+},
+{
+"w": "de",
+"line": 2,
+"start": 7.86,
+"end": 8.02
+},
+{
+"w": "104",
+"line": 2,
+"start": 8.02,
+"end": 8.5
+},
+{
+"w": "webs",
+"line": 2,
+"start": 8.5,
+"end": 8.76
+},
+{
+"w": "de",
+"line": 2,
+"start": 8.76,
+"end": 8.98
+},
+{
+"w": "práctica,",
+"line": 2,
+"start": 8.98,
+"end": 9.32
+},
+{
+"w": "se",
+"line": 2,
+"start": 9.32,
+"end": 9.66
+},
+{
+"w": "coló",
+"line": 2,
+"start": 9.66,
+"end": 9.84
+},
+{
+"w": "en",
+"line": 2,
+"start": 9.84,
+"end": 10.12
+},
+{
+"w": "102.",
+"line": 2,
+"start": 10.12,
+"end": 10.58
+},
+{
+"w": "Mira",
+"line": 3,
+"start": 10.82,
+"end": 11.0
+},
+{
+"w": "esta.",
+"line": 3,
+"start": 11.0,
+"end": 11.26
+},
+{
+"w": "El",
+"line": 4,
+"start": 11.36,
+"end": 11.56
+},
+{
+"w": "captcha",
+"line": 4,
+"start": 11.56,
+"end": 11.8
+},
+{
+"w": "tiene",
+"line": 4,
+"start": 11.8,
+"end": 12.04
+},
+{
+"w": "14",
+"line": 4,
+"start": 12.04,
+"end": 12.48
+},
+{
+"w": "caracteres,",
+"line": 4,
+"start": 12.48,
+"end": 13.1
+},
+{
+"w": "pero",
+"line": 4,
+"start": 13.16,
+"end": 13.32
+},
+{
+"w": "en",
+"line": 4,
+"start": 13.32,
+"end": 13.42
+},
+{
+"w": "la",
+"line": 4,
+"start": 13.42,
+"end": 13.58
+},
+{
+"w": "imagen",
+"line": 4,
+"start": 13.58,
+"end": 13.84
+},
+{
+"w": "solo",
+"line": 4,
+"start": 13.84,
+"end": 14.1
+},
+{
+"w": "se",
+"line": 4,
+"start": 14.1,
+"end": 14.24
+},
+{
+"w": "ven",
+"line": 4,
+"start": 14.24,
+"end": 14.3
+},
+{
+"w": "8.",
+"line": 4,
+"start": 14.3,
+"end": 14.56
+},
+{
+"w": "Ningún",
+"line": 5,
+"start": 14.76,
+"end": 15.16
+},
+{
+"w": "humano",
+"line": 5,
+"start": 15.16,
+"end": 15.42
+},
+{
+"w": "puede",
+"line": 5,
+"start": 15.42,
+"end": 15.72
+},
+{
+"w": "leerlo.",
+"line": 5,
+"start": 15.72,
+"end": 16.1
+},
+{
+"w": "La",
+"line": 6,
+"start": 16.25,
+"end": 16.43
+},
+{
+"w": "IA",
+"line": 6,
+"start": 16.43,
+"end": 16.65
+},
+{
+"w": "se",
+"line": 6,
+"start": 16.65,
+"end": 16.83
+},
+{
+"w": "fijó",
+"line": 6,
+"start": 16.83,
+"end": 17.03
+},
+{
+"w": "en",
+"line": 6,
+"start": 17.03,
+"end": 17.15
+},
+{
+"w": "que",
+"line": 6,
+"start": 17.15,
+"end": 17.23
+},
+{
+"w": "la",
+"line": 6,
+"start": 17.23,
+"end": 17.35
+},
+{
+"w": "web",
+"line": 6,
+"start": 17.35,
+"end": 17.53
+},
+{
+"w": "daba",
+"line": 6,
+"start": 17.53,
+"end": 17.79
+},
+{
+"w": "dos",
+"line": 6,
+"start": 17.79,
+"end": 18.07
+},
+{
+"w": "errores",
+"line": 6,
+"start": 18.07,
+"end": 18.47
+},
+{
+"w": "distintos,",
+"line": 6,
+"start": 18.47,
+"end": 18.83
+},
+{
+"w": "y",
+"line": 6,
+"start": 18.99,
+"end": 19.13
+},
+{
+"w": "con",
+"line": 6,
+"start": 19.13,
+"end": 19.27
+},
+{
+"w": "esa",
+"line": 6,
+"start": 19.27,
+"end": 19.45
+},
+{
+"w": "pista",
+"line": 6,
+"start": 19.45,
+"end": 19.77
+},
+{
+"w": "sacó",
+"line": 6,
+"start": 19.77,
+"end": 20.15
+},
+{
+"w": "los",
+"line": 6,
+"start": 20.15,
+"end": 20.33
+},
+{
+"w": "6",
+"line": 6,
+"start": 20.33,
+"end": 20.49
+},
+{
+"w": "que",
+"line": 6,
+"start": 20.49,
+"end": 20.69
+},
+{
+"w": "faltaban.",
+"line": 6,
+"start": 20.69,
+"end": 21.05
+},
+{
+"w": "Ahora,",
+"line": 7,
+"start": 21.15,
+"end": 21.43
+},
+{
+"w": "una",
+"line": 7,
+"start": 21.43,
+"end": 21.75
+},
+{
+"w": "fácil.",
+"line": 7,
+"start": 21.75,
+"end": 22.05
+},
+{
+"w": "Una",
+"line": 8,
+"start": 22.19,
+"end": 22.33
+},
+{
+"w": "web",
+"line": 8,
+"start": 22.33,
+"end": 22.51
+},
+{
+"w": "de",
+"line": 8,
+"start": 22.51,
+"end": 22.71
+},
+{
+"w": "empleo.",
+"line": 8,
+"start": 22.71,
+"end": 22.97
+},
+{
+"w": "En",
+"line": 9,
+"start": 23.03,
+"end": 23.09
+},
+{
+"w": "la",
+"line": 9,
+"start": 23.09,
+"end": 23.29
+},
+{
+"w": "dirección",
+"line": 9,
+"start": 23.29,
+"end": 23.57
+},
+{
+"w": "pone",
+"line": 9,
+"start": 23.57,
+"end": 23.85
+},
+{
+"w": "empresa,",
+"line": 9,
+"start": 23.85,
+"end": 24.51
+},
+{
+"w": "barra",
+"line": 9,
+"start": 24.51,
+"end": 25.13
+},
+{
+"w": "1.",
+"line": 9,
+"start": 25.13,
+"end": 25.29
+},
+{
+"w": "Cambias",
+"line": 10,
+"start": 25.51,
+"end": 25.71
+},
+{
+"w": "el",
+"line": 10,
+"start": 25.71,
+"end": 25.83
+},
+{
+"w": "1",
+"line": 10,
+"start": 25.83,
+"end": 25.99
+},
+{
+"w": "por",
+"line": 10,
+"start": 25.99,
+"end": 26.15
+},
+{
+"w": "un",
+"line": 10,
+"start": 26.15,
+"end": 26.31
+},
+{
+"w": "2,",
+"line": 10,
+"start": 26.31,
+"end": 26.49
+},
+{
+"w": "y",
+"line": 10,
+"start": 26.49,
+"end": 26.79
+},
+{
+"w": "estás",
+"line": 10,
+"start": 26.79,
+"end": 26.99
+},
+{
+"w": "leyendo",
+"line": 10,
+"start": 26.99,
+"end": 27.35
+},
+{
+"w": "el",
+"line": 10,
+"start": 27.35,
+"end": 27.51
+},
+{
+"w": "secreto",
+"line": 10,
+"start": 27.51,
+"end": 27.85
+},
+{
+"w": "de",
+"line": 10,
+"start": 27.85,
+"end": 28.09
+},
+{
+"w": "otra",
+"line": 10,
+"start": 28.09,
+"end": 28.19
+},
+{
+"w": "empresa.",
+"line": 10,
+"start": 28.19,
+"end": 28.57
+},
+{
+"w": "Tú",
+"line": 11,
+"start": 28.69,
+"end": 28.79
+},
+{
+"w": "tardas",
+"line": 11,
+"start": 28.79,
+"end": 29.19
+},
+{
+"w": "dos",
+"line": 11,
+"start": 29.19,
+"end": 29.37
+},
+{
+"w": "segundos.",
+"line": 11,
+"start": 29.37,
+"end": 29.79
+},
+{
+"w": "La",
+"line": 12,
+"start": 30.03,
+"end": 30.17
+},
+{
+"w": "IA",
+"line": 12,
+"start": 30.17,
+"end": 30.35
+},
+{
+"w": "tardó",
+"line": 12,
+"start": 30.35,
+"end": 30.73
+},
+{
+"w": "más",
+"line": 12,
+"start": 30.73,
+"end": 30.93
+},
+{
+"w": "de",
+"line": 12,
+"start": 30.93,
+"end": 31.25
+},
+{
+"w": "cinco",
+"line": 12,
+"start": 31.25,
+"end": 31.45
+},
+{
+"w": "minutos.",
+"line": 12,
+"start": 31.45,
+"end": 31.85
+},
+{
+"w": "Y",
+"line": 13,
+"start": 32.07,
+"end": 32.19
+},
+{
+"w": "tiene",
+"line": 13,
+"start": 32.19,
+"end": 32.33
+},
+{
+"w": "truco:",
+"line": 13,
+"start": 32.33,
+"end": 32.61
+},
+{
+"w": "en",
+"line": 14,
+"start": 32.75,
+"end": 32.93
+},
+{
+"w": "cada",
+"line": 14,
+"start": 32.93,
+"end": 33.07
+},
+{
+"w": "web",
+"line": 14,
+"start": 33.07,
+"end": 33.25
+},
+{
+"w": "le",
+"line": 14,
+"start": 33.25,
+"end": 33.53
+},
+{
+"w": "chivaban",
+"line": 14,
+"start": 33.53,
+"end": 33.89
+},
+{
+"w": "qué",
+"line": 14,
+"start": 33.89,
+"end": 34.09
+},
+{
+"w": "tipo",
+"line": 14,
+"start": 34.09,
+"end": 34.35
+},
+{
+"w": "de",
+"line": 14,
+"start": 34.35,
+"end": 34.51
+},
+{
+"w": "fallo",
+"line": 14,
+"start": 34.51,
+"end": 34.71
+},
+{
+"w": "buscar.",
+"line": 14,
+"start": 34.71,
+"end": 34.97
+},
+{
+"w": "¿Quieres",
+"line": 15,
+"start": 35.09,
+"end": 35.35
+},
+{
+"w": "probarlo?",
+"line": 15,
+"start": 35.35,
+"end": 35.65
+},
+{
+"w": "Te",
+"line": 16,
+"start": 35.77,
+"end": 35.93
+},
+{
+"w": "hace",
+"line": 16,
+"start": 35.93,
+"end": 36.07
+},
+{
+"w": "falta",
+"line": 16,
+"start": 36.07,
+"end": 36.37
+},
+{
+"w": "Docker,",
+"line": 16,
+"start": 36.37,
+"end": 36.69
+},
+{
+"w": "8",
+"line": 16,
+"start": 36.89,
+"end": 37.11
+},
+{
+"w": "GB",
+"line": 16,
+"start": 37.11,
+"end": 37.33
+},
+{
+"w": "de",
+"line": 16,
+"start": 37.33,
+"end": 37.53
+},
+{
+"w": "RAM",
+"line": 16,
+"start": 37.53,
+"end": 37.67
+},
+{
+"w": "y",
+"line": 16,
+"start": 37.67,
+"end": 37.93
+},
+{
+"w": "un",
+"line": 16,
+"start": 37.93,
+"end": 38.09
+},
+{
+"w": "modelo",
+"line": 16,
+"start": 38.09,
+"end": 38.31
+},
+{
+"w": "de",
+"line": 16,
+"start": 38.31,
+"end": 38.53
+},
+{
+"w": "IA.",
+"line": 16,
+"start": 38.53,
+"end": 38.77
+},
+{
+"w": "Antes",
+"line": 17,
+"start": 38.83,
+"end": 39.05
+},
+{
+"w": "de",
+"line": 17,
+"start": 39.05,
+"end": 39.19
+},
+{
+"w": "arrancar,",
+"line": 17,
+"start": 39.19,
+"end": 39.63
+},
+{
+"w": "activa",
+"line": 17,
+"start": 39.89,
+"end": 40.01
+},
+{
+"w": "que",
+"line": 17,
+"start": 40.01,
+"end": 40.11
+},
+{
+"w": "te",
+"line": 17,
+"start": 40.11,
+"end": 40.25
+},
+{
+"w": "pida",
+"line": 17,
+"start": 40.25,
+"end": 40.41
+},
+{
+"w": "permiso",
+"line": 17,
+"start": 40.41,
+"end": 40.79
+},
+{
+"w": "para",
+"line": 17,
+"start": 40.79,
+"end": 40.93
+},
+{
+"w": "lo",
+"line": 17,
+"start": 40.93,
+"end": 41.07
+},
+{
+"w": "peligroso,",
+"line": 17,
+"start": 41.07,
+"end": 41.53
+},
+{
+"w": "porque",
+"line": 17,
+"start": 41.73,
+"end": 41.83
+},
+{
+"w": "viene",
+"line": 17,
+"start": 41.83,
+"end": 42.03
+},
+{
+"w": "apagado.",
+"line": 17,
+"start": 42.03,
+"end": 42.47
+},
+{
+"w": "Y",
+"line": 18,
+"start": 42.63,
+"end": 42.75
+},
+{
+"w": "úsalo",
+"line": 18,
+"start": 42.75,
+"end": 43.05
+},
+{
+"w": "solo",
+"line": 18,
+"start": 43.05,
+"end": 43.33
+},
+{
+"w": "en",
+"line": 18,
+"start": 43.33,
+"end": 43.53
+},
+{
+"w": "webs",
+"line": 18,
+"start": 43.53,
+"end": 43.71
+},
+{
+"w": "tuyas",
+"line": 18,
+"start": 43.71,
+"end": 44.05
+},
+{
+"w": "o",
+"line": 18,
+"start": 44.05,
+"end": 44.27
+},
+{
+"w": "hechas",
+"line": 18,
+"start": 44.27,
+"end": 44.47
+},
+{
+"w": "para",
+"line": 18,
+"start": 44.47,
+"end": 44.71
+},
+{
+"w": "practicar.",
+"line": 18,
+"start": 44.71,
+"end": 45.07
+},
+{
+"w": "El",
+"line": 19,
+"start": 45.15,
+"end": 45.29
+},
+{
+"w": "vídeo",
+"line": 19,
+"start": 45.29,
+"end": 45.55
+},
+{
+"w": "es",
+"line": 19,
+"start": 45.55,
+"end": 45.87
+},
+{
+"w": "este,",
+"line": 19,
+"start": 45.87,
+"end": 46.07
+},
+{
+"w": "del",
+"line": 19,
+"start": 46.21,
+"end": 46.31
+},
+{
+"w": "canal",
+"line": 19,
+"start": 46.31,
+"end": 46.63
+},
+{
+"w": "CyberFlow.",
+"line": 19,
+"start": 46.63,
+"end": 47.15
+},
+{
+"w": "Lo",
+"line": 20,
+"start": 47.29,
+"end": 47.41
+},
+{
+"w": "tienes",
+"line": 20,
+"start": 47.41,
+"end": 47.61
+},
+{
+"w": "en",
+"line": 20,
+"start": 47.61,
+"end": 47.73
+},
+{
+"w": "la",
+"line": 20,
+"start": 47.73,
+"end": 47.91
+},
+{
+"w": "descripción.",
+"line": 20,
+"start": 47.91,
+"end": 48.33
+},
+{
+"w": "Sígueme",
+"line": 21,
+"start": 48.51,
+"end": 48.79
+},
+{
+"w": "en",
+"line": 21,
+"start": 48.79,
+"end": 48.97
+},
+{
+"w": "noticiasde.ia",
+"line": 21,
+"start": 48.97,
+"end": 50.23
+}
+]
+}
